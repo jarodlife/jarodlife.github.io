@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796090994,
+  "generated_at": 1796093682,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34003,9 +34003,316 @@
       "img_icon_url": null,
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2416450/header.jpg",
       "library_hero": "https://cdn.akamai.steamstatic.com/steam/apps/2416450/library_hero.jpg",
-      "achievements": [],
+      "achievements": [
+        {
+          "api_name": "ACHIEVEMENT_002",
+          "display_name": "Tricks of the Trade",
+          "description": "Unlock all special abilities",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/e19b58b79f2adb63a2cd30e10f337607a503a289.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/9bd26f4b341d68880452859ac6e322f44a4abdaf.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_003",
+          "display_name": "Guns, Lots of Guns",
+          "description": "Collect all non-corporate-locked weapons",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/58f87eaeb626be6ec8c68104d7ca99b755779690.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/7288921d31767046839631d98adfee4fd24f3e95.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_006",
+          "display_name": "Babe Got Bat",
+          "description": "Collect 10 Baseball Cards",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/32d4f66880173f86fe129a747223a97bb64caf2e.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3d41230d8e3b86cfc340f835cc8068f392aa9e8b.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_007",
+          "display_name": "S’all in the Cards",
+          "description": "Win 30 Baseball Card matches. Home Run!",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/ae7865008dddc1449d4478c692cbb12ce0651f74.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/bec44f936ec932d2c9c5590989e5b1a0b29b400f.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_008",
+          "display_name": "So, Whodunit?",
+          "description": "Pin every clue to your evidence board",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/17ff5054ea8a7a8120c96988905dbec24af6be68.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/ffdd85b0a5b8658f50aa993f26d4fae641521043.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_010",
+          "display_name": "Burdens of Blue Betty",
+          "description": "Find key clues in the Blue Betty case.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/b63444a38e76eb59c82dd136880bf650866b3f92.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/75a88836655ce660b5e8feb9692d655ab285e9ab.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_012",
+          "display_name": "Comic Relief",
+          "description": "Collect 5 comic strips",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3dc33e54781acc1858a26eaaa5cb58b62d9fa3eb.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/10d8ac05d28de4c5c887d26f6576e858b6084701.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_013",
+          "display_name": "Dime Novel Sleuth",
+          "description": "Complete 5 side jobs",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/df476a4dc576539f2852fcb9e8b257ed5057d40f.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/c8abc853641ae12707964f69c8ecd7f38ebac14a.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_015",
+          "display_name": "Extra! Extra!",
+          "description": "Collect all issues of the Mouseburg Herald. Even the weird ones",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/88b19116829d4875590e83a1b51af244c318d249.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/9c81ad868da7056866210185821a86e5a12bd29f.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_017",
+          "display_name": "Misfortunes of the Missing Magician",
+          "description": "Find key clues in the Missing Magician case",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/dc8beed439617e6228ac406b33682438d9c1fbe7.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/319aeb0f44ab08c07cfed996addafd0d75c2d0fd.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_018",
+          "display_name": "Real Deal Gumshoe",
+          "description": "Complete every side job. Dot those i’s, detective",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/a9945bd9a0dae4422074abfbd71956459559aa9b.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/e15a067cb0bd0076d65b192a10a2908be9308841.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_019",
+          "display_name": "We’ll B.A.N.G., ok?",
+          "description": "Upgrade every weapon to tier 3",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/a5f50061731b0bc84c03ee8e2d08ff4c3cadf396.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/d03842d1d90c239301e61d42dfefe6b79ab066b8.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_020",
+          "display_name": "The Prequel",
+          "description": "Collect all comic strips. Some things never change",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/498258cf47712a4d47384d9ee53338f0bbc7f063.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/db6fe85d1648a52bd6f6ea3b817a8cf2796d0485.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_022",
+          "display_name": "Secrets of the Shrew Shortage",
+          "description": "Find key clues in the Shrew Shortage case",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/0bc6e424906c0d382c2aa43fccfe6815d557a3b4.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/9a16bb78502d23c6eb415b6dd8aadcafae5bf771.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_024",
+          "display_name": "This is My Boomstick!",
+          "description": "Upgrade one weapon to Tier 3",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3b4a7a287290b79b93bae524cec076205a7f6595.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/1389d966d0869f1a011849913e42789a2a3c81f6.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_026",
+          "display_name": "Goud’em!",
+          "description": "Kill 5 enemies within 10 seconds",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/5791510284c8af7d2f15f71434258927df9e87b5.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/d7b83c262aeeb9c250863d06d9ab5b614dcb6018.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_027",
+          "display_name": "Cover to Cover",
+          "description": "Collect 10 issues of the Mouseburg Herald",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/ebf7d930a336181442b36aeedfad0c09d5dfe78b.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/4ac405a81f70f18df9c2a202b9a8836b1d2ed5cf.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_029",
+          "display_name": "Extremely Graphic Novel",
+          "description": "Collect 10 comic strips",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/bc0a8c0654f631a7679661e42f5c4cb98a45004b.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/49143a5abb8f0c6b4b119c6733719c5fd3b7ced4.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_030",
+          "display_name": "Paper Person",
+          "description": "Collect 5 issues of the Mouseburg Herald",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/fc1ee49771f7dea472749dff7f7d622241af8e5a.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/33a08e35cb66825047748ae8626dd7db38dee553.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_032",
+          "display_name": "Pocket Aces",
+          "description": "Win one Baseball Cards match",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/c444a66fcaa7e4ec4573989c62890832b677ac97.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3f8c3aada12b3690ee4b4ea8a94cda2f1a0d221f.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_034",
+          "display_name": "Everybody Loves Rayguns",
+          "description": "Unlock X1 D-Mousifier - Spike-D’s \"exclusive gun of sorts.\"",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/5deffc216c2bbef58c891ea52cde8b233ddcb92e.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/69d56b9984e78c11f89982c47f5986170a38abfa.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_035",
+          "display_name": "Starter Deck",
+          "description": "Collect 5 Baseball Cards",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/38c77cc2858b5e07c3fe78f68a85b4a0fbf44365.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/09284124f9bbdb65b9f5a99f431f8f72d643f18a.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_036",
+          "display_name": "Card Shark",
+          "description": "Collect all Baseball Cards. A real gathering, innit?",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/698ca3e60e58d5757902145a90a16da95cf916bc.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3d41230d8e3b86cfc340f835cc8068f392aa9e8b.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_037",
+          "display_name": "M-m-muenster Kill!",
+          "description": "Kill 10 enemies within 20 seconds. M-m-muenster Kill!",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/182ec2505203246a6b3d74d52c868865edf947ab.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/dbfdf98b770f8680048baf8eb734a10f1d5eecd9.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_001",
+          "display_name": "Smoked Cheese and Mirrors",
+          "description": "Wrap up the Missing Magician case",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3be566fb8af5efd4c02fa64dca0fa0a54bd58d13.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/df080cb3c86c7aecb35294a626c45da310aaa1ae.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_004",
+          "display_name": "Boom Town",
+          "description": "Kill 20 enemies in a single playthrough by throwing/kicking explosive barrels",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/64aab6821e6c1285a924ede8408c03e78e91c860.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/996661cd32bc95b174ad5d2581bad36e6a693168.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_016",
+          "display_name": "Firestarter",
+          "description": "Blast 20 enemies in a single playthrough by shooting at explosive barrels.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/760598603434211c71c63fbf05fa053cbf527628.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/236379a827b1e955872e7409a1cd298214f97186.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_028",
+          "display_name": "Our Lesser Brothers",
+          "description": "Wrap up the Shrew Shortage case",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/907a48530880fa61d1b578d4ff99341cf3e0dc6b.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/f49a99c73476d21c850531bee7254007e66a6e8e.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_038",
+          "display_name": "Spike-D 16 TONS",
+          "description": "Crush 20 enemies with heavy objects in a single playthrough.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/7715176b67f854a44263258d5b57b81d2997e44e.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/214f5881c07813b00f4720aa52f886367108d1db.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_039",
+          "display_name": "Tinsel Boulevard",
+          "description": "Wrap up the Blue Betty case",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/ec5470a38045229ea29c52ba61fe8865335e91ff.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6c769e2da61f45227eb7fb062ae13c6250f43ee0.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_021",
+          "display_name": "Quint’s Delight",
+          "description": "Kick the Wallop Bay shark till it drops the license plate",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/1a5ef2ef1f5769899ff54dd2aae6fa732ac22dc5.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/abc274130d22ead4b7078510cb8539a709f40bef.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_041",
+          "display_name": "Hole-y Trinity",
+          "description": "Kill 3 enemies with one shot.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/37d5f2ad29b23ef18a225b35782ce00188009f2a.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/e6a3915f84c27c6ccb36fdfe3c259e2cd5cba493.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_040",
+          "display_name": "Tip of the Cheeseberg",
+          "description": "Rest easy, detective. Case closed… or is it?",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/7de0d4eecd345f59bc7aff7e46048737551b7d47.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/50c7c88281619e2bf9750850680b71655f9e54c6.jpg"
+        },
+        {
+          "api_name": "ACHIEVEMENT_011",
+          "display_name": "Herr Flick of the Wrist",
+          "description": "Clock a BMP agitator right in the snout.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/fe0ed917769a370bb33d0b0fc54901b9985b4029.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
+        }
+      ],
       "achievements_unlocked": 0,
-      "achievements_total": 0,
+      "achievements_total": 34,
       "source": "steam",
       "last_played": "1796084175"
     },
@@ -34073,9 +34380,244 @@
       "img_icon_url": null,
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/620980/header.jpg",
       "library_hero": "https://cdn.akamai.steamstatic.com/steam/apps/620980/library_hero.jpg",
-      "achievements": [],
+      "achievements": [
+        {
+          "api_name": "FinishTutorialAchievement",
+          "display_name": "You Are Ready",
+          "description": "Finish the tutorial.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/4b4e085f651c758909de1ac66713fd0b955a5630.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/b55201445250c82e25691974203ed11053a978c9.jpg"
+        },
+        {
+          "api_name": "TotalScore100MilionAchievement",
+          "display_name": "100 Million",
+          "description": "Get total score 100 million or more.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/cc071c3d9d6ef6584d3814b8f40c916efa86268f.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/7060cdffae79a0abef80c1f36b9974848b0e0c8e.jpg"
+        },
+        {
+          "api_name": "24HoursPlayedAchievement",
+          "display_name": "Day & Night",
+          "description": "Get total played time 24 hours or more.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/83cc09fe8c596a49684738859ec04bb172594d5a.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/78358f9b3bdf58493c77ec71176f1a824c25588f.jpg"
+        },
+        {
+          "api_name": "KilometersTravelled100Achievement",
+          "display_name": "Traveller",
+          "description": "Get 100 kilometers travelled hand distance or more.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/9995c1844524f51f36aff95c308f89e2d6bad7b5.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/a8a78785c83e44c059ac13e5f432765dc0c7c68c.jpg"
+        },
+        {
+          "api_name": "15ExpertLevelsRankSAchievement",
+          "display_name": "Hope",
+          "description": "Get rank S on at least 15 different levels on expert difficulty (solo free play only).",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/0693e44f919c00a3d798fd4a7861a1c7f83aa44f.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/6e23552cdce9082d61f7b7f42044cd78e2fc3491.jpg"
+        },
+        {
+          "api_name": "15ExpertLevelsFullComboAchievement",
+          "display_name": "No Mistakes",
+          "description": "Get full combo on at least 15 different levels on expert difficulty (solo free play only).",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/071a27bff15d1f2a87461b29b7052ca4ace32586.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/3e8ab1fea1fd6234ca297729eceffd6a5fc760dd.jpg"
+        },
+        {
+          "api_name": "15HardLevelsRankSAchievement",
+          "display_name": "Precision",
+          "description": "Get rank S on at least 15 different levels on hard difficulty (solo free play only).",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/eb4594348846e9fb52bc8ee0f94d252c8a1d1677.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/af1bb38470cccb0cb492daaa3e0afb43e219681d.jpg"
+        },
+        {
+          "api_name": "15HardLevelsFullComboAchievement",
+          "display_name": "Drum Kit",
+          "description": "Get full combo on at least 15 different levels on hard difficulty (solo free play only).",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/92f2c0d8d6a634a572ea8a277abcc670651f60cb.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/fe67bdc1a112d182958ae615fd0c35e15341c7b8.jpg"
+        },
+        {
+          "api_name": "ExpertLevelClearedWithoutModifiersAchievement",
+          "display_name": "Expert",
+          "description": "Clear any level on expert difficulty without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/f3b330bcb084ea5714dcef88ef9f810c1add3ef9.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/e31ed4da707432f5f709ee67d7da996696f46672.jpg"
+        },
+        {
+          "api_name": "FullComboExpertWithoutModifiersAchievement",
+          "display_name": "Supreme",
+          "description": "Get full combo on any level on expert difficulty without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/38393ecfa619c380fa0f90c2b8c03f9ba94474f0.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/9e545445582daa5afc9c492f226cb558f5b72554.jpg"
+        },
+        {
+          "api_name": "GoodCuts10000Achievement",
+          "display_name": "Drill",
+          "description": "Get total 10 000 good cuts or more.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/9a2feee562e8fa4cd306893e4a86d49dc2024faa.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/84eb187122f037026913ade90d5985be111466d7.jpg"
+        },
+        {
+          "api_name": "ResultMinRankANormalWithoutModifiersAchievement",
+          "display_name": "Good Enough",
+          "description": "Get at least rank A on any level on normal difficulty without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/fbc0983f37696e78b519b738979f137fa01f42a5.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/0d0dea191683fa60c30fa11ab54326741654bf6d.jpg"
+        },
+        {
+          "api_name": "ResultMinRankSHardWithoutModifiersAchievement",
+          "display_name": "Special",
+          "description": "Get at least rank S on any level on hard difficulty without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/f005c82f4be0b1385a9d6e4eac84d92d5d7fd85c.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/13a4560215da9359a7401797172fbdea9d262036.jpg"
+        },
+        {
+          "api_name": "ResultMinRankSSExpertWithoutModifiersAchievement",
+          "display_name": "Flawless",
+          "description": "Get rank SS on any level on expert difficulty without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/e11d8f04cb9f2fbd8ec79a5218fc3a407aefacd9.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/aaa1933d66b54fe18e4706139b5abed3b6163340.jpg"
+        },
+        {
+          "api_name": "Combo50NormalWithoutModifiersAchievement",
+          "display_name": "Pay Attention",
+          "description": "Clear any level on normal difficulty and get at least 50 combo without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/7412a3bf9be32f8ad14949382586349b16dc77f2.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/1c7e3fc0bb082b3fd13442021bbec4e83a5cd8a4.jpg"
+        },
+        {
+          "api_name": "Combo100HardWithoutModifiersAchievement",
+          "display_name": "Concentrate",
+          "description": "Clear any level on hard difficulty and get at least 100 combo without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/e3507956238120eb713300d3dc2e225744779b36.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/0b2c46e92fff5376744ceb8ae0c552f3e95a60db.jpg"
+        },
+        {
+          "api_name": "Combo500ExpertWithoutModifiersAchievement",
+          "display_name": "Focus",
+          "description": "Clear any level on expert difficulty and get at least 500 combo without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/8dc0cc3d40cb0b42c84d24bd09b15f3af14cdc21.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/3e78ea0010e69d49a7149866ae3720127f4cda45.jpg"
+        },
+        {
+          "api_name": "ClearedLevelWithoutModifiersAchievement",
+          "display_name": "Pure",
+          "description": "Clear any level without any modifiers.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/78d56dfeae84c7c73f46d844de748a2a13a841d9.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/e229d923e48245b878505b64c12ab165a2c3c6ab.jpg"
+        },
+        {
+          "api_name": "ClearedLevelWithSongSpeedFasterModifierAchievement",
+          "display_name": "Faster",
+          "description": "Clear any level with faster song speed modifier.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/a7b8aefc56f31c2797a6f89f76c8d23b3d018402.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/55894fbbb7b08949b725259b498714e0a3d5cb98.jpg"
+        },
+        {
+          "api_name": "ClearedLevelWithInstaFailModifierAchievement",
+          "display_name": "On the Edge",
+          "description": "Clear any level with One Life modifier.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/d99b3519f13c52c7f883349ee8a04ea96a3a062b.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/7f9512f1bd99af542464ffe05566ac077cfb796e.jpg"
+        },
+        {
+          "api_name": "ClearedLevelWithDisappearingArrowsModifierAchievement",
+          "display_name": "Memory",
+          "description": "Clear any level with disappearing arrows modifier.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/61d16ab5d46beaf3b117b74e4ddcf0aa27dd61cc.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/0c11055082b25c7b7dfcfd94a18056117690d6d6.jpg"
+        },
+        {
+          "api_name": "ClearedLevelWithBatteryEnergyModifierAchievement",
+          "display_name": "Charge",
+          "description": "Clear any level with 4 Lives modifier.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/59844fa38df9782abd4478db605cc50ccdcf9c07.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/577f0d5f037faee3965cb9ac1271d4c1f6d52eb6.jpg"
+        },
+        {
+          "api_name": "Cleared30MissionsAchievement",
+          "display_name": "Progress",
+          "description": "Clear 30 missions in campaign.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/8a7800b32758c6857521c3bce6439bbe133d92af.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/98e0b5e764697d7f73b05b6f848d982c3c0f80d6.jpg"
+        },
+        {
+          "api_name": "FinalMissionClearedAchievement",
+          "display_name": "Not the End",
+          "description": "Clear final mission in campaign.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/bfa4d78e680ee50386e1a0dd5b87aecead55d74e.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/cbc9588f002bd66ce857016dd65cdad56a82d384.jpg"
+        },
+        {
+          "api_name": "AllMissionClearedAchievement",
+          "display_name": "Peace",
+          "description": "Clear all missions in campaign.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/e55b055dd59695414bdae7e5997b096349b3c1cc.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/9b90df4c957c0a31c185ab98b65bda38e422b99d.jpg"
+        },
+        {
+          "api_name": "ClearedLevel100Achievement",
+          "display_name": "Warm-up",
+          "description": "Clear 100 levels or more.",
+          "unlocked": false,
+          "unlock_time": null,
+          "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/3b1ce488ff749ff147ba8149b21a85ef4f204711.jpg",
+          "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/620980/3b1ce488ff749ff147ba8149b21a85ef4f204711.jpg"
+        }
+      ],
       "achievements_unlocked": 0,
-      "achievements_total": 0,
+      "achievements_total": 26,
       "source": "steam",
       "last_played": null
     },
