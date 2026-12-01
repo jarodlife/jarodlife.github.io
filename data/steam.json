@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796096571,
+  "generated_at": 1796096766,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34667,6 +34667,17 @@
       "playtime_minutes": 0,
       "completion_percent": 0,
       "launcher": "Xbox",
+      "playtime_approx": true,
+      "source": "non_steam"
+    },
+    {
+      "shortcut_id": "manual-minecraft-wii-u-edition",
+      "name": "Minecraft Wii U Edition",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/61c5cde3171935ef09c7045dea8371a5.png",
+      "last_play_time": null,
+      "playtime_minutes": 0,
+      "completion_percent": 0,
+      "launcher": "Wii U",
       "playtime_approx": true,
       "source": "non_steam"
     }
