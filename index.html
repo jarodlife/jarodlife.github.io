@@ -65,7 +65,7 @@ nav button:hover{background:var(--pink);transform:translateY(-2px)}
 @keyframes mq{to{transform:translateX(-50%)}}
 .mq em{font-style:normal;color:var(--pink)}
 .gc{position:relative}.rm{position:absolute;top:6px;right:6px;z-index:3;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.75);color:#fff;font-size:18px;line-height:1;cursor:pointer}.rm:hover{background:#c0264b}
-.cu{display:grid;gap:8px;margin:0 0 16px;padding:12px;border-radius:14px;background:rgba(255,255,255,.07)}.cu input[type=text]{padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text);font:inherit}.cu small{color:var(--mute)}
+.cu{display:grid;gap:8px;margin:0 0 16px;padding:12px;border-radius:14px;background:rgba(255,255,255,.07)}.cu input[type=text]{padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text);font:inherit}.cu small{color:var(--mute)}#ares .card.sel{outline:3px solid var(--teal);outline-offset:2px;border-radius:12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .stats div{padding:18px 20px}
 .stats b{display:block;font:800 2.2rem/1.1 "Bricolage Grotesque",sans-serif}
@@ -139,7 +139,7 @@ dialog::backdrop{background:rgba(10,0,18,.65);backdrop-filter:blur(4px)}
     <div class="grid" id="done"></div>
   </section>
 
-  <section class='sec' id='grille'><div class='head'><h2>Ma grille</h2><div class='tabs'><button id='edit' aria-pressed='false' hidden>Modifier</button><button id='addc' hidden>Ajouter une case</button><button id='pub' hidden>Publier</button></div></div><div class='gg' id='gg'></div></section>
+  <section class='sec' id='grille'><div class='head'><h2>Ma grille</h2><div class='tabs'><button id='edit' aria-pressed='false' hidden>Modifier</button><button id='addc' hidden>Ajouter une case</button><button id='pub' hidden>Publier</button><button id='addg' hidden>+ Jeu hors Steam</button></div></div><div class='gg' id='gg'></div></section>
   <section class="sec" id="biblio">
     <div class="head"><h2>Ma bibliothèque</h2>
       <div class="tabs" id="tabs">
@@ -152,6 +152,11 @@ dialog::backdrop{background:rgba(10,0,18,.65);backdrop-filter:blur(4px)}
 <section class='sec' id='apropos'><div class='head'><h2>À propos de moi</h2><div class='tabs'><button id='edit2' aria-pressed='false' hidden>Modifier</button></div></div><div class='glass ab' id='ab'></div></section>
 </div>
 <dialog id='pdlg'><button class='x' aria-label='Fermer' onclick='pdlg.close()'>×</button><div class='pp'><h3>Choisir un jeu</h3><div class='cu'><b>Un jeu que je n’ai pas</b><input type='text' id='cut' placeholder='Titre du jeu' maxlength='80'><input type='file' id='cui' accept='image/*'><small id='cus'>Image facultative (jaquette du jeu).</small><div class='tabs' style='margin:0'><button id='cuok'>Mettre dans la case</button></div></div><div class='grid' id='pgrid'></div><div class='tabs' style='margin:16px 0 0'><button id='clr'>Vider la case</button><button id='del'>Supprimer la case</button></div></div></dialog>
+<dialog id='adlg'><button class='x' aria-label='Fermer' onclick='adlg.close()'>×</button><div class='pp'><h3>Ajouter un jeu hors Steam</h3>
+<div class='cu'><b>1. Choisis le fichier du jeu (.exe)</b><input type='file' id='aexe' accept='.exe'></div>
+<div class='cu'><b>2. Vérifie le titre, puis choisis la bonne jaquette</b><input type='text' id='atit' placeholder='Titre du jeu' maxlength='80'><div class='tabs' style='margin:0'><button id='asr'>Chercher</button></div><small id='ast'></small></div>
+<div class='grid' id='ares'></div>
+<div class='cu'><b>3. Launcher (facultatif)</b><input type='text' id='alau' placeholder='Epic, GOG, Battle.net…' maxlength='30'><div class='tabs' style='margin:0'><button id='aok'>Ajouter le jeu</button></div></div></div></dialog>
 <dialog id="dlg"><button class="x" aria-label="Fermer" onclick="dlg.close()">×</button><div class="d" id="dbody"></div></dialog>
 <script>
 (async function(){
@@ -282,13 +287,27 @@ if(REMOTE_USER&&Array.isArray(REMOTE_USER.grid)&&REMOTE_USER.grid.length)cells=R
 try{const s=JSON.parse(localStorage.getItem('grid')||'null');if(s)cells=s}catch(e){}
 const saveG=()=>{try{localStorage.setItem('grid',JSON.stringify(cells))}catch(e){}};
 function gdraw(){$('#gg').className='gg'+(editing?' edit':'');$('#gg').innerHTML=cells.map((x,i)=>{const g=G.find(y=>y.t===x.g)||(x.custom?{t:esc(x.custom.t),img:x.custom.img,h2:hueFromString(x.custom.t)}:null);return `<div class='gc' data-k='${i}'>${editing?`<button class='rm' data-rm='${i}' aria-label='Supprimer la case' title='Supprimer la case'>×</button>`:''}<div class='pk tilt'>${g?cover(g):`<div class='empty'>${editing?'+':''}</div>`}</div><span class='cap' contenteditable='${editing}'>${esc(x.c)}</span></div>`}).join('')}
-const toggleEdit=()=>{editing=!editing;document.body.classList.toggle('editing',editing);['#edit','#edit2'].forEach(s=>{$(s).setAttribute('aria-pressed',editing);$(s).textContent=editing?'Terminer':'Modifier'});$('#addc').hidden=!editing;$('#pub').hidden=!editing;gdraw();adraw()};
+const toggleEdit=()=>{editing=!editing;document.body.classList.toggle('editing',editing);['#edit','#edit2'].forEach(s=>{$(s).setAttribute('aria-pressed',editing);$(s).textContent=editing?'Terminer':'Modifier'});$('#addc').hidden=!editing;$('#pub').hidden=!editing;$('#addg').hidden=!editing;gdraw();adraw()};
 $('#edit').onclick=$('#edit2').onclick=toggleEdit;
 $('#addc').onclick=()=>{cells.push({c:'Nouvelle case',g:null});saveG();gdraw()};
 $('#gg').addEventListener('input',e=>{const c=e.target.closest('.gc');if(c){cells[c.dataset.k].c=e.target.textContent;saveG()}});
 $('#gg').addEventListener('click',e=>{const rm=e.target.closest('.rm');if(rm){if(confirm('Supprimer cette case ?')){cells.splice(+rm.dataset.rm,1);saveG();gdraw()}return}const c=e.target.closest('.gc');if(!c||e.target.closest('.cap'))return;const k=+c.dataset.k;if(!editing){const g=cells[k].g;if(g)openCard({dataset:{i:G.findIndex(y=>y.t===g)}});return}pick=k;$('#pgrid').innerHTML=rec.map(g=>`<button class='card' data-j='${G.indexOf(g)}'>${cover(g)}</button>`).join('');pdlg.showModal()});
 $('#pgrid').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;cells[pick].g=G[+b.dataset.j].t;cells[pick].custom=null;saveG();gdraw();pdlg.close()});
 $('#clr').onclick=()=>{cells[pick].g=null;cells[pick].custom=null;saveG();gdraw();pdlg.close()};
+let aexe='',ares=[],asel=-1;
+const guessTitle=n=>n.replace(/\.exe$/i,'').replace(/[-_ ]?(win64|win32|x64|x86|shipping|launcher)\b/gi,'').replace(/[_-]+/g,' ').replace(/([a-z])([A-Z])/g,'$1 $2').trim();
+async function asearch(){const q=$('#atit').value.trim();if(!q)return;$('#ast').textContent='Recherche…';$('#ares').innerHTML='';asel=-1;
+ try{const r=await fetch('/api/search?q='+encodeURIComponent(q)),j=await r.json();if(!j.ok)throw new Error(j.error);ares=j.results;
+  $('#ares').innerHTML=ares.map((x,i)=>`<button class='card' data-i='${i}'>${cover({t:esc(x.name),img:x.thumb,h2:hueFromString(x.name)})}</button>`).join('');
+  $('#ast').textContent=ares.length?'Clique sur la bonne jaquette.':'Aucun résultat : change le titre et relance.';
+  if(ares.length){asel=0;$('#ares .card').classList.add('sel')}}catch(e){$('#ast').textContent='Recherche impossible : '+e.message}}
+$('#addg').onclick=()=>{aexe='';ares=[];asel=-1;$('#aexe').value='';$('#atit').value='';$('#alau').value='';$('#ares').innerHTML='';$('#ast').textContent='';adlg.showModal()};
+$('#aexe').onchange=e=>{const f=e.target.files[0];if(!f)return;aexe=f.name;$('#atit').value=guessTitle(f.name);asearch()};
+$('#asr').onclick=asearch;
+$('#ares').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;asel=+b.dataset.i;$$('#ares .card').forEach(c=>c.classList.remove('sel'));b.classList.add('sel');$('#atit').value=ares[asel].name});
+$('#aok').onclick=async()=>{const name=$('#atit').value.trim();if(!aexe||!name){$('#ast').textContent='Choisis le .exe et vérifie le titre.';return}
+ try{const r=await fetch('/addgame',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,exe:aexe,launcher:$('#alau').value,cover_url:asel>=0&&ares[asel]?ares[asel].cover:null})}),j=await r.json();
+  if(!j.ok)throw new Error(j.error);adlg.close();alert('Jeu ajouté ! Le site se met à jour : attends 1 minute puis recharge la page (F5). Pense à lancer le suivi du temps de jeu (suivi-jeux.bat).')}catch(e){$('#ast').textContent='Échec : '+e.message}};
 let cuImg=null;
 $('#cui').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{const k=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);cuImg=c.toDataURL('image/jpeg',.82);$('#cus').textContent='Image prête ✓'};im.onerror=()=>{$('#cus').textContent='Image illisible, essaie-en une autre.'};im.src=URL.createObjectURL(f)};
 $('#cuok').onclick=()=>{const t=$('#cut').value.trim();if(!t){$('#cus').textContent='Écris d’abord un titre.';return}cells[pick].g=null;cells[pick].custom={t,img:cuImg};saveG();gdraw();$('#cut').value='';$('#cui').value='';cuImg=null;$('#cus').textContent='Image facultative (jaquette du jeu).';pdlg.close()};
