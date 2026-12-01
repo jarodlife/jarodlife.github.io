@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796154997,
+  "generated_at": 1796157484,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34161,8 +34161,8 @@
           "api_name": "ACHIEVEMENT_029",
           "display_name": "Extremely Graphic Novel",
           "description": "Collect 10 comic strips",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796157261,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/bc0a8c0654f631a7679661e42f5c4cb98a45004b.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/49143a5abb8f0c6b4b119c6733719c5fd3b7ced4.jpg"
         },
@@ -34311,7 +34311,7 @@
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 6,
+      "achievements_unlocked": 7,
       "achievements_total": 34,
       "source": "steam",
       "last_played": "1796153448"
