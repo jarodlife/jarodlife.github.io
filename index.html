@@ -35,7 +35,7 @@ h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0;line-he
 nav{margin-left:auto;display:flex;flex-wrap:nowrap;gap:6px;justify-content:flex-end}
 nav button{font:inherit;color:var(--text);background:none;cursor:pointer;font-size:.88rem;font-weight:600;padding:6px 12px;border-radius:99px;border:1px solid var(--line);transition:background .2s,transform .2s}
 nav button:hover{background:var(--pink);transform:translateY(-2px)}
-nav button{white-space:nowrap;padding:6px 10px}.top{flex-wrap:wrap}@media(min-width:900px){nav{flex-wrap:nowrap}}
+nav button{white-space:nowrap;padding:6px 9px;font-size:.84rem}nav{gap:4px}.top{flex-wrap:wrap}@media(min-width:900px){.top{flex-wrap:nowrap;gap:12px}nav{flex-wrap:nowrap}.top>div:not(.pic){min-width:0}}
 .note{font-size:.78rem;color:var(--mute);width:100%;margin-top:6px}
 .cover{position:relative;overflow:hidden;color:#fff;display:flex;align-items:flex-end;background:linear-gradient(160deg,hsl(var(--h) 75% 50%),hsl(calc(var(--h) + 45) 60% 16%))}
 .cover::before{content:attr(data-i);position:absolute;right:-6%;top:-12%;font:800 11em/1 "Bricolage Grotesque",sans-serif;opacity:.16}
@@ -120,6 +120,16 @@ html[data-mode=dark]{--bg:#05060f;--glass:rgba(8,12,30,.62);--line:rgba(140,170,
 html[data-mode=dark] .fx{background:radial-gradient(ellipse at 50% 45%,transparent 40%,rgba(2,3,12,.8) 100%),repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px)}
 html[data-mode=dark] .pan{background:linear-gradient(180deg,transparent,rgba(120,140,255,.4),transparent)}
 html[data-mode=dark] .glass{--tint:rgba(6,10,30,.3)}
+/* Lisibilité du mode clair : fond sombre translucide + ombre sur les textes */
+html[data-mode=light]{--mute:#f6dcee}
+html[data-mode=light] .fx{background:linear-gradient(rgba(14,3,28,.34),rgba(14,3,28,.34)),radial-gradient(ellipse at 50% 45%,transparent 40%,rgba(10,0,16,.75) 100%),repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px)}
+html[data-mode=light] .glass{--tint:rgba(16,5,32,.5)}
+html[data-mode=light] .wrap{text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 16px rgba(0,0,0,.5)}
+html[data-mode=light] h1,html[data-mode=light] h2,html[data-mode=light] h3{text-shadow:0 2px 4px rgba(0,0,0,.6),0 4px 24px rgba(0,0,0,.65)}
+html[data-mode=light] .mq{background:rgba(14,3,28,.55)}
+html[data-mode=light] .srch,html[data-mode=light] .tabs button{background:rgba(16,5,32,.5)}
+html[data-mode=light] .tabs button[aria-pressed="true"]{background:var(--text);color:#2a0830;text-shadow:none}
+html[data-mode=light] nav button,html[data-mode=light] .modebtn,html[data-mode=light] .sndbtn{background:rgba(16,5,32,.45)}
 #night{position:fixed;inset:0;width:100%;height:100%;z-index:-3;display:none}
 html:not(.nogate){overflow:hidden}html.nogate #gate{display:none}
 #gate{position:fixed;inset:0;z-index:1000;display:flex;color:#fff;font-family:"Bricolage Grotesque",system-ui,sans-serif}
@@ -480,14 +490,14 @@ function setBg(dark,init){
  vid.oncanplay=()=>{vid.style.display="block";(dark?nc:cv).style.display="none";nOn=false;stopBg=true;vid.play().catch(()=>{})};
  vid.src=dark?NIGHT:VIDEO}
 /* Musique de fond : The Journey (clair) / Ether (sombre). Le navigateur exige un clic avant de jouer du son. */
-const MUS={light:"musique-claire.mp3",dark:"musique-sombre.mp3"},au=new Audio();au.loop=true;au.volume=0;au.preload="auto";
+const VOL=.15,MUS={light:"musique-claire.mp3",dark:"musique-sombre.mp3"},au=new Audio();au.loop=true;au.volume=0;au.preload="auto";
 const sndOn=()=>{try{return localStorage.getItem("snd")!=="off"}catch(e){return true}};
 let fadeT=null;
 function fade(to,ms,done){clearInterval(fadeT);const from=au.volume,t0=performance.now();fadeT=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(fadeT);done&&done()}},40)}
 function sndUi(){$("#snd").setAttribute("aria-pressed",sndOn()&&!au.paused)}
 function music(dark){const src=dark?MUS.dark:MUS.light;
  if(!sndOn()){sndUi();return}
- const start=()=>{au.play().then(()=>{fade(.35,1800);sndUi()}).catch(()=>{sndUi();const kick=()=>{if(sndOn()&&au.paused)au.play().then(()=>{fade(.35,1800);sndUi()}).catch(()=>{})};addEventListener("pointerdown",kick,{once:true});addEventListener("keydown",kick,{once:true})})};
+ const start=()=>{au.play().then(()=>{fade(VOL,1800);sndUi()}).catch(()=>{sndUi();const kick=()=>{if(sndOn()&&au.paused)au.play().then(()=>{fade(VOL,1800);sndUi()}).catch(()=>{})};addEventListener("pointerdown",kick,{once:true});addEventListener("keydown",kick,{once:true})})};
  if(au.getAttribute("data-src")===src){if(au.paused)start();return}
  const swap=()=>{au.setAttribute("data-src",src);au.src=src;au.currentTime=0;start()};
  if(!au.paused&&au.volume>0)fade(0,500,()=>{au.pause();swap()});else swap()}
