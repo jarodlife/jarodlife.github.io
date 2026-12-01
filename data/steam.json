@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796149315,
+  "generated_at": 1796149751,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34792,17 +34792,6 @@
       "source": "non_steam"
     },
     {
-      "shortcut_id": "playnite-a718aa0c-a054-4a68-a577-16f8da14300e",
-      "name": "FM21 Resource Archiver",
-      "cover_url": null,
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
       "shortcut_id": "playnite-29d0d612-8ebd-42d6-a560-471635ddc6db",
       "name": "INSIDE",
       "cover_url": "https://cdn2.steamgriddb.com/grid/3240f70f7ea5d523e886a8327cd49ce9.png",
@@ -35063,17 +35052,6 @@
       "playtime_minutes": 0,
       "completion_percent": 0,
       "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
-      "shortcut_id": "playnite-91e75e3d-411a-40d1-ab88-423002441707",
-      "name": "Call of Duty: Modern Warfare 4 - Beta",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/960417ab5355474e1aea889c78187500.png",
-      "last_play_time": 1788203804,
-      "playtime_minutes": 1297,
-      "completion_percent": 0,
-      "launcher": "Xbox",
       "playtime_approx": true,
       "source": "non_steam"
     },
@@ -35342,17 +35320,6 @@
       "source": "non_steam"
     },
     {
-      "shortcut_id": "playnite-c7ec3dbd-3f21-4d47-a644-7a61a0823f0c",
-      "name": "3 out of 10, EP 1: \"Welcome To Shovelworks\"",
-      "cover_url": null,
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
       "shortcut_id": "playnite-db1ff4e5-8265-41bf-97ae-dd69aed820e9",
       "name": "Subnautica",
       "cover_url": "https://cdn2.steamgriddb.com/grid/50896c8a37922749110dae272e7a345b.png",
@@ -35518,17 +35485,6 @@
       "source": "non_steam"
     },
     {
-      "shortcut_id": "playnite-f87d01ed-8d17-434d-8cf6-e14d76526a44",
-      "name": "itch.io",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/6523cc2653ef3a0fed83fb40b32d16f3.png",
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
       "shortcut_id": "playnite-50eea7d0-f86e-4ce2-9b2d-c1c1d85d616d",
       "name": "Genshin Impact",
       "cover_url": "https://cdn2.steamgriddb.com/grid/17ac85cc7b94b7e29577acb5f9b38aa7.png",
@@ -35558,17 +35514,6 @@
       "playtime_minutes": 0,
       "completion_percent": 0,
       "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
-      "shortcut_id": "playnite-2f7415cf-4e24-4785-8f29-023a100cf801",
-      "name": "Call of Duty: Black Ops 6 - Launcher",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/f5065fb9bee1bc8240ecc7e4a1d13599.png",
-      "last_play_time": 1788304510,
-      "playtime_minutes": 1,
-      "completion_percent": 0,
-      "launcher": "Xbox",
       "playtime_approx": true,
       "source": "non_steam"
     },
@@ -35925,17 +35870,6 @@
       "source": "non_steam"
     },
     {
-      "shortcut_id": "playnite-c1f52005-f746-43eb-a375-fa8854753e8c",
-      "name": "Crying Suns Demo",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/461ff1397e1c24ab9494871d7b6c5a76.png",
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
       "shortcut_id": "playnite-866708dd-59da-45c4-8e09-6f468071c978",
       "name": "Heroes & Generals WWII",
       "cover_url": "https://cdn2.steamgriddb.com/grid/fa43a99581d09e4000d0d57bde664356.jpg",
@@ -35985,28 +35919,6 @@
       "cover_url": "https://cdn2.steamgriddb.com/grid/b96cec2e96704669eac3785f45f38cb7.png",
       "last_play_time": 1638481447,
       "playtime_minutes": 6,
-      "completion_percent": 0,
-      "launcher": "Xbox",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
-      "shortcut_id": "playnite-e8623477-c71f-4414-96ed-1f4f03e43552",
-      "name": "ARK ModKit (UE4)",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/2fb88ee97a699cbd93cb7f3859951f69.png",
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
-      "shortcut_id": "playnite-f22364c2-344a-4bb8-800f-d824ccab4b90",
-      "name": "Minecraft Launcher",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/5f3fcb29f750d4489f5a235f1a0dfadc.png",
-      "last_play_time": 1788138256,
-      "playtime_minutes": 0,
       "completion_percent": 0,
       "launcher": "Xbox",
       "playtime_approx": true,
@@ -36104,17 +36016,6 @@
       "shortcut_id": "playnite-d2acb6ea-26a7-4161-8ed5-e134f4a06f95",
       "name": "PAYDAY 2",
       "cover_url": "https://cdn2.steamgriddb.com/grid/b6ffd72032f8c85e70fce6c2833f93d0.png",
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
-      "shortcut_id": "playnite-c125947a-dd02-49f9-9373-fbb98d489f7a",
-      "name": "FM21 Editor",
-      "cover_url": null,
       "last_play_time": null,
       "playtime_minutes": 0,
       "completion_percent": 0,
@@ -36244,17 +36145,6 @@
       "source": "non_steam"
     },
     {
-      "shortcut_id": "playnite-968e7efe-5ce1-4122-9ed4-83c4ba1b7827",
-      "name": "Galactic Civilizations III (Test branch)",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/20a7cb559b5ed59b05a5eeb77aca4250.png",
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
       "shortcut_id": "playnite-c219334c-7e5b-49bf-ba07-00a2a41e7899",
       "name": "My Friend Pedro",
       "cover_url": "https://cdn2.steamgriddb.com/grid/d24e9f83cf9bfaa5692a4c9ab7633ea2.png",
@@ -36279,17 +36169,6 @@
     {
       "shortcut_id": "playnite-60c70236-0e70-4001-84a4-d818b1290d66",
       "name": "Hone",
-      "cover_url": null,
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Epic",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
-      "shortcut_id": "playnite-9cc255be-d142-46e1-a644-3516315eb086",
-      "name": "KillingFloor2Beta",
       "cover_url": null,
       "last_play_time": null,
       "playtime_minutes": 0,
