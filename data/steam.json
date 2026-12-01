@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796153744,
+  "generated_at": 1796154997,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34215,8 +34215,8 @@
           "api_name": "ACHIEVEMENT_037",
           "display_name": "M-m-muenster Kill!",
           "description": "Kill 10 enemies within 20 seconds. M-m-muenster Kill!",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796153977,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/182ec2505203246a6b3d74d52c868865edf947ab.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/dbfdf98b770f8680048baf8eb734a10f1d5eecd9.jpg"
         },
@@ -34311,7 +34311,7 @@
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 5,
+      "achievements_unlocked": 6,
       "achievements_total": 34,
       "source": "steam",
       "last_played": "1796153448"
