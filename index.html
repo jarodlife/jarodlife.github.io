@@ -359,7 +359,7 @@ $('#pub').onclick=async()=>{
   })});
   const j=await r.json();
   if(!j.ok)throw new Error(j.error||('erreur '+r.status));
-  alert('Publié ! Le vrai site se met à jour dans 1 à 2 minutes.');
+  alert(j.overrides===undefined?'Publié, MAIS ton fichier edit.py est une ancienne version : tes heures corrigées et tes 100 % n’ont PAS été envoyés. Remplace edit.py (dossier src), ferme la fenêtre noire, relance modifier-site.bat et clique de nouveau sur Publier.':'Publié ! ('+j.overrides+' jeu(x) avec heures ou 100 % corrigés, '+j.extra+' ancien(s) jeu(x)). Le vrai site se met à jour dans 1 à 2 minutes.');
  }catch(e){alert('Échec : '+e.message)}
  btn.textContent='Publier';
 };
