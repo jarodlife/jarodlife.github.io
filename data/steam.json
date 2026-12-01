@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796093682,
+  "generated_at": 1796094471,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34636,6 +34636,18 @@
       "last_played": null
     }
   ],
-  "non_steam_games": [],
+  "non_steam_games": [
+    {
+      "shortcut_id": "manual-fortnite",
+      "name": "Fortnite",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/6c4d541fc68d426aa028bc05f38164d1.png",
+      "last_play_time": null,
+      "playtime_minutes": 0,
+      "completion_percent": 0,
+      "launcher": "Epic",
+      "playtime_approx": true,
+      "source": "non_steam"
+    }
+  ],
   "last_played_appid": "2416450"
 }
