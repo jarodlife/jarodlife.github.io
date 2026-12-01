@@ -109,5 +109,29 @@
       "launcher": "Wii U",
       "cover_url": "https://cdn2.steamgriddb.com/grid/61c5cde3171935ef09c7045dea8371a5.png"
     }
-  ]
+  ],
+  "overrides": {
+    "1085660": {
+      "done": 1
+    },
+    "1938090": {
+      "h": 4500
+    },
+    "manual-fortnite": {
+      "h": 7000,
+      "done": 1
+    },
+    "manual-forza-horizon-6": {
+      "h": 125.23,
+      "done": 1
+    },
+    "manual-no-man-s-sky": {
+      "h": 9.46
+    },
+    "manual-minecraft-wii-u-edition": {
+      "h": 1500,
+      "done": 1
+    }
+  },
+  "extra_games": []
 }
