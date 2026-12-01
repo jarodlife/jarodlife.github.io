@@ -490,7 +490,7 @@ function setBg(dark,init){
  vid.oncanplay=()=>{vid.style.display="block";(dark?nc:cv).style.display="none";nOn=false;stopBg=true;vid.play().catch(()=>{})};
  vid.src=dark?NIGHT:VIDEO}
 /* Musique de fond : The Journey (clair) / Ether (sombre). Le navigateur exige un clic avant de jouer du son. */
-const VOL=.15,MUS={light:"musique-claire.mp3",dark:"musique-sombre.mp3"},au=new Audio();au.loop=true;au.volume=0;au.preload="auto";
+const VOL=.35,MUS={light:"musique-claire.mp3",dark:"musique-sombre.mp3"},au=new Audio();au.loop=true;au.volume=0;au.preload="auto";
 const sndOn=()=>{try{return localStorage.getItem("snd")!=="off"}catch(e){return true}};
 let fadeT=null;
 function fade(to,ms,done){clearInterval(fadeT);const from=au.volume,t0=performance.now();fadeT=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(fadeT);done&&done()}},40)}
