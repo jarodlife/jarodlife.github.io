@@ -137,7 +137,7 @@ dialog::backdrop{background:rgba(10,0,18,.65);backdrop-filter:blur(4px)}
     <div class="grid" id="done"></div>
   </section>
 
-  <section class='sec' id='grille'><div class='head'><h2>Ma grille</h2><div class='tabs'><button id='edit' aria-pressed='false' hidden>Modifier</button><button id='addc' hidden>Ajouter une case</button></div></div><div class='gg' id='gg'></div></section>
+  <section class='sec' id='grille'><div class='head'><h2>Ma grille</h2><div class='tabs'><button id='edit' aria-pressed='false' hidden>Modifier</button><button id='addc' hidden>Ajouter une case</button><button id='pub' hidden>Publier</button></div></div><div class='gg' id='gg'></div></section>
   <section class="sec" id="biblio">
     <div class="head"><h2>Ma bibliothèque</h2>
       <div class="tabs" id="tabs">
@@ -275,10 +275,11 @@ $("#file").onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Imag
 /* Ma grille : cases choisies par toi, enregistrées automatiquement */
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 let cells=['Jeu préféré','Meilleure histoire','Meilleure ambiance','Meilleur en multi','Le plus rageant','Mon coup de cœur','Le plus beau','Meilleure musique','Le plus long','Le plus relaxant'].map((c,i)=>({c,g:['Hades','Elden Ring','Hollow Knight','Minecraft','Valorant','Balatro','Celeste','Stardew Valley','Portal 2','Rocket League'][i]||null})),editing=false,pick=-1;
+if(REMOTE_USER&&Array.isArray(REMOTE_USER.grid)&&REMOTE_USER.grid.length)cells=REMOTE_USER.grid.map(x=>({c:x.c,g:x.g||null}));
 try{const s=JSON.parse(localStorage.getItem('grid')||'null');if(s)cells=s}catch(e){}
 const saveG=()=>{try{localStorage.setItem('grid',JSON.stringify(cells))}catch(e){}};
 function gdraw(){$('#gg').className='gg'+(editing?' edit':'');$('#gg').innerHTML=cells.map((x,i)=>{const g=G.find(y=>y.t===x.g);return `<div class='gc' data-k='${i}'><div class='pk tilt'>${g?cover(g):`<div class='empty'>${editing?'+':''}</div>`}</div><span class='cap' contenteditable='${editing}'>${esc(x.c)}</span></div>`}).join('')}
-const toggleEdit=()=>{editing=!editing;document.body.classList.toggle('editing',editing);['#edit','#edit2'].forEach(s=>{$(s).setAttribute('aria-pressed',editing);$(s).textContent=editing?'Terminer':'Modifier'});$('#addc').hidden=!editing;gdraw();adraw()};
+const toggleEdit=()=>{editing=!editing;document.body.classList.toggle('editing',editing);['#edit','#edit2'].forEach(s=>{$(s).setAttribute('aria-pressed',editing);$(s).textContent=editing?'Terminer':'Modifier'});$('#addc').hidden=!editing;$('#pub').hidden=!editing;gdraw();adraw()};
 $('#edit').onclick=$('#edit2').onclick=toggleEdit;
 $('#addc').onclick=()=>{cells.push({c:'Nouvelle case',g:null});saveG();gdraw()};
 $('#gg').addEventListener('input',e=>{const c=e.target.closest('.gc');if(c){cells[c.dataset.k].c=e.target.textContent;saveG()}});
@@ -302,6 +303,19 @@ function refreshDone(){$('#done').innerHTML=rec.filter(isDone).map((g,i)=>card(g
 dlg.addEventListener('input',e=>{if(e.target.id!=='pr')return;const g=G.find(x=>x.t===e.target.dataset.t),v=+e.target.value;P[g.t]=v;try{localStorage.setItem('pct',JSON.stringify(P))}catch(_){}$('#pv').textContent=v+' %';const b=$('#dbody .bar i');if(b)b.style.width=v+'%';refreshDone()});
 
 /* Seul le propriétaire voit les boutons de modification */
+$('#pub').onclick=async()=>{
+ const btn=$('#pub');btn.textContent='Publication…';
+ try{
+  const r=await fetch('/publish',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+   grid:cells.map(x=>({c:x.c,g:x.g||null})),
+   about_me:{text:about.bio,playing_since:(about.f[0]||[])[1]||'',favorite_genre:(about.f[1]||[])[1]||'',discord:(about.f[2]||[])[1]||''}
+  })});
+  const j=await r.json();
+  if(!j.ok)throw new Error(j.error||('erreur '+r.status));
+  alert('Publié ! Le vrai site se met à jour dans 1 à 2 minutes.');
+ }catch(e){alert('Échec : '+e.message)}
+ btn.textContent='Publier';
+};
 (async()=>{let ok=false;try{const u=window.claude&&await claude.use('user');if(u)ok=!!(await u.isOwner())}catch(e){}if(!ok)ok=['localhost','127.0.0.1'].includes(location.hostname);if(ok)['#edit','#edit2'].forEach(s=>$(s).hidden=false)})();
 
 /* Reflet qui suit le curseur sur le verre */
