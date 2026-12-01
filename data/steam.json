@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796096292,
+  "generated_at": 1796096571,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34652,6 +34652,17 @@
       "shortcut_id": "manual-forza-horizon-6",
       "name": "Forza Horizon 6",
       "cover_url": "https://cdn2.steamgriddb.com/grid/5b8613b547316cf7808db044637edb1c.png",
+      "last_play_time": null,
+      "playtime_minutes": 0,
+      "completion_percent": 0,
+      "launcher": "Xbox",
+      "playtime_approx": true,
+      "source": "non_steam"
+    },
+    {
+      "shortcut_id": "manual-no-man-s-sky",
+      "name": "No Man's Sky",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/c8d77146931324f4001237a93fe4ba8c.png",
       "last_play_time": null,
       "playtime_minutes": 0,
       "completion_percent": 0,
