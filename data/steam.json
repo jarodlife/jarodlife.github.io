@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796097320,
+  "generated_at": 1796147412,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -33998,7 +33998,7 @@
     {
       "appid": "2416450",
       "name": "MOUSE: P.I. For Hire",
-      "playtime_minutes": "123",
+      "playtime_minutes": "235",
       "playtime_2weeks_minutes": 0,
       "img_icon_url": null,
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2416450/header.jpg",
@@ -34062,8 +34062,8 @@
           "api_name": "ACHIEVEMENT_012",
           "display_name": "Comic Relief",
           "description": "Collect 5 comic strips",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796131523,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3dc33e54781acc1858a26eaaa5cb58b62d9fa3eb.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/10d8ac05d28de4c5c887d26f6576e858b6084701.jpg"
         },
@@ -34143,8 +34143,8 @@
           "api_name": "ACHIEVEMENT_026",
           "display_name": "Goud’em!",
           "description": "Kill 5 enemies within 10 seconds",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796127376,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/5791510284c8af7d2f15f71434258927df9e87b5.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/d7b83c262aeeb9c250863d06d9ab5b614dcb6018.jpg"
         },
@@ -34152,8 +34152,8 @@
           "api_name": "ACHIEVEMENT_027",
           "display_name": "Cover to Cover",
           "description": "Collect 10 issues of the Mouseburg Herald",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796130554,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/ebf7d930a336181442b36aeedfad0c09d5dfe78b.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/4ac405a81f70f18df9c2a202b9a8836b1d2ed5cf.jpg"
         },
@@ -34170,8 +34170,8 @@
           "api_name": "ACHIEVEMENT_030",
           "display_name": "Paper Person",
           "description": "Collect 5 issues of the Mouseburg Herald",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796130132,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/fc1ee49771f7dea472749dff7f7d622241af8e5a.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/33a08e35cb66825047748ae8626dd7db38dee553.jpg"
         },
@@ -34287,8 +34287,8 @@
           "api_name": "ACHIEVEMENT_041",
           "display_name": "Hole-y Trinity",
           "description": "Kill 3 enemies with one shot.",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796129099,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/37d5f2ad29b23ef18a225b35782ce00188009f2a.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/e6a3915f84c27c6ccb36fdfe3c259e2cd5cba493.jpg"
         },
@@ -34311,10 +34311,10 @@
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 0,
+      "achievements_unlocked": 5,
       "achievements_total": 34,
       "source": "steam",
-      "last_played": "1796084175"
+      "last_played": "1796133395"
     },
     {
       "appid": "1499120",
