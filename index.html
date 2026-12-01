@@ -170,7 +170,7 @@ function buildGFromData(sd,ud){
   });
   const horsG=(sd.non_steam_games||[]).map(g=>{
     const rv=reviews[g.shortcut_id]||{};
-    return {id:g.shortcut_id,t:g.name,s:'hors',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_play_time),ts:Number(g.last_play_time)||0,tag:'Hors Steam',done:(g.completion_percent||0)>=100?1:0,h2:hueFromString(g.name||''),img:g.cover_url,r:rv.rating||0,v:rv.text||''};
+    return {id:g.shortcut_id,t:g.name,s:'hors',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_play_time),ts:Number(g.last_play_time)||0,tag:g.launcher||'Hors Steam',approx:1,done:(g.completion_percent||0)>=100?1:0,h2:hueFromString(g.name||''),img:g.cover_url,r:rv.rating||0,v:rv.text||''};
   });
   return steamG.concat(horsG);
 }
@@ -215,10 +215,10 @@ $("#sub").innerHTML=`<span class="live"></span>Dernière session : ${when(cur.d)
 $("#dernier").innerHTML=`<div class="hcv"><div class="tilt">${cover(cur)}</div></div><div>
 <span class="kick">Dernier jeu joué · ${when(cur.d).toLowerCase()}</span>
 <h2>${[...cur.t].map((c,i)=>`<i style="--i:${i}">${c===" "?"&nbsp;":c}</i>`).join("")}</h2>
-<div class="big"><b data-n="${cur.h}">0</b><small>heures jouées</small></div>${prog(cur)}
+<div class="big"><b data-n="${cur.h}">0</b><small>heures jouées${cur.approx?' (approx.)':''}</small></div>${prog(cur)}
 <p style="margin:8px 0 0;color:var(--mute)">${ach(cur)}</p><q>${cur.v}</q></div>`;
 setTimeout(()=>$$(".hero .bar i").forEach(i=>i.classList.add("go")),400);
-const mq=[...G].sort((a,b)=>b.h-a.h).map(g=>`${g.t} <em>${g.h} h</em> ✦`).join(" ");
+const mq=[...G].sort((a,b)=>b.h-a.h).map(g=>`${g.t} <em>${g.approx?'≈ ':''}${g.h} h</em> ✦`).join(" ");
 $("#mq").innerHTML=`<span>${mq}</span><span>${mq}</span>`;
 $("#mq").style.animationDuration=Math.max(60,G.length*4)+"s";
 
@@ -236,7 +236,7 @@ function rank(src,el,title){
 rank("steam","#rs","Sur Steam"); rank("hors","#rh","Hors Steam");
 
 /* 100 % et bibliothèque */
-const card=(g,i,gold)=>`<button class="card rv ${gold?"gold":""}" style="--d:${(i%6)*70}ms" data-i="${G.indexOf(g)}"><div class="tilt">${cover(g)}</div><div class="meta"><b>${g.h} h</b><div>${when(g.d)}</div><span class="tag ${gold?"g":g.s==="steam"?"s":""}">${gold?"100 %":g.s==="steam"?"Steam":"Hors Steam"}</span></div></button>`;
+const card=(g,i,gold)=>`<button class="card rv ${gold?"gold":""}" style="--d:${(i%6)*70}ms" data-i="${G.indexOf(g)}"><div class="tilt">${cover(g)}</div><div class="meta"><b>${g.approx?'≈ ':''}${g.h} h</b><div>${when(g.d)}</div><span class="tag ${gold?"g":g.s==="steam"?"s":""}">${gold?"100 %":g.s==="steam"?"Steam":"Hors Steam"}</span></div></button>`;
 $("#done").innerHTML=rec.filter(isDone).map((g,i)=>card(g,i,1)).join("");
 function draw(f,now){$("#grid").innerHTML=rec.filter(g=>f==="all"||g.s===f).map((g,i)=>card(g,i,0)).join("");watch();if(now)requestAnimationFrame(()=>$$("#grid .rv").forEach(e=>e.classList.add("in")))}
 $("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw(b.dataset.f,1)};
@@ -247,7 +247,7 @@ const AN=['Premier pas','Sans une égratignure','Collectionneur','Maître du com
 G.forEach(g=>{if(g.a&&!g.al)g.al=Array.from({length:g.a[1]},(_,k)=>({n:AN[k%8]+(k>=8?' '+(Math.floor(k/8)+1):''),d:'Description du succès (exemple).',u:k<g.a[0],t:k<g.a[0]?new Date(2026,k%11,1+k%27).toISOString():null}))});
 function alist(g){if(!g.al)return '';const L=[...g.al].sort((a,b)=>(b.u-a.u)||(new Date(b.t||0)-new Date(a.t||0)));return `<div class="al">${L.map(x=>{const s=x.u?x.i:(x.ig||x.i);return `<div class="ar ${x.u?'':'lk'}">${s?`<img class="ai" loading="lazy" alt="" src="${esc(s)}">`:`<div class="ai">${x.u?'🏆':'🔒'}</div>`}<div><b>${esc(x.n)}</b><small>${esc(x.d)}</small></div><time>${x.u&&x.t?new Date(x.t).toLocaleDateString('fr-FR'):''}</time></div>`}).join('')}</div>`}
 function openCard(c){const g=G[c.dataset.i];
-  $("#dbody").innerHTML=`${cover(g)}<div><h3>${g.t}</h3><div class="big" style="margin:0"><b style="font-size:2.2rem">${g.h}</b><small>heures · ${when(g.d).toLowerCase()}</small></div>${(prog(g)||(editing&&!g.a?'<div class="bar" style="--w:0%"><i></i></div>':'')).replace('class="bar"','class="bar in"')}<p style="margin:6px 0 0">${ach(g)}</p>${editing&&!g.a?`<label style="display:block;margin-top:10px">Progression : <b id="pv">${pc(g)||0} %</b><input type="range" id="pr" min="0" max="100" value="${pc(g)||0}" data-t="${esc(g.t)}" style="width:100%"></label>`:""}<p style="color:var(--gold);margin-top:12px;letter-spacing:2px">${stars(g.r)}</p><p>${g.v}</p></div>${alist(g)}`;
+  $("#dbody").innerHTML=`${cover(g)}<div><h3>${g.t}</h3><div class="big" style="margin:0"><b style="font-size:2.2rem">${g.h}</b><small>heures${g.approx?' (approx.)':''} · ${when(g.d).toLowerCase()}</small></div>${(prog(g)||(editing&&!g.a?'<div class="bar" style="--w:0%"><i></i></div>':'')).replace('class="bar"','class="bar in"')}<p style="margin:6px 0 0">${ach(g)}</p>${editing&&!g.a?`<label style="display:block;margin-top:10px">Progression : <b id="pv">${pc(g)||0} %</b><input type="range" id="pr" min="0" max="100" value="${pc(g)||0}" data-t="${esc(g.t)}" style="width:100%"></label>`:""}<p style="color:var(--gold);margin-top:12px;letter-spacing:2px">${stars(g.r)}</p><p>${g.v}</p></div>${alist(g)}`;
   dlg.showModal();$$("#dbody .bar i").forEach(i=>requestAnimationFrame(()=>i.style.width=i.parentNode.style.getPropertyValue("--w")))}
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
 
