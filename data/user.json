@@ -87,6 +87,27 @@
       "exe": "FortniteLauncher.exe",
       "launcher": "Epic",
       "cover_url": "https://cdn2.steamgriddb.com/grid/6c4d541fc68d426aa028bc05f38164d1.png"
+    },
+    {
+      "id": "manual-forza-horizon-6",
+      "name": "Forza Horizon 6",
+      "exe": "Antigravity.exe",
+      "launcher": "Xbox",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/5b8613b547316cf7808db044637edb1c.png"
+    },
+    {
+      "id": "manual-no-man-s-sky",
+      "name": "No Man's Sky",
+      "exe": "Antigravity.exe",
+      "launcher": "Xbox",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/c8d77146931324f4001237a93fe4ba8c.png"
+    },
+    {
+      "id": "manual-minecraft-wii-u-edition",
+      "name": "Minecraft Wii U Edition",
+      "exe": "Antigravity.exe",
+      "launcher": "Wii U",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/61c5cde3171935ef09c7045dea8371a5.png"
     }
   ]
 }
