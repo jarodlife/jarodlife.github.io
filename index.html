@@ -159,7 +159,7 @@ function buildGFromData(sd,ud){
   const reviews=(ud&&ud.reviews)||{};
   const steamG=(sd.steam_games||[]).map(g=>{
     const rv=reviews[g.appid]||{};
-    const out={id:g.appid,t:g.name,s:'steam',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_played),h2:hueFromString(g.name||''),img:g.header_image,r:rv.rating||0,v:rv.text||''};
+    const out={id:g.appid,t:g.name,s:'steam',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_played),ts:Number(g.last_played)||0,h2:hueFromString(g.name||''),img:g.header_image,r:rv.rating||0,v:rv.text||''};
     if(g.achievements_total){
       out.a=[g.achievements_unlocked||0,g.achievements_total];
       out.al=(g.achievements||[]).map(x=>({n:x.display_name,d:x.description,u:!!x.unlocked,t:x.unlock_time?new Date(x.unlock_time*1000).toISOString():null,i:x.icon,ig:x.icon_gray}));
@@ -168,7 +168,7 @@ function buildGFromData(sd,ud){
   });
   const horsG=(sd.non_steam_games||[]).map(g=>{
     const rv=reviews[g.shortcut_id]||{};
-    return {id:g.shortcut_id,t:g.name,s:'hors',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_play_time),tag:'Hors Steam',done:(g.completion_percent||0)>=100?1:0,h2:hueFromString(g.name||''),img:g.cover_url,r:rv.rating||0,v:rv.text||''};
+    return {id:g.shortcut_id,t:g.name,s:'hors',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_play_time),ts:Number(g.last_play_time)||0,tag:'Hors Steam',done:(g.completion_percent||0)>=100?1:0,h2:hueFromString(g.name||''),img:g.cover_url,r:rv.rating||0,v:rv.text||''};
   });
   return steamG.concat(horsG);
 }
@@ -206,7 +206,7 @@ const isDone=g=>pc(g)===100;
 const cover=g=>g.img?`<div class="cover" style="--h:${g.h2}"><img loading="lazy" alt="" src="${g.img}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.remove()"><span style="position:relative">${g.t}</span></div>`:`<div class="cover" style="--h:${g.h2}" data-i="${g.t[0]}"><span>${g.t}</span></div>`;
 const prog=g=>pc(g)===null?"":`<div class="bar" style="--w:${pc(g)}%"><i></i></div>`;
 const ach=g=>g.a?`${g.a[0]}/${g.a[1]} succès`:g.tag+(pc(g)!==null?", "+pc(g)+" %":"");
-const rec=[...G].sort((a,b)=>a.d-b.d), cur=rec[0];
+const rec=[...G].sort((a,b)=>(b.ts||0)-(a.ts||0)||a.d-b.d), cur=rec[0];
 
 /* En-tête, héros */
 $("#sub").innerHTML=`<span class="live"></span>Dernière session : ${when(cur.d).toLowerCase()}`;
