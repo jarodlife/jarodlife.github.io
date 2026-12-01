@@ -65,7 +65,7 @@ nav button:hover{background:var(--pink);transform:translateY(-2px)}
 @keyframes mq{to{transform:translateX(-50%)}}
 .mq em{font-style:normal;color:var(--pink)}
 .gc{position:relative}.rm{position:absolute;top:6px;right:6px;z-index:3;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.75);color:#fff;font-size:18px;line-height:1;cursor:pointer}.rm:hover{background:#c0264b}
-.cu{display:grid;gap:8px;margin:0 0 16px;padding:12px;border-radius:14px;background:rgba(255,255,255,.07)}.cu input[type=text]{padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text);font:inherit}.cu small{color:var(--mute)}#ares .card.sel{outline:3px solid var(--teal);outline-offset:2px;border-radius:12px}
+.cu{display:grid;gap:8px;margin:0 0 16px;padding:12px;border-radius:14px;background:rgba(255,255,255,.07)}.cu input[type=number]{width:90px;padding:7px 9px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text);font:inherit}.cu label{display:flex;align-items:center;gap:8px}.cu input[type=text]{padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--text);font:inherit}.cu small{color:var(--mute)}#ares .card.sel{outline:3px solid var(--teal);outline-offset:2px;border-radius:12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .stats div{padding:18px 20px}
 .stats b{display:block;font:800 2.2rem/1.1 "Bricolage Grotesque",sans-serif}
@@ -139,7 +139,7 @@ dialog::backdrop{background:rgba(10,0,18,.65);backdrop-filter:blur(4px)}
     <div class="grid" id="done"></div>
   </section>
 
-  <section class='sec' id='grille'><div class='head'><h2>Ma grille</h2><div class='tabs'><button id='edit' aria-pressed='false' hidden>Modifier</button><button id='addc' hidden>Ajouter une case</button><button id='pub' hidden>Publier</button><button id='addg' hidden>+ Jeu hors Steam</button></div></div><div class='gg' id='gg'></div></section>
+  <section class='sec' id='grille'><div class='head'><h2>Ma grille</h2><div class='tabs'><button id='edit' aria-pressed='false' hidden>Modifier</button><button id='addc' hidden>Ajouter une case</button><button id='pub' hidden>Publier</button><button id='addg' hidden>+ Jeu hors Steam</button><button id='addx' hidden>+ Jeu que je n’ai plus</button></div></div><div class='gg' id='gg'></div></section>
   <section class="sec" id="biblio">
     <div class="head"><h2>Ma bibliothèque</h2>
       <div class="tabs" id="tabs">
@@ -151,7 +151,8 @@ dialog::backdrop{background:rgba(10,0,18,.65);backdrop-filter:blur(4px)}
   </section>
 <section class='sec' id='apropos'><div class='head'><h2>À propos de moi</h2><div class='tabs'><button id='edit2' aria-pressed='false' hidden>Modifier</button></div></div><div class='glass ab' id='ab'></div></section>
 </div>
-<dialog id='pdlg'><button class='x' aria-label='Fermer' onclick='pdlg.close()'>×</button><div class='pp'><h3>Choisir un jeu</h3><div class='cu'><b>Un jeu que je n’ai pas</b><input type='text' id='cut' placeholder='Titre du jeu' maxlength='80'><input type='file' id='cui' accept='image/*'><small id='cus'>Image facultative (jaquette du jeu).</small><div class='tabs' style='margin:0'><button id='cuok'>Mettre dans la case</button></div></div><div class='grid' id='pgrid'></div><div class='tabs' style='margin:16px 0 0'><button id='clr'>Vider la case</button><button id='del'>Supprimer la case</button></div></div></dialog>
+<dialog id='pdlg'><button class='x' aria-label='Fermer' onclick='pdlg.close()'>×</button><div class='pp'><h3>Choisir un jeu</h3><div class='cu'><b>Un jeu que je n’ai pas</b><input type='text' id='cut' placeholder='Titre du jeu' maxlength='80'><input type='file' id='cui' accept='image/*'><small id='cus'>Image facultative (jaquette du jeu).</small><label><input type='checkbox' id='cu100'> Ajouter aussi à mes jeux 100 % (il reste même si je retire la case)</label><div class='tabs' style='margin:0'><button id='cuok'>Mettre dans la case</button></div></div><div class='grid' id='pgrid'></div><div class='tabs' style='margin:16px 0 0'><button id='clr'>Vider la case</button><button id='del'>Supprimer la case</button></div></div></dialog>
+<dialog id='xdlg'><button class='x' aria-label='Fermer' onclick='xdlg.close()'>×</button><div class='pp'><h3>Un jeu que je n’ai plus</h3><div class='cu'><input type='text' id='xt' placeholder='Titre du jeu' maxlength='80'><input type='file' id='xi' accept='image/*'><label>Heures jouées (facultatif) <input type='number' id='xh' min='0' step='0.1'></label><label><input type='checkbox' id='xd' checked> Fait à 100 %</label><small id='xs'>Il reste dans ta bibliothèque même si tu le retires de ta grille.</small><div class='tabs' style='margin:0'><button id='xok'>Ajouter</button></div></div></div></dialog>
 <dialog id='adlg'><button class='x' aria-label='Fermer' onclick='adlg.close()'>×</button><div class='pp'><h3>Ajouter un jeu hors Steam</h3>
 <div class='cu'><b>1. Choisis le fichier du jeu (.exe)</b><input type='file' id='aexe' accept='.exe'></div>
 <div class='cu'><b>2. Vérifie le titre, puis choisis la bonne jaquette</b><input type='text' id='atit' placeholder='Titre du jeu' maxlength='80'><div class='tabs' style='margin:0'><button id='asr'>Chercher</button></div><small id='ast'></small></div>
@@ -205,10 +206,19 @@ try{
   if(real.G&&real.G.length){G=real.G;usingSample=false;REMOTE_USER=real.userData;REMOTE_PROFILE=real.profile}
 }catch(e){console.warn('[site] data/steam.json indisponible, affichage des données d’exemple.',e)}
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
-const when=d=>d===0?"Aujourd’hui":d===1?"Hier":"Il y a "+d+" jours";
+const when=d=>d>=1000?"Ancien jeu":d===0?"Aujourd’hui":d===1?"Hier":"Il y a "+d+" jours";
 const stars=n=>"★".repeat(n)+"☆".repeat(5-n);
 let P={};try{P=JSON.parse(localStorage.getItem("pct")||"{}")}catch(e){}
-const pc=g=>g.a?Math.round(g.a[0]/g.a[1]*100):(P[g.t]!==undefined?P[g.t]:(g.done?100:null));
+let EXTRA=(REMOTE_USER&&REMOTE_USER.extra_games)||[];
+try{const e=JSON.parse(localStorage.getItem('extra')||'null');if(Array.isArray(e))EXTRA=e}catch(e){}
+const saveE=()=>{try{localStorage.setItem('extra',JSON.stringify(EXTRA))}catch(e){}};
+const reopen=()=>{try{sessionStorage.setItem('ed','1')}catch(_){}location.reload()};
+EXTRA.forEach(x=>G.push({id:x.id,t:x.t,s:'hors',h:x.h||0,d:1000,ts:0,tag:'Ancien jeu',done:x.done?1:0,h2:hueFromString(x.t),img:x.img||null,r:0,v:'',extra:1}));
+let OV=(REMOTE_USER&&REMOTE_USER.overrides)||{};
+try{const o=JSON.parse(localStorage.getItem('ov')||'null');if(o)OV=o}catch(e){}
+const okey=g=>String(g.id!==undefined?g.id:g.t);
+G.forEach(g=>{g.h0=g.h;const o=OV[okey(g)];if(!o)return;if(typeof o.h==='number'&&o.h>=0)g.h=Math.round(o.h*10)/10;if(o.done)g.d100=1});
+const pc=g=>g.d100?100:g.a?Math.round(g.a[0]/g.a[1]*100):(P[g.t]!==undefined?P[g.t]:(g.done?100:null));
 const isDone=g=>pc(g)===100;
 const cover=g=>g.img?`<div class="cover" style="--h:${g.h2}"><img loading="lazy" alt="" src="${g.img}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.remove()"><span style="position:relative">${g.t}</span></div>`:`<div class="cover" style="--h:${g.h2}" data-i="${g.t[0]}"><span>${g.t}</span></div>`;
 const prog=g=>pc(g)===null?"":`<div class="bar" style="--w:${pc(g)}%"><i></i></div>`;
@@ -251,10 +261,16 @@ $("#done").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)o
 const AN=['Premier pas','Sans une égratignure','Collectionneur','Maître du combat','Explorateur','Persévérant','Secret découvert','Légende'];
 G.forEach(g=>{if(g.a&&!g.al)g.al=Array.from({length:g.a[1]},(_,k)=>({n:AN[k%8]+(k>=8?' '+(Math.floor(k/8)+1):''),d:'Description du succès (exemple).',u:k<g.a[0],t:k<g.a[0]?new Date(2026,k%11,1+k%27).toISOString():null}))});
 function alist(g){if(!g.al)return '';const L=[...g.al].sort((a,b)=>(b.u-a.u)||(new Date(b.t||0)-new Date(a.t||0)));return `<div class="al">${L.map(x=>{const s=x.u?x.i:(x.ig||x.i);return `<div class="ar ${x.u?'':'lk'}">${s?`<img class="ai" loading="lazy" alt="" src="${esc(s)}">`:`<div class="ai">${x.u?'🏆':'🔒'}</div>`}<div><b>${esc(x.n)}</b><small>${esc(x.d)}</small></div><time>${x.u&&x.t?new Date(x.t).toLocaleDateString('fr-FR'):''}</time></div>`}).join('')}</div>`}
-function openCard(c){const g=G[c.dataset.i];
-  $("#dbody").innerHTML=`${cover(g)}<div><h3>${g.t}</h3><div class="big" style="margin:0"><b style="font-size:2.2rem">${g.h}</b><small>heures${g.approx?' (approx.)':''} · ${when(g.d).toLowerCase()}</small></div>${(prog(g)||(editing&&!g.a?'<div class="bar" style="--w:0%"><i></i></div>':'')).replace('class="bar"','class="bar in"')}<p style="margin:6px 0 0">${ach(g)}</p>${editing&&!g.a?`<label style="display:block;margin-top:10px">Progression : <b id="pv">${pc(g)||0} %</b><input type="range" id="pr" min="0" max="100" value="${pc(g)||0}" data-t="${esc(g.t)}" style="width:100%"></label>`:""}<p style="color:var(--gold);margin-top:12px;letter-spacing:2px">${stars(g.r)}</p><p>${g.v}</p></div>${alist(g)}`;
+function openCard(c){const g=G[c.dataset.i];dlg.dataset.k=okey(g);
+  $("#dbody").innerHTML=`${cover(g)}<div><h3>${g.t}</h3><div class="big" style="margin:0"><b style="font-size:2.2rem">${g.h}</b><small>heures${g.approx?' (approx.)':''} · ${when(g.d).toLowerCase()}</small></div>${(prog(g)||(editing&&!g.a?'<div class="bar" style="--w:0%"><i></i></div>':'')).replace('class="bar"','class="bar in"')}<p style="margin:6px 0 0">${ach(g)}</p>${editing&&!g.a?`<label style="display:block;margin-top:10px">Progression : <b id="pv">${pc(g)||0} %</b><input type="range" id="pr" min="0" max="100" value="${pc(g)||0}" data-t="${esc(g.t)}" style="width:100%"></label>`:""}${editing?`<div class="cu" style="margin-top:12px"><label>Heures jouées <input type="number" id="ovh" min="0" step="0.1" value="${g.h}"></label><label><input type="checkbox" id="ovd" ${g.d100?"checked":""}> Fait à 100 %</label><div class="tabs" style="margin:0"><button id="ovs">Enregistrer</button><button id="ovr">Valeurs d’origine</button>${g.extra?'<button id="ovx">Supprimer ce jeu</button>':""}</div></div>`:""}<p style="color:var(--gold);margin-top:12px;letter-spacing:2px">${stars(g.r)}</p><p>${g.v}</p></div>${alist(g)}`;
   dlg.showModal();$$("#dbody .bar i").forEach(i=>requestAnimationFrame(()=>i.style.width=i.parentNode.style.getPropertyValue("--w")))}
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('click',e=>{const id=e.target.id;if(id!=='ovs'&&id!=='ovr'&&id!=='ovx')return;const k=dlg.dataset.k,g=G.find(x=>okey(x)===k);if(!g)return;
+ if(id==='ovx'){if(!confirm('Supprimer ce jeu de ta bibliothèque ?'))return;EXTRA=EXTRA.filter(x=>x.id!==k);delete OV[k];saveE()}
+ else if(id==='ovr')delete OV[k];
+ else{const h=parseFloat($('#ovh').value),o={};if(!isNaN(h)&&h>=0&&Math.round(h*10)/10!==g.h0)o.h=h;if($('#ovd').checked)o.done=1;if(Object.keys(o).length)OV[k]=o;else delete OV[k]}
+ try{localStorage.setItem('ov',JSON.stringify(OV));sessionStorage.setItem('ed','1')}catch(_){}
+ location.reload()});
 
 /* Apparition au défilement et compteurs */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target);
@@ -287,7 +303,7 @@ if(REMOTE_USER&&Array.isArray(REMOTE_USER.grid)&&REMOTE_USER.grid.length)cells=R
 try{const s=JSON.parse(localStorage.getItem('grid')||'null');if(s)cells=s}catch(e){}
 const saveG=()=>{try{localStorage.setItem('grid',JSON.stringify(cells))}catch(e){}};
 function gdraw(){$('#gg').className='gg'+(editing?' edit':'');$('#gg').innerHTML=cells.map((x,i)=>{const g=G.find(y=>y.t===x.g)||(x.custom?{t:esc(x.custom.t),img:x.custom.img,h2:hueFromString(x.custom.t)}:null);return `<div class='gc' data-k='${i}'>${editing?`<button class='rm' data-rm='${i}' aria-label='Supprimer la case' title='Supprimer la case'>×</button>`:''}<div class='pk tilt'>${g?cover(g):`<div class='empty'>${editing?'+':''}</div>`}</div><span class='cap' contenteditable='${editing}'>${esc(x.c)}</span></div>`}).join('')}
-const toggleEdit=()=>{editing=!editing;document.body.classList.toggle('editing',editing);['#edit','#edit2'].forEach(s=>{$(s).setAttribute('aria-pressed',editing);$(s).textContent=editing?'Terminer':'Modifier'});$('#addc').hidden=!editing;$('#pub').hidden=!editing;$('#addg').hidden=!editing;gdraw();adraw()};
+const toggleEdit=()=>{editing=!editing;document.body.classList.toggle('editing',editing);['#edit','#edit2'].forEach(s=>{$(s).setAttribute('aria-pressed',editing);$(s).textContent=editing?'Terminer':'Modifier'});$('#addc').hidden=!editing;$('#pub').hidden=!editing;$('#addg').hidden=!editing;$('#addx').hidden=!editing;gdraw();adraw()};
 $('#edit').onclick=$('#edit2').onclick=toggleEdit;
 $('#addc').onclick=()=>{cells.push({c:'Nouvelle case',g:null});saveG();gdraw()};
 $('#gg').addEventListener('input',e=>{const c=e.target.closest('.gc');if(c){cells[c.dataset.k].c=e.target.textContent;saveG()}});
@@ -308,9 +324,15 @@ $('#ares').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)
 $('#aok').onclick=async()=>{const name=$('#atit').value.trim();if(!aexe||!name){$('#ast').textContent='Choisis le .exe et vérifie le titre.';return}
  try{const r=await fetch('/addgame',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,exe:aexe,launcher:$('#alau').value,cover_url:asel>=0&&ares[asel]?ares[asel].cover:null})}),j=await r.json();
   if(!j.ok)throw new Error(j.error);adlg.close();alert('Jeu ajouté ! Le site se met à jour : attends 1 minute puis recharge la page (F5). Pense à lancer le suivi du temps de jeu (suivi-jeux.bat).')}catch(e){$('#ast').textContent='Échec : '+e.message}};
+function addExtra(x){const id='extra-'+(x.t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'jeu');EXTRA=EXTRA.filter(e=>e.id!==id).concat([Object.assign({id},x)]);saveE()}
+function shrink(f,cb){if(!f)return;const im=new Image();im.onload=()=>{const k=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.82))};im.src=URL.createObjectURL(f)}
+let xImg=null;
+$('#addx').onclick=()=>{xImg=null;$('#xt').value='';$('#xi').value='';$('#xh').value='';$('#xd').checked=true;xdlg.showModal()};
+$('#xi').onchange=e=>shrink(e.target.files[0],u=>{xImg=u;$('#xs').textContent='Image prête ✓'});
+$('#xok').onclick=()=>{const t=$('#xt').value.trim();if(!t){$('#xs').textContent='Écris d’abord un titre.';return}const h=parseFloat($('#xh').value);addExtra({t,img:xImg,h:isNaN(h)?0:h,done:$('#xd').checked?1:0});reopen()};
 let cuImg=null;
 $('#cui').onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{const k=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);cuImg=c.toDataURL('image/jpeg',.82);$('#cus').textContent='Image prête ✓'};im.onerror=()=>{$('#cus').textContent='Image illisible, essaie-en une autre.'};im.src=URL.createObjectURL(f)};
-$('#cuok').onclick=()=>{const t=$('#cut').value.trim();if(!t){$('#cus').textContent='Écris d’abord un titre.';return}cells[pick].g=null;cells[pick].custom={t,img:cuImg};saveG();gdraw();$('#cut').value='';$('#cui').value='';cuImg=null;$('#cus').textContent='Image facultative (jaquette du jeu).';pdlg.close()};
+$('#cuok').onclick=()=>{const t=$('#cut').value.trim();if(!t){$('#cus').textContent='Écris d’abord un titre.';return}cells[pick].g=null;cells[pick].custom={t,img:cuImg};saveG();if($('#cu100').checked){addExtra({t,img:cuImg,h:0,done:1});reopen();return}gdraw();$('#cut').value='';$('#cui').value='';cuImg=null;$('#cus').textContent='Image facultative (jaquette du jeu).';pdlg.close()};
 $('#del').onclick=()=>{cells.splice(pick,1);saveG();gdraw();pdlg.close()};
 pdlg.addEventListener('click',e=>{if(e.target===pdlg)pdlg.close()});
 gdraw();
@@ -332,7 +354,7 @@ $('#pub').onclick=async()=>{
  const btn=$('#pub');btn.textContent='Publication…';
  try{
   const r=await fetch('/publish',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
-   grid:cells.map(x=>({c:x.c,g:x.g||null,custom:x.custom||null})),
+   grid:cells.map(x=>({c:x.c,g:x.g||null,custom:x.custom||null})),overrides:OV,extra_games:EXTRA,
    about_me:{text:about.bio,playing_since:(about.f[0]||[])[1]||'',favorite_genre:(about.f[1]||[])[1]||'',discord:(about.f[2]||[])[1]||''}
   })});
   const j=await r.json();
@@ -341,7 +363,7 @@ $('#pub').onclick=async()=>{
  }catch(e){alert('Échec : '+e.message)}
  btn.textContent='Publier';
 };
-(async()=>{let ok=false;try{const u=window.claude&&await claude.use('user');if(u)ok=!!(await u.isOwner())}catch(e){}if(!ok)ok=['localhost','127.0.0.1'].includes(location.hostname);if(ok)['#edit','#edit2'].forEach(s=>$(s).hidden=false)})();
+(async()=>{let ok=false;try{const u=window.claude&&await claude.use('user');if(u)ok=!!(await u.isOwner())}catch(e){}if(!ok)ok=['localhost','127.0.0.1'].includes(location.hostname);if(ok){['#edit','#edit2'].forEach(s=>$(s).hidden=false);try{if(sessionStorage.getItem('ed')){sessionStorage.removeItem('ed');toggleEdit()}}catch(e){}}})();
 
 /* Reflet qui suit le curseur sur le verre */
 document.addEventListener('pointermove',e=>{const g=e.target.closest&&e.target.closest('.glass');if(!g)return;const r=g.getBoundingClientRect();g.style.setProperty('--mx',(e.clientX-r.left)+'px');g.style.setProperty('--my',(e.clientY-r.cur)+'px')});
