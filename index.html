@@ -947,7 +947,7 @@ function sample(path,L,w,leaf,k,lf=1){const out=[],cw=CW*k,ch=CH*k;let row=0;for
 // ---------- scène 3D
 const E=.5,cE=Math.cos(E),sE=Math.sin(E);
 let P=[],R=0,FCX=0,BY=0;
-function build(){seed=11;P=[];R=Math.min(W,H)*.15;FCX=W/2;BY=H*.64;const cs=R/187*1.8;CW=6*cs;CH=9*cs;
+function build(){seed=11;P=[];R=Math.min(W,H)*.255;FCX=W/2;BY=H*.65;const cs=R/187*1.15;CW=6*cs;CH=9*cs;
  const layers=[{n:12,a:78,r:.11,L:1,w:.34,lf:.5},{n:11,a:64,r:.1,L:.93,w:.32,lf:.58},{n:10,a:50,r:.085,L:.84,w:.3,lf:.68},{n:8,a:37,r:.07,L:.73,w:.28,lf:.78},{n:6,a:24,r:.05,L:.6,w:.26,lf:.9},{n:4,a:10,r:.03,L:.42,w:.22,lf:1}];
  for(let l=0;l<11;l++){const L=R*(.95+(l%3)*.12),w=R*.27,pts=sample(leafPath(L,w),L,w,true,1,1.45);P.push({k:"leaf",pts,phi:l/11*TAU+.3,aO:(122+(l%3)*14)*PI/180,aC:(150)*PI/180,r0:R*.04,h0:-R*.02,tone:1,s0:.05+l*.025,lf:1,kk:1,sx:FCX+(rnd()-.5)*W,sy:H+80,sr:(rnd()-.5)*5})}
  layers.forEach((ly,li)=>{for(let i=0;i<ly.n;i++){const L=R*ly.L,w=R*ly.w*.55,pts=sample(petalPath(L,w),L,w,false,1,ly.lf);const ao=rnd()*TAU,dist=Math.max(W,H)*(.55+rnd()*.35);
