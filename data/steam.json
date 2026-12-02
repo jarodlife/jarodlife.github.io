@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796240111,
+  "generated_at": 1796240461,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,62 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "movie-525669",
+        "type": "movie",
+        "title": "Retour à Silent Hill",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/A0eYqBMVdcM6RLpDpLZuKMLpdKS.jpg",
+        "overview": "Lorsqu’il reçoit une mystérieuse lettre de Mary, son amour perdu, James est attiré vers Silent Hill, une ville autrefois familière, aujourd’hui engloutie par les ténèbres. En partant à sa recherche, James affronte des créatures monstrueuses et découvre une vérité terrifiante qui le poussera aux limites de la folie.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 106,
+        "plays": 1,
+        "last_watched": 1796240220,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-225063",
+        "type": "movie",
+        "title": "Silent Voice",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/dKKrnbqGvP4GhcZgUyEHBamyA20.jpg",
+        "overview": "Nishimiya est une élève douce et attentionnée. Chaque jour, elle est harcelée par Ishida, car elle est sourde. Dénoncé pour son comportement, le garçon est à son tour mis à l’écart et renvoyé de l’école… Des années plus tard, il apprend la langue des signes… et part à la recherche de la jeune fille.",
+        "genres": [
+          "Animation",
+          "Drame",
+          "Romance"
+        ],
+        "runtime": 130,
+        "plays": 1,
+        "last_watched": 1796240220,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-43742",
+        "type": "movie",
+        "title": "Silent Hill : Révélation 3D",
+        "year": 2012,
+        "poster": "https://image.tmdb.org/t/p/w342/nKJAtXn1K6AODXxh5j4jqrSrsY6.jpg",
+        "overview": "Depuis des années, Heather Mason et son père n’ont jamais cessé de fuir, échappant à chaque fois de justesse aux mystérieuses forces qui les pourchassent. Arrivée à la veille de ses 18 ans, en proie à de terrifiants cauchemars, Heather doit faire face à la disparition soudaine de son père. Elle va découvrir qu’elle n’est pas celle qu’elle croyait être. Cette révélation va la plonger au plus profond de l’univers démoniaque qui semble vouloir la piéger à Silent Hill pour toujours…",
+        "genres": [
+          "Thriller",
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 94,
+        "plays": 1,
+        "last_watched": 1796240220,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-943606",
         "type": "movie",
         "title": "Dune : Troisième partie",
@@ -36298,6 +36354,24 @@
         "rating": null,
         "episodes_watched": null,
         "episodes_total": null
+      },
+      {
+        "id": "show-150900",
+        "type": "show",
+        "title": "Le Seigneur des anneaux : Les Anneaux de pouvoir",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/8aiJ6pr5ibhHMWe3yOEZQsdkFox.jpg",
+        "overview": "Divers personnages, connus et inconnus, doivent faire face à la résurgence du mal en Terre du Milieu. Des profondeurs des Montagnes de Brume aux forêts majestueuses du Lindon, de l'île des Rois de Númenor aux contrées les plus éloignées du monde, ces royaumes et personnages vont forger un héritage qui demeurera bien après leur disparition.",
+        "genres": [
+          "Action & Adventure",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 24,
+        "last_watched": 1796240100,
+        "rating": null,
+        "episodes_watched": 24,
+        "episodes_total": 24
       },
       {
         "id": "movie-885510",
@@ -38081,24 +38155,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-531178",
-        "type": "movie",
-        "title": "Projet Dernière Chance",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/wzyy8ZrsuHfAt4iz4iH3rT0tdoT.jpg",
-        "overview": "Le professeur de sciences Ryland Grace se réveille à bord d’un vaisseau spatial, à des années-lumière de la Terre, sans aucun souvenir de qui il est ni de la façon dont il est arrivé là. À mesure que sa mémoire lui revient, il commence à découvrir sa mission : résoudre l’énigme d’une mystérieuse substance qui provoque l’extinction du Soleil. Il doit faire appel à ses connaissances scientifiques et ses idées peu orthodoxes pour sauver toute vie sur Terre mais une amitié inattendue pourrait signifier qu’il n’aura pas à accomplir cette tâche seul.",
-        "genres": [
-          "Science-Fiction",
-          "Aventure"
-        ],
-        "runtime": 155,
-        "plays": 1,
-        "last_watched": 1796238840,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "show-146535",
         "type": "show",
         "title": "Loki",
@@ -38115,44 +38171,6 @@
         "rating": null,
         "episodes_watched": 12,
         "episodes_total": 12
-      },
-      {
-        "id": "movie-454832",
-        "type": "movie",
-        "title": "The Marvels",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/mqAQO6j5gkq6iwCXNbXpzf0RXBU.jpg",
-        "overview": "Carol Danvers, alias Captain Marvel, a récupéré son identité auprès du tyrannique Kree et s'est vengée du renseignement suprême. Cependant, des conséquences inattendues la voient assumer le fardeau d'un univers déstabilisé. Lorsque ses fonctions l'envoient dans un trou de ver anormal lié à un révolutionnaire Kree, ses pouvoirs s'entremêlent avec deux autres superhéros pour former les Marvels.",
-        "genres": [
-          "Science-Fiction",
-          "Aventure",
-          "Action"
-        ],
-        "runtime": 105,
-        "plays": 1,
-        "last_watched": 1796174040,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-130811",
-        "type": "movie",
-        "title": "Agent Carter",
-        "year": 2013,
-        "poster": "https://image.tmdb.org/t/p/w342/qHjvXAAMyZ3Ylip9SqZEGJzyL9n.jpg",
-        "overview": "Après les évènements qui impliquent la disparition de Steve Rogers/Captain America, l'Agent Peggy Carter se retrouve enrôlée dans les prémices du S.H.I.E.L.D et s'octroie la mission de retrouver le \"Zodiac\" malgré les ordres de son chef sexiste qui ne lui donne que des tâches administratives.",
-        "genres": [
-          "Aventure",
-          "Action",
-          "Science-Fiction"
-        ],
-        "runtime": 15,
-        "plays": 1,
-        "last_watched": 1796174040,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
       },
       {
         "id": "show-77938",
