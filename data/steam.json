@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796242209,
+  "generated_at": 1796242557,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,99 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-162716",
+        "type": "show",
+        "title": "Sweet Home",
+        "year": 2020,
+        "poster": "https://image.tmdb.org/t/p/w342/4MnPlGxgAe8iIJFjHJyKZKB8cT0.jpg",
+        "overview": "Comme leurs semblables se transforment en monstres féroces et sèment la terreur, un ado perturbé et ses voisins d'immeuble se battent pour leur vie... et leur humanité !",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 26,
+        "last_watched": 1796242440,
+        "rating": null,
+        "episodes_watched": 26,
+        "episodes_total": 26
+      },
+      {
+        "id": "show-157841",
+        "type": "show",
+        "title": "Alice in Borderland",
+        "year": 2020,
+        "poster": "https://image.tmdb.org/t/p/w342/217V9dhelgjELLZGawTmRJ0NNb7.jpg",
+        "overview": "Un gamer paumé et ses deux amis se retrouvent dans un Tokyo parallèle, où ils sont contraints de participer à une série de jeux sadiques pour survivre.",
+        "genres": [
+          "Mystère",
+          "Drame",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 22,
+        "last_watched": 1796242440,
+        "rating": null,
+        "episodes_watched": 22,
+        "episodes_total": 22
+      },
+      {
+        "id": "movie-34728",
+        "type": "movie",
+        "title": "J'ai rencontré le Diable",
+        "year": 2010,
+        "poster": "https://image.tmdb.org/t/p/w342/i3x5Fck0BoAoLRbgPKzSESsrcOR.jpg",
+        "overview": "Kyung-chul est un dangereux psychopathe qui tue pour le plaisir. Il commet des meurtres en série de manière que l’on ne peut même pas imaginer. Ses victimes sont aussi bien des femmes que des enfants. La police le traque depuis un long moment, mais est incapable de l’attraper. Un jour, Joo-yeon, la fille d’un chef de police à la retraite devient sa proie et est retrouvé morte atrocement mutilée. Son fiancé Dae-hoon, un agent secret, décide de traquer le meurtrier lui-même. Il promet de tout faire pour se venger, même si cela signifie qu’il doit devenir un monstre lui-même.",
+        "genres": [
+          "Thriller",
+          "Horreur"
+        ],
+        "runtime": 142,
+        "plays": 1,
+        "last_watched": 1796242380,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "show-146522",
+        "type": "show",
+        "title": "What If...?",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/mj98hl3XsRcxYdw99arNavsSBDP.jpg",
+        "overview": "Une anthologie animée sur des réalités alternatives de l'univers Marvel…",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 26,
+        "last_watched": 1796242200,
+        "rating": null,
+        "episodes_watched": 26,
+        "episodes_total": 26
+      },
+      {
+        "id": "show-146518",
+        "type": "show",
+        "title": "WandaVision",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/AXnCR7WE8BKlzsabQtUITySChn.jpg",
+        "overview": "Trois semaines après la fin des évènements liés à Thanos, Wanda Maximoff est dévastée par la mort de son compagnon, le synthézoïde Vision.  Elle se rend alors dans la petite ville de Westview dans le New Jersey, où Vision et elle avaient l'intention de s'installer, et y crée un univers fictif dans lequel elle contrôle l'esprit de tous les habitants.  Elle y développe un univers de sitcom dont chaque épisode avance d'une décennie à partir des années 1950, et y fait revivre Vision, avec qui elle a des jumeaux, Tommy et Billy.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Mystère",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 9,
+        "last_watched": 1796242200,
+        "rating": null,
+        "episodes_watched": 9,
+        "episodes_total": 9
+      },
+      {
         "id": "show-151854",
         "type": "show",
         "title": "She-Hulk : Avocate",
@@ -37074,25 +37167,6 @@
         "episodes_total": null
       },
       {
-        "id": "show-191189",
-        "type": "show",
-        "title": "Marvel Zombies",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/9CbKyXIbDKBSKKs7BOFnMiJxWal.jpg",
-        "overview": "Alors que les Avengers se sont fait décimer par la peste zombie, un groupe de survivants désespérés trouve la clé qui pourrait mettre un terme à l’invasion de morts-vivants, et se retrouve à parcourir des paysages dystopiques en risquant leur vie et leur intégrité physique pour sauver le monde.",
-        "genres": [
-          "Science-Fiction & Fantastique",
-          "Animation",
-          "Action & Adventure"
-        ],
-        "runtime": null,
-        "plays": 4,
-        "last_watched": 1796240700,
-        "rating": null,
-        "episodes_watched": 4,
-        "episodes_total": 4
-      },
-      {
         "id": "show-151853",
         "type": "show",
         "title": "Miss Marvel",
@@ -37110,6 +37184,25 @@
         "rating": null,
         "episodes_watched": 6,
         "episodes_total": 6
+      },
+      {
+        "id": "show-191189",
+        "type": "show",
+        "title": "Marvel Zombies",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/9CbKyXIbDKBSKKs7BOFnMiJxWal.jpg",
+        "overview": "Alors que les Avengers se sont fait décimer par la peste zombie, un groupe de survivants désespérés trouve la clé qui pourrait mettre un terme à l’invasion de morts-vivants, et se retrouve à parcourir des paysages dystopiques en risquant leur vie et leur intégrité physique pour sauver le monde.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Animation",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 4,
+        "last_watched": 1796240700,
+        "rating": null,
+        "episodes_watched": 4,
+        "episodes_total": 4
       },
       {
         "id": "movie-525669",
@@ -38311,25 +38404,6 @@
           "Thriller"
         ],
         "runtime": 175,
-        "plays": 1,
-        "last_watched": 1796239260,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-181311",
-        "type": "movie",
-        "title": "Doctor Strange",
-        "year": 2016,
-        "poster": "https://image.tmdb.org/t/p/w342/7wZ7mx7tY5SgflQKuJmQvwu3wGm.jpg",
-        "overview": "Le neurochirurgien Stephen Strange, en quête de guérison, trouve des pouvoirs magiques dans un endroit mystérieux, connu sous le nom de Kamar-Taj, la ligne de front d'un combat contre des forces obscures invisibles, essayant de détruire notre réalité.",
-        "genres": [
-          "Fantastique",
-          "Aventure",
-          "Action"
-        ],
-        "runtime": 115,
         "plays": 1,
         "last_watched": 1796239260,
         "rating": null,
