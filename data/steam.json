@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796180262,
+  "generated_at": 1796180436,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36433,6 +36433,24 @@
       }
     ],
     "playing": [
+      {
+        "id": "play-tv-193839",
+        "type": "show",
+        "title": "Blade Runner 2099",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/w5ORXfoCNFVI2wbkgObzLjpq9kY.jpg",
+        "overview": "Cora, une fugitive devenue Blade Runner, fait équipe avec Olwen, une Réplicante mourante, pour traquer un fugitif dans un Los Angeles qui a retrouvé un nouveau souffle. Ensemble, elles découvrent une vérité qui menace de détruire leur fragile cité.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Drame"
+        ],
+        "runtime": null,
+        "playing": true,
+        "progress": 43,
+        "episode_label": "S1 · E1 · Hades",
+        "last_watched": 1796180411,
+        "episodes_total": 8
+      },
       {
         "id": "play-movie-722637",
         "type": "movie",
