@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796240461,
+  "generated_at": 1796240827,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,61 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "movie-977901",
+        "type": "movie",
+        "title": "Evil Dead Burn",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/2gusfeWILgIfRWQTA9nbXAEyQ0S.jpg",
+        "overview": "Après l’enterrement de son mari, Alice se rend dans la maison isolée de sa belle-famille pour partager un dernier repas à sa mémoire. Mais la réunion familiale bascule dans l’horreur lorsque ses proches se transforment, l’un après l’autre, en créatures démoniaques. Confrontée à cet enfer, Alice découvre que les vœux prononcés autrefois continuent de la lier à son mari… bien au-delà de la mort.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 110,
+        "plays": 1,
+        "last_watched": 1796240760,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "show-191189",
+        "type": "show",
+        "title": "Marvel Zombies",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/9CbKyXIbDKBSKKs7BOFnMiJxWal.jpg",
+        "overview": "Alors que les Avengers se sont fait décimer par la peste zombie, un groupe de survivants désespérés trouve la clé qui pourrait mettre un terme à l’invasion de morts-vivants, et se retrouve à parcourir des paysages dystopiques en risquant leur vie et leur intégrité physique pour sauver le monde.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Animation",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 4,
+        "last_watched": 1796240700,
+        "rating": null,
+        "episodes_watched": 4,
+        "episodes_total": 4
+      },
+      {
+        "id": "show-151853",
+        "type": "show",
+        "title": "Miss Marvel",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/3x1eRyuz2NOOSXODDcDl9EjGRQ.jpg",
+        "overview": "Kamala Khan, aka Miss Marvel, est une adolescente américaine de confession musulmane vivant à Jersey City. Grande amatrice de jeux vidéo et insatiable rédactrice de fan-fiction, elle adore les super-héros, qui enflamment son imagination (surtout Captain Marvel). Mais elle peine à trouver sa place à la maison comme au lycée, jusqu’à ce qu’elle se découvre des superpouvoirs, semblables à ceux de ses héros. Elle se dit alors, peut-être de manière un peu prématurée, que tout va s’arranger.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Action & Adventure",
+          "Comédie"
+        ],
+        "runtime": null,
+        "plays": 6,
+        "last_watched": 1796240700,
+        "rating": null,
+        "episodes_watched": 6,
+        "episodes_total": 6
+      },
+      {
         "id": "movie-525669",
         "type": "movie",
         "title": "Retour à Silent Hill",
@@ -38129,25 +38184,6 @@
           "Horreur"
         ],
         "runtime": 93,
-        "plays": 1,
-        "last_watched": 1796238840,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-870815",
-        "type": "movie",
-        "title": "Backrooms",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/thQQ3BBBhGDtWm3UTtabhyDJd8U.jpg",
-        "overview": "Une étrange porte apparaît dans le sous-sol d'un magasin de meubles.",
-        "genres": [
-          "Horreur",
-          "Mystère",
-          "Science-Fiction"
-        ],
-        "runtime": 105,
         "plays": 1,
         "last_watched": 1796238840,
         "rating": null,
