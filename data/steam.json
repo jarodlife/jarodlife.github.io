@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796242900,
+  "generated_at": 1796243243,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,339 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-233619",
+        "type": "show",
+        "title": "The Amazing Digital Circus",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/rposJnYH0hQ2PjSwEQkKoeNzess.jpg",
+        "overview": "Pris au piège dans un étrange monde virtuel, une femme et cinq autres humains se retrouvent à la merci d'une IA loufoque et en proie à leurs propres traumatismes.",
+        "genres": [
+          "Animation",
+          "Comédie",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 9,
+        "last_watched": 1796243220,
+        "rating": null,
+        "episodes_watched": 9,
+        "episodes_total": 9
+      },
+      {
+        "id": "show-173337",
+        "type": "show",
+        "title": "1883",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/3VSB4OPwPBs6TJPwx0nZqlaEdsz.jpg",
+        "overview": "Suivez la famille Dutton dans son voyage vers l'ouest, à travers les grandes plaines, vers le dernier bastion de l'Amérique sauvage. Un récit brutal de l'expansion de l'Ouest, et une étude intense d'une famille fuyant la pauvreté pour chercher un avenir meilleur dans la terre promise de l'Amérique : le Montana.",
+        "genres": [
+          "Drame",
+          "Western"
+        ],
+        "runtime": null,
+        "plays": 10,
+        "last_watched": 1796243220,
+        "rating": null,
+        "episodes_watched": 10,
+        "episodes_total": 10
+      },
+      {
+        "id": "show-162098",
+        "type": "show",
+        "title": "Sweet Tooth",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
+        "overview": "Dans un monde post-apocalyptique, une adorable créature mi-cerf, mi-garçon part à l'aventure en quête d'une famille et d'un foyer, aux côtés d'un protecteur bourru.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 24,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 24,
+        "episodes_total": 24
+      },
+      {
+        "id": "show-62958",
+        "type": "show",
+        "title": "Wakfu",
+        "year": 2008,
+        "poster": "https://image.tmdb.org/t/p/w342/hXx5KsyUynyH6f6sxyqpOQgLBNb.jpg",
+        "overview": "Deux cents ans ont passé depuis le grand déluge qui a mis fin à l'âge des Dofus et transformé les continents de l'époque en archipels. Les eaux montent, la nature devient folle ? Des choses se sont passés, d'autres se sont terminés, mais le Wakfu, l'énergie primordiale créatrice du monde est fortement perturbée par un être mystérieux.\n\nSur une petite île au large de la nation d'Amakna, se trouve un petit village perdu dans la forêt : Emelka. Dans ce petit village, démarre les épopées d'un jeune garçon du nom de Yugo, qui vient de découvrir ses pouvoirs, mais aussi ses origines.\n\nC'est ici que tout commence.",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Drame"
+        ],
+        "runtime": 23,
+        "plays": 78,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 78,
+        "episodes_total": 104
+      },
+      {
+        "id": "show-230892",
+        "type": "show",
+        "title": "Adolescence",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/v2Hb2UhkN73OEUd3fsmQOtiZqqs.jpg",
+        "overview": "Lorsqu'un ado de 13 ans est accusé de meurtre, sa famille, une psychologue clinicienne et l'inspecteur chargé de l'affaire se demandent ce qui s'est vraiment passé.",
+        "genres": [
+          "Drame",
+          "Crime"
+        ],
+        "runtime": null,
+        "plays": 4,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 4,
+        "episodes_total": 4
+      },
+      {
+        "id": "show-195458",
+        "type": "show",
+        "title": "ted",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/cPn71YFDENH0JkWUezlsLyWmLfN.jpg",
+        "overview": "En 1993, l’ours Ted vit dans un quartier ouvrier de Boston avec son meilleur ami, John Bennett, 16 ans, ses parents et sa cousine. Ted n’a peut-être pas la meilleure influence sur John, mais au bout du compte, il est prêt à prendre tous les risques pour aider son ami et sa famille.",
+        "genres": [
+          "Comédie"
+        ],
+        "runtime": null,
+        "plays": 15,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 15,
+        "episodes_total": 15
+      },
+      {
+        "id": "show-128262",
+        "type": "show",
+        "title": "Perdus dans l'espace",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/kGsvgzshpCu5vRVQBNV4OWmdj79.jpg",
+        "overview": "Après s'être écrasée sur une planète inconnue, la famille Robinson lutte avec détermination pour survivre et fuir. Mais de mystérieux dangers l'entourent.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Action & Adventure",
+          "Drame"
+        ],
+        "runtime": 56,
+        "plays": 28,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 28,
+        "episodes_total": 28
+      },
+      {
+        "id": "show-134526",
+        "type": "show",
+        "title": "The Haunting of Hill House",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/fxXsZG4p0hjlMuF1q674dLuJdxV.jpg",
+        "overview": "Entre passé et présent, les membres d'une famille éclatée font face aux souvenirs d'événements terrifiants survenus dans une maison qui les a autrefois obligés à fuir.",
+        "genres": [
+          "Mystère",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 10,
+        "last_watched": 1796243100,
+        "rating": null,
+        "episodes_watched": 10,
+        "episodes_total": 10
+      },
+      {
+        "id": "show-126558",
+        "type": "show",
+        "title": "Désenchantée",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/gHiJR0QFwj6zkxC4aOIFD5iekB0.jpg",
+        "overview": "Le devoir appelle, mais la princesse préférerait s'en jeter un... Bean l'électron libre énerve le roi quand elle met la pagaille avec ses acolytes, le démon et l'elfe.",
+        "genres": [
+          "Animation",
+          "Comédie",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 50,
+        "last_watched": 1796243040,
+        "rating": null,
+        "episodes_watched": 50,
+        "episodes_total": 50
+      },
+      {
+        "id": "show-169972",
+        "type": "show",
+        "title": "Le Problème à 3 corps",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/vnSDwnLpi8bxbkjOHMFdbRUySZ8.jpg",
+        "overview": "Dans la Chine des années 60, une jeune femme prend une décision dont les répercussions à travers le temps et l'espace vont affecter le monde d'aujourd'hui. Lorsque les lois de la nature se délitent inexplicablement sous les yeux d'un groupe soudé de brillants scientifiques, ils unissent leurs forces à celles d'un inspecteur peu orthodoxe pour affronter la plus grande menace de l'histoire de l'humanité.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Mystère",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796242980,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 14
+      },
+      {
+        "id": "show-184618",
+        "type": "show",
+        "title": "One Piece",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/vx8dTTbJFHxAv2QAdvLyb6GkrN6.jpg",
+        "overview": "Une aventure en haute mer légendaire et unique en son genre. Monkey D. Luffy est un jeune aventurier qui a toujours rêvé d'une vie de liberté. Quittant son village, il se lance dans un périlleux voyage à la recherche d'un trésor mythique, le One Piece, afin de devenir le roi des pirates ! Mais pour trouver ce fameux butin, Luffy devra assembler l'équipage de ses rêves puis dénicher un navire, quadriller les océans, se défaire de la Marine à ses trousses et se montrer meilleur stratège que les dangereux rivaux qui l'attendent à chaque étape.",
+        "genres": [
+          "Action & Adventure",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 16,
+        "last_watched": 1796242980,
+        "rating": null,
+        "episodes_watched": 16,
+        "episodes_total": 17
+      },
+      {
+        "id": "show-297898",
+        "type": "show",
+        "title": "Monstre : L'Histoire de Lizzie Borden",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/ruw68QldiWzOjUdKX9hUFT1pjv.jpg",
+        "overview": "Prisonnière d'une cruelle famille victorienne, Lizzie Borden massacre ses parents à la hache dans un crime sanglant qui choque toute une nation.",
+        "genres": [
+          "Drame",
+          "Crime"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796242980,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
+        "id": "show-118193",
+        "type": "show",
+        "title": "The Sinner",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
+        "overview": "Série d'anthologie qui explore les raisons pour lesquelles des personnes ordinaires peuvent commettre l'irréparable.\n\nL'inspecteur Harry Ambrose enquête sur Cora Tannetti, une jeune mère qui commet soudainement un acte de grande violence en public, sans pouvoir expliquer pourquoi.",
+        "genres": [
+          "Crime",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 32,
+        "last_watched": 1796242980,
+        "rating": null,
+        "episodes_watched": 32,
+        "episodes_total": 32
+      },
+      {
+        "id": "show-137198",
+        "type": "show",
+        "title": "Umbrella Academy",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/gSH9wPI2CRx6nwpmUjrvbXAXH4D.jpg",
+        "overview": "Réunis à la mort de leur père, des frères et sœurs aux pouvoirs extraordinaires découvrent des secrets de famille traumatisants et une terrible menace qui plane sur l'humanité.",
+        "genres": [
+          "Action & Adventure",
+          "Science-Fiction & Fantastique",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 36,
+        "last_watched": 1796242920,
+        "rating": null,
+        "episodes_watched": 36,
+        "episodes_total": 36
+      },
+      {
+        "id": "show-97548",
+        "type": "show",
+        "title": "One-Punch Man",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
+        "overview": "Saitama vient d'essuyer un énième refus d'embauche… Dépité, il voit sa vie basculer lorsqu'un homme-crabe menace sous ses yeux un garçon à tête de cul ! Il le sauve, et c'est la révélation. Il devient super-héros ! Encore un ? Non pas vraiment. Lui, c'est un anti-héros complètement à côté de la plaque. Son super pouvoir est de terrasser n'importe quel ennemi en un seul coup de poing. Quel ennui d'être si puissant… Saitama parviendra-t-il à enfin retrouver l'extase du combat en rencontrant un adversaire à sa mesure ?!",
+        "genres": [
+          "Animation",
+          "Comédie",
+          "Action & Adventure"
+        ],
+        "runtime": 24,
+        "plays": 36,
+        "last_watched": 1796242920,
+        "rating": null,
+        "episodes_watched": 36,
+        "episodes_total": 36
+      },
+      {
+        "id": "show-184471",
+        "type": "show",
+        "title": "The Night Agent",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/vxCFNBGQ9AeI6GLtnpML1gKuSSK.jpg",
+        "overview": "Un agent du FBI subalterne travaillant dans les sous-sols de la Maison-Blanche est en charge d'un téléphone qui ne sonne jamais… jusqu'à une nuit qui va tout changer. Soudain, projeté dans un complot haletant et dangereux, il va grimper jusqu'aux plus hautes sphères, jusqu'au Bureau ovale.",
+        "genres": [
+          "Action & Adventure",
+          "Drame",
+          "Mystère"
+        ],
+        "runtime": null,
+        "plays": 30,
+        "last_watched": 1796242920,
+        "rating": null,
+        "episodes_watched": 30,
+        "episodes_total": 30
+      },
+      {
+        "id": "show-163705",
+        "type": "show",
+        "title": "Cyberpunk: Edgerunners",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/khwap5JuTGVLpGA5xuZqRPlyHtD.jpg",
+        "overview": "L'histoire d'un gamin des rues qui tente de survivre dans Night City, une ville du futur obsédée par la technologie et la transformation du corps. Démuni, mais pas totalement désespéré, le jeune garçon parvient à rester en vie en devenant un \"edgerunner\", un mercenaire hors-la-loi également connu sous le nom de \"cyberpunk\".",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 20,
+        "last_watched": 1796242920,
+        "rating": null,
+        "episodes_watched": 20,
+        "episodes_total": 20
+      },
+      {
+        "id": "show-123775",
+        "type": "show",
+        "title": "Dark",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/vbG0zu0lIVDZZaUVOZuBIE9kno3.jpg",
+        "overview": "Quatre familles affolées par la disparition d'un enfant cherchent des réponses et tombent sur un mystère impliquant trois générations qui finit de les déstabiliser.",
+        "genres": [
+          "Crime",
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 26,
+        "last_watched": 1796242860,
+        "rating": null,
+        "episodes_watched": 26,
+        "episodes_total": 26
+      },
+      {
         "id": "show-154164",
         "type": "show",
         "title": "Arcane",
@@ -36413,61 +36746,22 @@
         "episodes_total": 220
       },
       {
-        "id": "show-69829",
+        "id": "show-59660",
         "type": "show",
-        "title": "Rick et Morty",
-        "year": 2013,
-        "poster": "https://image.tmdb.org/t/p/w342/s11re4xQLZ6pRPv2sqXnK8CCvGn.jpg",
-        "overview": "Rick, un scientifique sociopathe, entraîne son nigaud de petit-fils Morty dans des aventures extrêmement périlleuses aux quatre coins de l’univers.",
+        "title": "Better Call Saul",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/7KyuCBjxsr4sNQga16DcN9ccEyf.jpg",
+        "overview": "Six ans avant de croiser le chemin de Walter White, Saul Goodman, connu sous le nom de Jimmy McGill, est un avocat qui peine à joindre les deux bouts, à Albuquerque, au Nouveau-Mexique. Pour boucler ses fins de mois, il n'aura d'autres choix que se livrer à quelques petites escroqueries. Chemin faisant, il va faire des rencontres qui vont se révéler déterminantes dans son parcours : Nacho Varga, ou encore Mike Ehrmantraut, un criminel spécialisé dans le \"nettoyage\", qui deviendra son futur homme de main.",
         "genres": [
-          "Animation",
-          "Comédie",
-          "Science-Fiction & Fantastique"
+          "Crime",
+          "Drame"
         ],
         "runtime": null,
-        "plays": 91,
+        "plays": 63,
         "last_watched": 1796242800,
         "rating": null,
-        "episodes_watched": 91,
-        "episodes_total": 91
-      },
-      {
-        "id": "show-37696",
-        "type": "show",
-        "title": "One Piece",
-        "year": 1999,
-        "poster": "https://image.tmdb.org/t/p/w342/iEqtiZUuN3Ghlyw3nAZk33vijZJ.jpg",
-        "overview": "Il fut un temps où Gold Roger était le plus grand de tous les pirates, le \"Roi des Pirates\" était son surnom. A sa mort, son trésor d'une valeur inestimable connu sous le nom de \"One Piece\" fut caché quelque part sur \"Grand Line\". De nombreux pirates sont partis à la recherche de ce trésor mais tous sont morts avant même de l'atteindre. Monkey D. Luffy rêve de retrouver ce trésor légendaire et de devenir le nouveau \"Roi des Pirates\". Après avoir mangé un fruit du démon, il possède un pouvoir lui permettant de réaliser son rêve. Il lui faut maintenant trouver un équipage pour partir à l'aventure !",
-        "genres": [
-          "Action & Adventure",
-          "Comédie",
-          "Animation"
-        ],
-        "runtime": 24,
-        "plays": 1180,
-        "last_watched": 1796242800,
-        "rating": null,
-        "episodes_watched": 1180,
-        "episodes_total": 1180
-      },
-      {
-        "id": "show-158594",
-        "type": "show",
-        "title": "Jujutsu Kaisen",
-        "year": 2020,
-        "poster": "https://image.tmdb.org/t/p/w342/w2Shg7bI5WB7LINt1KxB7eihO8s.jpg",
-        "overview": "Souffrance, regrets, humiliations... les sentiments négatifs que ressentent les humains se transforment peu à peu en fléaux se cachant dans notre existence. Sévissant dans le monde entier, ils sont capables d'entraîner les gens dans de terribles malheurs et, parfois même, jusqu'à la mort. De plus, ces créatures ne peuvent être exorcisées que par un autre fléau.\n\nLycéen ordinaire, Yuji Itadori est toutefois doté d'une force physique hors du commun. Un jour, pour sauver un ami attaqué par un fléau, il mange un des doigts du démon à deux visages, devenant à son tour un fléau. Dès lors, il partage son corps avec le démon...",
-        "genres": [
-          "Animation",
-          "Science-Fiction & Fantastique",
-          "Action & Adventure"
-        ],
-        "runtime": 24,
-        "plays": 59,
-        "last_watched": 1796242800,
-        "rating": null,
-        "episodes_watched": 59,
-        "episodes_total": 59
+        "episodes_watched": 63,
+        "episodes_total": 63
       },
       {
         "id": "show-104439",
@@ -36489,22 +36783,61 @@
         "episodes_total": 42
       },
       {
-        "id": "show-59660",
+        "id": "show-158594",
         "type": "show",
-        "title": "Better Call Saul",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/7KyuCBjxsr4sNQga16DcN9ccEyf.jpg",
-        "overview": "Six ans avant de croiser le chemin de Walter White, Saul Goodman, connu sous le nom de Jimmy McGill, est un avocat qui peine à joindre les deux bouts, à Albuquerque, au Nouveau-Mexique. Pour boucler ses fins de mois, il n'aura d'autres choix que se livrer à quelques petites escroqueries. Chemin faisant, il va faire des rencontres qui vont se révéler déterminantes dans son parcours : Nacho Varga, ou encore Mike Ehrmantraut, un criminel spécialisé dans le \"nettoyage\", qui deviendra son futur homme de main.",
+        "title": "Jujutsu Kaisen",
+        "year": 2020,
+        "poster": "https://image.tmdb.org/t/p/w342/w2Shg7bI5WB7LINt1KxB7eihO8s.jpg",
+        "overview": "Souffrance, regrets, humiliations... les sentiments négatifs que ressentent les humains se transforment peu à peu en fléaux se cachant dans notre existence. Sévissant dans le monde entier, ils sont capables d'entraîner les gens dans de terribles malheurs et, parfois même, jusqu'à la mort. De plus, ces créatures ne peuvent être exorcisées que par un autre fléau.\n\nLycéen ordinaire, Yuji Itadori est toutefois doté d'une force physique hors du commun. Un jour, pour sauver un ami attaqué par un fléau, il mange un des doigts du démon à deux visages, devenant à son tour un fléau. Dès lors, il partage son corps avec le démon...",
         "genres": [
-          "Crime",
-          "Drame"
+          "Animation",
+          "Science-Fiction & Fantastique",
+          "Action & Adventure"
         ],
-        "runtime": null,
-        "plays": 63,
+        "runtime": 24,
+        "plays": 59,
         "last_watched": 1796242800,
         "rating": null,
-        "episodes_watched": 63,
-        "episodes_total": 63
+        "episodes_watched": 59,
+        "episodes_total": 59
+      },
+      {
+        "id": "show-37696",
+        "type": "show",
+        "title": "One Piece",
+        "year": 1999,
+        "poster": "https://image.tmdb.org/t/p/w342/iEqtiZUuN3Ghlyw3nAZk33vijZJ.jpg",
+        "overview": "Il fut un temps où Gold Roger était le plus grand de tous les pirates, le \"Roi des Pirates\" était son surnom. A sa mort, son trésor d'une valeur inestimable connu sous le nom de \"One Piece\" fut caché quelque part sur \"Grand Line\". De nombreux pirates sont partis à la recherche de ce trésor mais tous sont morts avant même de l'atteindre. Monkey D. Luffy rêve de retrouver ce trésor légendaire et de devenir le nouveau \"Roi des Pirates\". Après avoir mangé un fruit du démon, il possède un pouvoir lui permettant de réaliser son rêve. Il lui faut maintenant trouver un équipage pour partir à l'aventure !",
+        "genres": [
+          "Action & Adventure",
+          "Comédie",
+          "Animation"
+        ],
+        "runtime": 24,
+        "plays": 1180,
+        "last_watched": 1796242800,
+        "rating": null,
+        "episodes_watched": 1180,
+        "episodes_total": 1180
+      },
+      {
+        "id": "show-69829",
+        "type": "show",
+        "title": "Rick et Morty",
+        "year": 2013,
+        "poster": "https://image.tmdb.org/t/p/w342/s11re4xQLZ6pRPv2sqXnK8CCvGn.jpg",
+        "overview": "Rick, un scientifique sociopathe, entraîne son nigaud de petit-fils Morty dans des aventures extrêmement périlleuses aux quatre coins de l’univers.",
+        "genres": [
+          "Animation",
+          "Comédie",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 91,
+        "last_watched": 1796242800,
+        "rating": null,
+        "episodes_watched": 91,
+        "episodes_total": 91
       },
       {
         "id": "show-1388",
@@ -36598,25 +36931,6 @@
         "episodes_total": null
       },
       {
-        "id": "show-146518",
-        "type": "show",
-        "title": "WandaVision",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/AXnCR7WE8BKlzsabQtUITySChn.jpg",
-        "overview": "Trois semaines après la fin des évènements liés à Thanos, Wanda Maximoff est dévastée par la mort de son compagnon, le synthézoïde Vision.  Elle se rend alors dans la petite ville de Westview dans le New Jersey, où Vision et elle avaient l'intention de s'installer, et y crée un univers fictif dans lequel elle contrôle l'esprit de tous les habitants.  Elle y développe un univers de sitcom dont chaque épisode avance d'une décennie à partir des années 1950, et y fait revivre Vision, avec qui elle a des jumeaux, Tommy et Billy.",
-        "genres": [
-          "Science-Fiction & Fantastique",
-          "Mystère",
-          "Drame"
-        ],
-        "runtime": null,
-        "plays": 9,
-        "last_watched": 1796242200,
-        "rating": null,
-        "episodes_watched": 9,
-        "episodes_total": 9
-      },
-      {
         "id": "show-146522",
         "type": "show",
         "title": "What If...?",
@@ -36634,6 +36948,25 @@
         "rating": null,
         "episodes_watched": 26,
         "episodes_total": 26
+      },
+      {
+        "id": "show-146518",
+        "type": "show",
+        "title": "WandaVision",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/AXnCR7WE8BKlzsabQtUITySChn.jpg",
+        "overview": "Trois semaines après la fin des évènements liés à Thanos, Wanda Maximoff est dévastée par la mort de son compagnon, le synthézoïde Vision.  Elle se rend alors dans la petite ville de Westview dans le New Jersey, où Vision et elle avaient l'intention de s'installer, et y crée un univers fictif dans lequel elle contrôle l'esprit de tous les habitants.  Elle y développe un univers de sitcom dont chaque épisode avance d'une décennie à partir des années 1950, et y fait revivre Vision, avec qui elle a des jumeaux, Tommy et Billy.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Mystère",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 9,
+        "last_watched": 1796242200,
+        "rating": null,
+        "episodes_watched": 9,
+        "episodes_total": 9
       },
       {
         "id": "show-151854",
@@ -36673,15 +37006,15 @@
         "episodes_total": 6
       },
       {
-        "id": "show-151840",
+        "id": "show-146415",
         "type": "show",
-        "title": "Moon Knight",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/xrkDlkL6u26DLeBw2Cao8pYtrYH.jpg",
-        "overview": "Fils d'un rabbin, Marc Spector a grandi en ayant pour but de devenir boxeur poids lourd et militaire de l'armée américaine. Laissé pour mort après une mission en Égypte, il est conduit dans le temple de Khonsou, Dieu de la Lune, et accepte de devenir son avatar sur Terre : Moon Knight.",
+        "title": "Hawkeye",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/cybZ7FoeBoBJPieKvSp4wh2yCMR.jpg",
+        "overview": "L’ancien Avenger Clint Barton a une mission apparemment simple : retourner dans sa famille pour Noël. Possible ? Peut-être avec l’aide de Kate Bishop, une archère de 22 ans qui rêve de devenir une super-héroïne. Ils vont devoir faire équipe alors qu’une présence du passé de Barton menace de faire dérailler l’esprit festif.",
         "genres": [
-          "Science-Fiction & Fantastique",
-          "Mystère",
+          "Drame",
+          "Comédie",
           "Action & Adventure"
         ],
         "runtime": null,
@@ -36692,15 +37025,15 @@
         "episodes_total": 6
       },
       {
-        "id": "show-146415",
+        "id": "show-151840",
         "type": "show",
-        "title": "Hawkeye",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/cybZ7FoeBoBJPieKvSp4wh2yCMR.jpg",
-        "overview": "L’ancien Avenger Clint Barton a une mission apparemment simple : retourner dans sa famille pour Noël. Possible ? Peut-être avec l’aide de Kate Bishop, une archère de 22 ans qui rêve de devenir une super-héroïne. Ils vont devoir faire équipe alors qu’une présence du passé de Barton menace de faire dérailler l’esprit festif.",
+        "title": "Moon Knight",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/xrkDlkL6u26DLeBw2Cao8pYtrYH.jpg",
+        "overview": "Fils d'un rabbin, Marc Spector a grandi en ayant pour but de devenir boxeur poids lourd et militaire de l'armée américaine. Laissé pour mort après une mission en Égypte, il est conduit dans le temple de Khonsou, Dieu de la Lune, et accepte de devenir son avatar sur Terre : Moon Knight.",
         "genres": [
-          "Drame",
-          "Comédie",
+          "Science-Fiction & Fantastique",
+          "Mystère",
           "Action & Adventure"
         ],
         "runtime": null,
