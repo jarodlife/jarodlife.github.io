@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796224750,
+  "generated_at": 1796228885,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36281,6 +36281,24 @@
   "watch": {
     "username": "jarod-maltrait-ea813c",
     "items": [
+      {
+        "id": "show-146535",
+        "type": "show",
+        "title": "Loki",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/zNwEwSXojMrQapZHQx5fO8iph4R.jpg",
+        "overview": "La nouvelle série Disney+ Original des studios Marvel, Loki, se déroule après les événements relatés dans « Avengers: Endgame ». Elle met en scène le dieu de la malice juste après qu’il s'est affranchi de son frère Thor.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 12,
+        "last_watched": 1796228820,
+        "rating": null,
+        "episodes_watched": 12,
+        "episodes_total": 12
+      },
       {
         "id": "movie-454832",
         "type": "movie",
