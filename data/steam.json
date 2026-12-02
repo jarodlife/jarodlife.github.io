@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796243243,
+  "generated_at": 1796243587,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,100 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-182138",
+        "type": "show",
+        "title": "The Watcher",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/wk5j0NjaCHmM2zq3gcgae497pVF.jpg",
+        "overview": "Lettres inquiétantes, voisins bizarres et menaces sinistres... Une famille s'installe dans une maison de rêve et découvre qu'elle a hérité d'une situation cauchemardesque.",
+        "genres": [
+          "Drame",
+          "Mystère"
+        ],
+        "runtime": null,
+        "plays": 7,
+        "last_watched": 1796243520,
+        "rating": null,
+        "episodes_watched": 7,
+        "episodes_total": 7
+      },
+      {
+        "id": "show-192629",
+        "type": "show",
+        "title": "La Créature de Kyŏngsŏng",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/3YjJDK9wQIXYTz42kWTUMAj8DTQ.jpg",
+        "overview": "Au printemps 1945, un jeune homme et une jeune femme luttent pour leur survie dans un monde sinistre, tout en combattant des monstres engendrés par la cupidité humaine.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Mystère",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 17,
+        "last_watched": 1796243460,
+        "rating": null,
+        "episodes_watched": 17,
+        "episodes_total": 17
+      },
+      {
+        "id": "show-124490",
+        "type": "show",
+        "title": "The End of the F***ing World",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/zEXHZU9gFTu7rPAJP8cNPjQyUhJ.jpg",
+        "overview": "Un ado psychopathe en herbe et une rebelle en quête d'aventure embarquent pour un road trip d'enfer dans cette série à l'humour noir inspirée d'un roman graphique.",
+        "genres": [
+          "Comédie",
+          "Drame",
+          "Crime"
+        ],
+        "runtime": null,
+        "plays": 16,
+        "last_watched": 1796243280,
+        "rating": null,
+        "episodes_watched": 16,
+        "episodes_total": 16
+      },
+      {
+        "id": "show-190673",
+        "type": "show",
+        "title": "Le Cabinet de curiosités de Guillermo del Toro",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/um2u0Vsz4GVFUV3N3EEUh9qCULO.jpg",
+        "overview": "Dans Le Cabinet de curiosités de Guillermo del Toro, le réalisateur, créateur, producteur exécutif et coshowrunner a rassemblé une collection d'histoires inédites et de référence qui remettent en question notre vision traditionnelle de l'horreur. Tour à tour macabres, magiques, gothiques, grotesques ou tout simplement effrayants, ces huit contes aussi sophistiqués que sinistres (dont deux histoires originales de Guillermo del Toro) prennent vie entre les mains d'une équipe d'auteurs et de réalisateurs choisis personnellement par le réalisateur mexicain.",
+        "genres": [
+          "Drame",
+          "Mystère",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796243280,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
+        "id": "show-202845",
+        "type": "show",
+        "title": "FUBAR",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/6fM34tcGFp3A0csyxJJomknZB4b.jpg",
+        "overview": "Quand un père et sa fille découvrent qu'ils travaillent tous deux secrètement pour la CIA, leurs missions se compliquent encore davantage, avec des tensions familiales gênantes.",
+        "genres": [
+          "Action & Adventure",
+          "Drame",
+          "Comédie"
+        ],
+        "runtime": null,
+        "plays": 16,
+        "last_watched": 1796243280,
+        "rating": null,
+        "episodes_watched": 16,
+        "episodes_total": 16
+      },
+      {
         "id": "show-233619",
         "type": "show",
         "title": "The Amazing Digital Circus",
@@ -36447,41 +36541,22 @@
         "episodes_total": 50
       },
       {
-        "id": "show-169972",
+        "id": "show-118193",
         "type": "show",
-        "title": "Le Problème à 3 corps",
-        "year": 2024,
-        "poster": "https://image.tmdb.org/t/p/w342/vnSDwnLpi8bxbkjOHMFdbRUySZ8.jpg",
-        "overview": "Dans la Chine des années 60, une jeune femme prend une décision dont les répercussions à travers le temps et l'espace vont affecter le monde d'aujourd'hui. Lorsque les lois de la nature se délitent inexplicablement sous les yeux d'un groupe soudé de brillants scientifiques, ils unissent leurs forces à celles d'un inspecteur peu orthodoxe pour affronter la plus grande menace de l'histoire de l'humanité.",
+        "title": "The Sinner",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
+        "overview": "Série d'anthologie qui explore les raisons pour lesquelles des personnes ordinaires peuvent commettre l'irréparable.\n\nL'inspecteur Harry Ambrose enquête sur Cora Tannetti, une jeune mère qui commet soudainement un acte de grande violence en public, sans pouvoir expliquer pourquoi.",
         "genres": [
-          "Science-Fiction & Fantastique",
-          "Mystère",
+          "Crime",
           "Drame"
         ],
         "runtime": null,
-        "plays": 8,
+        "plays": 32,
         "last_watched": 1796242980,
         "rating": null,
-        "episodes_watched": 8,
-        "episodes_total": 14
-      },
-      {
-        "id": "show-184618",
-        "type": "show",
-        "title": "One Piece",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/vx8dTTbJFHxAv2QAdvLyb6GkrN6.jpg",
-        "overview": "Une aventure en haute mer légendaire et unique en son genre. Monkey D. Luffy est un jeune aventurier qui a toujours rêvé d'une vie de liberté. Quittant son village, il se lance dans un périlleux voyage à la recherche d'un trésor mythique, le One Piece, afin de devenir le roi des pirates ! Mais pour trouver ce fameux butin, Luffy devra assembler l'équipage de ses rêves puis dénicher un navire, quadriller les océans, se défaire de la Marine à ses trousses et se montrer meilleur stratège que les dangereux rivaux qui l'attendent à chaque étape.",
-        "genres": [
-          "Action & Adventure",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": null,
-        "plays": 16,
-        "last_watched": 1796242980,
-        "rating": null,
-        "episodes_watched": 16,
-        "episodes_total": 17
+        "episodes_watched": 32,
+        "episodes_total": 32
       },
       {
         "id": "show-297898",
@@ -36502,22 +36577,41 @@
         "episodes_total": 8
       },
       {
-        "id": "show-118193",
+        "id": "show-184618",
         "type": "show",
-        "title": "The Sinner",
-        "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
-        "overview": "Série d'anthologie qui explore les raisons pour lesquelles des personnes ordinaires peuvent commettre l'irréparable.\n\nL'inspecteur Harry Ambrose enquête sur Cora Tannetti, une jeune mère qui commet soudainement un acte de grande violence en public, sans pouvoir expliquer pourquoi.",
+        "title": "One Piece",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/vx8dTTbJFHxAv2QAdvLyb6GkrN6.jpg",
+        "overview": "Une aventure en haute mer légendaire et unique en son genre. Monkey D. Luffy est un jeune aventurier qui a toujours rêvé d'une vie de liberté. Quittant son village, il se lance dans un périlleux voyage à la recherche d'un trésor mythique, le One Piece, afin de devenir le roi des pirates ! Mais pour trouver ce fameux butin, Luffy devra assembler l'équipage de ses rêves puis dénicher un navire, quadriller les océans, se défaire de la Marine à ses trousses et se montrer meilleur stratège que les dangereux rivaux qui l'attendent à chaque étape.",
         "genres": [
-          "Crime",
+          "Action & Adventure",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 16,
+        "last_watched": 1796242980,
+        "rating": null,
+        "episodes_watched": 16,
+        "episodes_total": 17
+      },
+      {
+        "id": "show-169972",
+        "type": "show",
+        "title": "Le Problème à 3 corps",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/vnSDwnLpi8bxbkjOHMFdbRUySZ8.jpg",
+        "overview": "Dans la Chine des années 60, une jeune femme prend une décision dont les répercussions à travers le temps et l'espace vont affecter le monde d'aujourd'hui. Lorsque les lois de la nature se délitent inexplicablement sous les yeux d'un groupe soudé de brillants scientifiques, ils unissent leurs forces à celles d'un inspecteur peu orthodoxe pour affronter la plus grande menace de l'histoire de l'humanité.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Mystère",
           "Drame"
         ],
         "runtime": null,
-        "plays": 32,
+        "plays": 8,
         "last_watched": 1796242980,
         "rating": null,
-        "episodes_watched": 32,
-        "episodes_total": 32
+        "episodes_watched": 8,
+        "episodes_total": 14
       },
       {
         "id": "show-137198",
@@ -36594,6 +36688,25 @@
         "rating": null,
         "episodes_watched": 20,
         "episodes_total": 20
+      },
+      {
+        "id": "show-162712",
+        "type": "show",
+        "title": "Squid Game",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/heV89pC6pv5fz1plikfyQxYuE4L.jpg",
+        "overview": "Tentés par un prix alléchant en cas de victoire, des centaines de joueurs désargentés acceptent de s'affronter lors de jeux pour enfants aux enjeux mortels.",
+        "genres": [
+          "Action & Adventure",
+          "Mystère",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 22,
+        "last_watched": 1796242860,
+        "rating": null,
+        "episodes_watched": 22,
+        "episodes_total": 22
       },
       {
         "id": "show-123775",
@@ -36708,23 +36821,22 @@
         "episodes_total": 19
       },
       {
-        "id": "show-162712",
+        "id": "show-59660",
         "type": "show",
-        "title": "Squid Game",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/heV89pC6pv5fz1plikfyQxYuE4L.jpg",
-        "overview": "Tentés par un prix alléchant en cas de victoire, des centaines de joueurs désargentés acceptent de s'affronter lors de jeux pour enfants aux enjeux mortels.",
+        "title": "Better Call Saul",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/7KyuCBjxsr4sNQga16DcN9ccEyf.jpg",
+        "overview": "Six ans avant de croiser le chemin de Walter White, Saul Goodman, connu sous le nom de Jimmy McGill, est un avocat qui peine à joindre les deux bouts, à Albuquerque, au Nouveau-Mexique. Pour boucler ses fins de mois, il n'aura d'autres choix que se livrer à quelques petites escroqueries. Chemin faisant, il va faire des rencontres qui vont se révéler déterminantes dans son parcours : Nacho Varga, ou encore Mike Ehrmantraut, un criminel spécialisé dans le \"nettoyage\", qui deviendra son futur homme de main.",
         "genres": [
-          "Action & Adventure",
-          "Mystère",
+          "Crime",
           "Drame"
         ],
         "runtime": null,
-        "plays": 22,
-        "last_watched": 1796242860,
+        "plays": 63,
+        "last_watched": 1796242800,
         "rating": null,
-        "episodes_watched": 22,
-        "episodes_total": 22
+        "episodes_watched": 63,
+        "episodes_total": 63
       },
       {
         "id": "show-46003",
@@ -36744,24 +36856,6 @@
         "rating": null,
         "episodes_watched": 220,
         "episodes_total": 220
-      },
-      {
-        "id": "show-59660",
-        "type": "show",
-        "title": "Better Call Saul",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/7KyuCBjxsr4sNQga16DcN9ccEyf.jpg",
-        "overview": "Six ans avant de croiser le chemin de Walter White, Saul Goodman, connu sous le nom de Jimmy McGill, est un avocat qui peine à joindre les deux bouts, à Albuquerque, au Nouveau-Mexique. Pour boucler ses fins de mois, il n'aura d'autres choix que se livrer à quelques petites escroqueries. Chemin faisant, il va faire des rencontres qui vont se révéler déterminantes dans son parcours : Nacho Varga, ou encore Mike Ehrmantraut, un criminel spécialisé dans le \"nettoyage\", qui deviendra son futur homme de main.",
-        "genres": [
-          "Crime",
-          "Drame"
-        ],
-        "runtime": null,
-        "plays": 63,
-        "last_watched": 1796242800,
-        "rating": null,
-        "episodes_watched": 63,
-        "episodes_total": 63
       },
       {
         "id": "show-104439",
@@ -37006,15 +37100,15 @@
         "episodes_total": 6
       },
       {
-        "id": "show-146415",
+        "id": "show-151840",
         "type": "show",
-        "title": "Hawkeye",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/cybZ7FoeBoBJPieKvSp4wh2yCMR.jpg",
-        "overview": "L’ancien Avenger Clint Barton a une mission apparemment simple : retourner dans sa famille pour Noël. Possible ? Peut-être avec l’aide de Kate Bishop, une archère de 22 ans qui rêve de devenir une super-héroïne. Ils vont devoir faire équipe alors qu’une présence du passé de Barton menace de faire dérailler l’esprit festif.",
+        "title": "Moon Knight",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/xrkDlkL6u26DLeBw2Cao8pYtrYH.jpg",
+        "overview": "Fils d'un rabbin, Marc Spector a grandi en ayant pour but de devenir boxeur poids lourd et militaire de l'armée américaine. Laissé pour mort après une mission en Égypte, il est conduit dans le temple de Khonsou, Dieu de la Lune, et accepte de devenir son avatar sur Terre : Moon Knight.",
         "genres": [
-          "Drame",
-          "Comédie",
+          "Science-Fiction & Fantastique",
+          "Mystère",
           "Action & Adventure"
         ],
         "runtime": null,
@@ -37025,15 +37119,15 @@
         "episodes_total": 6
       },
       {
-        "id": "show-151840",
+        "id": "show-146415",
         "type": "show",
-        "title": "Moon Knight",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/xrkDlkL6u26DLeBw2Cao8pYtrYH.jpg",
-        "overview": "Fils d'un rabbin, Marc Spector a grandi en ayant pour but de devenir boxeur poids lourd et militaire de l'armée américaine. Laissé pour mort après une mission en Égypte, il est conduit dans le temple de Khonsou, Dieu de la Lune, et accepte de devenir son avatar sur Terre : Moon Knight.",
+        "title": "Hawkeye",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/cybZ7FoeBoBJPieKvSp4wh2yCMR.jpg",
+        "overview": "L’ancien Avenger Clint Barton a une mission apparemment simple : retourner dans sa famille pour Noël. Possible ? Peut-être avec l’aide de Kate Bishop, une archère de 22 ans qui rêve de devenir une super-héroïne. Ils vont devoir faire équipe alors qu’une présence du passé de Barton menace de faire dérailler l’esprit festif.",
         "genres": [
-          "Science-Fiction & Fantastique",
-          "Mystère",
+          "Drame",
+          "Comédie",
           "Action & Adventure"
         ],
         "runtime": null,
