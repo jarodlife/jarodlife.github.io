@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796244962,
+  "generated_at": 1796245643,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,44 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "movie-370561",
+        "type": "movie",
+        "title": "Finch",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/eEJtzD1F05xDipFEDY98CTH5yZn.jpg",
+        "overview": "Finch est le dernier homme sur Terre. Souffrant de sa condition de mortel, l'inventeur construit un robot afin de prendre soin de son chien bien-aimé. Le trio se lance dans un voyage à travers le pays. Le scientifique en profite pour apprendre à sa création le sens de l'amour et de l'amitié pour assumer la charge d'un animal et que ce dernier, en retour, puisse accepter ce nouveau maître.",
+        "genres": [
+          "Science-Fiction",
+          "Drame",
+          "Aventure"
+        ],
+        "runtime": 115,
+        "plays": 1,
+        "last_watched": 1796245440,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-651",
+        "type": "movie",
+        "title": "Shrek",
+        "year": 2001,
+        "poster": "https://image.tmdb.org/t/p/w342/rJIju4i2sENrfTbAXwL9OKv2e1i.jpg",
+        "overview": "Shrek, un ogre verdâtre, cynique et malicieux, a élu domicile dans un marécage qu’il croit être un havre de paix. Un matin, alors qu’il sort faire sa toilette, il découvre de petites créatures agaçantes qui errent dans son marais. Shrek se rend alors au château du seigneur Lord Farquaad, qui aurait soi‐disant expulsé ces êtres de son royaume. Ce dernier souhaite épouser la princesse Fiona, mais celle‐ci est retenue prisonnière par un abominable dragon. Il lui faut un chevalier assez brave pour secourir la belle. Shrek accepte d’accomplir cette mission. En échange, le seigneur devra débarrasser son marécage de ces créatures envahissantes. Or, la princesse Fiona cache un secret terrifiant qui va entraîner Shrek et son compagnon l’âne dans une palpitante et périlleuse aventure.",
+        "genres": [
+          "Animation",
+          "Comédie",
+          "Fantastique"
+        ],
+        "runtime": 89,
+        "plays": 1,
+        "last_watched": 1796245380,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "show-204298",
         "type": "show",
         "title": "Wakfu : La Quête des six Dofus Éliatropes",
@@ -39352,42 +39390,6 @@
           "Horreur"
         ],
         "runtime": 110,
-        "plays": 1,
-        "last_watched": 1796239260,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-941438",
-        "type": "movie",
-        "title": "Team Démolition",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/ec0bwYUEYBhcHutx4nIShLzX7Dl.jpg",
-        "overview": "Deux demi-frères brouillés, Jonny et James, se réunissent après la mort mystérieuse de leur père. Durant leur quête de la vérité, des secrets enfouis révèlent un complot qui menace de détruire leur famille.",
-        "genres": [
-          "Action",
-          "Comédie",
-          "Crime"
-        ],
-        "runtime": 122,
-        "plays": 1,
-        "last_watched": 1796239260,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-927248",
-        "type": "movie",
-        "title": "Substitution : Bring Her Back",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/AjBNmvAUbl8RMMYmv1dFfP9I1II.jpg",
-        "overview": "À la mort accidentelle de son père, Andy réclame la garde de Piper, sa demi-sœur malvoyante, mais il lui manque trois mois pour atteindre les 18 ans réglementaires. En attendant, les services sociaux placent Piper chez Laura, une conseillère habituée de ce genre de cas. Mais le protecteur Andy refuse de se séparer de sa demi-sœur et s'impose chez Laura, qui habite une grande maison à la campagne. Très vite, l'adolescent remarque le comportement étrange et intrusif de leur hôtesse, qui héberge déjà Oliver, un petit garçon muet et plutôt inquiétant. Il apparait que la conseillère faussement affable poursuit un rêve : éveiller l'esprit de sa propre fille morte noyée.",
-        "genres": [
-          "Horreur"
-        ],
-        "runtime": 104,
         "plays": 1,
         "last_watched": 1796239260,
         "rating": null,
