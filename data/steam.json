@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796169995,
+  "generated_at": 1796173201,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34685,10 +34685,10 @@
       "shortcut_id": "playnite-69eba632-4ed6-4971-bdef-948f7e773d2a",
       "name": "VALORANT",
       "cover_url": "https://cdn2.steamgriddb.com/grid/b46469c5851be7facec604ceeef9aaaf.jpg",
-      "last_play_time": null,
-      "playtime_minutes": 0,
+      "last_play_time": 1796169937,
+      "playtime_minutes": 44,
       "completion_percent": 0,
-      "launcher": "Epic",
+      "launcher": "Riot Games",
       "playtime_approx": true,
       "source": "non_steam"
     },
@@ -36277,5 +36277,5 @@
       "source": "non_steam"
     }
   ],
-  "last_played_appid": "2416450"
+  "last_played_appid": null
 }
