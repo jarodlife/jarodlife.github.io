@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796241863,
+  "generated_at": 1796242209,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,213 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-151854",
+        "type": "show",
+        "title": "She-Hulk : Avocate",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/poWy1hDzaIFv6UaYtFDNcNfiM2C.jpg",
+        "overview": "Avocate le jour, super-héroïne la nuit, la cousine de Bruce Banner, Jennifer Walters acquiert des pouvoirs semblables à ceux de Hulk.",
+        "genres": [
+          "Comédie",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 9,
+        "last_watched": 1796242200,
+        "rating": null,
+        "episodes_watched": 9,
+        "episodes_total": 9
+      },
+      {
+        "id": "show-170566",
+        "type": "show",
+        "title": "Secret Invasion",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/AbqvJTbFEOmL8vHk54lVolqQg8Y.jpg",
+        "overview": "Nick Fury apprend qu’une faction de Skrulls métamorphes prépare en secret une invasion de la Terre.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 6,
+        "last_watched": 1796242200,
+        "rating": null,
+        "episodes_watched": 6,
+        "episodes_total": 6
+      },
+      {
+        "id": "show-151840",
+        "type": "show",
+        "title": "Moon Knight",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/xrkDlkL6u26DLeBw2Cao8pYtrYH.jpg",
+        "overview": "Fils d'un rabbin, Marc Spector a grandi en ayant pour but de devenir boxeur poids lourd et militaire de l'armée américaine. Laissé pour mort après une mission en Égypte, il est conduit dans le temple de Khonsou, Dieu de la Lune, et accepte de devenir son avatar sur Terre : Moon Knight.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Mystère",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 6,
+        "last_watched": 1796242140,
+        "rating": null,
+        "episodes_watched": 6,
+        "episodes_total": 6
+      },
+      {
+        "id": "show-146415",
+        "type": "show",
+        "title": "Hawkeye",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/cybZ7FoeBoBJPieKvSp4wh2yCMR.jpg",
+        "overview": "L’ancien Avenger Clint Barton a une mission apparemment simple : retourner dans sa famille pour Noël. Possible ? Peut-être avec l’aide de Kate Bishop, une archère de 22 ans qui rêve de devenir une super-héroïne. Ils vont devoir faire équipe alors qu’une présence du passé de Barton menace de faire dérailler l’esprit festif.",
+        "genres": [
+          "Drame",
+          "Comédie",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 6,
+        "last_watched": 1796242140,
+        "rating": null,
+        "episodes_watched": 6,
+        "episodes_total": 6
+      },
+      {
+        "id": "show-146573",
+        "type": "show",
+        "title": "Falcon et le Soldat de l'hiver",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/6NrUwEWDxZI2XffOnw3nuibukmX.jpg",
+        "overview": "Sam Wilson, alias Falcon, et Bucky Barnes, le Soldat de l’hiver, se lancent dans une aventure autour du monde qui va mettre leurs ressources – et leur patience – à rude épreuve. La série se déroule après les événements d'Avengers : Endgame.",
+        "genres": [
+          "Action & Adventure",
+          "Science-Fiction & Fantastique",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 6,
+        "last_watched": 1796242080,
+        "rating": null,
+        "episodes_watched": 6,
+        "episodes_total": 6
+      },
+      {
+        "id": "show-112082",
+        "type": "show",
+        "title": "Marvel's Iron Fist",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/2R3gwcXrXQDGCV1mMGs9TmsG7r6.jpg",
+        "overview": "Alors qu'il était présumé mort, Danny Rand refait surface 15 ans plus tard. Avec le pouvoir de son poing d'acier, il va renouer avec le passé et accomplir sa destinée.",
+        "genres": [
+          "Action & Adventure",
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 23,
+        "last_watched": 1796242080,
+        "rating": null,
+        "episodes_watched": 23,
+        "episodes_total": 23
+      },
+      {
+        "id": "movie-372798",
+        "type": "movie",
+        "title": "Les Éternels",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/vV7TrS7PNRZJHCxNmiYN1SU7s1w.jpg",
+        "overview": "Les Éternels, un groupe de héros venus des confins du cosmos, veillent sur la Terre depuis l’aube de l’humanité. La réapparition mystérieuse des Déviants, des créatures monstrueuses censées avoir disparu depuis des siècles, contraint les Éternels à se retrouver pour défendre une fois de plus l’humanité.",
+        "genres": [
+          "Science-Fiction",
+          "Action",
+          "Aventure"
+        ],
+        "runtime": 156,
+        "plays": 1,
+        "last_watched": 1796241900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-344686",
+        "type": "movie",
+        "title": "Black Widow",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/tIdq9lGrbSsq3RkgB9r0g0vYTbl.jpg",
+        "overview": "Natasha Romanoff, alias Black Widow, voit resurgir la part la plus sombre de son passé pour faire face à une redoutable conspiration liée à sa vie d’autrefois. Poursuivie par une force qui ne reculera devant rien pour l’abattre, Natasha doit renouer avec ses activités d’espionne et avec des liens qui furent brisés, bien avant qu’elle ne rejoigne les Avengers.",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 133,
+        "plays": 1,
+        "last_watched": 1796241900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-730642",
+        "type": "movie",
+        "title": "Venom : The Last Dance",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/2MF4OlbMg22Wd8yKJ0HL5HHdjgS.jpg",
+        "overview": "Dans Venom 3 : The Last Dance, ultime opus de la trilogie, Tom Hardy est de retour sous les traits de Venom, l'un des personnages les plus complexes de l'univers Marvel.Eddie et Venom sont en cavale. Chacun est traqué par ses semblables et, alors que l'étau se resserre, le duo doit prendre une décision dévastatrice qui annonce la conclusion des aventures d'Eddie et de Venom.",
+        "genres": [
+          "Science-Fiction",
+          "Action",
+          "Aventure"
+        ],
+        "runtime": 104,
+        "plays": 1,
+        "last_watched": 1796241840,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-429764",
+        "type": "movie",
+        "title": "Venom : Let There Be Carnage",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/9j21DXo7Gwtfxj81iC20AbOqumt.jpg",
+        "overview": "Environ un an après avoir affronté Riot, Eddie Brock « cohabite » toujours avec le symbiote Venom. Alors qu’il tente de relancer sa carrière de journaliste d'investigation, Eddie se rend en prison pour interviewer le tueur en série Cletus Kasady. Il ignore que ce dernier est lui aussi l'hôte d'un symbiote, Carnage.",
+        "genres": [
+          "Science-Fiction",
+          "Action",
+          "Aventure"
+        ],
+        "runtime": 97,
+        "plays": 1,
+        "last_watched": 1796241840,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-216715",
+        "type": "movie",
+        "title": "Venom",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/vVusHIRlyyFVS42XnqZso2wGKr.jpg",
+        "overview": "Des symbiotes débarquent sur la Terre, parmi eux, Venom, qui va s’allier avec Eddie Brock. De son côté, un puissant scientifique tente de faire évoluer l’humanité avec les symbiotes, le duo d’anti‐héros va devoir tout faire pour l’arrêter !",
+        "genres": [
+          "Science-Fiction",
+          "Action"
+        ],
+        "runtime": 112,
+        "plays": 1,
+        "last_watched": 1796241840,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-181313",
         "type": "movie",
         "title": "Black Panther",
@@ -38130,98 +38337,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-962950",
-        "type": "movie",
-        "title": "Le Sifflet",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/d3U7rzj3ReOjpxNBd2n09WAxSLH.jpg",
-        "overview": "Un groupe d'élèves inadaptés découvre par hasard un objet maudit, un ancien Sifflet de la Mort aztèque. Ils découvrent qu'en soufflant dans le sifflet, le son terrifiant qu'il émet fera venir leurs morts futures pour les traquer.",
-        "genres": [
-          "Horreur",
-          "Mystère"
-        ],
-        "runtime": 97,
-        "plays": 1,
-        "last_watched": 1796239200,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-835215",
-        "type": "movie",
-        "title": "Conjuring : L'Heure du jugement",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/mlkMH0Em29I0QBc7YeRc9yGFRKw.jpg",
-        "overview": "Alors qu’ils espéraient une nouvelle vie, Ed et Lorraine Warren se voient impliqués dans une dernière enquête…qu’ils n’auraient jamais dû accepter. Dans la maison de la famille Smurl, un mal ancien les attend. Un ennemi qu’ils croyaient à jamais enfoui... Découvrez comment les Warren ont affronté le cas le plus maléfique de leur carrière, inspiré de faits réels qui ont terrorisé l’Amérique.",
-        "genres": [
-          "Horreur"
-        ],
-        "runtime": 135,
-        "plays": 1,
-        "last_watched": 1796239200,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-810123",
-        "type": "movie",
-        "title": "Nobody 2",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/gmyEMJqpScyALufAMspejI6qGQx.jpg",
-        "overview": "Quatre ans après sa malencontreuse altercation avec la mafia russe, Hutch doit toujours 30 millions de dollars à la redoutable organisation et s'efforce de la rembourser en enchaînant sans répit les contrats d'une liste de criminels à abattre aussi interminable qu'internationale. Bien qu'il apprécie le caractère intense de son travail, Hutch se retrouve vite surmené, tout comme sa femme Becca, et ils s'éloignent inexorablement l'un de l'autre.",
-        "genres": [
-          "Action",
-          "Thriller",
-          "Crime"
-        ],
-        "runtime": 89,
-        "plays": 1,
-        "last_watched": 1796239200,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-299910",
-        "type": "movie",
-        "title": "Doctor Strange in the Multiverse of Madness",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/arfzjn1tGvXWwkX7eaGVuXsc0mp.jpg",
-        "overview": "Le Docteur Strange lance un sort interdit qui ouvre le portail du Multivers, incluant des versions alternatives de lui-même. Cette menace à l'humanité est plus puissante que les pouvoirs combinés de Strange, Wong et Wanda Maximoff.",
-        "genres": [
-          "Fantastique",
-          "Action",
-          "Aventure"
-        ],
-        "runtime": 126,
-        "plays": 1,
-        "last_watched": 1796239200,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-14701",
-        "type": "movie",
-        "title": "Avengers",
-        "year": 2012,
-        "poster": "https://image.tmdb.org/t/p/w342/ylsAO88v2tF0iXRFojPa0UaAJf1.jpg",
-        "overview": "Lorsque la sécurité et l’équilibre de la planète sont menacés par un ennemi d’un genre nouveau, Nick Fury, le directeur du SHIELD, l’agence internationale du maintien de la paix, réunit une équipe pour empêcher le monde de basculer dans le chaos. Partout sur Terre, le recrutement des nouveaux héros dont le monde a besoin commence…",
-        "genres": [
-          "Science-Fiction",
-          "Action",
-          "Aventure"
-        ],
-        "runtime": 145,
-        "plays": 1,
-        "last_watched": 1796239200,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "show-146535",
         "type": "show",
         "title": "Loki",
@@ -38259,18 +38374,55 @@
         "episodes_total": 39
       },
       {
-        "id": "show-112663",
+        "id": "show-118025",
         "type": "show",
-        "title": "Marvel's The Punisher",
+        "title": "Marvel's The Defenders",
         "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/ioWV96X8lFnjO8PPAl6ayfZGjkM.jpg",
-        "overview": "Un ancien Marine déterminé à punir les criminels qui ont assassiné sa femme et ses enfants se retrouve plongé au cœur d'un complot militaire.",
+        "poster": "https://image.tmdb.org/t/p/w342/k8UOUmPzCHrflLHxvNhogsJGo8D.jpg",
+        "overview": "Daredevil, Jessica Jones, Luke Cage et Iron Fist s'allient pour combattre leurs ennemis communs quand un sinistre complot menace New York de destruction.",
         "genres": [
+          "Science-Fiction & Fantastique",
           "Action & Adventure",
-          "Crime",
-          "Drame"
+          "Crime"
         ],
-        "runtime": 53,
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796174040,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
+        "id": "show-77677",
+        "type": "show",
+        "title": "Agent Carter",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/7kqIsjjDMZA5GRMH5VCdQYZJqc6.jpg",
+        "overview": "En 1946, à la suite de la Seconde Guerre mondiale, la paix n’a pas aidé Peggy Carter qui se retrouve marginalisée après que les hommes sont rentrés du combat. Alors qu’elle travaille pour le SSR (Strategic Scientific Reserve), Peggy doit trouver un équilibre entre un poste administratif et des missions secrètes qu’elle effectue pour Howard Stark, tout en tentant de vivre sa vie de femme célibataire dans l’Amérique des années 1940, après avoir perdu l’homme de sa vie, Steve Rogers alias Captain America.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": 43,
+        "plays": 18,
+        "last_watched": 1796174040,
+        "rating": null,
+        "episodes_watched": 18,
+        "episodes_total": 18
+      },
+      {
+        "id": "show-79382",
+        "type": "show",
+        "title": "Marvel's Luke Cage",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/whnbD6LEjHenvda3A2cV2Vky531.jpg",
+        "overview": "À l'abri de sa capuche, un ancien détenu se bat pour blanchir son nom et sauver son quartier. Il ne cherchait pas la bagarre, mais les gens avaient besoin d'un héros.",
+        "genres": [
+          "Drame",
+          "Action & Adventure",
+          "Crime"
+        ],
+        "runtime": 46,
         "plays": 26,
         "last_watched": 1796174040,
         "rating": null,
@@ -38296,60 +38448,23 @@
         "episodes_total": 39
       },
       {
-        "id": "show-79382",
+        "id": "show-112663",
         "type": "show",
-        "title": "Marvel's Luke Cage",
-        "year": 2016,
-        "poster": "https://image.tmdb.org/t/p/w342/whnbD6LEjHenvda3A2cV2Vky531.jpg",
-        "overview": "À l'abri de sa capuche, un ancien détenu se bat pour blanchir son nom et sauver son quartier. Il ne cherchait pas la bagarre, mais les gens avaient besoin d'un héros.",
+        "title": "Marvel's The Punisher",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/ioWV96X8lFnjO8PPAl6ayfZGjkM.jpg",
+        "overview": "Un ancien Marine déterminé à punir les criminels qui ont assassiné sa femme et ses enfants se retrouve plongé au cœur d'un complot militaire.",
         "genres": [
-          "Drame",
           "Action & Adventure",
-          "Crime"
+          "Crime",
+          "Drame"
         ],
-        "runtime": 46,
+        "runtime": 53,
         "plays": 26,
         "last_watched": 1796174040,
         "rating": null,
         "episodes_watched": 26,
         "episodes_total": 26
-      },
-      {
-        "id": "show-77677",
-        "type": "show",
-        "title": "Agent Carter",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/7kqIsjjDMZA5GRMH5VCdQYZJqc6.jpg",
-        "overview": "En 1946, à la suite de la Seconde Guerre mondiale, la paix n’a pas aidé Peggy Carter qui se retrouve marginalisée après que les hommes sont rentrés du combat. Alors qu’elle travaille pour le SSR (Strategic Scientific Reserve), Peggy doit trouver un équilibre entre un poste administratif et des missions secrètes qu’elle effectue pour Howard Stark, tout en tentant de vivre sa vie de femme célibataire dans l’Amérique des années 1940, après avoir perdu l’homme de sa vie, Steve Rogers alias Captain America.",
-        "genres": [
-          "Drame",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": 43,
-        "plays": 18,
-        "last_watched": 1796174040,
-        "rating": null,
-        "episodes_watched": 18,
-        "episodes_total": 18
-      },
-      {
-        "id": "show-118025",
-        "type": "show",
-        "title": "Marvel's The Defenders",
-        "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/k8UOUmPzCHrflLHxvNhogsJGo8D.jpg",
-        "overview": "Daredevil, Jessica Jones, Luke Cage et Iron Fist s'allient pour combattre leurs ennemis communs quand un sinistre complot menace New York de destruction.",
-        "genres": [
-          "Science-Fiction & Fantastique",
-          "Action & Adventure",
-          "Crime"
-        ],
-        "runtime": null,
-        "plays": 8,
-        "last_watched": 1796174040,
-        "rating": null,
-        "episodes_watched": 8,
-        "episodes_total": 8
       }
     ],
     "playing": [
