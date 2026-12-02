@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796248032,
+  "generated_at": 1796248949,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -37586,25 +37586,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-730642",
-        "type": "movie",
-        "title": "Venom : The Last Dance",
-        "year": 2024,
-        "poster": "https://image.tmdb.org/t/p/w342/2MF4OlbMg22Wd8yKJ0HL5HHdjgS.jpg",
-        "overview": "Dans Venom 3 : The Last Dance, ultime opus de la trilogie, Tom Hardy est de retour sous les traits de Venom, l'un des personnages les plus complexes de l'univers Marvel.Eddie et Venom sont en cavale. Chacun est traqué par ses semblables et, alors que l'étau se resserre, le duo doit prendre une décision dévastatrice qui annonce la conclusion des aventures d'Eddie et de Venom.",
-        "genres": [
-          "Science-Fiction",
-          "Action",
-          "Aventure"
-        ],
-        "runtime": 104,
-        "plays": 1,
-        "last_watched": 1796241840,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "movie-429764",
         "type": "movie",
         "title": "Venom : Let There Be Carnage",
@@ -37617,6 +37598,25 @@
           "Aventure"
         ],
         "runtime": 97,
+        "plays": 1,
+        "last_watched": 1796241840,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-730642",
+        "type": "movie",
+        "title": "Venom : The Last Dance",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/2MF4OlbMg22Wd8yKJ0HL5HHdjgS.jpg",
+        "overview": "Dans Venom 3 : The Last Dance, ultime opus de la trilogie, Tom Hardy est de retour sous les traits de Venom, l'un des personnages les plus complexes de l'univers Marvel.Eddie et Venom sont en cavale. Chacun est traqué par ses semblables et, alors que l'étau se resserre, le duo doit prendre une décision dévastatrice qui annonce la conclusion des aventures d'Eddie et de Venom.",
+        "genres": [
+          "Science-Fiction",
+          "Action",
+          "Aventure"
+        ],
+        "runtime": 104,
         "plays": 1,
         "last_watched": 1796241840,
         "rating": null,
@@ -37661,44 +37661,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-612106",
-        "type": "movie",
-        "title": "Les Gardiens de la Galaxie : Joyeuses Fêtes",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/cF3E6CrCm3NUy5PDRBbGyXRChYb.jpg",
-        "overview": "Afin de rendre Noël inoubliable aux yeux de Quill, les Gardiens partent en mission sur Terre afin de lui trouver le cadeau parfait.",
-        "genres": [
-          "Comédie",
-          "Science-Fiction",
-          "Aventure"
-        ],
-        "runtime": 45,
-        "plays": 1,
-        "last_watched": 1796241780,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-478761",
-        "type": "movie",
-        "title": "Ant-Man et la Guêpe : Quantumania",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/2hq8EKF6kaUyOxB9KhmIb5JUxEe.jpg",
-        "overview": "Tout va pour le mieux : Scott a écrit un livre à succès tandis que Hope défend avec le plus grand dévouement des causes humanitaires. Leur famille - Janet van Dyne et Hank Pym (les parents de Hope) et Cassie, la fille de Scott - font enfin partie de leur quotidien. Cassie partage la passion de sa nouvelle famille pour la science et la technologie, notamment en ce qui concerne le domaine quantique. Mais sa curiosité les entraîne tous dans une odyssée imprévue et sans retour dans le vaste monde subatomique, un endroit mystérieux où ils rencontrent d’étranges nouvelles créatures, une société en crise et un impitoyable maître du temps dont l’ombre menaçante commence tout juste à s’étendre. Scott et Cassie sont soudainement happés dans une direction tandis que Hope, Janet et Hank se retrouvent propulsés dans une autre. Tous se perdent dans un monde en guerre, sans savoir comment ils pourront en sortir ni même s'ils retrouveront un jour le chemin de leur foyer...",
-        "genres": [
-          "Action",
-          "Aventure",
-          "Science-Fiction"
-        ],
-        "runtime": 124,
-        "plays": 1,
-        "last_watched": 1796241780,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "movie-419288",
         "type": "movie",
         "title": "Il était une fois Deadpool",
@@ -37737,6 +37699,25 @@
         "episodes_total": null
       },
       {
+        "id": "movie-478761",
+        "type": "movie",
+        "title": "Ant-Man et la Guêpe : Quantumania",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/2hq8EKF6kaUyOxB9KhmIb5JUxEe.jpg",
+        "overview": "Tout va pour le mieux : Scott a écrit un livre à succès tandis que Hope défend avec le plus grand dévouement des causes humanitaires. Leur famille - Janet van Dyne et Hank Pym (les parents de Hope) et Cassie, la fille de Scott - font enfin partie de leur quotidien. Cassie partage la passion de sa nouvelle famille pour la science et la technologie, notamment en ce qui concerne le domaine quantique. Mais sa curiosité les entraîne tous dans une odyssée imprévue et sans retour dans le vaste monde subatomique, un endroit mystérieux où ils rencontrent d’étranges nouvelles créatures, une société en crise et un impitoyable maître du temps dont l’ombre menaçante commence tout juste à s’étendre. Scott et Cassie sont soudainement happés dans une direction tandis que Hope, Janet et Hank se retrouvent propulsés dans une autre. Tous se perdent dans un monde en guerre, sans savoir comment ils pourront en sortir ni même s'ils retrouveront un jour le chemin de leur foyer...",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 124,
+        "plays": 1,
+        "last_watched": 1796241780,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-223262",
         "type": "movie",
         "title": "Ant-Man et la Guêpe",
@@ -37756,6 +37737,44 @@
         "episodes_total": null
       },
       {
+        "id": "movie-612106",
+        "type": "movie",
+        "title": "Les Gardiens de la Galaxie : Joyeuses Fêtes",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/cF3E6CrCm3NUy5PDRBbGyXRChYb.jpg",
+        "overview": "Afin de rendre Noël inoubliable aux yeux de Quill, les Gardiens partent en mission sur Terre afin de lui trouver le cadeau parfait.",
+        "genres": [
+          "Comédie",
+          "Science-Fiction",
+          "Aventure"
+        ],
+        "runtime": 45,
+        "plays": 1,
+        "last_watched": 1796241780,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-71938",
+        "type": "movie",
+        "title": "Avengers : L'Ère d'Ultron",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/A0tw88n1byyR2vodhJMlFPQGQgF.jpg",
+        "overview": "Alors que Tony Stark tente de relancer un programme de maintien de la paix jusque-là suspendu, les choses tournent mal et les super-héros Iron Man, Captain America, Thor, Hulk, Black Widow et Hawkeye vont devoir à nouveau unir leurs forces pour combattre le plus puissant de leurs adversaires : le terrible Ultron, un être technologique terrifiant qui s’est juré d’éradiquer l’espèce humaine. Afin d’empêcher celui-ci d’accomplir ses sombres desseins, des alliances inattendues se scellent, les entraînant dans une incroyable aventure et une haletante course contre le temps…",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 143,
+        "plays": 1,
+        "last_watched": 1796241600,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-191798",
         "type": "movie",
         "title": "Avengers : Endgame",
@@ -37768,6 +37787,25 @@
           "Action"
         ],
         "runtime": 181,
+        "plays": 1,
+        "last_watched": 1796241600,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1170",
+        "type": "movie",
+        "title": "Captain America : First Avenger",
+        "year": 2011,
+        "poster": "https://image.tmdb.org/t/p/w342/l1SP3gyHA5ZEuf72WKx5ihtZZFO.jpg",
+        "overview": "1941, la Seconde Guerre Mondiale fait rage. Après avoir tenté vainement de s'engager dans l'armée pour se battre aux côtés des Alliés, Steve Rogers, frêle et timide, se porte volontaire pour participer à un programme expérimental qui va le transformer en un Super Soldat connu sous le nom de Captain America. Sous le commandement du colonel Chester Phillips, il s'apprête à affronter HYDRA, l'organisation scientifique secrète des nazis dirigée par le redoutable Crâne Rouge, aux côtés de Bucky Barnes et Peggy Carter...",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 124,
         "plays": 1,
         "last_watched": 1796241600,
         "rating": null,
@@ -37794,39 +37832,20 @@
         "episodes_total": null
       },
       {
-        "id": "movie-71938",
+        "id": "movie-56358",
         "type": "movie",
-        "title": "Avengers : L'Ère d'Ultron",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/A0tw88n1byyR2vodhJMlFPQGQgF.jpg",
-        "overview": "Alors que Tony Stark tente de relancer un programme de maintien de la paix jusque-là suspendu, les choses tournent mal et les super-héros Iron Man, Captain America, Thor, Hulk, Black Widow et Hawkeye vont devoir à nouveau unir leurs forces pour combattre le plus puissant de leurs adversaires : le terrible Ultron, un être technologique terrifiant qui s’est juré d’éradiquer l’espèce humaine. Afin d’empêcher celui-ci d’accomplir ses sombres desseins, des alliances inattendues se scellent, les entraînant dans une incroyable aventure et une haletante course contre le temps…",
+        "title": "Thor : Le Monde des ténèbres",
+        "year": 2013,
+        "poster": "https://image.tmdb.org/t/p/w342/eAIGX0nlwlb5sMb4uDRGNFqMyG9.jpg",
+        "overview": "Thor se bat pour restaurer l’ordre à travers l’univers… Mais une ancienne race menée par le menaçant Malekith revient pour précipiter l’univers dans les ténèbres. Face à un ennemi auquel même Odin et Asgard ne peuvent résister, Thor doit s’embarquer dans son plus périlleux voyage jusqu’à ce jour, au cours duquel il retrouvera Jane Foster et sera contraint de tout sacrifier pour sauver l'humanité.",
         "genres": [
           "Action",
           "Aventure",
-          "Science-Fiction"
+          "Fantastique"
         ],
-        "runtime": 143,
+        "runtime": 112,
         "plays": 1,
-        "last_watched": 1796241600,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-1170",
-        "type": "movie",
-        "title": "Captain America : First Avenger",
-        "year": 2011,
-        "poster": "https://image.tmdb.org/t/p/w342/l1SP3gyHA5ZEuf72WKx5ihtZZFO.jpg",
-        "overview": "1941, la Seconde Guerre Mondiale fait rage. Après avoir tenté vainement de s'engager dans l'armée pour se battre aux côtés des Alliés, Steve Rogers, frêle et timide, se porte volontaire pour participer à un programme expérimental qui va le transformer en un Super Soldat connu sous le nom de Captain America. Sous le commandement du colonel Chester Phillips, il s'apprête à affronter HYDRA, l'organisation scientifique secrète des nazis dirigée par le redoutable Crâne Rouge, aux côtés de Bucky Barnes et Peggy Carter...",
-        "genres": [
-          "Action",
-          "Aventure",
-          "Science-Fiction"
-        ],
-        "runtime": 124,
-        "plays": 1,
-        "last_watched": 1796241600,
+        "last_watched": 1796241540,
         "rating": null,
         "episodes_watched": null,
         "episodes_total": null
@@ -37870,25 +37889,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-56358",
-        "type": "movie",
-        "title": "Thor : Le Monde des ténèbres",
-        "year": 2013,
-        "poster": "https://image.tmdb.org/t/p/w342/eAIGX0nlwlb5sMb4uDRGNFqMyG9.jpg",
-        "overview": "Thor se bat pour restaurer l’ordre à travers l’univers… Mais une ancienne race menée par le menaçant Malekith revient pour précipiter l’univers dans les ténèbres. Face à un ennemi auquel même Odin et Asgard ne peuvent résister, Thor doit s’embarquer dans son plus périlleux voyage jusqu’à ce jour, au cours duquel il retrouvera Jane Foster et sera contraint de tout sacrifier pour sauver l'humanité.",
-        "genres": [
-          "Action",
-          "Aventure",
-          "Fantastique"
-        ],
-        "runtime": 112,
-        "plays": 1,
-        "last_watched": 1796241540,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "movie-5408",
         "type": "movie",
         "title": "Thor",
@@ -37908,18 +37908,37 @@
         "episodes_total": null
       },
       {
-        "id": "movie-420606",
+        "id": "movie-73293",
         "type": "movie",
-        "title": "Spider-Man : Across the Spider-Verse",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/hvfwCeSTgsExmz9l31dKkfR83DH.jpg",
-        "overview": "Après avoir retrouvé Gwen Stacy, Spider-Man, le sympathique héros originaire de Brooklyn, est catapulté à travers le Multivers, où il rencontre une équipe de Spider-Héros chargée d'en protéger l'existence. Mais lorsque les héros s'opposent sur la façon de gérer une nouvelle menace, Miles se retrouve confronté à eux et doit redéfinir ce que signifie être un héros afin de sauver les personnes qu'il aime le plus.",
+        "title": "The Amazing Spider-Man : Le Destin d'un héros",
+        "year": 2014,
+        "poster": "https://image.tmdb.org/t/p/w342/rZ47R21ZGNTGr5ORxdMmxQWdcFn.jpg",
+        "overview": "Peter Parker a une vie très occupée partagée entre son combat contre les vilains et la personne qu’il aime, Gwen. Il attend donc son diplôme de fin de lycée avec impatience. Peter n’a pas oublié la promesse qu’il a faite au père de Gwen : la protéger en restant hors de son existence. Une promesse qu’il ne peut pas tenir. Les choses vont changer pour Peter quand un nouveau vilain fait son apparition, Electro, quand un vieil ami fait son retour, Harry Osborn, et quand Peter découvre de nouveaux indices sur son passé.",
         "genres": [
-          "Animation",
           "Action",
-          "Aventure"
+          "Aventure",
+          "Science-Fiction"
         ],
-        "runtime": 140,
+        "runtime": 142,
+        "plays": 1,
+        "last_watched": 1796241420,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-439",
+        "type": "movie",
+        "title": "Spider-Man 2",
+        "year": 2004,
+        "poster": "https://image.tmdb.org/t/p/w342/m8X5HdADsW5YdmVNjwTOArMOUoL.jpg",
+        "overview": "2 ans après avoir choisi sa vie de super-héros, Peter Parker ne parvient plus à gérer sa double vie. Il perd son boulot, Mary-Jane sait qu'elle ne peut plus compter sur lui, et ses études prennent le même chemin. Il décide de raccrocher le costume de Spiderman. Son ami Harry lui présente un ami de son professeur de science, le bienveillant docteur Otto Octavius sur lequel il doit rédiger un mémoire. Celui-ci travaille sur la fusion qu'il croit pouvoir contrôler. Mais une démonstration de ses recherches tourne mal, et le docteur se voit doter de 4 membres mécaniques supplémentaires greffés sur sa colonne vertébrale et qui prennent le contrôle de son esprit…",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 128,
         "plays": 1,
         "last_watched": 1796241420,
         "rating": null,
@@ -37965,37 +37984,18 @@
         "episodes_total": null
       },
       {
-        "id": "movie-73293",
+        "id": "movie-420606",
         "type": "movie",
-        "title": "The Amazing Spider-Man : Le Destin d'un héros",
-        "year": 2014,
-        "poster": "https://image.tmdb.org/t/p/w342/rZ47R21ZGNTGr5ORxdMmxQWdcFn.jpg",
-        "overview": "Peter Parker a une vie très occupée partagée entre son combat contre les vilains et la personne qu’il aime, Gwen. Il attend donc son diplôme de fin de lycée avec impatience. Peter n’a pas oublié la promesse qu’il a faite au père de Gwen : la protéger en restant hors de son existence. Une promesse qu’il ne peut pas tenir. Les choses vont changer pour Peter quand un nouveau vilain fait son apparition, Electro, quand un vieil ami fait son retour, Harry Osborn, et quand Peter découvre de nouveaux indices sur son passé.",
+        "title": "Spider-Man : Across the Spider-Verse",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/hvfwCeSTgsExmz9l31dKkfR83DH.jpg",
+        "overview": "Après avoir retrouvé Gwen Stacy, Spider-Man, le sympathique héros originaire de Brooklyn, est catapulté à travers le Multivers, où il rencontre une équipe de Spider-Héros chargée d'en protéger l'existence. Mais lorsque les héros s'opposent sur la façon de gérer une nouvelle menace, Miles se retrouve confronté à eux et doit redéfinir ce que signifie être un héros afin de sauver les personnes qu'il aime le plus.",
         "genres": [
+          "Animation",
           "Action",
-          "Aventure",
-          "Science-Fiction"
+          "Aventure"
         ],
-        "runtime": 142,
-        "plays": 1,
-        "last_watched": 1796241420,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-1302",
-        "type": "movie",
-        "title": "The Amazing Spider-Man",
-        "year": 2012,
-        "poster": "https://image.tmdb.org/t/p/w342/gsIkMf1VErbF0xtrgXEZXqLgsBG.jpg",
-        "overview": "Abandonné par ses parents lorsqu’il était enfant, Peter Parker a été élevé par son oncle Ben et sa tante May. Il est aujourd’hui au lycée, mais il a du mal à s’intégrer. Comme la plupart des adolescents de son âge, Peter essaie de comprendre qui il est et d’accepter son parcours. Amoureux pour la première fois, lui et Gwen Stacy découvrent les sentiments, l’engagement et les secrets. En retrouvant une mystérieuse mallette ayant appartenu à son père, Peter entame une quête pour élucider la disparition de ses parents, ce qui le conduit rapidement à Oscorp et au laboratoire du docteur Curt Connors, l’ancien associé de son père. Spider-Man va bientôt se retrouver face au Lézard, l’alter ego de Connors. En décidant d’utiliser ses pouvoirs, il va choisir son destin…",
-        "genres": [
-          "Action",
-          "Aventure",
-          "Science-Fiction"
-        ],
-        "runtime": 137,
+        "runtime": 140,
         "plays": 1,
         "last_watched": 1796241420,
         "rating": null,
@@ -38022,18 +38022,18 @@
         "episodes_total": null
       },
       {
-        "id": "movie-439",
+        "id": "movie-1302",
         "type": "movie",
-        "title": "Spider-Man 2",
-        "year": 2004,
-        "poster": "https://image.tmdb.org/t/p/w342/m8X5HdADsW5YdmVNjwTOArMOUoL.jpg",
-        "overview": "2 ans après avoir choisi sa vie de super-héros, Peter Parker ne parvient plus à gérer sa double vie. Il perd son boulot, Mary-Jane sait qu'elle ne peut plus compter sur lui, et ses études prennent le même chemin. Il décide de raccrocher le costume de Spiderman. Son ami Harry lui présente un ami de son professeur de science, le bienveillant docteur Otto Octavius sur lequel il doit rédiger un mémoire. Celui-ci travaille sur la fusion qu'il croit pouvoir contrôler. Mais une démonstration de ses recherches tourne mal, et le docteur se voit doter de 4 membres mécaniques supplémentaires greffés sur sa colonne vertébrale et qui prennent le contrôle de son esprit…",
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "poster": "https://image.tmdb.org/t/p/w342/gsIkMf1VErbF0xtrgXEZXqLgsBG.jpg",
+        "overview": "Abandonné par ses parents lorsqu’il était enfant, Peter Parker a été élevé par son oncle Ben et sa tante May. Il est aujourd’hui au lycée, mais il a du mal à s’intégrer. Comme la plupart des adolescents de son âge, Peter essaie de comprendre qui il est et d’accepter son parcours. Amoureux pour la première fois, lui et Gwen Stacy découvrent les sentiments, l’engagement et les secrets. En retrouvant une mystérieuse mallette ayant appartenu à son père, Peter entame une quête pour élucider la disparition de ses parents, ce qui le conduit rapidement à Oscorp et au laboratoire du docteur Curt Connors, l’ancien associé de son père. Spider-Man va bientôt se retrouver face au Lézard, l’alter ego de Connors. En décidant d’utiliser ses pouvoirs, il va choisir son destin…",
         "genres": [
           "Action",
           "Aventure",
           "Science-Fiction"
         ],
-        "runtime": 128,
+        "runtime": 137,
         "plays": 1,
         "last_watched": 1796241420,
         "rating": null,
@@ -38265,17 +38265,18 @@
         "episodes_total": 4
       },
       {
-        "id": "movie-525669",
+        "id": "movie-43742",
         "type": "movie",
-        "title": "Retour à Silent Hill",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/A0eYqBMVdcM6RLpDpLZuKMLpdKS.jpg",
-        "overview": "Lorsqu’il reçoit une mystérieuse lettre de Mary, son amour perdu, James est attiré vers Silent Hill, une ville autrefois familière, aujourd’hui engloutie par les ténèbres. En partant à sa recherche, James affronte des créatures monstrueuses et découvre une vérité terrifiante qui le poussera aux limites de la folie.",
+        "title": "Silent Hill : Révélation 3D",
+        "year": 2012,
+        "poster": "https://image.tmdb.org/t/p/w342/nKJAtXn1K6AODXxh5j4jqrSrsY6.jpg",
+        "overview": "Depuis des années, Heather Mason et son père n’ont jamais cessé de fuir, échappant à chaque fois de justesse aux mystérieuses forces qui les pourchassent. Arrivée à la veille de ses 18 ans, en proie à de terrifiants cauchemars, Heather doit faire face à la disparition soudaine de son père. Elle va découvrir qu’elle n’est pas celle qu’elle croyait être. Cette révélation va la plonger au plus profond de l’univers démoniaque qui semble vouloir la piéger à Silent Hill pour toujours…",
         "genres": [
+          "Thriller",
           "Horreur",
           "Mystère"
         ],
-        "runtime": 106,
+        "runtime": 94,
         "plays": 1,
         "last_watched": 1796240220,
         "rating": null,
@@ -38302,18 +38303,17 @@
         "episodes_total": null
       },
       {
-        "id": "movie-43742",
+        "id": "movie-525669",
         "type": "movie",
-        "title": "Silent Hill : Révélation 3D",
-        "year": 2012,
-        "poster": "https://image.tmdb.org/t/p/w342/nKJAtXn1K6AODXxh5j4jqrSrsY6.jpg",
-        "overview": "Depuis des années, Heather Mason et son père n’ont jamais cessé de fuir, échappant à chaque fois de justesse aux mystérieuses forces qui les pourchassent. Arrivée à la veille de ses 18 ans, en proie à de terrifiants cauchemars, Heather doit faire face à la disparition soudaine de son père. Elle va découvrir qu’elle n’est pas celle qu’elle croyait être. Cette révélation va la plonger au plus profond de l’univers démoniaque qui semble vouloir la piéger à Silent Hill pour toujours…",
+        "title": "Retour à Silent Hill",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/A0eYqBMVdcM6RLpDpLZuKMLpdKS.jpg",
+        "overview": "Lorsqu’il reçoit une mystérieuse lettre de Mary, son amour perdu, James est attiré vers Silent Hill, une ville autrefois familière, aujourd’hui engloutie par les ténèbres. En partant à sa recherche, James affronte des créatures monstrueuses et découvre une vérité terrifiante qui le poussera aux limites de la folie.",
         "genres": [
-          "Thriller",
           "Horreur",
           "Mystère"
         ],
-        "runtime": 94,
+        "runtime": 106,
         "plays": 1,
         "last_watched": 1796240220,
         "rating": null,
@@ -38357,17 +38357,16 @@
         "episodes_total": 24
       },
       {
-        "id": "movie-885510",
+        "id": "movie-4810",
         "type": "movie",
-        "title": "Smile 2",
-        "year": 2024,
-        "poster": "https://image.tmdb.org/t/p/w342/bZQweCDilXNvF8KuaEHcghM3Nwf.jpg",
-        "overview": "Sur le point d’entamer une nouvelle tournée mondiale, la star planétaire de la pop, Skye Riley, commence à vivre des événements de plus en plus terrifiants et inexplicables. Dépassée par l’horreur croissante et la pression de la célébrité, Skye doit affronter son sombre passé pour reprendre le contrôle sur sa vie avant qu’elle n’en perde le contrôle.",
+        "title": "Destination finale",
+        "year": 2000,
+        "poster": "https://image.tmdb.org/t/p/w342/zZCD9aZ1lvQt3OCn77fHbh45two.jpg",
+        "overview": "Pour le petit groupe d'étudiants, le voyage à Paris s'annonçait bien. Mais peu avant le décollage de leur avion, Alex a soudain une vision fulgurante : l'appareil va exploser en vol. Parce qu'il va tenter d'alerter les passagers, il sera expulsé de l'avion avec cinq de ses camarades et son professeur. Lorsque, quelques minutes plus tard, l'appareil explose, ils seront les seuls survivants... Pour Alex, ce don de voyance qui lui a sauvé la vie est aussi une malédiction. Comment expliquer ses visions ? D'où lui vient ce fascinant pouvoir ?",
         "genres": [
-          "Horreur",
-          "Mystère"
+          "Horreur"
         ],
-        "runtime": 127,
+        "runtime": 98,
         "plays": 1,
         "last_watched": 1796239920,
         "rating": null,
@@ -38375,35 +38374,17 @@
         "episodes_total": null
       },
       {
-        "id": "movie-556530",
+        "id": "movie-13937",
         "type": "movie",
-        "title": "Evil Dead Rise",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/n9xIr60snZnhlzvUaFcmyAhKNgk.jpg",
-        "overview": "Alors que Beth n’a pas vu sa grande sœur Ellie depuis longtemps, elle vient lui rendre visite à Los Angeles où elle élève, seule, ses trois enfants. Mais leurs retrouvailles tournent au cauchemar, quand ils découvrent un mystérieux livre dans le sous-sol de l’immeuble, dont la lecture libère des démons qui prennent possession des vivants...",
-        "genres": [
-          "Horreur",
-          "Thriller"
-        ],
-        "runtime": 96,
-        "plays": 1,
-        "last_watched": 1796239920,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-256765",
-        "type": "movie",
-        "title": "The Jane Doe Identity",
-        "year": 2016,
-        "poster": "https://image.tmdb.org/t/p/w342/lHybMxfRvGJAIEctTPpjsycCCVO.jpg",
-        "overview": "Tommy Tilden et son fils Austin sont médecins-légistes dans la morgue locale d’une petite ville. Un soir, le shériff leur amène le cadavre d’une jeune femme à l’identité inconnue, surnommée « Jane Doe ». Ils décident de mener leur enquête pour connaître son histoire et la raison de sa mort.",
+        "title": "La Cabane dans les bois",
+        "year": 2012,
+        "poster": "https://image.tmdb.org/t/p/w342/8L9d3rU1eVeIoxdJvprz5A5OXXo.jpg",
+        "overview": "Cinq étudiants et amis partent passer le week-end dans une cabane perdue au fond des bois. Ils ne savent pas qu'ils font partie d'une expérience scientifique qui se déroule dans plusieurs pays simultanément. Sur place, ils découvrent une cave remplie d'objets étranges dont un journal qui contient des incantations. Commence alors un séjour cauchemardesque pour le groupe d'amis.",
         "genres": [
           "Horreur",
           "Mystère"
         ],
-        "runtime": 99,
+        "runtime": 95,
         "plays": 1,
         "last_watched": 1796239920,
         "rating": null,
@@ -38430,17 +38411,17 @@
         "episodes_total": null
       },
       {
-        "id": "movie-13937",
+        "id": "movie-885510",
         "type": "movie",
-        "title": "La Cabane dans les bois",
-        "year": 2012,
-        "poster": "https://image.tmdb.org/t/p/w342/8L9d3rU1eVeIoxdJvprz5A5OXXo.jpg",
-        "overview": "Cinq étudiants et amis partent passer le week-end dans une cabane perdue au fond des bois. Ils ne savent pas qu'ils font partie d'une expérience scientifique qui se déroule dans plusieurs pays simultanément. Sur place, ils découvrent une cave remplie d'objets étranges dont un journal qui contient des incantations. Commence alors un séjour cauchemardesque pour le groupe d'amis.",
+        "title": "Smile 2",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/bZQweCDilXNvF8KuaEHcghM3Nwf.jpg",
+        "overview": "Sur le point d’entamer une nouvelle tournée mondiale, la star planétaire de la pop, Skye Riley, commence à vivre des événements de plus en plus terrifiants et inexplicables. Dépassée par l’horreur croissante et la pression de la célébrité, Skye doit affronter son sombre passé pour reprendre le contrôle sur sa vie avant qu’elle n’en perde le contrôle.",
         "genres": [
           "Horreur",
           "Mystère"
         ],
-        "runtime": 95,
+        "runtime": 127,
         "plays": 1,
         "last_watched": 1796239920,
         "rating": null,
@@ -38448,18 +38429,55 @@
         "episodes_total": null
       },
       {
-        "id": "movie-4810",
+        "id": "movie-256765",
         "type": "movie",
-        "title": "Destination finale",
-        "year": 2000,
-        "poster": "https://image.tmdb.org/t/p/w342/zZCD9aZ1lvQt3OCn77fHbh45two.jpg",
-        "overview": "Pour le petit groupe d'étudiants, le voyage à Paris s'annonçait bien. Mais peu avant le décollage de leur avion, Alex a soudain une vision fulgurante : l'appareil va exploser en vol. Parce qu'il va tenter d'alerter les passagers, il sera expulsé de l'avion avec cinq de ses camarades et son professeur. Lorsque, quelques minutes plus tard, l'appareil explose, ils seront les seuls survivants... Pour Alex, ce don de voyance qui lui a sauvé la vie est aussi une malédiction. Comment expliquer ses visions ? D'où lui vient ce fascinant pouvoir ?",
+        "title": "The Jane Doe Identity",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/lHybMxfRvGJAIEctTPpjsycCCVO.jpg",
+        "overview": "Tommy Tilden et son fils Austin sont médecins-légistes dans la morgue locale d’une petite ville. Un soir, le shériff leur amène le cadavre d’une jeune femme à l’identité inconnue, surnommée « Jane Doe ». Ils décident de mener leur enquête pour connaître son histoire et la raison de sa mort.",
         "genres": [
-          "Horreur"
+          "Horreur",
+          "Mystère"
         ],
-        "runtime": 98,
+        "runtime": 99,
         "plays": 1,
         "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-556530",
+        "type": "movie",
+        "title": "Evil Dead Rise",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/n9xIr60snZnhlzvUaFcmyAhKNgk.jpg",
+        "overview": "Alors que Beth n’a pas vu sa grande sœur Ellie depuis longtemps, elle vient lui rendre visite à Los Angeles où elle élève, seule, ses trois enfants. Mais leurs retrouvailles tournent au cauchemar, quand ils découvrent un mystérieux livre dans le sous-sol de l’immeuble, dont la lecture libère des démons qui prennent possession des vivants...",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 96,
+        "plays": 1,
+        "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-417095",
+        "type": "movie",
+        "title": "Wedding Nightmare",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/iI53NwzcNpkImU346bV866G7G46.jpg",
+        "overview": "La nuit de noces d’une jeune mariée tourne au cauchemar, quand sa riche et excentrique belle-famille lui demande d’honorer une tradition, qui va se révéler meurtrière, où chacun luttera pour sa survie.",
+        "genres": [
+          "Horreur",
+          "Comédie"
+        ],
+        "runtime": 91,
+        "plays": 1,
+        "last_watched": 1796239860,
         "rating": null,
         "episodes_watched": null,
         "episodes_total": null
@@ -38502,79 +38520,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-599217",
-        "type": "movie",
-        "title": "X",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/h390PgopLSiTtC6kWhz2L7cKqNi.jpg",
-        "overview": "Fin des années 70, une équipe de tournage investit une maison isolée du fin fond du Texas pour y réaliser un film X. À la tombée de la nuit, les propriétaires des lieux surprennent les cinéastes amateurs en plein acte. Le tournage vire brutalement au cauchemar.",
-        "genres": [
-          "Horreur"
-        ],
-        "runtime": 105,
-        "plays": 1,
-        "last_watched": 1796239860,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-417095",
-        "type": "movie",
-        "title": "Wedding Nightmare",
-        "year": 2019,
-        "poster": "https://image.tmdb.org/t/p/w342/iI53NwzcNpkImU346bV866G7G46.jpg",
-        "overview": "La nuit de noces d’une jeune mariée tourne au cauchemar, quand sa riche et excentrique belle-famille lui demande d’honorer une tradition, qui va se révéler meurtrière, où chacun luttera pour sa survie.",
-        "genres": [
-          "Horreur",
-          "Comédie"
-        ],
-        "runtime": 91,
-        "plays": 1,
-        "last_watched": 1796239860,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-322000",
-        "type": "movie",
-        "title": "Ça : Chapitre 2",
-        "year": 2019,
-        "poster": "https://image.tmdb.org/t/p/w342/pWiALkHml93SWMdq2NSBFkfWOkJ.jpg",
-        "overview": "Tous les 27 ans, une créature maléfique revient hanter les rues de Derry, dans le Maine, aux États-Unis. Près de trente ans après les événements du premier opus, les membres du Club des Ratés, désormais adultes, se retrouvent.",
-        "genres": [
-          "Horreur",
-          "Thriller",
-          "Drame"
-        ],
-        "runtime": 169,
-        "plays": 1,
-        "last_watched": 1796239860,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-293955",
-        "type": "movie",
-        "title": "Sans un bruit",
-        "year": 2018,
-        "poster": "https://image.tmdb.org/t/p/w342/xlJCSHnR7sbaibX3OY97vEmsjxt.jpg",
-        "overview": "Une famille tente de survivre sous la menace de mystérieuses créatures qui attaquent au moindre bruit. S’ils vous entendent, il est déjà trop tard.",
-        "genres": [
-          "Horreur",
-          "Drame",
-          "Science-Fiction"
-        ],
-        "runtime": 90,
-        "plays": 1,
-        "last_watched": 1796239860,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "movie-285153",
         "type": "movie",
         "title": "La Nonne",
@@ -38592,18 +38537,35 @@
         "episodes_total": null
       },
       {
-        "id": "movie-264623",
+        "id": "movie-467",
         "type": "movie",
-        "title": "Get Out",
-        "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/8WzjAhgc4HvpN3Y6LLCc6AbpIhF.jpg",
-        "overview": "Couple mixte, Chris et sa petite amie Rose filent le parfait amour. Le moment est donc venu de rencontrer la belle famille, Missy et Dean lors d'un week‑end sur leur domaine dans le nord de l'État. Chris commence par penser que l'atmosphère tendue est liée à leur différence de couleur de peau, mais très vite une série d'incidents de plus en plus inquiétants lui permet de découvrir l'inimaginable.",
+        "title": "Silent Hill",
+        "year": 2006,
+        "poster": "https://image.tmdb.org/t/p/w342/2I6UnjiJqmrYOzpsjIMjINcRSKF.jpg",
+        "overview": "De plus en plus souvent, la petite Sharon rêve d'une ville abandonnée, Silent Hill. Sa mère, Rose, décidée à comprendre l'étrange mal dont souffre son enfant, décide de l'accompagner sur place. Alors qu'elles pénètrent dans cet univers lugubre, Sharon disparaît. Rose se lance à sa poursuite, mais se rend vite compte que ce lieu étrange ne ressemble à rien de normal. Noyée dans le brouillard, peuplée d'étranges créatures, hantée par des ténèbres vivantes qui dévorent littéralement tout ce qu'elles touchent, cette dimension va peu à peu livrer ses terrifiants secrets… Avec l'aide de Cybil, de la police locale, Rose se jette dans une quête éperdue pour arracher sa fille au monde de Silent Hill. D'indices en épreuves, elle va découvrir tout ce que Sharon risque et ce qu'elle représente dans une malédiction qui dépasse tout…",
         "genres": [
-          "Mystère",
-          "Thriller",
-          "Horreur"
+          "Horreur",
+          "Mystère"
         ],
-        "runtime": 104,
+        "runtime": 125,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-4650",
+        "type": "movie",
+        "title": "Destination finale 2",
+        "year": 2003,
+        "poster": "https://image.tmdb.org/t/p/w342/dT4lecoyrfEuSHmcFs5Kqef3giJ.jpg",
+        "overview": "Tandis qu'elle s'apprête à partir en week-end avec des amis, Kimberly Corman a la soudaine vision d'un effroyable accident de la route. Elle y voit la mort de plusieurs personnes, dont la sienne. Tout semble si vrai que la jeune fille décide de bloquer l'accès à l'autoroute. Elle et ceux qu'elle a stoppés assistent, impuissants, à la spectaculaire catastrophe qui se déroule sous leurs yeux. Ils ont tous échappés de justesse à la mort. Kimberly sait pourtant qu'elle n'évitera pas si facilement son destin. Elle décide d'aller demander l'aide de la seule personne qui a connu la même situation, Clear Rivers, l'unique survivante du vol 180. Avec le groupe de rescapés, les deux jeunes filles se lancent dans une course contre la montre.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 90,
         "plays": 1,
         "last_watched": 1796239860,
         "rating": null,
@@ -38630,6 +38592,80 @@
         "episodes_total": null
       },
       {
+        "id": "movie-293955",
+        "type": "movie",
+        "title": "Sans un bruit",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/xlJCSHnR7sbaibX3OY97vEmsjxt.jpg",
+        "overview": "Une famille tente de survivre sous la menace de mystérieuses créatures qui attaquent au moindre bruit. S’ils vous entendent, il est déjà trop tard.",
+        "genres": [
+          "Horreur",
+          "Drame",
+          "Science-Fiction"
+        ],
+        "runtime": 90,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-322000",
+        "type": "movie",
+        "title": "Ça : Chapitre 2",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/pWiALkHml93SWMdq2NSBFkfWOkJ.jpg",
+        "overview": "Tous les 27 ans, une créature maléfique revient hanter les rues de Derry, dans le Maine, aux États-Unis. Près de trente ans après les événements du premier opus, les membres du Club des Ratés, désormais adultes, se retrouvent.",
+        "genres": [
+          "Horreur",
+          "Thriller",
+          "Drame"
+        ],
+        "runtime": 169,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-264623",
+        "type": "movie",
+        "title": "Get Out",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/8WzjAhgc4HvpN3Y6LLCc6AbpIhF.jpg",
+        "overview": "Couple mixte, Chris et sa petite amie Rose filent le parfait amour. Le moment est donc venu de rencontrer la belle famille, Missy et Dean lors d'un week‑end sur leur domaine dans le nord de l'État. Chris commence par penser que l'atmosphère tendue est liée à leur différence de couleur de peau, mais très vite une série d'incidents de plus en plus inquiétants lui permet de découvrir l'inimaginable.",
+        "genres": [
+          "Mystère",
+          "Thriller",
+          "Horreur"
+        ],
+        "runtime": 104,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-599217",
+        "type": "movie",
+        "title": "X",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/h390PgopLSiTtC6kWhz2L7cKqNi.jpg",
+        "overview": "Fin des années 70, une équipe de tournage investit une maison isolée du fin fond du Texas pour y réaliser un film X. À la tombée de la nuit, les propriétaires des lieux surprennent les cinéastes amateurs en plein acte. Le tournage vire brutalement au cauchemar.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 105,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-8984",
         "type": "movie",
         "title": "Coraline",
@@ -38649,42 +38685,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-4650",
-        "type": "movie",
-        "title": "Destination finale 2",
-        "year": 2003,
-        "poster": "https://image.tmdb.org/t/p/w342/dT4lecoyrfEuSHmcFs5Kqef3giJ.jpg",
-        "overview": "Tandis qu'elle s'apprête à partir en week-end avec des amis, Kimberly Corman a la soudaine vision d'un effroyable accident de la route. Elle y voit la mort de plusieurs personnes, dont la sienne. Tout semble si vrai que la jeune fille décide de bloquer l'accès à l'autoroute. Elle et ceux qu'elle a stoppés assistent, impuissants, à la spectaculaire catastrophe qui se déroule sous leurs yeux. Ils ont tous échappés de justesse à la mort. Kimberly sait pourtant qu'elle n'évitera pas si facilement son destin. Elle décide d'aller demander l'aide de la seule personne qui a connu la même situation, Clear Rivers, l'unique survivante du vol 180. Avec le groupe de rescapés, les deux jeunes filles se lancent dans une course contre la montre.",
-        "genres": [
-          "Horreur",
-          "Mystère"
-        ],
-        "runtime": 90,
-        "plays": 1,
-        "last_watched": 1796239860,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-467",
-        "type": "movie",
-        "title": "Silent Hill",
-        "year": 2006,
-        "poster": "https://image.tmdb.org/t/p/w342/2I6UnjiJqmrYOzpsjIMjINcRSKF.jpg",
-        "overview": "De plus en plus souvent, la petite Sharon rêve d'une ville abandonnée, Silent Hill. Sa mère, Rose, décidée à comprendre l'étrange mal dont souffre son enfant, décide de l'accompagner sur place. Alors qu'elles pénètrent dans cet univers lugubre, Sharon disparaît. Rose se lance à sa poursuite, mais se rend vite compte que ce lieu étrange ne ressemble à rien de normal. Noyée dans le brouillard, peuplée d'étranges créatures, hantée par des ténèbres vivantes qui dévorent littéralement tout ce qu'elles touchent, cette dimension va peu à peu livrer ses terrifiants secrets… Avec l'aide de Cybil, de la police locale, Rose se jette dans une quête éperdue pour arracher sa fille au monde de Silent Hill. D'indices en épreuves, elle va découvrir tout ce que Sharon risque et ce qu'elle représente dans une malédiction qui dépasse tout…",
-        "genres": [
-          "Horreur",
-          "Mystère"
-        ],
-        "runtime": 125,
-        "plays": 1,
-        "last_watched": 1796239860,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "movie-1095879",
         "type": "movie",
         "title": "Obsession",
@@ -38696,63 +38696,6 @@
           "Thriller"
         ],
         "runtime": 108,
-        "plays": 1,
-        "last_watched": 1796239800,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-556167",
-        "type": "movie",
-        "title": "La Nuit des clowns",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/c54MjZXxOLV7M8GNk8iV22J1235.jpg",
-        "overview": "En quête d'un nouveau départ, Quinn et son père s'installent dans une petite ville du Midwest. Ils apprennent rapidement que la communauté fracturée traverse une période difficile après la perte d'une précieuse usine dans un incendie. Alors que les habitants se chamaillent et que la tension monte, un clown sinistre et souriant surgit des champs de maïs pour débarrasser la ville de son fardeau, une victime sanglante à la fois.",
-        "genres": [
-          "Horreur",
-          "Mystère",
-          "Thriller"
-        ],
-        "runtime": 96,
-        "plays": 1,
-        "last_watched": 1796239800,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-416151",
-        "type": "movie",
-        "title": "Shang-Chi et la Légende des Dix Anneaux",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/g54eUtuCTAOQaNlVpr7Kpr7sVoH.jpg",
-        "overview": "Shang-Chi va devoir affronter un passé qu’il pensait avoir laissé derrière lui lorsqu’il est pris dans la toile de la mystérieuse organisation des dix anneaux.",
-        "genres": [
-          "Action",
-          "Aventure",
-          "Fantastique"
-        ],
-        "runtime": 131,
-        "plays": 1,
-        "last_watched": 1796239800,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-293990",
-        "type": "movie",
-        "title": "Les Gardiens de la Galaxie : Volume 3",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/dnyQnKSSqQ8aOEMiE5hYDNJO4dE.jpg",
-        "overview": "Peter Quill, encore sous le choc d'une terrible perte, doit rallier son équipe et se lancer dans une mission risquée et palpitante pour défendre l'univers et protéger Rocket. Pendant ce temps, une nouvelle force imprévisible menace de faire tomber les Gardiens pour de bon.",
-        "genres": [
-          "Science-Fiction",
-          "Aventure",
-          "Action"
-        ],
-        "runtime": 149,
         "plays": 1,
         "last_watched": 1796239800,
         "rating": null,
@@ -38798,75 +38741,58 @@
         "episodes_total": null
       },
       {
-        "id": "movie-1239281",
+        "id": "movie-416151",
         "type": "movie",
-        "title": "Bodycam",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/xFpBNcG3Dlr8mYF5Kz9Tizs3Pxn.jpg",
-        "overview": "Deux policiers répondent à un appel pour un différend domestique, la situation bascule dans la tragédie.",
-        "genres": [
-          "Horreur"
-        ],
-        "runtime": 75,
-        "plays": 1,
-        "last_watched": 1796239740,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-181256",
-        "type": "movie",
-        "title": "Les Gardiens de la Galaxie Vol. 2",
-        "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/eJz44lc3IaM68BkJtIkm4ia9xpZ.jpg",
-        "overview": "Avec en toile de fond l’Awesome Mixtape #2, Les Gardiens de la Galaxie Vol. 2 poursuit les aventures de l’équipe alors qu’ils traversent les confins du cosmos. Les Gardiens doivent se battre pour que leur nouvelle famille reste ensemble tandis qu’ils cherchent à percer le mystère de la véritable filiation de Star-Lord. De vieux ennemis deviennent de nouveaux alliés et des personnages appréciés des fans, issus des comics, viennent en aide à nos héros alors que l’Univers Cinématographique Marvel continue de se développer.",
-        "genres": [
-          "Science-Fiction",
-          "Aventure",
-          "Action"
-        ],
-        "runtime": 138,
-        "plays": 1,
-        "last_watched": 1796239740,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-73582",
-        "type": "movie",
-        "title": "Ant-Man",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/hAH2Rt2WvfMBK2tZDLMNuUTUwxG.jpg",
-        "overview": "L'histoire d'Ant-Man est celle d'un petit escroc du nom de Scott Lang. Doté d'une capacité étonnante - celle de rétrécir à volonté tout en démultipliant sa force - ce dernier doit embrasser la part de héros qui est en lui afin d'aider son mentor, le docteur Hank Pym, à protéger d'une nouvelle génération de redoutables menaces le secret du spectaculaire costume d'Ant-Man. Contre des obstacles en apparence insurmontables, Pym et Lang, doivent mettre au point - et réussir - un audacieux cambriolage qui pourrait sauver le monde d'une issue fatale…",
-        "genres": [
-          "Science-Fiction",
-          "Aventure",
-          "Action"
-        ],
-        "runtime": 118,
-        "plays": 1,
-        "last_watched": 1796239740,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-50134",
-        "type": "movie",
-        "title": "Iron Man 3",
-        "year": 2013,
-        "poster": "https://image.tmdb.org/t/p/w342/sE71EBrRMfW0NKMHlXPO55Km88X.jpg",
-        "overview": "Tony Stark, l’industriel flamboyant qui est aussi Iron Man, est confronté cette fois à un ennemi qui va attaquer sur tous les fronts. Lorsque son univers personnel est détruit, Stark se lance dans une quête acharnée pour retrouver les coupables. Plus que jamais, son courage va être mis à l’épreuve, à chaque instant. Dos au mur, il ne peut plus compter que sur ses inventions, son ingéniosité, et son instinct pour protéger ses proches. Alors qu’il se jette dans la bataille, Stark va enfin découvrir la réponse à la question qui le hante secrètement depuis si longtemps : est‐ce l’homme qui fait le costume ou bien le costume qui fait l’homme ?",
+        "title": "Shang-Chi et la Légende des Dix Anneaux",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/g54eUtuCTAOQaNlVpr7Kpr7sVoH.jpg",
+        "overview": "Shang-Chi va devoir affronter un passé qu’il pensait avoir laissé derrière lui lorsqu’il est pris dans la toile de la mystérieuse organisation des dix anneaux.",
         "genres": [
           "Action",
           "Aventure",
-          "Science-Fiction"
+          "Fantastique"
         ],
-        "runtime": 130,
+        "runtime": 131,
         "plays": 1,
-        "last_watched": 1796239740,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-293990",
+        "type": "movie",
+        "title": "Les Gardiens de la Galaxie : Volume 3",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/dnyQnKSSqQ8aOEMiE5hYDNJO4dE.jpg",
+        "overview": "Peter Quill, encore sous le choc d'une terrible perte, doit rallier son équipe et se lancer dans une mission risquée et palpitante pour défendre l'univers et protéger Rocket. Pendant ce temps, une nouvelle force imprévisible menace de faire tomber les Gardiens pour de bon.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 149,
+        "plays": 1,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-556167",
+        "type": "movie",
+        "title": "La Nuit des clowns",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/c54MjZXxOLV7M8GNk8iV22J1235.jpg",
+        "overview": "En quête d'un nouveau départ, Quinn et son père s'installent dans une petite ville du Midwest. Ils apprennent rapidement que la communauté fracturée traverse une période difficile après la perte d'une précieuse usine dans un incendie. Alors que les habitants se chamaillent et que la tension monte, un clown sinistre et souriant surgit des champs de maïs pour débarrasser la ville de son fardeau, une victime sanglante à la fois.",
+        "genres": [
+          "Horreur",
+          "Mystère",
+          "Thriller"
+        ],
+        "runtime": 96,
+        "plays": 1,
+        "last_watched": 1796239800,
         "rating": null,
         "episodes_watched": null,
         "episodes_total": null
@@ -38909,6 +38835,80 @@
         "episodes_total": null
       },
       {
+        "id": "movie-73582",
+        "type": "movie",
+        "title": "Ant-Man",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/hAH2Rt2WvfMBK2tZDLMNuUTUwxG.jpg",
+        "overview": "L'histoire d'Ant-Man est celle d'un petit escroc du nom de Scott Lang. Doté d'une capacité étonnante - celle de rétrécir à volonté tout en démultipliant sa force - ce dernier doit embrasser la part de héros qui est en lui afin d'aider son mentor, le docteur Hank Pym, à protéger d'une nouvelle génération de redoutables menaces le secret du spectaculaire costume d'Ant-Man. Contre des obstacles en apparence insurmontables, Pym et Lang, doivent mettre au point - et réussir - un audacieux cambriolage qui pourrait sauver le monde d'une issue fatale…",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 118,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1239281",
+        "type": "movie",
+        "title": "Bodycam",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/xFpBNcG3Dlr8mYF5Kz9Tizs3Pxn.jpg",
+        "overview": "Deux policiers répondent à un appel pour un différend domestique, la situation bascule dans la tragédie.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 75,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-181256",
+        "type": "movie",
+        "title": "Les Gardiens de la Galaxie Vol. 2",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/eJz44lc3IaM68BkJtIkm4ia9xpZ.jpg",
+        "overview": "Avec en toile de fond l’Awesome Mixtape #2, Les Gardiens de la Galaxie Vol. 2 poursuit les aventures de l’équipe alors qu’ils traversent les confins du cosmos. Les Gardiens doivent se battre pour que leur nouvelle famille reste ensemble tandis qu’ils cherchent à percer le mystère de la véritable filiation de Star-Lord. De vieux ennemis deviennent de nouveaux alliés et des personnages appréciés des fans, issus des comics, viennent en aide à nos héros alors que l’Univers Cinématographique Marvel continue de se développer.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 138,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-50134",
+        "type": "movie",
+        "title": "Iron Man 3",
+        "year": 2013,
+        "poster": "https://image.tmdb.org/t/p/w342/sE71EBrRMfW0NKMHlXPO55Km88X.jpg",
+        "overview": "Tony Stark, l’industriel flamboyant qui est aussi Iron Man, est confronté cette fois à un ennemi qui va attaquer sur tous les fronts. Lorsque son univers personnel est détruit, Stark se lance dans une quête acharnée pour retrouver les coupables. Plus que jamais, son courage va être mis à l’épreuve, à chaque instant. Dos au mur, il ne peut plus compter que sur ses inventions, son ingéniosité, et son instinct pour protéger ses proches. Alors qu’il se jette dans la bataille, Stark va enfin découvrir la réponse à la question qui le hante secrètement depuis si longtemps : est‐ce l’homme qui fait le costume ou bien le costume qui fait l’homme ?",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 130,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-448646",
         "type": "movie",
         "title": "John Wick : Chapitre 4",
@@ -38921,25 +38921,6 @@
           "Crime"
         ],
         "runtime": 169,
-        "plays": 1,
-        "last_watched": 1796239680,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-349425",
-        "type": "movie",
-        "title": "Super Mario Bros., le film",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/fWy0eCAlwqdBG2V1yXHhs03sCld.jpg",
-        "overview": "Alors qu’ils tentent de réparer une canalisation souterraine, Mario et son frère Luigi, tous deux plombiers, se retrouvent plongés dans un nouvel univers féerique à travers un mystérieux conduit. Mais lorsque les deux frères sont séparés, Mario s’engage dans une aventure trépidante pour retrouver Luigi. Dans sa quête, il peut compter sur l’aide du champignon Toad, habitant du Royaume Champignon, et les conseils avisés, en matière de techniques de combat, de la Princesse Peach, guerrière déterminée à la tête du Royaume. C’est ainsi que Mario réussit à mobiliser ses propres forces pour aller au bout de sa mission.",
-        "genres": [
-          "Familial",
-          "Comédie",
-          "Aventure"
-        ],
-        "runtime": 92,
         "plays": 1,
         "last_watched": 1796239680,
         "rating": null,
@@ -38985,18 +38966,37 @@
         "episodes_total": null
       },
       {
-        "id": "movie-964679",
+        "id": "movie-349425",
         "type": "movie",
-        "title": "Novocaïne",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/9ZMCpsZMB5PgJ2p585e4JFN5dTX.jpg",
-        "overview": "Aux prises avec une condition médicale très rare qui le rend insensible à la douleur, Nathan Caine mène une existence ultra-protégée. Assistant gérant dans une banque de San Diego, le timide jeune homme croit rêver lorsque la séduisante caissière Sherry lui propose un rendez-vous et termine la nuit dans son lit. Mais le lendemain, tout se bouscule. Trois cambrioleurs déguisés en Père Noël font irruption dans la banque, s'emparent de milliers de dollars, tuent froidement le gérant et décampent en prenant Sherry en otage. N'écoutant que son courage, Nathan s'élance à sa rescousse, pourchassé par deux flics qui le prennent à tort pour un complice des voleurs.",
+        "title": "Super Mario Bros., le film",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/fWy0eCAlwqdBG2V1yXHhs03sCld.jpg",
+        "overview": "Alors qu’ils tentent de réparer une canalisation souterraine, Mario et son frère Luigi, tous deux plombiers, se retrouvent plongés dans un nouvel univers féerique à travers un mystérieux conduit. Mais lorsque les deux frères sont séparés, Mario s’engage dans une aventure trépidante pour retrouver Luigi. Dans sa quête, il peut compter sur l’aide du champignon Toad, habitant du Royaume Champignon, et les conseils avisés, en matière de techniques de combat, de la Princesse Peach, guerrière déterminée à la tête du Royaume. C’est ainsi que Mario réussit à mobiliser ses propres forces pour aller au bout de sa mission.",
         "genres": [
-          "Action",
+          "Familial",
           "Comédie",
-          "Thriller"
+          "Aventure"
         ],
-        "runtime": 110,
+        "runtime": 92,
+        "plays": 1,
+        "last_watched": 1796239680,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-5405",
+        "type": "movie",
+        "title": "Dragons",
+        "year": 2010,
+        "poster": "https://image.tmdb.org/t/p/w342/a2xXAG8QuFZYt4ElbDrUd0IC3Ge.jpg",
+        "overview": "L’histoire d’Harold, jeune Viking peu à son aise dans sa tribu où combattre les dragons est le sport national. Sa vie va être bouleversée par sa rencontre avec un dragon qui va peu à peu amener Harold et les siens à voir le monde d’un point de vue totalement différent.",
+        "genres": [
+          "Fantastique",
+          "Aventure",
+          "Animation"
+        ],
+        "runtime": 98,
         "plays": 1,
         "last_watched": 1796239620,
         "rating": null,
@@ -39042,6 +39042,25 @@
         "episodes_total": null
       },
       {
+        "id": "movie-964679",
+        "type": "movie",
+        "title": "Novocaïne",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/9ZMCpsZMB5PgJ2p585e4JFN5dTX.jpg",
+        "overview": "Aux prises avec une condition médicale très rare qui le rend insensible à la douleur, Nathan Caine mène une existence ultra-protégée. Assistant gérant dans une banque de San Diego, le timide jeune homme croit rêver lorsque la séduisante caissière Sherry lui propose un rendez-vous et termine la nuit dans son lit. Mais le lendemain, tout se bouscule. Trois cambrioleurs déguisés en Père Noël font irruption dans la banque, s'emparent de milliers de dollars, tuent froidement le gérant et décampent en prenant Sherry en otage. N'écoutant que son courage, Nathan s'élance à sa rescousse, pourchassé par deux flics qui le prennent à tort pour un complice des voleurs.",
+        "genres": [
+          "Action",
+          "Comédie",
+          "Thriller"
+        ],
+        "runtime": 110,
+        "plays": 1,
+        "last_watched": 1796239620,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-193963",
         "type": "movie",
         "title": "Captain Marvel",
@@ -39056,43 +39075,6 @@
         "runtime": 123,
         "plays": 1,
         "last_watched": 1796239620,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-5405",
-        "type": "movie",
-        "title": "Dragons",
-        "year": 2010,
-        "poster": "https://image.tmdb.org/t/p/w342/a2xXAG8QuFZYt4ElbDrUd0IC3Ge.jpg",
-        "overview": "L’histoire d’Harold, jeune Viking peu à son aise dans sa tribu où combattre les dragons est le sport national. Sa vie va être bouleversée par sa rencontre avec un dragon qui va peu à peu amener Harold et les siens à voir le monde d’un point de vue totalement différent.",
-        "genres": [
-          "Fantastique",
-          "Aventure",
-          "Animation"
-        ],
-        "runtime": 98,
-        "plays": 1,
-        "last_watched": 1796239620,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-149640",
-        "type": "movie",
-        "title": "John Wick",
-        "year": 2014,
-        "poster": "https://image.tmdb.org/t/p/w342/7yCzmVL0BI1aSvzgN3jCtXLtyFR.jpg",
-        "overview": "Depuis la mort de sa femme bien‐aimée, John Wick passe ses journées à retaper sa Ford Mustang de 1969, avec pour seule compagnie sa chienne Daisy. Il mène une vie sans histoire, jusqu’à ce qu’un malfrat sadique nommé Iosef Tarasof remarque sa voiture. John refuse de la lui vendre. Iosef n’acceptant pas qu’on lui résiste, s’introduit chez John avec deux complices pour voler la Mustang, et tuer sauvagement Daisy… John remonte la piste de Iosef jusqu’à New York. Un ancien contact, Aurelio, lui apprend que le malfrat est le fils unique d’un grand patron de la pègre, Viggo Tarasof. La rumeur se répand rapidement dans le milieu : le légendaire tueur cherche Iosef. Viggo met à prix la tête de John : quiconque l’abattra touchera une énorme récompense. John a désormais tous les assassins de New York aux trousses.",
-        "genres": [
-          "Action",
-          "Thriller"
-        ],
-        "runtime": 101,
-        "plays": 1,
-        "last_watched": 1796239560,
         "rating": null,
         "episodes_watched": null,
         "episodes_total": null
@@ -39117,6 +39099,43 @@
         "episodes_total": null
       },
       {
+        "id": "movie-149640",
+        "type": "movie",
+        "title": "John Wick",
+        "year": 2014,
+        "poster": "https://image.tmdb.org/t/p/w342/7yCzmVL0BI1aSvzgN3jCtXLtyFR.jpg",
+        "overview": "Depuis la mort de sa femme bien‐aimée, John Wick passe ses journées à retaper sa Ford Mustang de 1969, avec pour seule compagnie sa chienne Daisy. Il mène une vie sans histoire, jusqu’à ce qu’un malfrat sadique nommé Iosef Tarasof remarque sa voiture. John refuse de la lui vendre. Iosef n’acceptant pas qu’on lui résiste, s’introduit chez John avec deux complices pour voler la Mustang, et tuer sauvagement Daisy… John remonte la piste de Iosef jusqu’à New York. Un ancien contact, Aurelio, lui apprend que le malfrat est le fils unique d’un grand patron de la pègre, Viggo Tarasof. La rumeur se répand rapidement dans le milieu : le légendaire tueur cherche Iosef. Viggo met à prix la tête de John : quiconque l’abattra touchera une énorme récompense. John a désormais tous les assassins de New York aux trousses.",
+        "genres": [
+          "Action",
+          "Thriller"
+        ],
+        "runtime": 101,
+        "plays": 1,
+        "last_watched": 1796239560,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-97",
+        "type": "movie",
+        "title": "Le Voyage de Chihiro",
+        "year": 2001,
+        "poster": "https://image.tmdb.org/t/p/w342/12TAqK0AUgdcYE9ZYZ9r7ASbH5Q.jpg",
+        "overview": "Chihiro, 10 ans, a tout d’une petite fille capricieuse. Elle s’apprête à emménager avec ses parents dans une nouvelle demeure. Sur la route, la petite famille se retrouve face à un immense bâtiment rouge au centre duquel s’ouvre un long tunnel. De l’autre côté du passage se dresse une ville fantôme. Les parents découvrent dans un restaurant désert de nombreux mets succulents et ne tardent pas à se jeter dessus. Ils se retrouvent alors transformés en cochons. Prise de panique, Chihiro s’enfuit et se dématérialise progressivement. L’énigmatique Haku se charge de lui expliquer le fonctionnement de l’univers dans lequel elle vient de pénétrer. Pour sauver ses parents, la fillette va devoir faire face à la terrible sorcière Yubaba, qui arbore les traits d’une harpie méphistophélique.",
+        "genres": [
+          "Animation",
+          "Familial",
+          "Fantastique"
+        ],
+        "runtime": 126,
+        "plays": 1,
+        "last_watched": 1796239500,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-5355",
         "type": "movie",
         "title": "Iron Man 2",
@@ -39129,24 +39148,6 @@
           "Science-Fiction"
         ],
         "runtime": 117,
-        "plays": 1,
-        "last_watched": 1796239500,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-475",
-        "type": "movie",
-        "title": "Titanic",
-        "year": 1997,
-        "poster": "https://image.tmdb.org/t/p/w342/vpsvHLkoeKUjceIMeNSqCp3xEyY.jpg",
-        "overview": "Southampton, 10 avril 1912. Le paquebot le plus grand et le plus moderne du monde, réputé pour son insubmersibilité, le « Titanic », appareille pour son premier voyage. Quatre jours plus tard, il heurte un iceberg. À son bord, un artiste pauvre et une grande bourgeoise tombent amoureux.",
-        "genres": [
-          "Drame",
-          "Romance"
-        ],
-        "runtime": 194,
         "plays": 1,
         "last_watched": 1796239500,
         "rating": null,
@@ -39172,18 +39173,17 @@
         "episodes_total": null
       },
       {
-        "id": "movie-97",
+        "id": "movie-475",
         "type": "movie",
-        "title": "Le Voyage de Chihiro",
-        "year": 2001,
-        "poster": "https://image.tmdb.org/t/p/w342/12TAqK0AUgdcYE9ZYZ9r7ASbH5Q.jpg",
-        "overview": "Chihiro, 10 ans, a tout d’une petite fille capricieuse. Elle s’apprête à emménager avec ses parents dans une nouvelle demeure. Sur la route, la petite famille se retrouve face à un immense bâtiment rouge au centre duquel s’ouvre un long tunnel. De l’autre côté du passage se dresse une ville fantôme. Les parents découvrent dans un restaurant désert de nombreux mets succulents et ne tardent pas à se jeter dessus. Ils se retrouvent alors transformés en cochons. Prise de panique, Chihiro s’enfuit et se dématérialise progressivement. L’énigmatique Haku se charge de lui expliquer le fonctionnement de l’univers dans lequel elle vient de pénétrer. Pour sauver ses parents, la fillette va devoir faire face à la terrible sorcière Yubaba, qui arbore les traits d’une harpie méphistophélique.",
+        "title": "Titanic",
+        "year": 1997,
+        "poster": "https://image.tmdb.org/t/p/w342/vpsvHLkoeKUjceIMeNSqCp3xEyY.jpg",
+        "overview": "Southampton, 10 avril 1912. Le paquebot le plus grand et le plus moderne du monde, réputé pour son insubmersibilité, le « Titanic », appareille pour son premier voyage. Quatre jours plus tard, il heurte un iceberg. À son bord, un artiste pauvre et une grande bourgeoise tombent amoureux.",
         "genres": [
-          "Animation",
-          "Familial",
-          "Fantastique"
+          "Drame",
+          "Romance"
         ],
-        "runtime": 126,
+        "runtime": 194,
         "plays": 1,
         "last_watched": 1796239500,
         "rating": null,
@@ -39191,17 +39191,17 @@
         "episodes_total": null
       },
       {
-        "id": "movie-1005421",
+        "id": "movie-438",
         "type": "movie",
-        "title": "Together",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/5xJ0fOQOzJKzWsVL1R88maJpMqN.jpg",
-        "overview": "Établis depuis peu à la campagne, Tim et Millie font une première randonnée dans la forêt voisine. Le temps virant à l'orage, le musicien glisse dans une crevasse, en entraînant sa petite amie institutrice avec lui. Préférant attendre la fin de l'averse avant de remonter à la surface, le couple passe la nuit dans cette caverne où ils épanchent leur soif à même une source. Mais les jours suivants, Tim, puis Millie, sont l'objet de mutations physiques aussi terrifiantes qu'inexplicables, qui mettent à l'épreuve leur relation déjà chancelante.",
+        "title": "Spider-Man",
+        "year": 2002,
+        "poster": "https://image.tmdb.org/t/p/w342/pNz1NREgddPdlzytlR8mW4B26fW.jpg",
+        "overview": "Orphelin, Peter Parker est élevé par sa tante May et son oncle Ben dans le quartier Queens de New York. Tout en poursuivant ses études de biophysique à l'université, il trouve un emploi de photographe au journal Daily Bugle. Cependant, après avoir été mordu par une araignée radioactive, ce dernier est sujet à des transformations physiques : son agilité et sa force se sont accrues, et il se voit doter de pouvoirs surnaturels. Peter décide alors de participer à un combat de catch qu'il remporte avec une facilité déconcertante. Mais l'organisateur du spectacle, décrétant qu'il y a eu tricherie, refuse de lui remettre le prix de 3 000 dollars qui lui revient de droit. Au même moment, l'homme d'affaires mégalomane Norman Osborn expérimente sur lui-même de dangereuses solutions chimiques. Des mutations s'opèrent bientôt sur son corps et son esprit. Il se transforme alors en Bouffon Vert.",
         "genres": [
-          "Horreur",
-          "Romance"
+          "Action",
+          "Science-Fiction"
         ],
-        "runtime": 102,
+        "runtime": 121,
         "plays": 1,
         "last_watched": 1796239440,
         "rating": null,
@@ -39227,17 +39227,17 @@
         "episodes_total": null
       },
       {
-        "id": "movie-438",
+        "id": "movie-1005421",
         "type": "movie",
-        "title": "Spider-Man",
-        "year": 2002,
-        "poster": "https://image.tmdb.org/t/p/w342/pNz1NREgddPdlzytlR8mW4B26fW.jpg",
-        "overview": "Orphelin, Peter Parker est élevé par sa tante May et son oncle Ben dans le quartier Queens de New York. Tout en poursuivant ses études de biophysique à l'université, il trouve un emploi de photographe au journal Daily Bugle. Cependant, après avoir été mordu par une araignée radioactive, ce dernier est sujet à des transformations physiques : son agilité et sa force se sont accrues, et il se voit doter de pouvoirs surnaturels. Peter décide alors de participer à un combat de catch qu'il remporte avec une facilité déconcertante. Mais l'organisateur du spectacle, décrétant qu'il y a eu tricherie, refuse de lui remettre le prix de 3 000 dollars qui lui revient de droit. Au même moment, l'homme d'affaires mégalomane Norman Osborn expérimente sur lui-même de dangereuses solutions chimiques. Des mutations s'opèrent bientôt sur son corps et son esprit. Il se transforme alors en Bouffon Vert.",
+        "title": "Together",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/5xJ0fOQOzJKzWsVL1R88maJpMqN.jpg",
+        "overview": "Établis depuis peu à la campagne, Tim et Millie font une première randonnée dans la forêt voisine. Le temps virant à l'orage, le musicien glisse dans une crevasse, en entraînant sa petite amie institutrice avec lui. Préférant attendre la fin de l'averse avant de remonter à la surface, le couple passe la nuit dans cette caverne où ils épanchent leur soif à même une source. Mais les jours suivants, Tim, puis Millie, sont l'objet de mutations physiques aussi terrifiantes qu'inexplicables, qui mettent à l'épreuve leur relation déjà chancelante.",
         "genres": [
-          "Action",
-          "Science-Fiction"
+          "Horreur",
+          "Romance"
         ],
-        "runtime": 121,
+        "runtime": 102,
         "plays": 1,
         "last_watched": 1796239440,
         "rating": null,
@@ -39264,25 +39264,6 @@
         "episodes_total": null
       },
       {
-        "id": "movie-196213",
-        "type": "movie",
-        "title": "Spider-Man : Homecoming",
-        "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/wFNNv1ZHglNdXJLYiEgpLY5sa9S.jpg",
-        "overview": "Après ses spectaculaires débuts dans Captain America : Civil War, le jeune Peter Parker découvre peu à peu sa nouvelle identité, celle de Spider-Man, le super-héros lanceur de toile. Galvanisé par son expérience avec les Avengers, Peter rentre chez lui auprès de sa tante May, sous l’œil attentif de son nouveau mentor, Tony Stark. Il s’efforce de reprendre sa vie d’avant, mais au fond de lui, Peter rêve de se prouver qu’il est plus que le sympathique super héros du quartier. L’apparition d’un nouvel ennemi, le Vautour, va mettre en danger tout ce qui compte pour lui...",
-        "genres": [
-          "Action",
-          "Aventure",
-          "Science-Fiction"
-        ],
-        "runtime": 133,
-        "plays": 1,
-        "last_watched": 1796239380,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
         "id": "movie-191797",
         "type": "movie",
         "title": "Avengers : Infinity War",
@@ -39302,6 +39283,25 @@
         "episodes_total": null
       },
       {
+        "id": "movie-196213",
+        "type": "movie",
+        "title": "Spider-Man : Homecoming",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/wFNNv1ZHglNdXJLYiEgpLY5sa9S.jpg",
+        "overview": "Après ses spectaculaires débuts dans Captain America : Civil War, le jeune Peter Parker découvre peu à peu sa nouvelle identité, celle de Spider-Man, le super-héros lanceur de toile. Galvanisé par son expérience avec les Avengers, Peter rentre chez lui auprès de sa tante May, sous l’œil attentif de son nouveau mentor, Tony Stark. Il s’efforce de reprendre sa vie d’avant, mais au fond de lui, Peter rêve de se prouver qu’il est plus que le sympathique super héros du quartier. L’apparition d’un nouvel ennemi, le Vautour, va mettre en danger tout ce qui compte pour lui...",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 133,
+        "plays": 1,
+        "last_watched": 1796239380,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-905524",
         "type": "movie",
         "title": "Freaky Friday 2 : Encore dans la peau de ma mère",
@@ -39314,25 +39314,6 @@
           "Familial"
         ],
         "runtime": 111,
-        "plays": 1,
-        "last_watched": 1796239320,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-633799",
-        "type": "movie",
-        "title": "Running Man",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/7IwZANZ0V9ygf0LM7NsRVeIKZJR.jpg",
-        "overview": "Dans un futur proche, les participants du jeu télévisé Running Man sont traqués en direct par des chasseurs professionnels. Ils doivent survivre 30 jours sous les yeux d’un public avide de violence. Ben Richards, prêt à tout pour sauver sa fille malade, est forcé de participer par un producteur impitoyable. Mais son courage et sa révolte feront de lui le favori du public… et la pire menace du système.",
-        "genres": [
-          "Action",
-          "Thriller",
-          "Science-Fiction"
-        ],
-        "runtime": 136,
         "plays": 1,
         "last_watched": 1796239320,
         "rating": null,
@@ -39378,6 +39359,118 @@
         "episodes_total": null
       },
       {
+        "id": "movie-633799",
+        "type": "movie",
+        "title": "Running Man",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/7IwZANZ0V9ygf0LM7NsRVeIKZJR.jpg",
+        "overview": "Dans un futur proche, les participants du jeu télévisé Running Man sont traqués en direct par des chasseurs professionnels. Ils doivent survivre 30 jours sous les yeux d’un public avide de violence. Ben Richards, prêt à tout pour sauver sa fille malade, est forcé de participer par un producteur impitoyable. Mais son courage et sa révolte feront de lui le favori du public… et la pire menace du système.",
+        "genres": [
+          "Action",
+          "Thriller",
+          "Science-Fiction"
+        ],
+        "runtime": 136,
+        "plays": 1,
+        "last_watched": 1796239320,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-259852",
+        "type": "movie",
+        "title": "The Batman",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/t9JGg10CW1DzXEdWL54ewkUko6N.jpg",
+        "overview": "Durant les deux années passées à arpenter les rues en tant que Batman, Bruce Wayne s'est aventuré au cœur des ténèbres de Gotham City. Disposant de seulement quelques alliés de confiance au sein du monde corrompu qu'est l'élite de la ville, le justicier solitaire s'est imposé comme l'unique incarnation de la vengeance parmi ses concitoyens. Lorsqu'un meurtrier s'en prend aux plus grandes personnalités de Gotham à l'aide de machinations sadiques, le plus grand détective du monde se lance dans une enquête dans la pègre en suivant des indices mystérieux, croisant ainsi Selina Kyle, alias Catwoman, Oswald Cobblepot, alias le Pingouin, Carmine Falcone et Edward Nashton, alias le Riddler. Alors que les pistes et les plans du criminel s'éclaircissent, Batman doit tisser de nouveaux liens, démasquer le coupable et rétablir la justice à Gotham City, depuis trop longtemps empoisonnée par l'abus de pouvoir et la corruption.",
+        "genres": [
+          "Crime",
+          "Mystère",
+          "Thriller"
+        ],
+        "runtime": 175,
+        "plays": 1,
+        "last_watched": 1796239260,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-927248",
+        "type": "movie",
+        "title": "Substitution : Bring Her Back",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/AjBNmvAUbl8RMMYmv1dFfP9I1II.jpg",
+        "overview": "À la mort accidentelle de son père, Andy réclame la garde de Piper, sa demi-sœur malvoyante, mais il lui manque trois mois pour atteindre les 18 ans réglementaires. En attendant, les services sociaux placent Piper chez Laura, une conseillère habituée de ce genre de cas. Mais le protecteur Andy refuse de se séparer de sa demi-sœur et s'impose chez Laura, qui habite une grande maison à la campagne. Très vite, l'adolescent remarque le comportement étrange et intrusif de leur hôtesse, qui héberge déjà Oliver, un petit garçon muet et plutôt inquiétant. Il apparait que la conseillère faussement affable poursuit un rêve : éveiller l'esprit de sa propre fille morte noyée.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 104,
+        "plays": 1,
+        "last_watched": 1796239260,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-941438",
+        "type": "movie",
+        "title": "Team Démolition",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/ec0bwYUEYBhcHutx4nIShLzX7Dl.jpg",
+        "overview": "Deux demi-frères brouillés, Jonny et James, se réunissent après la mort mystérieuse de leur père. Durant leur quête de la vérité, des secrets enfouis révèlent un complot qui menace de détruire leur famille.",
+        "genres": [
+          "Action",
+          "Comédie",
+          "Crime"
+        ],
+        "runtime": 122,
+        "plays": 1,
+        "last_watched": 1796239260,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-181311",
+        "type": "movie",
+        "title": "Doctor Strange",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/7wZ7mx7tY5SgflQKuJmQvwu3wGm.jpg",
+        "overview": "Le neurochirurgien Stephen Strange, en quête de guérison, trouve des pouvoirs magiques dans un endroit mystérieux, connu sous le nom de Kamar-Taj, la ligne de front d'un combat contre des forces obscures invisibles, essayant de détruire notre réalité.",
+        "genres": [
+          "Fantastique",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 115,
+        "plays": 1,
+        "last_watched": 1796239260,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-395672",
+        "type": "movie",
+        "title": "Deadpool & Wolverine",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/pvL67t81kJv2FiT8lZcfjQ6bzu6.jpg",
+        "overview": "Un Wade Wilson désabusé s'abrutit de travail dans le civil. Sa vie de mercenaire moralement flexible, Deadpool, est derrière lui. Mais quand son monde est menacé d'anéantissement, il accepte à contrecœur de reprendre le flambeau, et de convaincre un Wolverine non moins contre-cœureux... contre-cordial ? Contre-cardiaque ? Il doit le convaincre de... ah, laisse tomber, va voir le film. Un synopsis, c'est débile. Mais entends l'avertissement : des flashs lumineux dans l'image pourraient affecter les spectateurs photosensibles.",
+        "genres": [
+          "Action",
+          "Comédie",
+          "Science-Fiction"
+        ],
+        "runtime": 128,
+        "plays": 1,
+        "last_watched": 1796239260,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-1128543",
         "type": "movie",
         "title": "The Good Boy",
@@ -39392,6 +39485,672 @@
         "runtime": 110,
         "plays": 1,
         "last_watched": 1796239260,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-299910",
+        "type": "movie",
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/arfzjn1tGvXWwkX7eaGVuXsc0mp.jpg",
+        "overview": "Le Docteur Strange lance un sort interdit qui ouvre le portail du Multivers, incluant des versions alternatives de lui-même. Cette menace à l'humanité est plus puissante que les pouvoirs combinés de Strange, Wong et Wanda Maximoff.",
+        "genres": [
+          "Fantastique",
+          "Action",
+          "Aventure"
+        ],
+        "runtime": 126,
+        "plays": 1,
+        "last_watched": 1796239200,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-962950",
+        "type": "movie",
+        "title": "Le Sifflet",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/d3U7rzj3ReOjpxNBd2n09WAxSLH.jpg",
+        "overview": "Un groupe d'élèves inadaptés découvre par hasard un objet maudit, un ancien Sifflet de la Mort aztèque. Ils découvrent qu'en soufflant dans le sifflet, le son terrifiant qu'il émet fera venir leurs morts futures pour les traquer.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 97,
+        "plays": 1,
+        "last_watched": 1796239200,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-14701",
+        "type": "movie",
+        "title": "Avengers",
+        "year": 2012,
+        "poster": "https://image.tmdb.org/t/p/w342/ylsAO88v2tF0iXRFojPa0UaAJf1.jpg",
+        "overview": "Lorsque la sécurité et l’équilibre de la planète sont menacés par un ennemi d’un genre nouveau, Nick Fury, le directeur du SHIELD, l’agence internationale du maintien de la paix, réunit une équipe pour empêcher le monde de basculer dans le chaos. Partout sur Terre, le recrutement des nouveaux héros dont le monde a besoin commence…",
+        "genres": [
+          "Science-Fiction",
+          "Action",
+          "Aventure"
+        ],
+        "runtime": 145,
+        "plays": 1,
+        "last_watched": 1796239200,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-835215",
+        "type": "movie",
+        "title": "Conjuring : L'Heure du jugement",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/mlkMH0Em29I0QBc7YeRc9yGFRKw.jpg",
+        "overview": "Alors qu’ils espéraient une nouvelle vie, Ed et Lorraine Warren se voient impliqués dans une dernière enquête…qu’ils n’auraient jamais dû accepter. Dans la maison de la famille Smurl, un mal ancien les attend. Un ennemi qu’ils croyaient à jamais enfoui... Découvrez comment les Warren ont affronté le cas le plus maléfique de leur carrière, inspiré de faits réels qui ont terrorisé l’Amérique.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 135,
+        "plays": 1,
+        "last_watched": 1796239200,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-810123",
+        "type": "movie",
+        "title": "Nobody 2",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/gmyEMJqpScyALufAMspejI6qGQx.jpg",
+        "overview": "Quatre ans après sa malencontreuse altercation avec la mafia russe, Hutch doit toujours 30 millions de dollars à la redoutable organisation et s'efforce de la rembourser en enchaînant sans répit les contrats d'une liste de criminels à abattre aussi interminable qu'internationale. Bien qu'il apprécie le caractère intense de son travail, Hutch se retrouve vite surmené, tout comme sa femme Becca, et ils s'éloignent inexorablement l'un de l'autre.",
+        "genres": [
+          "Action",
+          "Thriller",
+          "Crime"
+        ],
+        "runtime": 89,
+        "plays": 1,
+        "last_watched": 1796239200,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-763780",
+        "type": "movie",
+        "title": "The Gorge",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/1Np511QIqSs0s3iDpWXPbuY4o5o.jpg",
+        "overview": "Deux agents hautement entraînés se rapprochent malgré la distance lorsqu'ils sont envoyés garder deux côtés opposés d'une mystérieuse gorge. Quand un mal surgit des profondeurs, ils doivent faire équipe pour survivre à ce qui est tapi sous la surface.",
+        "genres": [
+          "Romance",
+          "Science-Fiction",
+          "Thriller"
+        ],
+        "runtime": 127,
+        "plays": 1,
+        "last_watched": 1796239140,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1075286",
+        "type": "movie",
+        "title": "Primate",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/HtXHAH4PQjpw2RLsIrHGbeng1n.jpg",
+        "overview": "Au lieu de rimer avec plages et retrouvailles, le retour de Lucy sur son île tropicale natale tourne au cauchemar lorsque le chimpanzé de la famille, d’une intelligence exceptionnelle, sombre dans une frénésie enragée. La nuit se mue alors en un chaos terrifiant. En l’absence de son père et sans aucun secours possible, ce paradis devient une prison et Lucy et ses amis doivent affronter un prédateur mortel en qui ils avaient autrefois toute confiance.",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 89,
+        "plays": 1,
+        "last_watched": 1796239140,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1044265",
+        "type": "movie",
+        "title": "Le Dernier Refuge",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/loDdQQZm3mPG9FFQpD2bdC0I2wy.jpg",
+        "overview": "Des forces inexplicables enferment une famille de quatre personnes à l'intérieur de leur maison indéfiniment. Alors que les luxes modernes et les nécessités vitales commencent à manquer, la famille doit apprendre à être ingénieuse pour survivre et déjouer celui - ou ce qui - les maintient prisonniers…",
+        "genres": [
+          "Horreur",
+          "Science-Fiction"
+        ],
+        "runtime": 112,
+        "plays": 1,
+        "last_watched": 1796239140,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-992825",
+        "type": "movie",
+        "title": "Five Nights at Freddy's 2",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/zaKVvYUJRqgz48FadyxWqGi4m3Z.jpg",
+        "overview": "Un an s’est écoulé depuis le cauchemar surnaturel survenu chez Freddy Fazbear's Pizza. Un effroyable nouveau chapitre d'horreur s'ouvre lorsqu’Abby, la sœur de Mike, ancien agent de sécurité, s'échappe à la recherche de ses amis animatroniques : Freddy, Bonnie, Chica et Foxy. Alors que de terrifiants événements se déclenchent, de sombres secrets sur les véritables origines de Freddy sont révélés, libérant une horreur oubliée depuis des décennies.",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 104,
+        "plays": 1,
+        "last_watched": 1796239140,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-965839",
+        "type": "movie",
+        "title": "Black Phone 2",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/dIdsLxoG5bsxpuYIt6GMUQ3pNB9.jpg",
+        "overview": "Depuis son enlèvement, Finney, aujourd'hui âgé de 17 ans, lutte pour reprendre le cours d'une vie normale, alors que rien ni personne ne saurait arrêter Gwen, sa sœur de 15 ans. Cependant, celle-ci commence à recevoir des appels du sinistre téléphone noir dans ses rêves, où elle voit sans cesse trois garçons se faire pourchasser dans un camp de montagne appelé Alpine Lake. Déterminée à mettre fin à ces cauchemars et à en percer le mystère, Gwen persuade son frère de se rendre sur place.",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 114,
+        "plays": 1,
+        "last_watched": 1796239140,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1026879",
+        "type": "movie",
+        "title": "War Machine",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/tlPgDzwIE7VYYIIAGCTUOnN4wI1.jpg",
+        "overview": "Lors d'une dernière mission éprouvante pendant sa formation de Ranger, un ingénieur militaire doit mener son unité contre une gigantesque machine à tuer venue d'un autre monde.",
+        "genres": [
+          "Action",
+          "Science-Fiction",
+          "Thriller"
+        ],
+        "runtime": 110,
+        "plays": 1,
+        "last_watched": 1796239080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-385396",
+        "type": "movie",
+        "title": "Tron : Ares",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/szi21Cz6bAPQ47QER5iSCkP6JWI.jpg",
+        "overview": "Julian, directeur de Dillinger System, a créé avec l’IA Arès un supersoldat humanoïde sans sensations, version vivante de son programme de sécurité. Mais ce prototype 3D se désintègre après 30 minutes. Eve Kim, programmeuse et PDG de la firme rivale Encom, découvre dans les archives du fondateur Kevin Flynn un code capable de rendre permanent tout élément généré par l’IA. Sur ordre de Julian, Arès passe dans le monde réel pour s’en emparer. Mais au contact d’Ève, qui œuvre à des projets écologiques et médicaux en mémoire de sa sœur, l’entité apprend la compassion et trahit son patron. Furieux, celui-ci lance à ses trousses Athéna, sa plus redoutable soldate virtuelle.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 119,
+        "plays": 1,
+        "last_watched": 1796239080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-102156",
+        "type": "movie",
+        "title": "Interstellar",
+        "year": 2014,
+        "poster": "https://image.tmdb.org/t/p/w342/1pnigkWWy8W032o9TKDneBa3eVK.jpg",
+        "overview": "Dans un futur proche, face à une Terre exsangue, un groupe d’explorateurs utilise un vaisseau interstellaire pour franchir un trou de ver permettant de parcourir des distances jusque‐là infranchissables. Leur but : trouver un nouveau foyer pour l’humanité.",
+        "genres": [
+          "Aventure",
+          "Drame",
+          "Science-Fiction"
+        ],
+        "runtime": 169,
+        "plays": 1,
+        "last_watched": 1796239080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-900786",
+        "type": "movie",
+        "title": "Good Luck, Have Fun, Don't Die",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/9mP2PVMau6tSQTLHqKI2A5L0VPB.jpg",
+        "overview": "Un soir, dans un resto minable de Los Angeles, un homme étrange et débraillé débarque avec un détonateur à la main et affirme venir du futur. Ce serait la 117ème fois qu’il remonte le temps pour empêcher l’apocalypse déclenchée par une IA et sauver une humanité lobotomisée par les écrans. Son ultime stratégie : recruter les clients du restaurant pour former une équipe capable de sauver le Monde. Si ce groupe aussi improbable que mal préparé y parvient, alors l’Humanité a peut-être encore une chance… Ou peut-être pas. Qui sait ?",
+        "genres": [
+          "Science-Fiction",
+          "Action",
+          "Aventure"
+        ],
+        "runtime": 134,
+        "plays": 1,
+        "last_watched": 1796239080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-763995",
+        "type": "movie",
+        "title": "Minecraft, le film",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/cq9z69AyIXeL2H14bqHE5ukm3M9.jpg",
+        "overview": "Quatre mésadaptés traversent soudainement un portail mystérieux menant à la Surface : un étrange univers cubique qui évolue grâce à l’imagination. Pour rentrer chez eux, ils se lancent dans une quête magique avec Steve, un surprenant fabricateur expert. L’aventure les poussera à faire preuve d’audace et à renouer avec les qualités qui donnent à chacun une créativité unique.",
+        "genres": [
+          "Familial",
+          "Fantastique",
+          "Comédie"
+        ],
+        "runtime": 101,
+        "plays": 1,
+        "last_watched": 1796239080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-425097",
+        "type": "movie",
+        "title": "Destination Finale : Bloodlines",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/4uI8C2zcfLWRhZDBgd0oTlZjV9j.jpg",
+        "overview": "Hantée par un cauchemar terrifiant qui revient sans cesse, Stefanie, étudiante à l’université, rentre chez elle pour retrouver la trace de la seule personne susceptible d’enrayer ce cycle infernal et de sauver ses proches du sort funeste qui les attend…",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 110,
+        "plays": 1,
+        "last_watched": 1796239080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-540151",
+        "type": "movie",
+        "title": "Mickey 17",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/on60ASUpGg1xfiFucuMCv9wVqtq.jpg",
+        "overview": "En 2054, afin de fuir son cruel créancier, le naïf Mickey se porte volontaire pour une mission de colonisation sur Niflheim, une planète de glace. Devenu sans trop le savoir un ouvrier \"consommable\", il est régénéré chaque fois qu'il meurt lors des missions les plus dangereuses imposées par l'ex-sénateur Kenneth Marshall, dirigeant mégalomane de la colonie. Après quatre ans, Mickey en est à sa 17e incarnation. Grièvement blessé, il est laissé pour mort par son coéquipier au fond d'une crevasse. Mais contre toute attente, il est sauvé par la mère des créatures qui habitent Niflheim. Pendant son absence, un Mickey 18 est créé.",
+        "genres": [
+          "Science-Fiction",
+          "Comédie",
+          "Aventure"
+        ],
+        "runtime": 131,
+        "plays": 1,
+        "last_watched": 1796239020,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-392717",
+        "type": "movie",
+        "title": "Ballerina",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/cAMk3C3uUbwSgoZ6EMoPjXI2tt.jpg",
+        "overview": "Enfant, Eve Macarro a assisté impuissante au meurtre de son père par une bande de tueurs à gages. Devenue adulte, elle consacre sa vie au ballet et… au combat. Formée selon les traditions ancestrales de la Ruska Roma, Eve est devenue une redoutable combattante - l'égale ou presque du légendaire John Wick, qu’elle croise parfois dans les couloirs de l’Hôtel Continental, à New York. Quand la Directrice la juge enfin prête pour une mission, Eve voit l'occasion de régler ses comptes avec les meurtriers de son père. Quitte à devoir affronter, au passage, John Wick lui-même.",
+        "genres": [
+          "Action",
+          "Thriller",
+          "Crime"
+        ],
+        "runtime": 125,
+        "plays": 1,
+        "last_watched": 1796239020,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1027747",
+        "type": "movie",
+        "title": "Wedding Nightmare : Deuxième partie",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/tARTqozLyHGjdKQWL734odssfpL.jpg",
+        "overview": "Peu après avoir échappé à l'attaque sans merci de la famille Le Domas, Grace découvre qu'elle vient d'atteindre un nouveau niveau dans ce jeu cauchemardesque, et cette fois, elle aura à ses côtés sa sœur dont elle s'était éloignée, Faith. Grace n’a qu'une seule chance de survivre, de protéger sa sœur et de s’emparer du Trône du Conseil qui dirige le monde. Traquée par quatre familles rivales prêtes à tout pour le pouvoir, elle sait que l’issue de cette chasse à l'homme déterminera qui régnera sur tout.",
+        "genres": [
+          "Horreur",
+          "Comédie"
+        ],
+        "runtime": 108,
+        "plays": 1,
+        "last_watched": 1796239020,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-897961",
+        "type": "movie",
+        "title": "Iron Lung",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/sIwakdbMGS1krtgendTWpxTY9Hw.jpg",
+        "overview": "Les étoiles ne sont plus. Les planètes ont disparu. Seuls quelques individus subsistent, à bord de stations spatiales ou de vaisseaux errants. Ils ont survécu pour assister à la fin — et lui donner un nom : « Le Rapt silencieux ». Après des années de déclin et d’infrastructures en perdition, l’Iron Consolidation fait une découverte sur une lune désolée, AT-5. Un océan de sang. L’Iron Consolidation lance immédiatement une expédition, avec l’espoir d’y trouver des ressources cruciales. Un sous-marin est construit, et un condamné y est enfermé. En raison de la pression et de la profondeur de l’océan, l’hublot frontal du sous-marin est masqué par un bouclier de métal. S’il s’en sort, il gagnera sa liberté. Sinon, un autre suivra.",
+        "genres": [
+          "Horreur",
+          "Mystère",
+          "Science-Fiction"
+        ],
+        "runtime": 125,
+        "plays": 1,
+        "last_watched": 1796239020,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-867094",
+        "type": "movie",
+        "title": "Évanouis",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/3eRJV97oZDY6LORwPNdWlfdPLnd.jpg",
+        "overview": "En plein cœur de la nuit, les 17 enfants d'une classe de l'école primaire de Maybrook aux États-Unis se réveillent à une heure précise et s'enfuient de leurs foyers. Mus par une force inébranlable, ils sont partis à la course et personne ne sait où ils s'en sont allés. Tous ont disparu, sauf un. Alex est le seul élève restant. Paniqués et inquiets, les parents soupçonnent l'enseignante Justine Gandy d'avoir manigancé quelque chose.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 129,
+        "plays": 1,
+        "last_watched": 1796239020,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1152229",
+        "type": "movie",
+        "title": "Exit 8",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/hJ9qCQ3Dx9vwet09Lbqs8eZTd8e.jpg",
+        "overview": "Un homme piégé dans un couloir de métro cherche la sortie numéro 8. Pour la trouver, il faut traquer les anomalies. S’il en voit une, il fait demi-tour. S’il n’en voit aucune, il continue. Mais s’il se trompe, il est renvoyé à son point de départ. Parviendra-t-il à sortir de ce couloir sans fin ?",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 100,
+        "plays": 1,
+        "last_watched": 1796239020,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-753684",
+        "type": "movie",
+        "title": "Sonic 3, le film",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/gERwLGTa6JGN4qXjkip13eDaxy1.jpg",
+        "overview": "Sonic, Knuckles et Tails sont à nouveau réunis face à un puissant nouvel adversaire, Shadow, un mystérieux vilain doté de pouvoirs comme ils n'en ont encore jamais vu. Leurs habiletés étant toutes surclassées, l'Équipe Sonic doit tenter une alliance improbable dans l'espoir d'arrêter Shadow et de protéger la planète.",
+        "genres": [
+          "Action",
+          "Science-Fiction",
+          "Comédie"
+        ],
+        "runtime": 100,
+        "plays": 1,
+        "last_watched": 1796239020,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1063866",
+        "type": "movie",
+        "title": "Le Réveil de la Momie",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/f77yGBGOjainowvlGHU70CCQrjV.jpg",
+        "overview": "Une jeune fille disparue dans le désert égyptien réapparaît mystérieusement huit ans plus tard. Mais les retrouvailles tournent vite au cauchemar. Alors que son comportement devient de plus en plus inquiétant, sa famille se lance dans une course contre la montre pour comprendre l’origine du mal. Ce qu’ils vont découvrir dépasse tout ce qu’ils imaginaient.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 133,
+        "plays": 1,
+        "last_watched": 1796238960,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1117195",
+        "type": "movie",
+        "title": "La Femme de ménage",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/naFRoBTiHycN71wO02BA1NyLJ28.jpg",
+        "overview": "En quête d’un nouveau départ, Millie accepte un poste de femme de ménage à demeure chez Nina et Andrew Winchester, un couple aussi riche qu’énigmatique. Ce qui s’annonce comme l’emploi idéal se transforme rapidement en un jeu dangereux, mêlant séduction, secrets et manipulations. Derrière les portes closes du manoir Winchester se cache un monde de faux-semblants et de révélations inattendues... Un tourbillon de suspense et de scandales qui vous tiendra en haleine jusqu’à la dernière seconde.",
+        "genres": [
+          "Mystère",
+          "Thriller"
+        ],
+        "runtime": 131,
+        "plays": 1,
+        "last_watched": 1796238960,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1005706",
+        "type": "movie",
+        "title": "Normal",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg",
+        "overview": "Bienvenue à Normal dans le Minnesota. Population : 1890 âmes. Dans ce village isolé, l’ancien enquêteur Ulysses est nommé au poste de sheriff intérimaire. Ce qui était en apparence une communauté sans histoires se révèle être en réalité une fourmilière de secrets et de violence après qu’un hold-up a complètement dérapé. Ulysses découvre rapidement que rien ni personne n’est ce qu’il semble être en apparence. Derrière la façade amicale de Normal se cache un dangereux réseau de corruption et d’alliances secrètes où il se retrouve empêtré.",
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ],
+        "runtime": 91,
+        "plays": 1,
+        "last_watched": 1796238960,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-997581",
+        "type": "movie",
+        "title": "Sinners",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/9ZmdDOIbiFCZOvRXBQ7muWUu32l.jpg",
+        "overview": "Alors qu’ils cherchent à s’affranchir d’un lourd passé, deux frères jumeaux reviennent dans leur ville natale pour repartir à zéro. Mais ils comprennent qu’une puissance maléfique bien plus redoutable guette leur retour avec impatience.",
+        "genres": [
+          "Horreur",
+          "Action",
+          "Thriller"
+        ],
+        "runtime": 138,
+        "plays": 1,
+        "last_watched": 1796238900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1169847",
+        "type": "movie",
+        "title": "Hokum",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/2sq0GooVOtvGAQRyuYsSg9GA8Fy.jpg",
+        "overview": "Peinant à terminer son dernier roman, l'Américain Ohm Bauman décide de se rendre en Irlande afin de s'acquitter d'une promesse longtemps différée: répandre les cendres de ses parents à proximité de l'hôtel où le couple avait passé son voyage de noces. Peu après son inscription dans ce même établissement, l'écrivain apprend de la bouche de la barmaid Fiona que la suite nuptiale, interdite d'accès, serait hantée par une sorcière. Quand la jeune employée disparaît mystérieusement, et que des soupçons pèsent sur un vieil homme au passé tragique vivant dans le bois voisin, Bauman ouvre sa propre enquête.",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 108,
+        "plays": 1,
+        "last_watched": 1796238900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-655031",
+        "type": "movie",
+        "title": "Captain America : Brave New World",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/wDRXmiAEJdhNIcuetM4016fOCx8.jpg",
+        "overview": "Peu après avoir fait la connaissance du nouveau président des États-Unis Thaddeus Ross, Sam Wilson se retrouve plongé au coeur d'un gigantesque incident international. Dans une lutte acharnée contre la montre, il se retrouve contraint de découvrir la raison de cet infâme complot avant que le véritable cerveau de l’opération ne mette bientôt le monde entier à feu et à sang…",
+        "genres": [
+          "Action",
+          "Thriller",
+          "Science-Fiction"
+        ],
+        "runtime": 119,
+        "plays": 1,
+        "last_watched": 1796238900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-853702",
+        "type": "movie",
+        "title": "Superman",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/bL1U8TDb2ZiThIBFAdKHOfpv8lk.jpg",
+        "overview": "Superman doit trouver l’équilibre entre ses racines kryptoniennes et son identité humaine, sous les traits de Clark Kent, originaire de Smallville, dans le Kansas. Il est l’incarnation de la vérité, de la justice et des valeurs américaines et il est animé par une véritable bienveillance dans un monde qui considère cette qualité comme obsolète.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 130,
+        "plays": 1,
+        "last_watched": 1796238900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1051116",
+        "type": "movie",
+        "title": "Insidious : L'Invasion du Lointain",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/4l9Tb3HgfFONb33IIvJfJ5Zpyp4.jpg",
+        "overview": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 106,
+        "plays": 1,
+        "last_watched": 1796238900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1242094",
+        "type": "movie",
+        "title": "Buddy",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/lfdInOrdyTGXOuFBOLefamy6AgI.jpg",
+        "overview": "Des enfants piégés dans une émission de télévision en apparence joyeuse doivent trouver un moyen d'échapper à l'emprise sinistre de Buddy, la peluche adorée mais malveillante qui anime l'émission.",
+        "genres": [
+          "Horreur",
+          "Comédie",
+          "Fantastique"
+        ],
+        "runtime": 95,
+        "plays": 1,
+        "last_watched": 1796238900,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-870815",
+        "type": "movie",
+        "title": "Backrooms",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/thQQ3BBBhGDtWm3UTtabhyDJd8U.jpg",
+        "overview": "Une étrange porte apparaît dans le sous-sol d'un magasin de meubles.",
+        "genres": [
+          "Horreur",
+          "Mystère",
+          "Science-Fiction"
+        ],
+        "runtime": 105,
+        "plays": 1,
+        "last_watched": 1796238840,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-531178",
+        "type": "movie",
+        "title": "Projet Dernière Chance",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/wzyy8ZrsuHfAt4iz4iH3rT0tdoT.jpg",
+        "overview": "Le professeur de sciences Ryland Grace se réveille à bord d’un vaisseau spatial, à des années-lumière de la Terre, sans aucun souvenir de qui il est ni de la façon dont il est arrivé là. À mesure que sa mémoire lui revient, il commence à découvrir sa mission : résoudre l’énigme d’une mystérieuse substance qui provoque l’extinction du Soleil. Il doit faire appel à ses connaissances scientifiques et ses idées peu orthodoxes pour sauver toute vie sur Terre mais une amitié inattendue pourrait signifier qu’il n’aura pas à accomplir cette tâche seul.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure"
+        ],
+        "runtime": 155,
+        "plays": 1,
+        "last_watched": 1796238840,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1145938",
+        "type": "movie",
+        "title": "Malfaisante",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg",
+        "overview": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipulatrice a l'intention d'anéantir la famille de Bela.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 93,
+        "plays": 1,
+        "last_watched": 1796238840,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1164118",
+        "type": "movie",
+        "title": "Resident Evil",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/pICoWjcKSet6sA3yzxOkP8ChwYI.jpg",
+        "overview": "Bryan, un coursier médical, est en train d'effectuer une livraison lorsqu'une épidémie soudaine se déclare, le forçant à lutter pour sa survie.",
+        "genres": [
+          "Horreur",
+          "Science-Fiction",
+          "Aventure"
+        ],
+        "runtime": 94,
+        "plays": 1,
+        "last_watched": 1796238840,
         "rating": null,
         "episodes_watched": null,
         "episodes_total": null
@@ -39413,6 +40172,44 @@
         "rating": null,
         "episodes_watched": 12,
         "episodes_total": 12
+      },
+      {
+        "id": "movie-130811",
+        "type": "movie",
+        "title": "Agent Carter",
+        "year": 2013,
+        "poster": "https://image.tmdb.org/t/p/w342/qHjvXAAMyZ3Ylip9SqZEGJzyL9n.jpg",
+        "overview": "Après les évènements qui impliquent la disparition de Steve Rogers/Captain America, l'Agent Peggy Carter se retrouve enrôlée dans les prémices du S.H.I.E.L.D et s'octroie la mission de retrouver le \"Zodiac\" malgré les ordres de son chef sexiste qui ne lui donne que des tâches administratives.",
+        "genres": [
+          "Aventure",
+          "Action",
+          "Science-Fiction"
+        ],
+        "runtime": 15,
+        "plays": 1,
+        "last_watched": 1796174040,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-454832",
+        "type": "movie",
+        "title": "The Marvels",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/mqAQO6j5gkq6iwCXNbXpzf0RXBU.jpg",
+        "overview": "Carol Danvers, alias Captain Marvel, a récupéré son identité auprès du tyrannique Kree et s'est vengée du renseignement suprême. Cependant, des conséquences inattendues la voient assumer le fardeau d'un univers déstabilisé. Lorsque ses fonctions l'envoient dans un trou de ver anormal lié à un révolutionnaire Kree, ses pouvoirs s'entremêlent avec deux autres superhéros pour former les Marvels.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 105,
+        "plays": 1,
+        "last_watched": 1796174040,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
       },
       {
         "id": "show-112663",
