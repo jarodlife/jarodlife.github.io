@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796240827,
+  "generated_at": 1796241170,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,118 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "movie-24277",
+        "type": "movie",
+        "title": "Si tu tends l'oreille",
+        "year": 1995,
+        "poster": "https://image.tmdb.org/t/p/w342/y0MAMtcsKSCTq1WJbdsiBa5fckY.jpg",
+        "overview": "Shizuku est une jeune collégienne de quatorze ans comme toutes les autres, mais elle est passionnée de littérature et elle écrit des chansons. C’est l’été à Tokyo, et elle a décidé de lire, pendant les vacances, une vingtaine de livres. Elle découvre qu’à chacun des romans qu’elle a choisis, le nom de Seiji Amasawa apparaît sur la liste des personnes les ayant empruntés. Shizuku rencontre enfin ce Seiji.",
+        "genres": [
+          "Animation",
+          "Drame",
+          "Familial"
+        ],
+        "runtime": 110,
+        "plays": 1,
+        "last_watched": 1796241120,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-5695",
+        "type": "movie",
+        "title": "Le Château dans le ciel",
+        "year": 1986,
+        "poster": "https://image.tmdb.org/t/p/w342/7tTUs77uOWee6GIOMB6OhtLgslI.jpg",
+        "overview": "Sheeta, seule héritière des secrets de Laputa, la cité volante, attire l’avidité des pirates et de l’armée. Poursuivie, elle est sauvée par Pazu, un jeune pilote d’avion travaillant dans une cité minière.",
+        "genres": [
+          "Aventure",
+          "Fantastique",
+          "Animation"
+        ],
+        "runtime": 124,
+        "plays": 1,
+        "last_watched": 1796241060,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-7251",
+        "type": "movie",
+        "title": "Le Tombeau des Lucioles",
+        "year": 1988,
+        "poster": "https://image.tmdb.org/t/p/w342/o9yJxxHEkeJQRIbBex4q7zy3LzZ.jpg",
+        "overview": "Japon, été 1945. Après le bombardement de Kobé, Seita, un adolescent de quatorze ans et sa petite sœur de quatre ans, Setsuko, orphelins, vont s’installer chez leur tante à quelques dizaines de kilomètres de chez eux. Celle‐ci leur fait comprendre qu’ils sont une gêne pour la famille et doivent mériter leur riz quotidien. Seita décide de partir avec sa petite sœur. Ils se réfugient dans un bunker désaffecté en pleine campagne et vivent des jours heureux illuminés par la présence de milliers de lucioles. Mais bientôt la nourriture commence cruellement à manquer.",
+        "genres": [
+          "Animation",
+          "Drame",
+          "Guerre"
+        ],
+        "runtime": 88,
+        "plays": 1,
+        "last_watched": 1796241000,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-4169",
+        "type": "movie",
+        "title": "Mon voisin Totoro",
+        "year": 1988,
+        "poster": "https://image.tmdb.org/t/p/w342/eEpy8IiR8N0S6mgkdAjDCMlMYQO.jpg",
+        "overview": "Mei, 4 ans, et Satsuki, 10 ans, s’installent à la campagne avec leur père pour se rapprocher de l’hôpital où séjourne leur mère. Elles découvrent la nature tout autour de la maison et, surtout, l’existence d’animaux étranges et merveilleux, les Totoros, avec qui elles deviennent très amies. Un jour, alors que Satsuki et Mei attendent le retour de leur mère, elles apprennent que sa sortie de l’hôpital a été repoussée. Mei décide alors d’aller lui rendre visite seule. Satsuki et les gens du village la recherchent en vain. Désespérée, Satsuki va finalement demander de l’aide à son voisin Totoro.",
+        "genres": [
+          "Fantastique",
+          "Animation",
+          "Familial"
+        ],
+        "runtime": 87,
+        "plays": 1,
+        "last_watched": 1796241000,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-537449",
+        "type": "movie",
+        "title": "Dune : Deuxième partie",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/iRNbRAIGQQr5diGnjpwJFm0dgt4.jpg",
+        "overview": "Le voyage mythique de Paul Atreides qui s'allie à Chani et aux Fremen dans sa quête de vengeance envers les conspirateurs qui ont anéanti sa famille. Devant choisir entre l'amour de sa vie et le destin de l'univers, il fera tout pour éviter un terrible futur que lui seul peut prédire.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure"
+        ],
+        "runtime": 165,
+        "plays": 1,
+        "last_watched": 1796240880,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "show-93720",
+        "type": "show",
+        "title": "Mr. Robot",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+        "overview": "Elliot est un jeune programmeur anti-social qui souffre d'un trouble du comportement qui le pousse à croire qu'il ne peut rencontrer des gens qu'en les hackant. Il travaille pour une firme spécialisée dans la cyber-sécurité mais un homme connu sous le nom de Mr Robot l'approche un jour pour faire tomber une compagnie surpuissante qui fait partie de celles qu'il doit justement protéger…",
+        "genres": [
+          "Crime",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 45,
+        "last_watched": 1796240880,
+        "rating": null,
+        "episodes_watched": 45,
+        "episodes_total": 45
+      },
+      {
         "id": "movie-977901",
         "type": "movie",
         "title": "Evil Dead Burn",
@@ -38093,99 +38205,6 @@
         "runtime": 106,
         "plays": 1,
         "last_watched": 1796238900,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-997581",
-        "type": "movie",
-        "title": "Sinners",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/9ZmdDOIbiFCZOvRXBQ7muWUu32l.jpg",
-        "overview": "Alors qu’ils cherchent à s’affranchir d’un lourd passé, deux frères jumeaux reviennent dans leur ville natale pour repartir à zéro. Mais ils comprennent qu’une puissance maléfique bien plus redoutable guette leur retour avec impatience.",
-        "genres": [
-          "Horreur",
-          "Action",
-          "Thriller"
-        ],
-        "runtime": 138,
-        "plays": 1,
-        "last_watched": 1796238900,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-853702",
-        "type": "movie",
-        "title": "Superman",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/bL1U8TDb2ZiThIBFAdKHOfpv8lk.jpg",
-        "overview": "Superman doit trouver l’équilibre entre ses racines kryptoniennes et son identité humaine, sous les traits de Clark Kent, originaire de Smallville, dans le Kansas. Il est l’incarnation de la vérité, de la justice et des valeurs américaines et il est animé par une véritable bienveillance dans un monde qui considère cette qualité comme obsolète.",
-        "genres": [
-          "Science-Fiction",
-          "Aventure",
-          "Action"
-        ],
-        "runtime": 130,
-        "plays": 1,
-        "last_watched": 1796238900,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-655031",
-        "type": "movie",
-        "title": "Captain America : Brave New World",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/wDRXmiAEJdhNIcuetM4016fOCx8.jpg",
-        "overview": "Peu après avoir fait la connaissance du nouveau président des États-Unis Thaddeus Ross, Sam Wilson se retrouve plongé au coeur d'un gigantesque incident international. Dans une lutte acharnée contre la montre, il se retrouve contraint de découvrir la raison de cet infâme complot avant que le véritable cerveau de l’opération ne mette bientôt le monde entier à feu et à sang…",
-        "genres": [
-          "Action",
-          "Thriller",
-          "Science-Fiction"
-        ],
-        "runtime": 119,
-        "plays": 1,
-        "last_watched": 1796238900,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-1164118",
-        "type": "movie",
-        "title": "Resident Evil",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/pICoWjcKSet6sA3yzxOkP8ChwYI.jpg",
-        "overview": "Bryan, un coursier médical, est en train d'effectuer une livraison lorsqu'une épidémie soudaine se déclare, le forçant à lutter pour sa survie.",
-        "genres": [
-          "Horreur",
-          "Science-Fiction",
-          "Aventure"
-        ],
-        "runtime": 94,
-        "plays": 1,
-        "last_watched": 1796238840,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-1145938",
-        "type": "movie",
-        "title": "Malfaisante",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/a6AztQlJvKy2tEOc10M7WXIF5gX.jpg",
-        "overview": "Une jeune fille, Bela, développe dans son foyer une relation avec une entité troublante qui ressemble étrangement à sa mère. Son « autre maman » n'est pas que le fruit de son imagination. Cette entité sinistre et manipulatrice a l'intention d'anéantir la famille de Bela.",
-        "genres": [
-          "Horreur"
-        ],
-        "runtime": 93,
-        "plays": 1,
-        "last_watched": 1796238840,
         "rating": null,
         "episodes_watched": null,
         "episodes_total": null
