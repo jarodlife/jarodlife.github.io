@@ -200,8 +200,8 @@ html[data-space=films] #cine{display:block}html[data-space=films] .wrap{display:
 html[data-space=films] #bg,html[data-space=films] #night,html[data-space=films] .fx{display:none!important}
 html[data-space=films] body{background:transparent}
 html[data-space=films][data-mode=dark]{background:#08080a}html[data-space=films][data-mode=light]{background:#eee6d6}
-html[data-mode=dark] #cine{--ct:#f3ede1;--cm:rgba(243,237,225,.56);--ca:#8fd0ff;--cl:rgba(243,237,225,.16);--cv:rgba(8,8,10,.55);--cg:#08080a}
-html[data-mode=light] #cine{--ct:#17120c;--cm:rgba(23,18,12,.6);--ca:#4a3fd0;--cl:rgba(23,18,12,.2);--cv:rgba(238,230,214,.62);--cg:#eee6d6}
+html[data-mode=dark] #cine,html[data-mode=dark] #cm{--ct:#f3ede1;--cm:rgba(243,237,225,.56);--ca:#8fd0ff;--cl:rgba(243,237,225,.16);--cv:rgba(8,8,10,.55);--cg:#08080a}
+html[data-mode=light] #cine,html[data-mode=light] #cm{--ct:#17120c;--cm:rgba(23,18,12,.6);--ca:#4a3fd0;--cl:rgba(23,18,12,.2);--cv:rgba(238,230,214,.62);--cg:#eee6d6}
 #cine::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--cv);pointer-events:none}
 #cine::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .9s steps(6) infinite}
 html[data-mode=light] #cine::after{opacity:.12;mix-blend-mode:multiply}
@@ -287,6 +287,7 @@ html[data-mode=light] .hk{background:linear-gradient(90deg,#4a3fd0,#9a3fc0);-web
 .hp{cursor:pointer}
 #cm{position:fixed;inset:0;z-index:80;display:none;overflow-y:auto;overscroll-behavior:contain;padding:5vh 4vw;background:rgba(3,4,14,.72);backdrop-filter:blur(18px)}
 html[data-mode=light] #cm{background:rgba(238,230,214,.78)}
+#cm{color:var(--ct)}#cm .cmd h2,#cm .cmd .k,#cm .cma h3,#cm .cmd .syn,#cm .chips span,#cm .cmd small{text-shadow:none}
 #cm.on{display:block;animation:cmf .45s var(--ease)}@keyframes cmf{from{opacity:0}}
 html.cmo{overflow:hidden}
 .cmp{position:relative;max-width:1020px;margin:0 auto;border:1px solid var(--cl);border-radius:22px;background:color-mix(in srgb,var(--cg) 72%,transparent);backdrop-filter:blur(10px);padding:clamp(22px,4vw,52px);animation:cmu .7s var(--ease)}@keyframes cmu{from{opacity:0;transform:translateY(40px) scale(.97)}}
