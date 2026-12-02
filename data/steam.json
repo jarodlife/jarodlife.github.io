@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796217267,
+  "generated_at": 1796224750,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34071,8 +34071,8 @@
           "api_name": "ACHIEVEMENT_013",
           "display_name": "Dime Novel Sleuth",
           "description": "Complete 5 side jobs",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796224579,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/df476a4dc576539f2852fcb9e8b257ed5057d40f.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/c8abc853641ae12707964f69c8ecd7f38ebac14a.jpg"
         },
@@ -34134,8 +34134,8 @@
           "api_name": "ACHIEVEMENT_024",
           "display_name": "This is My Boomstick!",
           "description": "Upgrade one weapon to Tier 3",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796224597,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3b4a7a287290b79b93bae524cec076205a7f6595.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/1389d966d0869f1a011849913e42789a2a3c81f6.jpg"
         },
@@ -34311,7 +34311,7 @@
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 7,
+      "achievements_unlocked": 9,
       "achievements_total": 34,
       "source": "steam",
       "last_played": "1796217111"
