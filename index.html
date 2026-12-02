@@ -166,7 +166,13 @@ html:not(.nogate){overflow:hidden}html.nogate #gate{display:none}
 @keyframes gdrift{to{transform:translate(8vw,-4vh) scale(1.3)}}
 .gst{position:absolute;border-radius:50%;background:#fff;animation:gtw 2.6s ease-in-out infinite;pointer-events:none}
 @keyframes gtw{50%{opacity:.12;transform:scale(.5)}}
-/*GATE2*/#gbgm,#gbgs,#gc{position:fixed;inset:0;width:100%;height:100%;display:block}#gbgm{z-index:0;background:#000}#gbgs{z-index:1;background:#eee9df}#gc{z-index:2}
+
+/* légendes de la grille : plus visibles */
+.gc .cap{margin-top:10px;padding:9px 12px;font-weight:700;font-size:.95rem;letter-spacing:.02em;color:#fff;border:0;border-radius:14px;background:linear-gradient(135deg,var(--pink),#7b61ff);box-shadow:0 8px 22px -8px var(--pink),inset 0 1px 0 rgba(255,255,255,.35);text-shadow:0 1px 6px rgba(0,0,0,.35);position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.gc .cap::before{content:"\2605";margin-right:7px;color:var(--gold);font-size:.85em;text-shadow:none}
+.gc:hover .cap{transform:translateY(-2px);box-shadow:0 12px 28px -8px var(--pink),inset 0 1px 0 rgba(255,255,255,.4)}
+html[data-mode=light] .gc .cap{background:linear-gradient(135deg,#ff7a3c,#e0306e)}
+/*GATE2*/#gbgm,#gc{position:fixed;inset:0;width:100%;height:100%;display:block}#gbgs{display:block}#gbgm{z-index:0;background:#000}#gsunw{position:fixed;left:0;top:0;width:50%;height:100%;overflow:hidden;z-index:1;background:#eee9df}#gbgs{position:absolute;left:0;top:0}#gc{z-index:2}
 .ghalf{position:fixed;z-index:3;background:none;border:0;padding:0;cursor:pointer;outline:none;color:transparent}
 #gsun{left:0;top:0;width:50%;height:100%}#gmoon{right:0;top:0;width:50%;height:100%}
 @media (orientation:portrait){#gsun{width:100%;height:50%}#gmoon{left:0;top:50%;width:100%;height:50%}}
@@ -188,7 +194,7 @@ html:not(.nogate){overflow:hidden}html.nogate #gate{display:none}
 #gate.md .gmc{color:#fff;border-color:rgba(140,180,255,.7);background:linear-gradient(135deg,rgba(60,110,255,.55),rgba(30,50,160,.65));box-shadow:0 10px 34px -8px rgba(70,120,255,.6)}#gate.md .gmc::after{background:rgba(255,255,255,.2)}#gate.md .gmc:hover{box-shadow:0 18px 44px -6px rgba(90,140,255,.85)}
 #gagain{position:fixed;z-index:6;right:16px;bottom:16px;background:none;border:1px solid rgba(128,128,128,.6);color:#888;border-radius:99px;padding:8px 14px;font:500 .8rem "Space Grotesk";cursor:pointer;display:none}#gate.pk #gagain{display:block}
 
-#gate{display:block;background:#000}#gate.out{opacity:0;pointer-events:none;transition:opacity 1.3s .15s}#gate2.hg #gbg{opacity:0}
+#gate{display:block;background:linear-gradient(90deg,#eee9df var(--spl,50%),#000 var(--spl,50%))}@media (orientation:portrait){#gate{background:linear-gradient(180deg,#eee9df var(--spl,50%),#000 var(--spl,50%))}}#gate.out{opacity:0;pointer-events:none;transition:opacity 1.3s .15s}#gate2.hg #gbg{opacity:0}
 
 #wipe{position:fixed;inset:0;z-index:1001;pointer-events:none;opacity:0}
 .modebtn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--text);cursor:pointer;font-size:1.15rem;line-height:1;flex:none;transition:transform .5s cubic-bezier(.2,.8,.2,1),background .2s}
@@ -401,7 +407,7 @@ html[data-mode=dark] #gate2{--ink:#eef0ff;--mute:rgba(238,240,255,.62);--line:rg
 <body>
 <svg width='0' height='0' style='position:absolute' aria-hidden='true'><symbol id='st' viewBox='0 0 32 32' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'><circle cx='16' cy='16' r='14.5'/><circle cx='20.5' cy='12' r='4.6'/><circle cx='11' cy='21.5' r='2.8' fill='currentColor'/><path d='M12.5 19.5 17 15.5' stroke-width='3'/></symbol></svg><canvas id="bg"></canvas><video id="vid" muted loop playsinline autoplay></video><div class="fx"></div>
 <canvas id="night"></canvas><canvas id="cosmos"></canvas><div id="wipe"></div>
-<div id="gate" role="dialog" aria-label="Choisis ton ambiance"><canvas id="gbgm"></canvas><canvas id="gbgs"></canvas><canvas id="gc"></canvas>
+<div id="gate" role="dialog" aria-label="Choisis ton ambiance"><canvas id="gbgm"></canvas><div id="gsunw"><canvas id="gbgs"></canvas></div><canvas id="gc"></canvas>
 <div class="glab" id="gls"><b>SOLEIL</b><small>CLAIR</small></div><div class="glab" id="glm"><b>LUNE</b><small>SOMBRE</small></div>
 <button class="ghalf" id="gsun" aria-label="Soleil, ambiance claire"></button><button class="ghalf" id="gmoon" aria-label="Lune, ambiance sombre"></button>
 <div id="gmenu"><button class="gmc" data-sp="0">Jeux<small>Heures, succès, 100 %</small></button><button class="gmc" data-sp="1">Films &amp; séries<small>Vus et en cours</small></button></div></div>
@@ -977,7 +983,7 @@ function pickGo(f){if(gGo)return;const g2=$("#gate2");gvSel(f?"f":"g");
 
 /* ===== Écran « Choisis ton ambiance » (lettres) ===== */
 (()=>{
-const gt$=s=>document.querySelector(s),cv=gt$("#gc"),x=cv.getContext("2d",{desynchronized:true});
+const gt$=s=>document.querySelector(s),cv=gt$("#gc"),x=cv.getContext("2d");
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),lerp=(a,b,u)=>a+(b-a)*u,ease=v=>v<=0?0:v>=1?1:v*v*(3-2*v),eio=v=>v<=0?0:v>=1?1:v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2;
 const WORD=["soleil","nuitlune"],TITLE="Choisis ton ambiance",TITLE2="Que veux-tu voir ?",CREAM="#eee9df";
 let W,H,CW,CH,cols,rows,port,R,stars=[],QL=0,fn=0,ema=0,slow=0,hov=-1,hs=0,hm=0,pm={on:false,x:0,y:0},pick=null,T0=performance.now(),lastClip="";
@@ -987,7 +993,7 @@ function mkAtlas(){SW=CW+2;SH=CH+2;const n=4*NL*CHS.length,rowsA=Math.ceil(n/AC)
   if(f<2){const r=255,g=lerp(70,215,u),b=lerp(10,90,u*u);fill="rgba("+r+","+(g|0)+","+(b|0)+","+(f?.85:.38)+")";col="rgb("+(r*.82|0)+","+(g*.55|0)+","+(b*.35+20|0)+")"}
   else{const r=lerp(20,225,u),g=lerp(50,238,u);if(f===3)fill="rgba(40,90,255,.4)";col="rgb("+Math.min(255,r*1.1+20|0)+","+Math.min(255,g*1.1+20|0)+",255)"}
   for(let c=0;c<CHS.length;c++){const idx=(f*NL+L)*CHS.length+c,sx=(idx%AC)*SW,sy=((idx/AC)|0)*SH;if(fill){q.fillStyle=fill;q.fillRect(sx+.5,sy+.5,CW+1,CH+1)}q.fillStyle=col;q.fillText(CHS[c],sx+SW/2,sy+SH/2+.5)}}}
-function drawBg(){for(const [id,s,bg,fg] of [["#gbgs",0,CREAM,"rgba(200,115,50,.14)"],["#gbgm",1,"#000","rgba(80,115,255,.13)"]]){const c=gt$(id);c.width=W;c.height=H;const g=c.getContext("2d");g.fillStyle=bg;g.fillRect(0,0,W,H);g.font="bold "+(CH*1.06)+"px ui-monospace,Menlo,Consolas,monospace";g.textAlign="center";g.textBaseline="middle";g.fillStyle=fg;const w=WORD[s];for(let j=0;j<rows;j++)for(let i=0;i<cols;i++)g.fillText(w[(i+j*3)%w.length],(i+.5)*CW,(j+.5)*CH)}}
+function drawBg(){for(const [id,s,bg,fg] of [["#gbgs",0,CREAM,"rgba(200,115,50,.14)"],["#gbgm",1,"#000","rgba(80,115,255,.13)"]]){const c=gt$(id);c.width=W;c.height=H;c.style.width=W+"px";c.style.height=H+"px";const g=c.getContext("2d");g.fillStyle=bg;g.fillRect(0,0,W,H);g.font="bold "+(CH*1.06)+"px ui-monospace,Menlo,Consolas,monospace";g.textAlign="center";g.textBaseline="middle";g.fillStyle=fg;const w=WORD[s];for(let j=0;j<rows;j++)for(let i=0;i<cols;i++)g.fillText(w[(i+j*3)%w.length],(i+.5)*CW,(j+.5)*CH)}}
 function build(){W=cv.width=innerWidth;H=cv.height=innerHeight;port=H>W;CW=Math.max(6,Math.round(W/170*(1+.3*QL)));CH=Math.round(CW*1.55);cols=Math.ceil(W/CW);rows=Math.ceil(H/CH);
  R=Math.min(port?W*.5:W*.25,port?H*.25:H*.5)*.56;mkAtlas();
  drawBg();
@@ -1014,7 +1020,7 @@ function frame(ts){if(de0.classList.contains("nogate")){running=false;return}req
  hs+=((hov===0?1:0)-hs)*.12;hm+=((hov===1?1:0)-hm)*.12;if(t>.5)gateEl.classList.add("on");
  let u=-1,sl=0,gl=0,ringR=-1;if(pick){u=t-pick.t0;sl=eio(clamp(u/.95));gl=eio(clamp((u-1.0)/.85));ringR=u>.45?(u-.45)*Math.max(W,H)*.95:-1}
  const len=port?H:W,tgt=pick?(pick.s===0?len:0):len/2,spl=lerp(len/2,tgt,sl);
- const clip=port?"inset(0 0 "+(H-spl).toFixed(1)+"px 0)":"inset(0 "+(W-spl).toFixed(1)+"px 0 0)";if(clip!==lastClip){gt$("#gbgs").style.clipPath=clip;lastClip=clip}
+ const clip=spl.toFixed(1);if(clip!==lastClip){const sw=gt$("#gsunw").style;if(port){sw.width="100%";sw.height=clip+"px"}else{sw.height="100%";sw.width=clip+"px"}gateEl.style.setProperty("--spl",clip+"px");lastClip=clip}
  let c0x,c0y,c1x,c1y;if(port){c0x=W/2;c0y=spl/2;c1x=W/2;c1y=(spl+H)/2}else{c0x=spl/2;c0y=H/2;c1x=(spl+W)/2;c1y=H/2}
  const up=H*(port?.27:.33);let sc0=1,sc1=1;if(pick){if(pick.s===0){c0y=lerp(c0y,up,gl);sc0=1-.4*gl}else{c1y=lerp(c1y,up,gl);sc1=1-.4*gl}}
  const intro=ease(clamp((t-.15)/1.5)),Rs=R*sc0*(1+.13*hs)*(.15+.85*intro),Rm=R*sc1*(1+.13*hm)*(.15+.85*intro);
