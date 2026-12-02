@@ -318,6 +318,11 @@ html[data-mode=dark] #cine,html[data-mode=dark] #cm{--gold:#ffd98a;--gold2:#ff9d
 .rc .more{margin-top:auto;padding-top:12px;font-size:.78rem;color:var(--gold);letter-spacing:.08em}
 #cm .chips .g{border-color:var(--gold);color:var(--gold)}#cm .cwy{margin-bottom:26px}#cm .cwy h3{color:var(--gold)}
 @media(max-width:560px){.rc{grid-template-columns:110px 1fr}}
+.gbtn{background:none;border:1px solid var(--cl);color:var(--ct);border-radius:99px;padding:8px 16px;font:600 .72rem "Space Grotesk";letter-spacing:.24em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s,border-color .25s}.gbtn:hover,.gbtn[aria-expanded=true],.gbtn.on{background:var(--ct);color:var(--cg);border-color:var(--ct)}
+.cgen{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:8px;max-height:38vh;overflow-y:auto;padding:4px 0 2px;scrollbar-width:thin}.cgen[hidden]{display:none}
+.cgen button{background:none;border:1px solid var(--cl);color:var(--cm);border-radius:99px;padding:7px 13px;font:500 .82rem "Space Grotesk";cursor:pointer;transition:background .2s,color .2s,border-color .2s}.cgen button em{font-style:normal;opacity:.55;margin-left:6px;font-size:.72rem}
+.cgen button:hover{color:var(--ct);border-color:var(--ct)}.cgen button[aria-pressed=true]{background:var(--ca);border-color:var(--ca);color:#fff}.cgen button.clr{border-style:dashed}
+.cnt{margin:18px 6vw 0;color:var(--cm);font-size:.85rem;letter-spacing:.08em}
 .ced{display:grid;gap:12px;margin-top:26px;padding:20px;border:1px dashed var(--cl);border-radius:14px}
 .ced label{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--cm)}
 .ced select,.ced textarea{background:transparent;border:1px solid var(--cl);border-radius:10px;color:var(--ct);font:400 1rem "Space Grotesk";padding:10px 12px;outline:none}.ced select{max-width:200px}.ced textarea{min-height:130px;resize:vertical;line-height:1.6}
@@ -376,7 +381,7 @@ html[data-mode=dark] #gate2{--ink:#eef0ff;--mute:rgba(238,240,255,.62);--line:rg
 <button class="side sun" id="gsun" aria-label="Mode soleil"><svg class="sunsvg" viewBox="0 0 200 200" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"><g class="rays" id="grays"></g><circle cx="100" cy="100" r="36"/></svg><b>Soleil</b><small>Clair</small></button>
 <button class="side moon" id="gmoon" aria-label="Mode lune"><svg class="moonsvg" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M138 128A56 56 0 1 1 84 44a46 46 0 0 0 54 84z"/></svg><b>Lune</b><small>Sombre</small></button></div>
 <div id="cine"><div id="cbar"><span class="cb">Cinéma<i>/</i><span id="cname"></span></span><div id="cctl"></div></div>
-<header class="chero" id="chero"></header><div class="ctools" id="ctools"><div class="cp" id="wtabs"><button data-f="all" aria-pressed="true">Tout</button><button data-f="movie" aria-pressed="false">Films</button><button data-f="show" aria-pressed="false">Séries</button></div><input type="search" id="cq" placeholder="Rechercher…" aria-label="Rechercher un film ou une série" autocomplete="off" spellcheck="false"></div>
+<header class="chero" id="chero"></header><div class="ctools" id="ctools"><div class="cp" id="wtabs"><button data-f="all" aria-pressed="true">Tout</button><button data-f="movie" aria-pressed="false">Films</button><button data-f="show" aria-pressed="false">Séries</button></div><input type="search" id="cq" placeholder="Rechercher…" aria-label="Rechercher un film ou une série" autocomplete="off" spellcheck="false"><button id="gbtn" class="gbtn" aria-expanded="false" aria-controls="cgen">Genres</button><div id="cgen" class="cgen" hidden></div></div>
 <main id="cmain"></main><p class="cfoot">Fin de séance</p></div><canvas id="warp"></canvas><canvas id="bh"></canvas><canvas id="dust"></canvas><div id="cm" role="dialog" aria-modal="true" aria-label="Détail"></div>
 <canvas id="flw"></canvas><div id="gate2" role="dialog" aria-label="Choisis ton espace"><video id="gvid" muted loop playsinline preload="auto"></video><video id="gvid2" muted loop playsinline preload="auto"></video><canvas id="gbg"></canvas><div class="gwrap"><div class="gh">Que veux-tu voir ?</div><div class="cards">
 <button class="c3 g" id="pgames" aria-label="Jeux"><span class="stt" id="stg"></span><div class="art"><svg viewBox="0 0 64 64"><g class="pad"><path d="M21 17h22c6 0 9.5 3.6 11.4 10.6l3.6 13c1.4 5-.9 9.4-5.6 9.4-3 0-4.9-1.4-6.9-3.9L42 42H22l-3.5 3.9c-2 2.5-3.9 3.9-6.9 3.9C6.9 49.8 4.6 45.4 6 40.4l3.6-13C11.5 20.6 15 17 21 17z"/><path d="M22 27v10M17 32h10"/><circle cx="42.5" cy="29.5" r="1.9" fill="currentColor"/><circle cx="47.5" cy="34.5" r="1.9" fill="currentColor"/><circle cx="37.5" cy="34.5" r="1.9" fill="currentColor"/><circle cx="42.5" cy="39.5" r="1.9" fill="currentColor"/></g></svg></div><div class="rw"><b class="t">Jeux</b><div class="sb">Heures, succès, 100 %</div><span class="go">Entrer →</span></div></button>
@@ -561,8 +566,8 @@ const wnote=w=>(WN[w.id]&&WN[w.id].comment)||"";
 if(DEMO){const RW={"Arcane":"Une claque visuelle et une écriture qui ne triche jamais. Je l'ai finie d'une traite et je la recommande à tout le monde.","Interstellar":"Un film qui m'a marqué : la musique, l'émotion, l'ampleur. À voir sur le plus grand écran possible.","Blade Runner 2049":"Chaque plan est un tableau. Lent, mais hypnotique du début à la fin.","Dune : Deuxième partie":"L'image, le son et l'échelle sont écrasants. Un grand moment de cinéma."};WL.forEach(w=>{if(RW[w.title]){w.rc=1;w.rw=RW[w.title]}})}
 const isreco=w=>!w.playing&&!inprog(w)&&((WN[w.id]&&WN[w.id].reco)||(DEMO&&w.rc&&!WN[w.id]));
 const wwhy=w=>(WN[w.id]&&WN[w.id].why)||(DEMO&&!WN[w.id]&&w.rw)||"";
-const inprog=w=>w.playing||w.type==="show"&&w.episodes_total>0&&(w.episodes_watched||0)>0&&(w.episodes_watched||0)<w.episodes_total&&!(WN[w.id]&&WN[w.id].done);
-let wF="all",wQ="";const WD=new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"long",year:"numeric"});
+const inprog=w=>w.playing||w.type==="show"&&w.episodes_total>0&&(w.episodes_watched||0)>0&&(w.episodes_watched||0)<w.episodes_total&&!(WN[w.id]&&WN[w.id].done)&&(w.episodes_watched||0)/w.episodes_total<.9&&!(w.last_watched&&Date.now()/1000-w.last_watched>120*86400);
+let wF="all",wQ="";const wG=new Set();const WD=new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"long",year:"numeric"});
 const wdate=w=>w.last_watched?WD.format(new Date(w.last_watched*1000)):"";
 const wimg=w=>w.poster?'<img src="'+esc(w.poster)+'" alt="" loading="lazy" draggable="false">':'<span class="np" style="--h:'+hueFromString(w.title)+'">'+esc(w.title)+'</span>';
 function pcard(w,i){const sh=w.type==="show",tot=sh&&w.episodes_total?w.episodes_total:0,ew=w.episodes_watched||0,pct=tot?Math.min(100,Math.round(ew/tot*100)):0;
@@ -570,10 +575,14 @@ function pcard(w,i){const sh=w.type==="show",tot=sh&&w.episodes_total?w.episodes
 function rcard(w){const sh=w.type==="show",tot=sh&&w.episodes_total?w.episodes_total:0,ew=w.episodes_watched||0,y=wwhy(w);return '<button class="rc" data-id="'+esc(w.id)+'"><div class="pi">'+wimg(w)+'</div><div class="tx"><div class="k">★ Recommandé'+(w.rating?'<i>'+w.rating+'/10</i>':'')+'</div><h4>'+esc(w.title)+'</h4><div class="m">'+(sh?"Série":"Film")+(w.year?" · "+w.year:"")+(sh&&ew?" · "+ew+(tot?" / "+tot:"")+" ép.":"")+'</div>'+(y?'<p class="why">'+esc(y)+'</p>':'')+'<span class="more">'+(y?"Lire pourquoi →":"Voir la fiche →")+'</span></div></button>'}
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");cio.unobserve(e.target)}}),{threshold:.08});
 function cwatch(){$$("#cmain .cr:not(.in),#cmain .cgrid .pc:not(.in)").forEach(el=>cio.observe(el))}
-function cdraw(){const k=fold(wQ).trim(),M=$("#cmain");
+function genRender(){const P=$("#cgen"),B=$("#gbtn");if(!P)return;const c=new Map();WL.forEach(w=>(w.genres||[]).forEach(g=>c.set(g,(c.get(g)||0)+1)));
+ const L=[...c.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"fr"));
+ P.innerHTML=L.map(x=>'<button data-g="'+esc(x[0])+'" aria-pressed="'+wG.has(x[0])+'">'+esc(x[0])+'<em>'+x[1]+'</em></button>').join("")+(wG.size?'<button class="clr" data-clr="1">Tout effacer</button>':'');
+ B.textContent="Genres"+(wG.size?" · "+wG.size:"");B.classList.toggle("on",wG.size>0);B.style.display=L.length?"":"none"}
+function cdraw(){const k=fold(wQ).trim(),M=$("#cmain");genRender();
  if(!WL.length){M.innerHTML='<p class="cnone">Aucun film ni série pour l’instant.<small>Vérifie trakt_username, trakt_client_id et tmdb_api_key dans config.json, que ton profil Trakt est public, puis lance mise-a-jour.bat.</small></p>';return}
- if(wF!=="all"||k){const l=WL.filter(w=>(wF==="all"||w.type===wF)&&(!k||fold(w.title).includes(k)));
-  M.innerHTML=l.length?'<div class="cgrid">'+l.map(pcard).join("")+'</div>':'<p class="cnone">Rien ne correspond.<small>Essaie un autre titre.</small></p>';cwatch();return}
+ if(wF!=="all"||k||wG.size){const l=WL.filter(w=>(wF==="all"||w.type===wF)&&(!k||fold(w.title).includes(k))&&[...wG].every(g=>(w.genres||[]).includes(g)));
+  M.innerHTML=l.length?(wG.size?'<p class="cnt">'+l.length+" "+(l.length>1?"résultats":"résultat")+" · "+[...wG].map(esc).join(" + ")+'</p>':'')+'<div class="cgrid">'+l.map(pcard).join("")+'</div>':'<p class="cnone">Rien ne correspond.<small>Essaie un autre titre.</small></p>';cwatch();return}
  const sh=WL.filter(w=>w.type==="show"),mv=WL.filter(w=>w.type==="movie");
  const R=[["Extrêmement recommandé",WL.filter(isreco),1],["Récemment vus",WL.slice(0,20)],["En cours",PL.concat(sh.filter(inprog).filter(w=>!PL.some(p=>p.title===w.title)))],["Coups de cœur",WL.filter(w=>w.rating>=8).sort((a,b)=>b.rating-a.rating)],["Séries",sh],["Films",mv]].filter(r=>r[1].length);
  M.innerHTML='<div class="crows">'+R.map((r,i)=>'<section class="cr'+(r[2]?' rcr':'')+'"><h3><span>'+String(i+1).padStart(2,"0")+'</span>'+r[0]+(r[2]?'<small>Vu en entier</small>':'')+'<em><button data-d="-1" aria-label="Précédent">‹</button><button data-d="1" aria-label="Suivant">›</button></em></h3><div class="rail">'+r[1].map(r[2]?rcard:pcard).join("")+'</div></section>').join("")+'</div>';cwatch()}
@@ -604,6 +613,8 @@ $("#cmain").addEventListener("click",e=>{if(e.target.closest(".cr h3 em button")
 $("#cmain").addEventListener("keydown",e=>{if(e.key==="Enter"){const c=e.target.closest(".pc");if(c)cmOpen(wById(c.dataset.id))}});
 $("#chero").addEventListener("click",e=>{const c=e.target.closest(".hp");if(c)cmOpen(wById(c.dataset.id))});
 $("#wtabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#wtabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));wF=b.dataset.f;cdraw()};
+$("#gbtn").onclick=()=>{const p=$("#cgen"),o=p.hidden;p.hidden=!o;$("#gbtn").setAttribute("aria-expanded",o)};
+$("#cgen").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.clr)wG.clear();else{const g=b.dataset.g;wG.has(g)?wG.delete(g):wG.add(g)}cdraw()});
 $("#cq").addEventListener("input",e=>{wQ=e.target.value;cdraw()});
 $("#cmain").addEventListener("click",e=>{const b=e.target.closest(".cr h3 em button");if(!b)return;const r=b.closest(".cr").querySelector(".rail");r.scrollBy({left:b.dataset.d*r.clientWidth*.8})});
 (()=>{const bar=$("#cbar"),hb=()=>$(".hb"),ht=()=>$(".ht");let tk=false;addEventListener("scroll",()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{tk=false;const y=scrollY;bar.classList.toggle("sc",y>60);if(de.dataset.space!=="films")return;const b=hb(),t=ht();if(b&&y<innerHeight*1.2)b.style.translate="0 "+y*.22+"px";if(t&&y<innerHeight)t.style.translate="0 "+(-y*.12)+"px"})},{passive:true})})();
