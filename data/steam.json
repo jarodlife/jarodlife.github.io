@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796187913,
+  "generated_at": 1796213844,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34979,17 +34979,6 @@
       "source": "non_steam"
     },
     {
-      "shortcut_id": "playnite-a3dd8b2e-cf1d-4133-a577-63b3571b2cac",
-      "name": "Legends of Runeterra",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/a39617f5b7584a1672bfc3380ae6d781.png",
-      "last_play_time": null,
-      "playtime_minutes": 0,
-      "completion_percent": 0,
-      "launcher": "Riot Games",
-      "playtime_approx": true,
-      "source": "non_steam"
-    },
-    {
       "shortcut_id": "playnite-66fed4de-1748-43df-9b00-c9754e626ebc",
       "name": "Vampyr",
       "cover_url": "https://cdn2.steamgriddb.com/grid/ada98a4eb84755953f86a4ea7521a78f.jpg",
@@ -34997,6 +34986,17 @@
       "playtime_minutes": 0,
       "completion_percent": 0,
       "launcher": "Epic",
+      "playtime_approx": true,
+      "source": "non_steam"
+    },
+    {
+      "shortcut_id": "playnite-a3dd8b2e-cf1d-4133-a577-63b3571b2cac",
+      "name": "Legends of Runeterra",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/a39617f5b7584a1672bfc3380ae6d781.png",
+      "last_play_time": null,
+      "playtime_minutes": 0,
+      "completion_percent": 0,
+      "launcher": "Riot Games",
       "playtime_approx": true,
       "source": "non_steam"
     },
