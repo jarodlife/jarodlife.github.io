@@ -130,6 +130,14 @@ html[data-mode=light] .mq{background:rgba(14,3,28,.55)}
 html[data-mode=light] .srch,html[data-mode=light] .tabs button{background:rgba(16,5,32,.5)}
 html[data-mode=light] .tabs button[aria-pressed="true"]{background:var(--text);color:#2a0830;text-shadow:none}
 html[data-mode=light] nav button,html[data-mode=light] .modebtn,html[data-mode=light] .sndbtn{background:rgba(16,5,32,.45)}
+.snd{position:relative;flex:none}.vpop{position:absolute;right:0;top:100%;padding-top:10px;display:none;z-index:50}.snd:hover .vpop,.snd:focus-within .vpop{display:block}@media(hover:none){.vpop{display:block;position:static;padding:0}.snd{display:flex;align-items:center;gap:8px}}
+.vbox{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:99px;border:1px solid var(--line);background:rgba(16,5,32,.82);backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.vbox output{min-width:2.2ch;text-align:right;font-size:.8rem;font-variant-numeric:tabular-nums;color:var(--mute)}
+#vol{-webkit-appearance:none;appearance:none;width:130px;height:4px;border-radius:99px;background:rgba(255,255,255,.28);outline:none;cursor:pointer;margin:0}
+#vol::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--teal);border:0;box-shadow:0 0 0 4px rgba(255,255,255,.12);transition:transform .15s}
+#vol::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--teal);border:0}
+#vol:hover::-webkit-slider-thumb{transform:scale(1.2)}
+.sec[hidden]{display:none}.wlast{color:var(--mute);margin:-6px 0 18px}.wlast b{color:var(--text)}.wp{display:block;height:4px;border-radius:99px;background:rgba(255,255,255,.22);margin:6px 0 2px;overflow:hidden}.wp i{display:block;height:100%;background:var(--teal);border-radius:99px}
 #night{position:fixed;inset:0;width:100%;height:100%;z-index:-3;display:none}
 html:not(.nogate){overflow:hidden}html.nogate #gate{display:none}
 #gate{position:fixed;inset:0;z-index:1000;display:flex;color:#fff;font-family:"Bricolage Grotesque",system-ui,sans-serif}
@@ -189,7 +197,7 @@ html:not(.nogate){overflow:hidden}html.nogate #gate{display:none}
     <button class="av" id="av" aria-label="Changer la photo de profil"><div class="pic" id="pic">T</div></button>
     <input type="file" id="file" accept="image/*" hidden>
     <div><h1>TonPseudo</h1><p id="sub"></p></div>
-    <nav id="nav"><button data-to="dernier">Dernier jeu</button><button data-to="classement">Classements</button><button data-to="cent">100 %</button><button data-to="grille">Ma grille</button><button data-to="biblio">Bibliothèque</button><button data-to="apropos">À propos</button></nav><button class="modebtn" id="mode" aria-label="Changer d’ambiance" title="Soleil / Lune"></button><button class="sndbtn" id="snd" aria-label="Musique" aria-pressed="true" title="Musique"></button>
+    <nav id="nav"><button data-to="dernier">Dernier jeu</button><button data-to="classement">Classements</button><button data-to="cent">100 %</button><button data-to="grille">Ma grille</button><button data-to="biblio">Bibliothèque</button><button data-to="films" id="navfilms" hidden>Films &amp; séries</button><button data-to="apropos">À propos</button></nav><button class="modebtn" id="mode" aria-label="Changer d’ambiance" title="Soleil / Lune"></button><div class="snd"><button class="sndbtn" id="snd" aria-label="Musique" aria-pressed="true" title="Musique"></button><div class="vpop"><div class="vbox"><input type="range" id="vol" min="0" max="100" step="1" value="35" aria-label="Volume de la musique"><output id="volv">35</output></div></div></div>
     
   </header>
 
@@ -219,6 +227,7 @@ html:not(.nogate){overflow:hidden}html.nogate #gate{display:none}
       <input type="search" id="q" class="srch" placeholder="Rechercher un jeu…" aria-label="Rechercher un jeu" autocomplete="off" spellcheck="false"></div>
     <div class="grid" id="grid"></div>
   </section>
+<section class='sec' id='films' hidden><div class='head'><h2>Films &amp; séries</h2><div class='tabs' id='wtabs'><button data-f='all' aria-pressed='true'>Tous</button><button data-f='movie' aria-pressed='false'>Films</button><button data-f='show' aria-pressed='false'>Séries</button></div><input type='search' id='wq' class='srch' placeholder='Rechercher un film ou une série…' aria-label='Rechercher un film ou une série' autocomplete='off' spellcheck='false'></div><p class='wlast' id='wlast'></p><div class='grid' id='wgrid'></div></section>
 <section class='sec' id='apropos'><div class='head'><h2>À propos de moi</h2><div class='tabs'><button id='edit2' aria-pressed='false' hidden>Modifier</button></div></div><div class='glass ab' id='ab'></div></section>
 </div>
 <dialog id='pdlg'><button class='x' aria-label='Fermer' onclick='pdlg.close()'>×</button><div class='pp'><h3>Choisir un jeu</h3><div class='cu'><b>Un jeu que je n’ai pas</b><input type='text' id='cut' placeholder='Titre du jeu' maxlength='80'><input type='file' id='cui' accept='image/*'><small id='cus'>Image facultative (jaquette du jeu).</small><label><input type='checkbox' id='cu100'> Ajouter aussi à mes jeux 100 % (il reste même si je retire la case)</label><div class='tabs' style='margin:0'><button id='cuok'>Mettre dans la case</button></div></div><div class='grid' id='pgrid'></div><div class='tabs' style='margin:16px 0 0'><button id='clr'>Vider la case</button><button id='del'>Supprimer la case</button></div></div></dialog>
@@ -256,7 +265,7 @@ async function loadRealData(){
   const sd=await sres.json();
   let ud={};
   try{const ures=await fetch('data/user.json',{cache:'no-store'});if(ures.ok)ud=await ures.json()}catch(e){}
-  return {G:buildGFromData(sd,ud),userData:ud,profile:sd.profile||{}};
+  return {G:buildGFromData(sd,ud),userData:ud,profile:sd.profile||{},watch:sd.watch||null};
 }
 const SAMPLE_G=[
 {t:"Hades",s:"steam",h:142,d:0,a:[38,49],r:5,h2:330,v:"Chaque mort donne envie de relancer une run. Les dialogues sont une merveille."},
@@ -270,10 +279,10 @@ const SAMPLE_G=[
 {t:"Stardew Valley",s:"steam",h:120,d:30,a:[40,49],r:4,h2:110,v:"Le jeu parfait pour décompresser le soir."},
 {t:"Portal 2",s:"steam",h:12,d:60,a:[51,51],r:5,h2:180,v:"Un classique. Le coop est aussi bon que la campagne."}
 ];
-let G=SAMPLE_G, usingSample=true, REMOTE_USER=null, REMOTE_PROFILE=null;
+let G=SAMPLE_G, usingSample=true, REMOTE_USER=null, REMOTE_PROFILE=null, REMOTE_WATCH=null;
 try{
   const real=await loadRealData();
-  if(real.G&&real.G.length){G=real.G;usingSample=false;REMOTE_USER=real.userData;REMOTE_PROFILE=real.profile}
+  if(real.G&&real.G.length){G=real.G;usingSample=false;REMOTE_USER=real.userData;REMOTE_PROFILE=real.profile;REMOTE_WATCH=real.watch}
 }catch(e){console.warn('[site] data/steam.json indisponible, affichage des données d’exemple.',e)}
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
 const when=d=>d>=1000?"Ancien jeu":d===0?"Aujourd’hui":d===1?"Hier":"Il y a "+d+" jours";
@@ -327,6 +336,20 @@ let curF="all",qry="";
 const fold=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function draw(f,now){curF=f;const k=fold(qry).trim(),list=rec.filter(g=>(f==="all"||g.s===f)&&(!k||fold(g.t).includes(k)));$("#grid").innerHTML=list.length?list.map((g,i)=>card(g,i,0)).join(""):'<p class="none">Aucun jeu trouvé pour « '+esc(qry.trim())+' ».</p>';watch();if(now)requestAnimationFrame(()=>$$("#grid .rv").forEach(e=>e.classList.add("in")))}
 $("#q").addEventListener("input",e=>{qry=e.target.value;draw(curF,1)});
+/* Films & séries (Trakt / Nuvio) */
+const WL=(REMOTE_WATCH&&Array.isArray(REMOTE_WATCH.items))?REMOTE_WATCH.items:[];
+let wF="all",wQ="";const WD=new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"short",year:"numeric"});
+const wdate=w=>w.last_watched?WD.format(new Date(w.last_watched*1000)):"";
+function wcard(w,i){const sh=w.type==="show",tot=sh&&w.episodes_total?w.episodes_total:0,ew=w.episodes_watched||0,pct=tot?Math.min(100,Math.round(ew/tot*100)):0;
+ const main=sh?(tot?ew+" / "+tot+" ép.":ew+" ép."):(w.plays>1?"Vu "+w.plays+" fois":"Vu");
+ const sub=(wdate(w)?"Vu le "+wdate(w):"")+(w.rating?" · ★ "+w.rating+"/10":"");
+ return `<div class="card rv" style="--d:${(i%6)*70}ms"><div class="tilt">${cover({t:esc(w.title),img:w.poster,h2:hueFromString(w.title)})}</div><div class="meta"><b>${main}</b>${sh&&tot?`<span class="wp"><i style="width:${pct}%"></i></span>`:""}<div>${sub}</div><span class="tag ${sh?"s":""}">${sh?"Série":"Film"}${w.year?" · "+w.year:""}</span></div></div>`}
+function wdraw(now){const k=fold(wQ).trim(),list=WL.filter(w=>(wF==="all"||w.type===wF)&&(!k||fold(w.title).includes(k)));
+ $("#wgrid").innerHTML=list.length?list.map(wcard).join(""):'<p class="none">Aucun résultat'+(k?' pour « '+esc(wQ.trim())+' »':'')+'.</p>';watch();if(now)requestAnimationFrame(()=>$$("#wgrid .rv").forEach(e=>e.classList.add("in")))}
+function winit(){if(!WL.length)return;$("#films").hidden=false;$("#navfilms").hidden=false;const l=WL[0];$("#wlast").innerHTML="Dernier visionnage : <b>"+esc(l.title)+"</b>"+(wdate(l)?" · "+wdate(l):"")+" — "+WL.filter(x=>x.type==="movie").length+" films, "+WL.filter(x=>x.type==="show").length+" séries";wdraw()}
+$("#wtabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#wtabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));wF=b.dataset.f;wdraw(1)};
+$("#wq").addEventListener("input",e=>{wQ=e.target.value;wdraw(1)});
+
 $("#tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw(b.dataset.f,1)};
 $("#biblio").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openCard(c)});
 $("#done").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openCard(c)});
@@ -371,6 +394,7 @@ $("#file").onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Imag
 
 /* Ma grille : cases choisies par toi, enregistrées automatiquement */
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+winit();
 let cells=['Jeu préféré','Meilleure histoire','Meilleure ambiance','Meilleur en multi','Le plus rageant','Mon coup de cœur','Le plus beau','Meilleure musique','Le plus long','Le plus relaxant'].map((c,i)=>({c,g:['Hades','Elden Ring','Hollow Knight','Minecraft','Valorant','Balatro','Celeste','Stardew Valley','Portal 2','Rocket League'][i]||null})),editing=false,pick=-1;
 if(REMOTE_USER&&Array.isArray(REMOTE_USER.grid)&&REMOTE_USER.grid.length)cells=REMOTE_USER.grid.map(x=>({c:x.c,g:x.g||null,custom:x.custom||null}));
 try{const s=JSON.parse(localStorage.getItem('grid')||'null');if(s)cells=s}catch(e){}
@@ -490,7 +514,8 @@ function setBg(dark,init){
  vid.oncanplay=()=>{vid.style.display="block";(dark?nc:cv).style.display="none";nOn=false;stopBg=true;vid.play().catch(()=>{})};
  vid.src=dark?NIGHT:VIDEO}
 /* Musique de fond : The Journey (clair) / Ether (sombre). Le navigateur exige un clic avant de jouer du son. */
-const VOL=.35,MUS={light:"musique-claire.mp3",dark:"musique-sombre.mp3"},au=new Audio();au.loop=true;au.volume=0;au.preload="auto";
+let VOL=.35;try{const v=parseFloat(localStorage.getItem("vol"));if(v>=0&&v<=1)VOL=v}catch(e){}
+const MUS={light:"musique-claire.mp3",dark:"musique-sombre.mp3"},au=new Audio();au.loop=true;au.volume=0;au.preload="auto";
 const sndOn=()=>{try{return localStorage.getItem("snd")!=="off"}catch(e){return true}};
 let fadeT=null;
 function fade(to,ms,done){clearInterval(fadeT);const from=au.volume,t0=performance.now();fadeT=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(fadeT);done&&done()}},40)}
@@ -501,6 +526,9 @@ function music(dark){const src=dark?MUS.dark:MUS.light;
  if(au.getAttribute("data-src")===src){if(au.paused)start();return}
  const swap=()=>{au.setAttribute("data-src",src);au.src=src;au.currentTime=0;start()};
  if(!au.paused&&au.volume>0)fade(0,500,()=>{au.pause();swap()});else swap()}
+const volEl=$("#vol"),volOut=$("#volv");volEl.value=Math.round(VOL*100);volOut.textContent=volEl.value;
+volEl.addEventListener("input",()=>{VOL=volEl.value/100;volOut.textContent=volEl.value;try{localStorage.setItem("vol",String(VOL))}catch(e){}
+ if(!au.paused){clearInterval(fadeT);au.volume=VOL}else if(sndOn())music(de.dataset.mode==="dark")});
 $("#snd").onclick=()=>{let on=sndOn();try{localStorage.setItem("snd",on?"off":"on")}catch(e){}
  if(on){fade(0,400,()=>{au.pause();sndUi()});$("#snd").setAttribute("aria-pressed","false")}else music(de.dataset.mode==="dark")};
 const gate=$("#gate"),wipe=$("#wipe");
