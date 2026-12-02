@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796243931,
+  "generated_at": 1796244275,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,99 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-200981",
+        "type": "show",
+        "title": "La Petite Fille sous la neige",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/cBYOEBmtfKBCOQy0u44MU8jjcDy.jpg",
+        "overview": "Lorsqu'une petite fille disparaît à Málaga, une jeune journaliste déterminée à découvrir la vérité risque tout pour aider sa famille à savoir ce qui s'est passé.",
+        "genres": [
+          "Crime",
+          "Mystère"
+        ],
+        "runtime": null,
+        "plays": 12,
+        "last_watched": 1796244060,
+        "rating": null,
+        "episodes_watched": 12,
+        "episodes_total": 12
+      },
+      {
+        "id": "show-152108",
+        "type": "show",
+        "title": "Daybreak",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/AbnOGmAe7harXNwRAz7XywpHr8F.jpg",
+        "overview": "Menant une existence de rêve dans un Los Angeles post-apocalyptique, un lycéen cherche la fille de ses rêves tout en déjouant des Goules abruties et des gangs sans pitié.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Action & Adventure"
+        ],
+        "runtime": null,
+        "plays": 10,
+        "last_watched": 1796244060,
+        "rating": null,
+        "episodes_watched": 10,
+        "episodes_total": 10
+      },
+      {
+        "id": "show-168808",
+        "type": "show",
+        "title": "Archive 81",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/l1jeSEm6a88GFcLzlHQr60D0dOi.jpg",
+        "overview": "D'après le podcast éponyme créé par Marc Sollinger et Daniel Powell.\n\nL'archiviste Dan Turner s'attelle à la restauration d'une collection de cassettes vidéo endommagées du début des années 90. Il découvre alors le travail d'une documentariste qui enquêtait sur une dangereuse secte. Dan est convaincu qu'il peut sauver cette dernière de la fin terrifiante qu'elle a connue 25 ans plus tôt...",
+        "genres": [
+          "Drame",
+          "Mystère",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796244000,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
+        "id": "show-188024",
+        "type": "show",
+        "title": "Devil in Ohio",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/AsdjYB61U8zVAsEyQgOebAjCoUN.jpg",
+        "overview": "Déterminée à protéger une jeune patiente évadée d'une mystérieuse secte, une psychiatre la recueille chez elle et, ce faisant, met sa propre famille et sa vie en danger.",
+        "genres": [
+          "Crime",
+          "Drame",
+          "Mystère"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796244000,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
+        "id": "show-192936",
+        "type": "show",
+        "title": "The 8 Show",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/nBoRsNiXHjWUdvQdAZWTR9unPPv.jpg",
+        "overview": "Huit personnes piégées dans un mystérieux immeuble de huit étages participent à une émission tentante mais dangereuse dans laquelle leurs gains augmentent avec le temps.",
+        "genres": [
+          "Mystère",
+          "Comédie",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796243940,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
         "id": "show-145772",
         "type": "show",
         "title": "The Society",
@@ -36319,25 +36412,6 @@
         "episodes_total": 8
       },
       {
-        "id": "show-174331",
-        "type": "show",
-        "title": "My Name",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/ncAKKmr1sfFhQvn6LeGTY2QBge.jpg",
-        "overview": "Jiwoo se rapproche d'un cartel de la drogue et intègre la police afin d'enquêter sur la mort de son père. Sa quête de vengeance sera jalonnée de douloureuses vérités.",
-        "genres": [
-          "Crime",
-          "Drame",
-          "Mystère"
-        ],
-        "runtime": 50,
-        "plays": 8,
-        "last_watched": 1796243760,
-        "rating": null,
-        "episodes_watched": 8,
-        "episodes_total": 8
-      },
-      {
         "id": "show-194269",
         "type": "show",
         "title": "Bienvenue à Eden",
@@ -36355,6 +36429,25 @@
         "rating": null,
         "episodes_watched": 16,
         "episodes_total": 16
+      },
+      {
+        "id": "show-174331",
+        "type": "show",
+        "title": "My Name",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/ncAKKmr1sfFhQvn6LeGTY2QBge.jpg",
+        "overview": "Jiwoo se rapproche d'un cartel de la drogue et intègre la police afin d'enquêter sur la mort de son père. Sa quête de vengeance sera jalonnée de douloureuses vérités.",
+        "genres": [
+          "Crime",
+          "Drame",
+          "Mystère"
+        ],
+        "runtime": 50,
+        "plays": 8,
+        "last_watched": 1796243760,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
       },
       {
         "id": "show-161830",
@@ -36524,25 +36617,6 @@
         "episodes_total": 16
       },
       {
-        "id": "show-190673",
-        "type": "show",
-        "title": "Le Cabinet de curiosités de Guillermo del Toro",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/um2u0Vsz4GVFUV3N3EEUh9qCULO.jpg",
-        "overview": "Dans Le Cabinet de curiosités de Guillermo del Toro, le réalisateur, créateur, producteur exécutif et coshowrunner a rassemblé une collection d'histoires inédites et de référence qui remettent en question notre vision traditionnelle de l'horreur. Tour à tour macabres, magiques, gothiques, grotesques ou tout simplement effrayants, ces huit contes aussi sophistiqués que sinistres (dont deux histoires originales de Guillermo del Toro) prennent vie entre les mains d'une équipe d'auteurs et de réalisateurs choisis personnellement par le réalisateur mexicain.",
-        "genres": [
-          "Drame",
-          "Mystère",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": null,
-        "plays": 8,
-        "last_watched": 1796243280,
-        "rating": null,
-        "episodes_watched": 8,
-        "episodes_total": 8
-      },
-      {
         "id": "show-202845",
         "type": "show",
         "title": "FUBAR",
@@ -36562,22 +36636,23 @@
         "episodes_total": 16
       },
       {
-        "id": "show-173337",
+        "id": "show-190673",
         "type": "show",
-        "title": "1883",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/3VSB4OPwPBs6TJPwx0nZqlaEdsz.jpg",
-        "overview": "Suivez la famille Dutton dans son voyage vers l'ouest, à travers les grandes plaines, vers le dernier bastion de l'Amérique sauvage. Un récit brutal de l'expansion de l'Ouest, et une étude intense d'une famille fuyant la pauvreté pour chercher un avenir meilleur dans la terre promise de l'Amérique : le Montana.",
+        "title": "Le Cabinet de curiosités de Guillermo del Toro",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/um2u0Vsz4GVFUV3N3EEUh9qCULO.jpg",
+        "overview": "Dans Le Cabinet de curiosités de Guillermo del Toro, le réalisateur, créateur, producteur exécutif et coshowrunner a rassemblé une collection d'histoires inédites et de référence qui remettent en question notre vision traditionnelle de l'horreur. Tour à tour macabres, magiques, gothiques, grotesques ou tout simplement effrayants, ces huit contes aussi sophistiqués que sinistres (dont deux histoires originales de Guillermo del Toro) prennent vie entre les mains d'une équipe d'auteurs et de réalisateurs choisis personnellement par le réalisateur mexicain.",
         "genres": [
           "Drame",
-          "Western"
+          "Mystère",
+          "Science-Fiction & Fantastique"
         ],
         "runtime": null,
-        "plays": 10,
-        "last_watched": 1796243220,
+        "plays": 8,
+        "last_watched": 1796243280,
         "rating": null,
-        "episodes_watched": 10,
-        "episodes_total": 10
+        "episodes_watched": 8,
+        "episodes_total": 8
       },
       {
         "id": "show-233619",
@@ -36597,6 +36672,24 @@
         "rating": null,
         "episodes_watched": 9,
         "episodes_total": 9
+      },
+      {
+        "id": "show-173337",
+        "type": "show",
+        "title": "1883",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/3VSB4OPwPBs6TJPwx0nZqlaEdsz.jpg",
+        "overview": "Suivez la famille Dutton dans son voyage vers l'ouest, à travers les grandes plaines, vers le dernier bastion de l'Amérique sauvage. Un récit brutal de l'expansion de l'Ouest, et une étude intense d'une famille fuyant la pauvreté pour chercher un avenir meilleur dans la terre promise de l'Amérique : le Montana.",
+        "genres": [
+          "Drame",
+          "Western"
+        ],
+        "runtime": null,
+        "plays": 10,
+        "last_watched": 1796243220,
+        "rating": null,
+        "episodes_watched": 10,
+        "episodes_total": 10
       },
       {
         "id": "show-162098",
@@ -36800,25 +36893,6 @@
         "episodes_total": 14
       },
       {
-        "id": "show-137198",
-        "type": "show",
-        "title": "Umbrella Academy",
-        "year": 2019,
-        "poster": "https://image.tmdb.org/t/p/w342/gSH9wPI2CRx6nwpmUjrvbXAXH4D.jpg",
-        "overview": "Réunis à la mort de leur père, des frères et sœurs aux pouvoirs extraordinaires découvrent des secrets de famille traumatisants et une terrible menace qui plane sur l'humanité.",
-        "genres": [
-          "Action & Adventure",
-          "Science-Fiction & Fantastique",
-          "Drame"
-        ],
-        "runtime": null,
-        "plays": 36,
-        "last_watched": 1796242920,
-        "rating": null,
-        "episodes_watched": 36,
-        "episodes_total": 36
-      },
-      {
         "id": "show-97548",
         "type": "show",
         "title": "One-Punch Man",
@@ -36831,6 +36905,25 @@
           "Action & Adventure"
         ],
         "runtime": 24,
+        "plays": 36,
+        "last_watched": 1796242920,
+        "rating": null,
+        "episodes_watched": 36,
+        "episodes_total": 36
+      },
+      {
+        "id": "show-137198",
+        "type": "show",
+        "title": "Umbrella Academy",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/gSH9wPI2CRx6nwpmUjrvbXAXH4D.jpg",
+        "overview": "Réunis à la mort de leur père, des frères et sœurs aux pouvoirs extraordinaires découvrent des secrets de famille traumatisants et une terrible menace qui plane sur l'humanité.",
+        "genres": [
+          "Action & Adventure",
+          "Science-Fiction & Fantastique",
+          "Drame"
+        ],
+        "runtime": null,
         "plays": 36,
         "last_watched": 1796242920,
         "rating": null,
@@ -37007,23 +37100,23 @@
         "episodes_total": 22
       },
       {
-        "id": "show-104439",
+        "id": "show-46003",
         "type": "show",
-        "title": "Stranger Things",
-        "year": 2016,
-        "poster": "https://image.tmdb.org/t/p/w342/iGZkjG3BDTuWsWu9Cdmh2jh3q7d.jpg",
-        "overview": "Quand un jeune garçon disparaît, une petite ville découvre une affaire mystérieuse, des expériences secrètes, des forces surnaturelles terrifiantes... et une fillette.",
+        "title": "Naruto",
+        "year": 2002,
+        "poster": "https://image.tmdb.org/t/p/w342/mLoI2Zto2JYUvSB8PpqvZIV7vWj.jpg",
+        "overview": "Dans le village de Konoha vit Naruto, un jeune garçon détesté et craint des villageois du fait qu'il détienne en lui Kyuubi (démon renard à neuf queues) d'une incroyable force, qui a tué un grand nombre de personnes. Le ninja le plus puissant de Konoha à l'époque, le quatrième Hokage, Minato Namikaze, réussit à sceller ce démon dans le corps de Naruto. Malheureusement il y laissa la vie.\n\nC'est ainsi que douze ans plus tard, Naruto rêve de devenir le plus grand Hokage de Konoha afin que tous le reconnaissent à sa juste valeur. Mais la route pour devenir Hokage est très longue et Naruto sera confronté à un bon nombre d'épreuves et devra affronter de nombreux ennemis pour atteindre son but !",
         "genres": [
+          "Animation",
           "Action & Adventure",
-          "Mystère",
           "Science-Fiction & Fantastique"
         ],
-        "runtime": null,
-        "plays": 42,
+        "runtime": 24,
+        "plays": 220,
         "last_watched": 1796242800,
         "rating": null,
-        "episodes_watched": 42,
-        "episodes_total": 42
+        "episodes_watched": 220,
+        "episodes_total": 220
       },
       {
         "id": "show-69829",
@@ -37083,23 +37176,23 @@
         "episodes_total": 59
       },
       {
-        "id": "show-46003",
+        "id": "show-104439",
         "type": "show",
-        "title": "Naruto",
-        "year": 2002,
-        "poster": "https://image.tmdb.org/t/p/w342/mLoI2Zto2JYUvSB8PpqvZIV7vWj.jpg",
-        "overview": "Dans le village de Konoha vit Naruto, un jeune garçon détesté et craint des villageois du fait qu'il détienne en lui Kyuubi (démon renard à neuf queues) d'une incroyable force, qui a tué un grand nombre de personnes. Le ninja le plus puissant de Konoha à l'époque, le quatrième Hokage, Minato Namikaze, réussit à sceller ce démon dans le corps de Naruto. Malheureusement il y laissa la vie.\n\nC'est ainsi que douze ans plus tard, Naruto rêve de devenir le plus grand Hokage de Konoha afin que tous le reconnaissent à sa juste valeur. Mais la route pour devenir Hokage est très longue et Naruto sera confronté à un bon nombre d'épreuves et devra affronter de nombreux ennemis pour atteindre son but !",
+        "title": "Stranger Things",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/iGZkjG3BDTuWsWu9Cdmh2jh3q7d.jpg",
+        "overview": "Quand un jeune garçon disparaît, une petite ville découvre une affaire mystérieuse, des expériences secrètes, des forces surnaturelles terrifiantes... et une fillette.",
         "genres": [
-          "Animation",
           "Action & Adventure",
+          "Mystère",
           "Science-Fiction & Fantastique"
         ],
-        "runtime": 24,
-        "plays": 220,
+        "runtime": null,
+        "plays": 42,
         "last_watched": 1796242800,
         "rating": null,
-        "episodes_watched": 220,
-        "episodes_total": 220
+        "episodes_watched": 42,
+        "episodes_total": 42
       },
       {
         "id": "show-59660",
@@ -37211,23 +37304,23 @@
         "episodes_total": null
       },
       {
-        "id": "show-146518",
+        "id": "show-146522",
         "type": "show",
-        "title": "WandaVision",
+        "title": "What If...?",
         "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/AXnCR7WE8BKlzsabQtUITySChn.jpg",
-        "overview": "Trois semaines après la fin des évènements liés à Thanos, Wanda Maximoff est dévastée par la mort de son compagnon, le synthézoïde Vision.  Elle se rend alors dans la petite ville de Westview dans le New Jersey, où Vision et elle avaient l'intention de s'installer, et y crée un univers fictif dans lequel elle contrôle l'esprit de tous les habitants.  Elle y développe un univers de sitcom dont chaque épisode avance d'une décennie à partir des années 1950, et y fait revivre Vision, avec qui elle a des jumeaux, Tommy et Billy.",
+        "poster": "https://image.tmdb.org/t/p/w342/mj98hl3XsRcxYdw99arNavsSBDP.jpg",
+        "overview": "Une anthologie animée sur des réalités alternatives de l'univers Marvel…",
         "genres": [
-          "Science-Fiction & Fantastique",
-          "Mystère",
-          "Drame"
+          "Animation",
+          "Action & Adventure",
+          "Science-Fiction & Fantastique"
         ],
         "runtime": null,
-        "plays": 9,
+        "plays": 26,
         "last_watched": 1796242200,
         "rating": null,
-        "episodes_watched": 9,
-        "episodes_total": 9
+        "episodes_watched": 26,
+        "episodes_total": 26
       },
       {
         "id": "show-170566",
@@ -37267,23 +37360,23 @@
         "episodes_total": 9
       },
       {
-        "id": "show-146522",
+        "id": "show-146518",
         "type": "show",
-        "title": "What If...?",
+        "title": "WandaVision",
         "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/mj98hl3XsRcxYdw99arNavsSBDP.jpg",
-        "overview": "Une anthologie animée sur des réalités alternatives de l'univers Marvel…",
+        "poster": "https://image.tmdb.org/t/p/w342/AXnCR7WE8BKlzsabQtUITySChn.jpg",
+        "overview": "Trois semaines après la fin des évènements liés à Thanos, Wanda Maximoff est dévastée par la mort de son compagnon, le synthézoïde Vision.  Elle se rend alors dans la petite ville de Westview dans le New Jersey, où Vision et elle avaient l'intention de s'installer, et y crée un univers fictif dans lequel elle contrôle l'esprit de tous les habitants.  Elle y développe un univers de sitcom dont chaque épisode avance d'une décennie à partir des années 1950, et y fait revivre Vision, avec qui elle a des jumeaux, Tommy et Billy.",
         "genres": [
-          "Animation",
-          "Action & Adventure",
-          "Science-Fiction & Fantastique"
+          "Science-Fiction & Fantastique",
+          "Mystère",
+          "Drame"
         ],
         "runtime": null,
-        "plays": 26,
+        "plays": 9,
         "last_watched": 1796242200,
         "rating": null,
-        "episodes_watched": 26,
-        "episodes_total": 26
+        "episodes_watched": 9,
+        "episodes_total": 9
       },
       {
         "id": "show-151840",
