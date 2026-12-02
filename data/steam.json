@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796228885,
+  "generated_at": 1796236403,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34197,8 +34197,8 @@
           "api_name": "ACHIEVEMENT_035",
           "display_name": "Starter Deck",
           "description": "Collect 5 Baseball Cards",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796236117,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/38c77cc2858b5e07c3fe78f68a85b4a0fbf44365.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/09284124f9bbdb65b9f5a99f431f8f72d643f18a.jpg"
         },
@@ -34311,7 +34311,7 @@
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 9,
+      "achievements_unlocked": 10,
       "achievements_total": 34,
       "source": "steam",
       "last_played": "1796217111"
