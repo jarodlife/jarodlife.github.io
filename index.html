@@ -323,8 +323,8 @@ html.vf .hv{background:linear-gradient(0deg,color-mix(in srgb,var(--cg) 70%,tran
 #dust{position:fixed;inset:0;width:100%;height:100%;z-index:55;pointer-events:none;display:none}html[data-space=films] #dust{display:block}
 
 /* ===== Écran de choix Jeux / Films : lune ou soleil en lettres ===== */
-#gate2{position:fixed;inset:0;z-index:999;display:none;color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;transition:opacity .8s ease;--ease:cubic-bezier(.2,.8,.2,1)}
-html.pick #gate2{display:block}html.pick{overflow:hidden}
+#gate2{isolation:isolate;position:fixed;inset:0;z-index:999;display:none;color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;transition:opacity .8s ease;--ease:cubic-bezier(.2,.8,.2,1)}
+html.pick #gate2{display:block}html[data-mode=dark] #gate2{background:#02030c}html[data-mode=light] #gate2{background:#fbf2e8}html.pick{overflow:hidden}
 html.gt .wrap,html.gt #cine{opacity:0!important}.wrap,#cine{transition:opacity .9s ease}
 #gate2{transition:opacity .9s ease}
 #gate2.fade{opacity:0;pointer-events:none}
@@ -873,8 +873,8 @@ function warp(){if(still)return;const w=wp.width=innerWidth,h=wp.height=innerHei
 const gb=$("#gbg"),gx=gb.getContext("2d"),mk=document.createElement("canvas"),mc=mk.getContext("2d",{willReadFrequently:true});
 const CW=9,CH=14,NBIN=10,CORP="const jeux = await steam.sync(); watch(film, 2026); if (succes===100) { trophee(); } return lune; // jarod ★ séries ★ heures ★ ".replace(/ /g,"").split("");
 const gv=$("#gvid"),gv2=$("#gvid2");let gvOk=false,gSel="f";const gvs=()=>gSel==="f"?gv:gv2;
-function gvSel(w){gSel=w;if(!gvOk)return;(w==="f"?gv:gv2).classList.add("on");(w==="f"?gv2:gv).classList.remove("on")}
-gv.onerror=gv2.onerror=()=>{gvOk=false;gv.classList.remove("on");gv2.classList.remove("on")};gv.onplaying=gv2.onplaying=()=>{gvOk=true;gvs().classList.add("on")};
+let gvT=0;function gvSel(w){gSel=w;if(!gvOk)return;const n=w==="f"?gv:gv2,o=w==="f"?gv2:gv;n.style.zIndex=-1;o.style.zIndex=-2;n.classList.add("on");clearTimeout(gvT);gvT=setTimeout(()=>{if(gSel===w)o.classList.remove("on")},1350)}
+gv.onerror=gv2.onerror=()=>{gvOk=false;gv.classList.remove("on");gv2.classList.remove("on")};gv.onplaying=gv2.onplaying=()=>{gvOk=true;gvSel(gSel)};
 let gOn=false,gLoop=false,gT0=0,gGo=null,gCols=0,gRows=0,gMx=.5,gMy=.5,gSt=[];
 const gh=(i,j)=>(((i*73856093)^(j*19349663))>>>0)%1000/1000;
 function gsize(){gb.width=innerWidth;gb.height=innerHeight;gCols=Math.ceil(gb.width/CW);gRows=Math.ceil(gb.height/CH);mk.width=gCols;mk.height=gRows;gSt=Array.from({length:Math.round(gb.width*gb.height/4500)},()=>({x:Math.random(),y:Math.random(),z:Math.random()*.9+.1,r:Math.random()*1.2+.3,p:Math.random()*6.3,s:.5+Math.random()*1.7}))}
@@ -906,7 +906,7 @@ function gframe(ts){if(!gOn){gLoop=false;return}
  gx.globalAlpha=1;
  if(!gvOk&&k>.55){const f=Math.min(1,(k-.55)/.4),e=f*f*(3-2*f),gg=gx.createRadialGradient(ox,oy,0,ox,oy,Math.hypot(W,H)*.75);const c=dk?"5,7,22":"255,244,232";gg.addColorStop(0,"rgba("+c+","+e+")");gg.addColorStop(1,"rgba("+c+","+Math.min(1,e*1.25)+")");gx.fillStyle=gg;gx.fillRect(0,0,W,H)}
  requestAnimationFrame(gframe)}
-function gStart(){if(gOn)return;gsize();gOn=true;gT0=performance.now();gGo=null;const g2=$("#gate2");{const dk0=de.dataset.mode==="dark";gv.style.filter=gv2.style.filter="blur(18px) brightness(.8)";gvOk=false;gSel=(de.dataset.space==="games"&&sessionStorage.getItem("space"))?"g":"f";gv.classList.remove("on");gv2.classList.remove("on");gv.src=dk0?VF.dark:VF.light;gv2.src=dk0?NIGHT0:VIDEO0;gv.play().catch(()=>{});gv2.play().catch(()=>{})}g2.classList.remove("fade","leaving");
+function gStart(){if(gOn)return;gsize();gOn=true;gT0=performance.now();gGo=null;const g2=$("#gate2");{const dk0=de.dataset.mode==="dark";gv.style.filter=gv2.style.filter="blur(18px) brightness(.8)";gvOk=false;gSel=($("#pgames").matches(":hover"))?"g":"f";gv.classList.remove("on");gv2.classList.remove("on");gv.src=dk0?VF.dark:VF.light;gv2.src=dk0?NIGHT0:VIDEO0;gv.play().catch(()=>{});gv2.play().catch(()=>{})}g2.classList.remove("fade","leaving");
  try{$("#stg").textContent=(!usingSample&&G&&G.length)?G.length+" jeux":"";$("#stf").textContent=(!DEMO&&WL.length)?WL.length+" titres":""}catch(e){}
  if(!gLoop){gLoop=true;requestAnimationFrame(gframe)}}
 addEventListener("resize",()=>{if(gOn)gsize()});
