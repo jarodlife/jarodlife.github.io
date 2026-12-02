@@ -263,7 +263,7 @@ html[data-mode=light] #cine::after{opacity:.12;mix-blend-mode:multiply}
 .np{display:grid;place-content:center;text-align:center;padding:14px;height:100%;font:600 1.05rem/1.2 "Space Grotesk",sans-serif;color:#fff;background:linear-gradient(160deg,hsl(var(--h) 55% 38%),hsl(calc(var(--h) + 40) 50% 18%))}
 .po{position:absolute;inset:auto 0 0 0;padding:60px 14px 14px;display:grid;gap:3px;background:linear-gradient(0deg,rgba(6,6,8,.94),transparent);color:#f3ede1;transform:translateY(40%);opacity:0;transition:transform .55s var(--ease),opacity .45s}
 .po b{font:600 1rem/1.15 "Space Grotesk",sans-serif}.po span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7}.po em{font-style:normal;color:#8fd0ff;font-size:.85rem}
-.pp{display:block;height:2px;background:rgba(255,255,255,.25);margin-top:6px}.pp u{display:block;height:100%;background:#8fd0ff;text-decoration:none}
+.cpp{display:block;height:2px;background:rgba(255,255,255,.25);margin-top:6px}.cpp u{display:block;height:100%;background:#8fd0ff;text-decoration:none}
 .pc:hover .pi,.pc:focus-visible .pi{transform:translateY(-12px) scale(1.04);box-shadow:0 30px 60px rgba(0,0,0,.55)}
 .pc:hover .pi img{transform:scale(1.08);filter:brightness(.55)}.pc:hover .po,.pc:focus-visible .po{transform:none;opacity:1}
 .rail:hover .pc:not(:hover) .pi img{filter:brightness(.6) saturate(.7)}
@@ -329,6 +329,7 @@ html.vf .hv{background:linear-gradient(0deg,color-mix(in srgb,var(--cg) 70%,tran
 #cq:focus{width:min(380px,100%);border-color:var(--ca)}
 .pg{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.25);z-index:2}.pg u{display:block;height:100%;background:linear-gradient(90deg,#8fd0ff,#c9a6ff);text-decoration:none}
 .pb{position:absolute;left:8px;top:8px;z-index:2;padding:4px 9px;border-radius:99px;background:rgba(5,8,24,.78);color:#8fd0ff;font:600 .68rem "Space Grotesk";font-style:normal;letter-spacing:.12em;backdrop-filter:blur(6px)}
+#dust{position:fixed;inset:0;width:100%;height:100%;z-index:55;pointer-events:none;display:none}html[data-space=films] #dust{display:block}
 </style>
 </head>
 <body>
@@ -339,7 +340,7 @@ html.vf .hv{background:linear-gradient(0deg,color-mix(in srgb,var(--cg) 70%,tran
 <button class="side moon" id="gmoon" aria-label="Mode lune"><svg class="moonsvg" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M138 128A56 56 0 1 1 84 44a46 46 0 0 0 54 84z"/></svg><b>Lune</b><small>Sombre</small></button></div>
 <div id="cine"><div id="cbar"><span class="cb">Cinéma<i>/</i><span id="cname"></span></span><div id="cctl"></div></div>
 <header class="chero" id="chero"></header><div class="ctools" id="ctools"><div class="cp" id="wtabs"><button data-f="all" aria-pressed="true">Tout</button><button data-f="movie" aria-pressed="false">Films</button><button data-f="show" aria-pressed="false">Séries</button></div><input type="search" id="cq" placeholder="Rechercher…" aria-label="Rechercher un film ou une série" autocomplete="off" spellcheck="false"></div>
-<main id="cmain"></main><p class="cfoot">Fin de séance</p></div><canvas id="warp"></canvas><canvas id="bh"></canvas><div id="cm" role="dialog" aria-modal="true" aria-label="Détail"></div>
+<main id="cmain"></main><p class="cfoot">Fin de séance</p></div><canvas id="warp"></canvas><canvas id="bh"></canvas><canvas id="dust"></canvas><div id="cm" role="dialog" aria-modal="true" aria-label="Détail"></div>
 <div id="gate2" role="dialog" aria-label="Choisis ton espace"><div class="gh">Que veux-tu voir ?</div><div class="row">
 <button id="pgames" aria-label="Jeux"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="52" height="30" rx="14"/><path d="M20 26v14M13 33h14"/><circle cx="42" cy="30" r="2.2" fill="currentColor"/><circle cx="48" cy="36" r="2.2" fill="currentColor"/></svg><b>Jeux</b></button>
 <button id="pfilms" aria-label="Films et séries"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="22" width="48" height="32" rx="3"/><path d="M8 22 14 10l10 4 10-4 10 4 10-4M14 10l-6 12M24 14l-6 8M34 10l-6 12M44 14l-6 8M54 10l-6 12"/></svg><b>Films &amp; séries</b></button></div></div>
@@ -524,7 +525,7 @@ let wF="all",wQ="";const WD=new Intl.DateTimeFormat("fr-FR",{day:"numeric",month
 const wdate=w=>w.last_watched?WD.format(new Date(w.last_watched*1000)):"";
 const wimg=w=>w.poster?'<img src="'+esc(w.poster)+'" alt="" loading="lazy" draggable="false">':'<span class="np" style="--h:'+hueFromString(w.title)+'">'+esc(w.title)+'</span>';
 function pcard(w,i){const sh=w.type==="show",tot=sh&&w.episodes_total?w.episodes_total:0,ew=w.episodes_watched||0,pct=tot?Math.min(100,Math.round(ew/tot*100)):0;
- return '<article class="pc" tabindex="0" data-id="'+esc(w.id)+'" style="--d:'+Math.min(i,14)*45+'"><div class="pi">'+wimg(w)+((wnote(w)||(DEMO&&w.note))?'<i class="cmk" title="Mon avis">✎</i>':'')+(w.playing?'<i class="pg"><u style="width:'+w.progress+'%"></u></i><i class="pb">'+w.progress+' %</i>':'')+'<div class="po"><b>'+esc(w.title)+'</b><span>'+(w.playing?"Reprendre · "+(w.episode_label||w.progress+" %"):(sh?"Série":"Film")+(w.year?" · "+w.year:""))+(w.playing?"":sh?(ew?(tot?" · "+ew+"/"+tot+" ép.":" · "+ew+" ép."):""):(w.plays>1?" · vu "+w.plays+" fois":""))+'</span>'+(w.rating?'<em>★ '+w.rating+'/10</em>':'')+(sh&&tot&&ew?'<i class="pp"><u style="width:'+pct+'%"></u></i>':'')+'</div></div></article>'}
+ return '<article class="pc" tabindex="0" data-id="'+esc(w.id)+'" style="--d:'+Math.min(i,14)*45+'"><div class="pi">'+wimg(w)+((wnote(w)||(DEMO&&w.note))?'<i class="cmk" title="Mon avis">✎</i>':'')+(w.playing?'<i class="pg"><u style="width:'+w.progress+'%"></u></i><i class="pb">'+w.progress+' %</i>':'')+'<div class="po"><b>'+esc(w.title)+'</b><span>'+(w.playing?"Reprendre · "+(w.episode_label||w.progress+" %"):(sh?"Série":"Film")+(w.year?" · "+w.year:""))+(w.playing?"":sh?(ew?(tot?" · "+ew+"/"+tot+" ép.":" · "+ew+" ép."):""):(w.plays>1?" · vu "+w.plays+" fois":""))+'</span>'+(w.rating?'<em>★ '+w.rating+'/10</em>':'')+(sh&&tot&&ew?'<i class="cpp"><u style="width:'+pct+'%"></u></i>':'')+'</div></div></article>'}
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");cio.unobserve(e.target)}}),{threshold:.08});
 function cwatch(){$$("#cmain .cr:not(.in),#cmain .cgrid .pc:not(.in)").forEach(el=>cio.observe(el))}
 function cdraw(){const k=fold(wQ).trim(),M=$("#cmain");
@@ -827,6 +828,19 @@ function blackhole(){if(still)return;const c=$("#bh");
  (function f(ts){const k=Math.min(1,(ts-t0)/D);g.uniform2f(bhG.R,w,h);g.uniform1f(bhG.T,(ts-t0)/1000);g.uniform1f(bhG.K,k);g.drawArrays(g.TRIANGLES,0,3);
   if(k>.9)c.style.opacity=Math.max(0,1-(k-.9)/.1);
   if(k<1)requestAnimationFrame(f);else{c.style.display="none"}})(t0)}
+/* Poussière d'étoiles qui suit la souris (espace Films seulement) */
+(()=>{const c=$("#dust"),x=c.getContext("2d");let P=[],run=false,lx=-99,ly=-99;
+ const size=()=>{c.width=innerWidth;c.height=innerHeight};size();addEventListener("resize",size);
+ const pal=()=>de.dataset.mode==="dark"?["255,255,255","190,215,255","215,190,255","143,208,255"]:["74,63,208","154,63,192","60,60,120","110,80,220"];
+ function loop(){x.clearRect(0,0,c.width,c.height);P=P.filter(q=>q.l>0);
+  P.forEach(q=>{q.l-=q.d;q.x+=q.vx;q.y+=q.vy;q.vy+=.012;q.vx*=.985;const a=Math.max(0,q.l)*(.55+.45*Math.sin(q.l*30+q.p));x.globalAlpha=a;x.fillStyle=x.strokeStyle="rgb("+q.c+")";
+   if(q.s>1.5){const r=q.s*2.4*q.l;x.lineWidth=.8;x.beginPath();x.moveTo(q.x-r,q.y);x.lineTo(q.x+r,q.y);x.moveTo(q.x,q.y-r);x.lineTo(q.x,q.y+r);x.stroke();x.beginPath();x.arc(q.x,q.y,q.s*.6,0,7);x.fill()}
+   else{x.beginPath();x.arc(q.x,q.y,q.s,0,7);x.fill()}});
+  x.globalAlpha=1;if(P.length)requestAnimationFrame(loop);else run=false}
+ addEventListener("pointermove",e=>{if(still||e.pointerType!=="mouse"||de.dataset.space!=="films")return;
+  const d=Math.hypot(e.clientX-lx,e.clientY-ly);if(d<14)return;lx=e.clientX;ly=e.clientY;
+  const n=d>60?3:2,C=pal();for(let i=0;i<n&&P.length<90;i++)P.push({x:e.clientX+(Math.random()-.5)*10,y:e.clientY+(Math.random()-.5)*10,vx:(Math.random()-.5)*.9,vy:(Math.random()-.7)*.8,s:Math.random()*1.5+.5,l:1,d:.014+Math.random()*.014,p:Math.random()*6,c:C[Math.floor(Math.random()*C.length)]});
+  if(!run){run=true;requestAnimationFrame(loop)}},{passive:true})})();
 function warp(){if(still)return;const w=wp.width=innerWidth,h=wp.height=innerHeight,dk=de.dataset.mode==="dark",N=320,S=Array.from({length:N},()=>({a:Math.random()*6.283,r:Math.random()*.06+.01,v:Math.random()*.7+.3,hu:200+Math.random()*100}));wp.style.display="block";const t0=performance.now(),D=1700;
  (function f(ts){const k=Math.min(1,(ts-t0)/D),ease=k*k*k;wx.globalCompositeOperation="source-over";wx.fillStyle="rgba(2,3,12,"+(k<.7?1:Math.max(0,1-(k-.7)/.3))+")";wx.clearRect(0,0,w,h);if(k<.7||true){wx.fillStyle="rgba(2,3,12,"+(k<.72?1:Math.max(0,1-(k-.72)/.28))+")";wx.fillRect(0,0,w,h)}
   const M=Math.hypot(w,h)/2,cxp=w/2,cyp=h/2;wx.lineCap="round";
