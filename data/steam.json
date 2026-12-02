@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796244275,
+  "generated_at": 1796244618,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,42 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-129106",
+        "type": "show",
+        "title": "Angels of Death",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/1sjK2VGIQSHD9QoU86aBIxLAdaq.jpg",
+        "overview": "Lorsque Rachel se réveille dans le sous-sol d'un immeuble abandonné, elle ne comprend pas comment elle est arrivée là. Tandis qu'elle cherche une sortie, elle tombe sur Zack, un tueur en série portant une faux et bandé de la tête aux pieds. Elle lui demande de la tuer, ce qu'il accepte si la jeune fille l'aide d'abord à s'échapper. Cette étrange promesse les entraîne à devenir partenaires. Où sont-ils ? Pourquoi sont-ils piégés ? Quel destin les attend ? Un voyage entre la vie et la mort commence…",
+        "genres": [
+          "Action & Adventure",
+          "Animation"
+        ],
+        "runtime": 24,
+        "plays": 12,
+        "last_watched": 1796244360,
+        "rating": null,
+        "episodes_watched": 12,
+        "episodes_total": 12
+      },
+      {
+        "id": "movie-220563",
+        "type": "movie",
+        "title": "Annihilation",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/wkg01fefEWL7GMec8J7QaaQ6XFK.jpg",
+        "overview": "Lena, biologiste et ancienne militaire, participe à une mission destinée à comprendre ce qui est arrivé à son mari dans une zone où un mystérieux et sinistre phénomène se propage le long des côtes américaines. Une fois sur place, les membres de l’expédition découvrent que paysages et créatures ont subi des mutations, et malgré la beauté des lieux, le danger règne et menace leur vie, mais aussi leur intégrité mentale.",
+        "genres": [
+          "Science-Fiction",
+          "Horreur"
+        ],
+        "runtime": 115,
+        "plays": 1,
+        "last_watched": 1796244300,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "show-200981",
         "type": "show",
         "title": "La Petite Fille sous la neige",
@@ -36412,25 +36448,6 @@
         "episodes_total": 8
       },
       {
-        "id": "show-194269",
-        "type": "show",
-        "title": "Bienvenue à Eden",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/qk0REBGGj4WzYu9PHp6sARlOX0Y.jpg",
-        "overview": "Un groupe de cinq jeunes influenceurs séduisants sont invités à l'une des soirées les plus exclusives de l'histoire qui se déroule sur une île secrète. Le paradis attendu se révèle être un véritable enfer plein de mystères.",
-        "genres": [
-          "Action & Adventure",
-          "Science-Fiction & Fantastique",
-          "Drame"
-        ],
-        "runtime": 41,
-        "plays": 16,
-        "last_watched": 1796243760,
-        "rating": null,
-        "episodes_watched": 16,
-        "episodes_total": 16
-      },
-      {
         "id": "show-174331",
         "type": "show",
         "title": "My Name",
@@ -36448,6 +36465,25 @@
         "rating": null,
         "episodes_watched": 8,
         "episodes_total": 8
+      },
+      {
+        "id": "show-194269",
+        "type": "show",
+        "title": "Bienvenue à Eden",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/qk0REBGGj4WzYu9PHp6sARlOX0Y.jpg",
+        "overview": "Un groupe de cinq jeunes influenceurs séduisants sont invités à l'une des soirées les plus exclusives de l'histoire qui se déroule sur une île secrète. Le paradis attendu se révèle être un véritable enfer plein de mystères.",
+        "genres": [
+          "Action & Adventure",
+          "Science-Fiction & Fantastique",
+          "Drame"
+        ],
+        "runtime": 41,
+        "plays": 16,
+        "last_watched": 1796243760,
+        "rating": null,
+        "episodes_watched": 16,
+        "episodes_total": 16
       },
       {
         "id": "show-161830",
@@ -36617,25 +36653,6 @@
         "episodes_total": 16
       },
       {
-        "id": "show-202845",
-        "type": "show",
-        "title": "FUBAR",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/6fM34tcGFp3A0csyxJJomknZB4b.jpg",
-        "overview": "Quand un père et sa fille découvrent qu'ils travaillent tous deux secrètement pour la CIA, leurs missions se compliquent encore davantage, avec des tensions familiales gênantes.",
-        "genres": [
-          "Action & Adventure",
-          "Drame",
-          "Comédie"
-        ],
-        "runtime": null,
-        "plays": 16,
-        "last_watched": 1796243280,
-        "rating": null,
-        "episodes_watched": 16,
-        "episodes_total": 16
-      },
-      {
         "id": "show-190673",
         "type": "show",
         "title": "Le Cabinet de curiosités de Guillermo del Toro",
@@ -36653,6 +36670,25 @@
         "rating": null,
         "episodes_watched": 8,
         "episodes_total": 8
+      },
+      {
+        "id": "show-202845",
+        "type": "show",
+        "title": "FUBAR",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/6fM34tcGFp3A0csyxJJomknZB4b.jpg",
+        "overview": "Quand un père et sa fille découvrent qu'ils travaillent tous deux secrètement pour la CIA, leurs missions se compliquent encore davantage, avec des tensions familiales gênantes.",
+        "genres": [
+          "Action & Adventure",
+          "Drame",
+          "Comédie"
+        ],
+        "runtime": null,
+        "plays": 16,
+        "last_watched": 1796243280,
+        "rating": null,
+        "episodes_watched": 16,
+        "episodes_total": 16
       },
       {
         "id": "show-233619",
@@ -36692,61 +36728,6 @@
         "episodes_total": 10
       },
       {
-        "id": "show-162098",
-        "type": "show",
-        "title": "Sweet Tooth",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
-        "overview": "Dans un monde post-apocalyptique, une adorable créature mi-cerf, mi-garçon part à l'aventure en quête d'une famille et d'un foyer, aux côtés d'un protecteur bourru.",
-        "genres": [
-          "Drame",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": null,
-        "plays": 24,
-        "last_watched": 1796243160,
-        "rating": null,
-        "episodes_watched": 24,
-        "episodes_total": 24
-      },
-      {
-        "id": "show-62958",
-        "type": "show",
-        "title": "Wakfu",
-        "year": 2008,
-        "poster": "https://image.tmdb.org/t/p/w342/hXx5KsyUynyH6f6sxyqpOQgLBNb.jpg",
-        "overview": "Deux cents ans ont passé depuis le grand déluge qui a mis fin à l'âge des Dofus et transformé les continents de l'époque en archipels. Les eaux montent, la nature devient folle ? Des choses se sont passés, d'autres se sont terminés, mais le Wakfu, l'énergie primordiale créatrice du monde est fortement perturbée par un être mystérieux.\n\nSur une petite île au large de la nation d'Amakna, se trouve un petit village perdu dans la forêt : Emelka. Dans ce petit village, démarre les épopées d'un jeune garçon du nom de Yugo, qui vient de découvrir ses pouvoirs, mais aussi ses origines.\n\nC'est ici que tout commence.",
-        "genres": [
-          "Animation",
-          "Action & Adventure",
-          "Drame"
-        ],
-        "runtime": 23,
-        "plays": 78,
-        "last_watched": 1796243160,
-        "rating": null,
-        "episodes_watched": 78,
-        "episodes_total": 104
-      },
-      {
-        "id": "show-230892",
-        "type": "show",
-        "title": "Adolescence",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/v2Hb2UhkN73OEUd3fsmQOtiZqqs.jpg",
-        "overview": "Lorsqu'un ado de 13 ans est accusé de meurtre, sa famille, une psychologue clinicienne et l'inspecteur chargé de l'affaire se demandent ce qui s'est vraiment passé.",
-        "genres": [
-          "Drame",
-          "Crime"
-        ],
-        "runtime": null,
-        "plays": 4,
-        "last_watched": 1796243160,
-        "rating": null,
-        "episodes_watched": 4,
-        "episodes_total": 4
-      },
-      {
         "id": "show-195458",
         "type": "show",
         "title": "ted",
@@ -36781,6 +36762,61 @@
         "rating": null,
         "episodes_watched": 28,
         "episodes_total": 28
+      },
+      {
+        "id": "show-230892",
+        "type": "show",
+        "title": "Adolescence",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/v2Hb2UhkN73OEUd3fsmQOtiZqqs.jpg",
+        "overview": "Lorsqu'un ado de 13 ans est accusé de meurtre, sa famille, une psychologue clinicienne et l'inspecteur chargé de l'affaire se demandent ce qui s'est vraiment passé.",
+        "genres": [
+          "Drame",
+          "Crime"
+        ],
+        "runtime": null,
+        "plays": 4,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 4,
+        "episodes_total": 4
+      },
+      {
+        "id": "show-62958",
+        "type": "show",
+        "title": "Wakfu",
+        "year": 2008,
+        "poster": "https://image.tmdb.org/t/p/w342/hXx5KsyUynyH6f6sxyqpOQgLBNb.jpg",
+        "overview": "Deux cents ans ont passé depuis le grand déluge qui a mis fin à l'âge des Dofus et transformé les continents de l'époque en archipels. Les eaux montent, la nature devient folle ? Des choses se sont passés, d'autres se sont terminés, mais le Wakfu, l'énergie primordiale créatrice du monde est fortement perturbée par un être mystérieux.\n\nSur une petite île au large de la nation d'Amakna, se trouve un petit village perdu dans la forêt : Emelka. Dans ce petit village, démarre les épopées d'un jeune garçon du nom de Yugo, qui vient de découvrir ses pouvoirs, mais aussi ses origines.\n\nC'est ici que tout commence.",
+        "genres": [
+          "Animation",
+          "Action & Adventure",
+          "Drame"
+        ],
+        "runtime": 23,
+        "plays": 78,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 78,
+        "episodes_total": 104
+      },
+      {
+        "id": "show-162098",
+        "type": "show",
+        "title": "Sweet Tooth",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
+        "overview": "Dans un monde post-apocalyptique, une adorable créature mi-cerf, mi-garçon part à l'aventure en quête d'une famille et d'un foyer, aux côtés d'un protecteur bourru.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 24,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 24,
+        "episodes_total": 24
       },
       {
         "id": "show-134526",
@@ -36893,23 +36929,23 @@
         "episodes_total": 14
       },
       {
-        "id": "show-97548",
+        "id": "show-184471",
         "type": "show",
-        "title": "One-Punch Man",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
-        "overview": "Saitama vient d'essuyer un énième refus d'embauche… Dépité, il voit sa vie basculer lorsqu'un homme-crabe menace sous ses yeux un garçon à tête de cul ! Il le sauve, et c'est la révélation. Il devient super-héros ! Encore un ? Non pas vraiment. Lui, c'est un anti-héros complètement à côté de la plaque. Son super pouvoir est de terrasser n'importe quel ennemi en un seul coup de poing. Quel ennui d'être si puissant… Saitama parviendra-t-il à enfin retrouver l'extase du combat en rencontrant un adversaire à sa mesure ?!",
+        "title": "The Night Agent",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/vxCFNBGQ9AeI6GLtnpML1gKuSSK.jpg",
+        "overview": "Un agent du FBI subalterne travaillant dans les sous-sols de la Maison-Blanche est en charge d'un téléphone qui ne sonne jamais… jusqu'à une nuit qui va tout changer. Soudain, projeté dans un complot haletant et dangereux, il va grimper jusqu'aux plus hautes sphères, jusqu'au Bureau ovale.",
         "genres": [
-          "Animation",
-          "Comédie",
-          "Action & Adventure"
+          "Action & Adventure",
+          "Drame",
+          "Mystère"
         ],
-        "runtime": 24,
-        "plays": 36,
+        "runtime": null,
+        "plays": 30,
         "last_watched": 1796242920,
         "rating": null,
-        "episodes_watched": 36,
-        "episodes_total": 36
+        "episodes_watched": 30,
+        "episodes_total": 30
       },
       {
         "id": "show-137198",
@@ -36931,23 +36967,23 @@
         "episodes_total": 36
       },
       {
-        "id": "show-184471",
+        "id": "show-97548",
         "type": "show",
-        "title": "The Night Agent",
-        "year": 2023,
-        "poster": "https://image.tmdb.org/t/p/w342/vxCFNBGQ9AeI6GLtnpML1gKuSSK.jpg",
-        "overview": "Un agent du FBI subalterne travaillant dans les sous-sols de la Maison-Blanche est en charge d'un téléphone qui ne sonne jamais… jusqu'à une nuit qui va tout changer. Soudain, projeté dans un complot haletant et dangereux, il va grimper jusqu'aux plus hautes sphères, jusqu'au Bureau ovale.",
+        "title": "One-Punch Man",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
+        "overview": "Saitama vient d'essuyer un énième refus d'embauche… Dépité, il voit sa vie basculer lorsqu'un homme-crabe menace sous ses yeux un garçon à tête de cul ! Il le sauve, et c'est la révélation. Il devient super-héros ! Encore un ? Non pas vraiment. Lui, c'est un anti-héros complètement à côté de la plaque. Son super pouvoir est de terrasser n'importe quel ennemi en un seul coup de poing. Quel ennui d'être si puissant… Saitama parviendra-t-il à enfin retrouver l'extase du combat en rencontrant un adversaire à sa mesure ?!",
         "genres": [
-          "Action & Adventure",
-          "Drame",
-          "Mystère"
+          "Animation",
+          "Comédie",
+          "Action & Adventure"
         ],
-        "runtime": null,
-        "plays": 30,
+        "runtime": 24,
+        "plays": 36,
         "last_watched": 1796242920,
         "rating": null,
-        "episodes_watched": 30,
-        "episodes_total": 30
+        "episodes_watched": 36,
+        "episodes_total": 36
       },
       {
         "id": "show-163705",
@@ -39333,25 +39369,6 @@
           "Horreur"
         ],
         "runtime": 104,
-        "plays": 1,
-        "last_watched": 1796239260,
-        "rating": null,
-        "episodes_watched": null,
-        "episodes_total": null
-      },
-      {
-        "id": "movie-395672",
-        "type": "movie",
-        "title": "Deadpool & Wolverine",
-        "year": 2024,
-        "poster": "https://image.tmdb.org/t/p/w342/pvL67t81kJv2FiT8lZcfjQ6bzu6.jpg",
-        "overview": "Un Wade Wilson désabusé s'abrutit de travail dans le civil. Sa vie de mercenaire moralement flexible, Deadpool, est derrière lui. Mais quand son monde est menacé d'anéantissement, il accepte à contrecœur de reprendre le flambeau, et de convaincre un Wolverine non moins contre-cœureux... contre-cordial ? Contre-cardiaque ? Il doit le convaincre de... ah, laisse tomber, va voir le film. Un synopsis, c'est débile. Mais entends l'avertissement : des flashs lumineux dans l'image pourraient affecter les spectateurs photosensibles.",
-        "genres": [
-          "Action",
-          "Comédie",
-          "Science-Fiction"
-        ],
-        "runtime": 128,
         "plays": 1,
         "last_watched": 1796239260,
         "rating": null,
