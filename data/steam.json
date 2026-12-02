@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796179055,
+  "generated_at": 1796180262,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36430,6 +36430,27 @@
         "rating": null,
         "episodes_watched": 8,
         "episodes_total": 8
+      }
+    ],
+    "playing": [
+      {
+        "id": "play-movie-722637",
+        "type": "movie",
+        "title": "One Piece Film - Red",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/dsIpS8NnmSfAJL02IdNZFzQPKpK.jpg",
+        "overview": "Luffy et son équipage s’apprêtent à assister à un festival de musique attendu avec impatience. La chanteuse la plus populaire du monde, Uta, va monter sur scène pour la première fois. Celle qui n’est autre que la fille du légendaire pirate Shanks Le Roux va révéler la puissance exceptionnelle de sa voix qui pourrait bien changer le monde…",
+        "genres": [
+          "Animation",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 115,
+        "playing": true,
+        "progress": 23,
+        "episode_label": null,
+        "last_watched": 1796179615,
+        "episodes_total": null
       }
     ]
   }
