@@ -328,7 +328,7 @@ html.pick #gate2{display:block}html.pick{overflow:hidden}
 #gate2.fade{opacity:0;pointer-events:none}
 html[data-mode=light] #gate2{--ink:#2a1c3c;--mute:rgba(42,28,60,.62);--line:rgba(42,28,60,.18);--glass:rgba(255,250,244,.5);--g1:#e2631a;--g2:#ff9a3c;--f1:#c2410c;--f2:#ff8a4c}
 html[data-mode=dark] #gate2{--ink:#eef0ff;--mute:rgba(238,240,255,.62);--line:rgba(238,240,255,.2);--glass:rgba(255,255,255,.05);--g1:#6fb7ff;--g2:#8a7bff;--f1:#d58bff;--f2:#ffb98a}
-#gvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);filter:blur(18px) brightness(.8);opacity:0;transition:opacity 1.2s}#gvid.on{opacity:1}
+#gvid,#gvid2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);filter:blur(18px) brightness(.8);opacity:0;transition:opacity 1.2s}#gvid.on,#gvid2.on{opacity:1}
 #gbg{position:absolute;inset:0;width:100%;height:100%}
 .gwrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:6vh 5vw 6vh;pointer-events:none}
 .gwrap>*{pointer-events:auto}
@@ -360,7 +360,7 @@ html[data-mode=dark] #gate2{--ink:#eef0ff;--mute:rgba(238,240,255,.62);--line:rg
 <div id="cine"><div id="cbar"><span class="cb">Cinéma<i>/</i><span id="cname"></span></span><div id="cctl"></div></div>
 <header class="chero" id="chero"></header><div class="ctools" id="ctools"><div class="cp" id="wtabs"><button data-f="all" aria-pressed="true">Tout</button><button data-f="movie" aria-pressed="false">Films</button><button data-f="show" aria-pressed="false">Séries</button></div><input type="search" id="cq" placeholder="Rechercher…" aria-label="Rechercher un film ou une série" autocomplete="off" spellcheck="false"></div>
 <main id="cmain"></main><p class="cfoot">Fin de séance</p></div><canvas id="warp"></canvas><canvas id="bh"></canvas><canvas id="dust"></canvas><div id="cm" role="dialog" aria-modal="true" aria-label="Détail"></div>
-<div id="gate2" role="dialog" aria-label="Choisis ton espace"><video id="gvid" muted loop playsinline preload="auto"></video><canvas id="gbg"></canvas><div class="gwrap"><div class="gh">Que veux-tu voir ?</div><div class="cards">
+<div id="gate2" role="dialog" aria-label="Choisis ton espace"><video id="gvid" muted loop playsinline preload="auto"></video><video id="gvid2" muted loop playsinline preload="auto"></video><canvas id="gbg"></canvas><div class="gwrap"><div class="gh">Que veux-tu voir ?</div><div class="cards">
 <button class="c3 g" id="pgames" aria-label="Jeux"><span class="stt" id="stg"></span><div class="art"><svg viewBox="0 0 64 64"><g class="pad"><path d="M21 17h22c6 0 9.5 3.6 11.4 10.6l3.6 13c1.4 5-.9 9.4-5.6 9.4-3 0-4.9-1.4-6.9-3.9L42 42H22l-3.5 3.9c-2 2.5-3.9 3.9-6.9 3.9C6.9 49.8 4.6 45.4 6 40.4l3.6-13C11.5 20.6 15 17 21 17z"/><path d="M22 27v10M17 32h10"/><circle cx="42.5" cy="29.5" r="1.9" fill="currentColor"/><circle cx="47.5" cy="34.5" r="1.9" fill="currentColor"/><circle cx="37.5" cy="34.5" r="1.9" fill="currentColor"/><circle cx="42.5" cy="39.5" r="1.9" fill="currentColor"/></g></svg></div><div class="rw"><b class="t">Jeux</b><div class="sb">Heures, succès, 100 %</div><span class="go">Entrer →</span></div></button>
 <button class="c3 f" id="pfilms" aria-label="Films et séries"><span class="stt" id="stf"></span><div class="art"><svg viewBox="0 0 64 64"><g class="reel"><circle cx="32" cy="32" r="23"/><circle cx="32" cy="32" r="4.2"/><circle cx="32" cy="17.5" r="4.6"/><circle cx="45.8" cy="27.5" r="4.6"/><circle cx="40.5" cy="43.7" r="4.6"/><circle cx="23.5" cy="43.7" r="4.6"/><circle cx="18.2" cy="27.5" r="4.6"/></g></svg></div><div class="rw"><b class="t">Films &amp; séries</b><div class="sb">Vus et en cours</div><span class="go">Entrer →</span></div></button>
 </div></div></div>
@@ -870,7 +870,9 @@ function warp(){if(still)return;const w=wp.width=innerWidth,h=wp.height=innerHei
 /* ===== Écran de choix : lune / soleil dessiné en lettres + zoom vers la catégorie ===== */
 const gb=$("#gbg"),gx=gb.getContext("2d"),mk=document.createElement("canvas"),mc=mk.getContext("2d",{willReadFrequently:true});
 const CW=9,CH=14,NBIN=10,CORP="const jeux = await steam.sync(); watch(film, 2026); if (succes===100) { trophee(); } return lune; // jarod ★ séries ★ heures ★ ".replace(/ /g,"").split("");
-const gv=$("#gvid");let gvOk=false;gv.onerror=()=>{gvOk=false;gv.classList.remove("on")};gv.onplaying=()=>{gvOk=true;gv.classList.add("on")};
+const gv=$("#gvid"),gv2=$("#gvid2");let gvOk=false,gSel="f";const gvs=()=>gSel==="f"?gv:gv2;
+function gvSel(w){gSel=w;if(!gvOk)return;(w==="f"?gv:gv2).classList.add("on");(w==="f"?gv2:gv).classList.remove("on")}
+gv.onerror=gv2.onerror=()=>{gvOk=false;gv.classList.remove("on");gv2.classList.remove("on")};gv.onplaying=gv2.onplaying=()=>{gvOk=true;gvs().classList.add("on")};
 let gOn=false,gLoop=false,gT0=0,gGo=null,gCols=0,gRows=0,gMx=.5,gMy=.5,gSt=[];
 const gh=(i,j)=>(((i*73856093)^(j*19349663))>>>0)%1000/1000;
 function gsize(){gb.width=innerWidth;gb.height=innerHeight;gCols=Math.ceil(gb.width/CW);gRows=Math.ceil(gb.height/CH);mk.width=gCols;mk.height=gRows;gSt=Array.from({length:Math.round(gb.width*gb.height/4500)},()=>({x:Math.random(),y:Math.random(),z:Math.random()*.9+.1,r:Math.random()*1.2+.3,p:Math.random()*6.3,s:.5+Math.random()*1.7}))}
@@ -887,7 +889,7 @@ function gframe(ts){if(!gOn){gLoop=false;return}
  const dk=de.dataset.mode==="dark",t=(ts-gT0)/1000,{W,H,X,Y,R}=gGeo(),ap=Math.min(1,t/2.2);
  let z=1,ox=X,oy=Y,k=0;if(gGo){k=Math.min(1,(ts-gGo.t0)/gGo.D);const e=k*k*k*(k*(6*k-15)+10);z=1+e*(dk?9:8);if(dk){ox=X-R*.55;oy=Y}}
  const gr=gx.createLinearGradient(0,0,0,H);if(dk){gr.addColorStop(0,"#02030c");gr.addColorStop(.6,"#080a24");gr.addColorStop(1,"#150f3a")}else{gr.addColorStop(0,"#fbf2e8");gr.addColorStop(1,"#f1e0d2")}
- const ek=k*k*(3-2*k);gx.globalCompositeOperation="source-over";gx.clearRect(0,0,W,H);gx.globalAlpha=gvOk?(dk?.3:.5)*(1-ek):1;gx.fillStyle=gr;gx.fillRect(0,0,W,H);gx.globalAlpha=1;if(gvOk)gv.style.filter="blur("+(18*(1-ek)).toFixed(1)+"px) brightness("+(.8+.2*ek).toFixed(2)+")";
+ const ek=k*k*(3-2*k);gx.globalCompositeOperation="source-over";gx.clearRect(0,0,W,H);gx.globalAlpha=gvOk?(dk?.3:.5)*(1-ek):1;gx.fillStyle=gr;gx.fillRect(0,0,W,H);gx.globalAlpha=1;if(gvOk)gv.style.filter=gv2.style.filter="blur("+(18*(1-ek)).toFixed(1)+"px) brightness("+(.8+.2*ek).toFixed(2)+")";
  const nb=dk?[[.2,.25,.5,"88,70,255",0],[.8,.3,.45,"230,70,170",1.7],[.55,.85,.55,"40,140,255",3.1]]:[[.15,.2,.55,"255,170,200",0],[.85,.25,.5,"255,200,130",1.7],[.6,.9,.6,"200,170,255",3.1]],MM=Math.max(W,H);
  if(!gvOk)nb.forEach(n=>{const nx=(n[0]+Math.sin(t*.08+n[4])*.08)*W-(gMx-.5)*30,ny=(n[1]+Math.cos(t*.07+n[4])*.07)*H-(gMy-.5)*20,rr=n[2]*MM,g2=gx.createRadialGradient(nx,ny,0,nx,ny,rr);g2.addColorStop(0,"rgba("+n[3]+","+(dk?.2:.34)+")");g2.addColorStop(1,"rgba("+n[3]+",0)");gx.globalCompositeOperation=dk?"lighter":"source-over";gx.fillStyle=g2;gx.fillRect(nx-rr,ny-rr,rr*2,rr*2)});
  gx.globalCompositeOperation="source-over";
@@ -902,13 +904,15 @@ function gframe(ts){if(!gOn){gLoop=false;return}
  gx.globalAlpha=1;
  if(!gvOk&&k>.55){const f=Math.min(1,(k-.55)/.4),e=f*f*(3-2*f),gg=gx.createRadialGradient(ox,oy,0,ox,oy,Math.hypot(W,H)*.75);const c=dk?"5,7,22":"255,244,232";gg.addColorStop(0,"rgba("+c+","+e+")");gg.addColorStop(1,"rgba("+c+","+Math.min(1,e*1.25)+")");gx.fillStyle=gg;gx.fillRect(0,0,W,H)}
  requestAnimationFrame(gframe)}
-function gStart(){if(gOn)return;gsize();gOn=true;gT0=performance.now();gGo=null;const g2=$("#gate2");{const dk0=de.dataset.mode==="dark";gv.style.filter="blur(18px) brightness(.8)";gvOk=false;gv.classList.remove("on");gv.src=dk0?VF.dark:VF.light;gv.play().catch(()=>{})}g2.classList.remove("fade","leaving");
+function gStart(){if(gOn)return;gsize();gOn=true;gT0=performance.now();gGo=null;const g2=$("#gate2");{const dk0=de.dataset.mode==="dark";gv.style.filter=gv2.style.filter="blur(18px) brightness(.8)";gvOk=false;gSel="f";gv.classList.remove("on");gv2.classList.remove("on");gv.src=dk0?VF.dark:VF.light;gv2.src=dk0?NIGHT0:VIDEO0;gv.play().catch(()=>{});gv2.play().catch(()=>{})}g2.classList.remove("fade","leaving");
  try{$("#stg").textContent=(!usingSample&&G&&G.length)?G.length+" jeux":"";$("#stf").textContent=(!DEMO&&WL.length)?WL.length+" titres":""}catch(e){}
  if(!gLoop){gLoop=true;requestAnimationFrame(gframe)}}
 addEventListener("resize",()=>{if(gOn)gsize()});
 addEventListener("pointermove",e=>{gMx=e.clientX/innerWidth;gMy=e.clientY/innerHeight},{passive:true});
+$("#pgames").addEventListener("pointerenter",()=>gvSel("g"));$("#pfilms").addEventListener("pointerenter",()=>gvSel("f"));
+$("#pgames").addEventListener("focus",()=>gvSel("g"));$("#pfilms").addEventListener("focus",()=>gvSel("f"));
 $$("#gate2 .c3").forEach(c=>{c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty("--ry",(x-.5)*14+"deg");c.style.setProperty("--rx",(.5-y)*12+"deg");c.style.setProperty("--mx",x*100+"%");c.style.setProperty("--my",y*100+"%")});c.addEventListener("pointerleave",()=>{c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")})});
-function pickGo(f){if(gGo)return;const g2=$("#gate2");
+function pickGo(f){if(gGo)return;const g2=$("#gate2");gvSel(f?"f":"g");
  if(still){setSpace(f);if(f)winit();gOn=false;return}
  g2.classList.add("leaving");const D=2100;gGo={t0:performance.now(),D};
  setTimeout(()=>{setSpace(f,true)},D*.8);
