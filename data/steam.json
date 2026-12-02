@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796239761,
+  "generated_at": 1796240111,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,482 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "movie-943606",
+        "type": "movie",
+        "title": "Dune : Troisième partie",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/jry5ldPQuhomSzjP0XsZChq93ma.jpg",
+        "overview": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure"
+        ],
+        "runtime": 150,
+        "plays": 1,
+        "last_watched": 1796240100,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-885510",
+        "type": "movie",
+        "title": "Smile 2",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/bZQweCDilXNvF8KuaEHcghM3Nwf.jpg",
+        "overview": "Sur le point d’entamer une nouvelle tournée mondiale, la star planétaire de la pop, Skye Riley, commence à vivre des événements de plus en plus terrifiants et inexplicables. Dépassée par l’horreur croissante et la pression de la célébrité, Skye doit affronter son sombre passé pour reprendre le contrôle sur sa vie avant qu’elle n’en perde le contrôle.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 127,
+        "plays": 1,
+        "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-556530",
+        "type": "movie",
+        "title": "Evil Dead Rise",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/n9xIr60snZnhlzvUaFcmyAhKNgk.jpg",
+        "overview": "Alors que Beth n’a pas vu sa grande sœur Ellie depuis longtemps, elle vient lui rendre visite à Los Angeles où elle élève, seule, ses trois enfants. Mais leurs retrouvailles tournent au cauchemar, quand ils découvrent un mystérieux livre dans le sous-sol de l’immeuble, dont la lecture libère des démons qui prennent possession des vivants...",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 96,
+        "plays": 1,
+        "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-256765",
+        "type": "movie",
+        "title": "The Jane Doe Identity",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/lHybMxfRvGJAIEctTPpjsycCCVO.jpg",
+        "overview": "Tommy Tilden et son fils Austin sont médecins-légistes dans la morgue locale d’une petite ville. Un soir, le shériff leur amène le cadavre d’une jeune femme à l’identité inconnue, surnommée « Jane Doe ». Ils décident de mener leur enquête pour connaître son histoire et la raison de sa mort.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 99,
+        "plays": 1,
+        "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-196130",
+        "type": "movie",
+        "title": "The Witch",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/cO6EPLw3YfC700TS4JfUaRTGXaZ.jpg",
+        "overview": "1630, en Nouvelle-Angleterre. William et Katherine, un couple dévot, s’établit à la limite de la civilisation, menant une vie pieuse avec leurs cinq enfants et cultivant leur lopin de terre au milieu d’une étendue encore sauvage. La mystérieuse disparition de leur nouveau-né et la perte soudaine de leurs récoltes vont rapidement les amener à se dresser les uns contre les autres…",
+        "genres": [
+          "Horreur",
+          "Fantastique",
+          "Mystère"
+        ],
+        "runtime": 92,
+        "plays": 1,
+        "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-13937",
+        "type": "movie",
+        "title": "La Cabane dans les bois",
+        "year": 2012,
+        "poster": "https://image.tmdb.org/t/p/w342/8L9d3rU1eVeIoxdJvprz5A5OXXo.jpg",
+        "overview": "Cinq étudiants et amis partent passer le week-end dans une cabane perdue au fond des bois. Ils ne savent pas qu'ils font partie d'une expérience scientifique qui se déroule dans plusieurs pays simultanément. Sur place, ils découvrent une cave remplie d'objets étranges dont un journal qui contient des incantations. Commence alors un séjour cauchemardesque pour le groupe d'amis.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 95,
+        "plays": 1,
+        "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-4810",
+        "type": "movie",
+        "title": "Destination finale",
+        "year": 2000,
+        "poster": "https://image.tmdb.org/t/p/w342/zZCD9aZ1lvQt3OCn77fHbh45two.jpg",
+        "overview": "Pour le petit groupe d'étudiants, le voyage à Paris s'annonçait bien. Mais peu avant le décollage de leur avion, Alex a soudain une vision fulgurante : l'appareil va exploser en vol. Parce qu'il va tenter d'alerter les passagers, il sera expulsé de l'avion avec cinq de ses camarades et son professeur. Lorsque, quelques minutes plus tard, l'appareil explose, ils seront les seuls survivants... Pour Alex, ce don de voyance qui lui a sauvé la vie est aussi une malédiction. Comment expliquer ses visions ? D'où lui vient ce fascinant pouvoir ?",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 98,
+        "plays": 1,
+        "last_watched": 1796239920,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-991188",
+        "type": "movie",
+        "title": "Longlegs",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/ncTqrUeLNZee3WtKSX5lJBZDkUf.jpg",
+        "overview": "L'agent du FBI Lee Harker, une nouvelle recrue talentueuse, est affectée sur le cas irrésolu d'un tueur en série insaisissable. L’enquête, aux frontières de l’occulte, se complexifie encore lorsqu’elle se découvre un lien personnel avec le tueur impitoyable qu’elle doit arrêter avant qu'il ne prenne les vies d’autres familles innocentes.",
+        "genres": [
+          "Crime",
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 101,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-706971",
+        "type": "movie",
+        "title": "Smile",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/3kbtoJw6ZN0UUQhSuiRbAatr2kV.jpg",
+        "overview": "Après avoir assisté à un incident traumatisant impliquant un patient, le Dr Rose Cotter se met à vivre des événements effrayants qu'elle ne peut expliquer. Alors qu'une terreur écrasante s'empare de sa vie, Rose doit affronter son passé afin de survivre et d'échapper à sa nouvelle réalité terrifiante.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 115,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-599217",
+        "type": "movie",
+        "title": "X",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/h390PgopLSiTtC6kWhz2L7cKqNi.jpg",
+        "overview": "Fin des années 70, une équipe de tournage investit une maison isolée du fin fond du Texas pour y réaliser un film X. À la tombée de la nuit, les propriétaires des lieux surprennent les cinéastes amateurs en plein acte. Le tournage vire brutalement au cauchemar.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 105,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-417095",
+        "type": "movie",
+        "title": "Wedding Nightmare",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/iI53NwzcNpkImU346bV866G7G46.jpg",
+        "overview": "La nuit de noces d’une jeune mariée tourne au cauchemar, quand sa riche et excentrique belle-famille lui demande d’honorer une tradition, qui va se révéler meurtrière, où chacun luttera pour sa survie.",
+        "genres": [
+          "Horreur",
+          "Comédie"
+        ],
+        "runtime": 91,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-322000",
+        "type": "movie",
+        "title": "Ça : Chapitre 2",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/pWiALkHml93SWMdq2NSBFkfWOkJ.jpg",
+        "overview": "Tous les 27 ans, une créature maléfique revient hanter les rues de Derry, dans le Maine, aux États-Unis. Près de trente ans après les événements du premier opus, les membres du Club des Ratés, désormais adultes, se retrouvent.",
+        "genres": [
+          "Horreur",
+          "Thriller",
+          "Drame"
+        ],
+        "runtime": 169,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-293955",
+        "type": "movie",
+        "title": "Sans un bruit",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/xlJCSHnR7sbaibX3OY97vEmsjxt.jpg",
+        "overview": "Une famille tente de survivre sous la menace de mystérieuses créatures qui attaquent au moindre bruit. S’ils vous entendent, il est déjà trop tard.",
+        "genres": [
+          "Horreur",
+          "Drame",
+          "Science-Fiction"
+        ],
+        "runtime": 90,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-285153",
+        "type": "movie",
+        "title": "La Nonne",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/e0XDl1xHWvtwmIQXVadQpiB7YN0.jpg",
+        "overview": "Quand on apprend le suicide d'une jeune nonne dans une abbaye roumaine, la stupéfaction est totale dans l'Église catholique. Le Vatican missionne aussitôt un prêtre au passé trouble et une novice pour mener l'enquête. Risquant leur vie, les deux ecclésiastiques doivent affronter une force maléfique – la nonne démoniaque de « Conjuring 2 » – qui bouscule leur foi et menace de détruire leur âme.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 97,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-264623",
+        "type": "movie",
+        "title": "Get Out",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/8WzjAhgc4HvpN3Y6LLCc6AbpIhF.jpg",
+        "overview": "Couple mixte, Chris et sa petite amie Rose filent le parfait amour. Le moment est donc venu de rencontrer la belle famille, Missy et Dean lors d'un week‑end sur leur domaine dans le nord de l'État. Chris commence par penser que l'atmosphère tendue est liée à leur différence de couleur de peau, mais très vite une série d'incidents de plus en plus inquiétants lui permet de découvrir l'inimaginable.",
+        "genres": [
+          "Mystère",
+          "Thriller",
+          "Horreur"
+        ],
+        "runtime": 104,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-242226",
+        "type": "movie",
+        "title": "Ça",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/3SUz0F0I2Bodcj9Ev2pYSWnE9zp.jpg",
+        "overview": "À Derry, dans le Maine, aux États-Unis, 7 gamins, ayant du mal à s’intégrer, se sont regroupés au sein du Club des Ratés. Rejetés par leurs camarades, ils sont les cibles favorites des gros durs de l’école. Ils ont aussi en commun d’avoir éprouvé leur plus grande terreur face à un terrible prédateur métamorphe qu’ils appellent Ça…",
+        "genres": [
+          "Horreur",
+          "Thriller",
+          "Drame"
+        ],
+        "runtime": 135,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-8984",
+        "type": "movie",
+        "title": "Coraline",
+        "year": 2009,
+        "poster": "https://image.tmdb.org/t/p/w342/xuUfl07Wdc150rDwKLKCCbLfLGQ.jpg",
+        "overview": "Coraline Jones est une fillette intrépide et douée d’une curiosité sans limites. Ses parents, qui ont tout juste emménagé avec elle dans une étrange maison, n’ont guère de temps à lui consacrer. Pour tromper son ennui, Coraline décide donc de jouer les exploratrices. Ouvrant une porte condamnée, elle pénètre dans un appartement identique au sien… mais où tout est différent. Dans cet Autre Monde, chaque chose lui paraît plus belle, plus colorée et plus attrayante. Son Autre Mère est pleinement disponible, son Autre Père prend la peine de lui mitonner des plats exquis, et même le Chat, si hautain dans la Vraie vie, daigne s’entretenir avec elle. Coraline est bien tentée d’élire domicile dans ce Monde merveilleux, qui répond à toutes ses attentes. Mais le rêve va très vite tourner au cauchemar. Prisonnière de l’Autre Mère, Coraline va devoir déployer des trésors de bravoure, d’imagination et de ténacité pour rentrer chez elle et sauver sa Vraie famille…",
+        "genres": [
+          "Animation",
+          "Familial",
+          "Fantastique"
+        ],
+        "runtime": 100,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-4650",
+        "type": "movie",
+        "title": "Destination finale 2",
+        "year": 2003,
+        "poster": "https://image.tmdb.org/t/p/w342/dT4lecoyrfEuSHmcFs5Kqef3giJ.jpg",
+        "overview": "Tandis qu'elle s'apprête à partir en week-end avec des amis, Kimberly Corman a la soudaine vision d'un effroyable accident de la route. Elle y voit la mort de plusieurs personnes, dont la sienne. Tout semble si vrai que la jeune fille décide de bloquer l'accès à l'autoroute. Elle et ceux qu'elle a stoppés assistent, impuissants, à la spectaculaire catastrophe qui se déroule sous leurs yeux. Ils ont tous échappés de justesse à la mort. Kimberly sait pourtant qu'elle n'évitera pas si facilement son destin. Elle décide d'aller demander l'aide de la seule personne qui a connu la même situation, Clear Rivers, l'unique survivante du vol 180. Avec le groupe de rescapés, les deux jeunes filles se lancent dans une course contre la montre.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 90,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-467",
+        "type": "movie",
+        "title": "Silent Hill",
+        "year": 2006,
+        "poster": "https://image.tmdb.org/t/p/w342/2I6UnjiJqmrYOzpsjIMjINcRSKF.jpg",
+        "overview": "De plus en plus souvent, la petite Sharon rêve d'une ville abandonnée, Silent Hill. Sa mère, Rose, décidée à comprendre l'étrange mal dont souffre son enfant, décide de l'accompagner sur place. Alors qu'elles pénètrent dans cet univers lugubre, Sharon disparaît. Rose se lance à sa poursuite, mais se rend vite compte que ce lieu étrange ne ressemble à rien de normal. Noyée dans le brouillard, peuplée d'étranges créatures, hantée par des ténèbres vivantes qui dévorent littéralement tout ce qu'elles touchent, cette dimension va peu à peu livrer ses terrifiants secrets… Avec l'aide de Cybil, de la police locale, Rose se jette dans une quête éperdue pour arracher sa fille au monde de Silent Hill. D'indices en épreuves, elle va découvrir tout ce que Sharon risque et ce qu'elle représente dans une malédiction qui dépasse tout…",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 125,
+        "plays": 1,
+        "last_watched": 1796239860,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1095879",
+        "type": "movie",
+        "title": "Obsession",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/mDCR1frpUvGfIKksuM440VLb7X9.jpg",
+        "overview": "Et si vous pouviez réaliser votre rêve le plus fou ? Un jeune introverti met la main sur un objet magique capable d’exaucer n’importe quel souhait. Son crush de toujours tombe alors raide dingue de lui… jusqu’à l’obsession la plus totale. Faites attention à ce que vous souhaitez !",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 108,
+        "plays": 1,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-556167",
+        "type": "movie",
+        "title": "La Nuit des clowns",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/c54MjZXxOLV7M8GNk8iV22J1235.jpg",
+        "overview": "En quête d'un nouveau départ, Quinn et son père s'installent dans une petite ville du Midwest. Ils apprennent rapidement que la communauté fracturée traverse une période difficile après la perte d'une précieuse usine dans un incendie. Alors que les habitants se chamaillent et que la tension monte, un clown sinistre et souriant surgit des champs de maïs pour débarrasser la ville de son fardeau, une victime sanglante à la fois.",
+        "genres": [
+          "Horreur",
+          "Mystère",
+          "Thriller"
+        ],
+        "runtime": 96,
+        "plays": 1,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-416151",
+        "type": "movie",
+        "title": "Shang-Chi et la Légende des Dix Anneaux",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/g54eUtuCTAOQaNlVpr7Kpr7sVoH.jpg",
+        "overview": "Shang-Chi va devoir affronter un passé qu’il pensait avoir laissé derrière lui lorsqu’il est pris dans la toile de la mystérieuse organisation des dix anneaux.",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Fantastique"
+        ],
+        "runtime": 131,
+        "plays": 1,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-293990",
+        "type": "movie",
+        "title": "Les Gardiens de la Galaxie : Volume 3",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/dnyQnKSSqQ8aOEMiE5hYDNJO4dE.jpg",
+        "overview": "Peter Quill, encore sous le choc d'une terrible perte, doit rallier son équipe et se lancer dans une mission risquée et palpitante pour défendre l'univers et protéger Rocket. Pendant ce temps, une nouvelle force imprévisible menace de faire tomber les Gardiens pour de bon.",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 149,
+        "plays": 1,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-190430",
+        "type": "movie",
+        "title": "Deadpool",
+        "year": 2016,
+        "poster": "https://image.tmdb.org/t/p/w342/z5VjcCEioj2c2dvxmoqBW0Rj8Xj.jpg",
+        "overview": "Deadpool, est l'anti-héros le plus atypique de l'univers Marvel. À l'origine, il s'appelle Wade Wilson : un ancien militaire des Forces Spéciales devenu mercenaire. Après avoir subi une expérimentation hors norme qui va accélérer ses pouvoirs de guérison, il va devenir Deadpool. Armé de ses nouvelles capacités et d'un humour noir survolté, Deadpool va traquer l'homme qui a bien failli anéantir sa vie.",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Comédie"
+        ],
+        "runtime": 109,
+        "plays": 1,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-56580",
+        "type": "movie",
+        "title": "Avatar : La Voie de l'eau",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/6WXn6RE1NAqcP2TfPcbVRawHUfE.jpg",
+        "overview": "Une dizaine d'années s'est écoulée depuis les précédents évènements survenus sur Pandora. Jake Sully et Neytiri sont devenus parents. Leur vie idyllique, proche de la nature, est menacée lorsque la « Ressources Développement Administration », dangereuse organisation non-gouvernementale, est de retour sur Pandora. Contraints de quitter leur habitat naturel, Jake et sa famille se rendent sur les récifs, où ils pensent trouver asile. Mais ils tombent sur un clan, les Metkayina, aux mœurs différentes des leurs.",
+        "genres": [
+          "Action",
+          "Aventure",
+          "Science-Fiction"
+        ],
+        "runtime": 192,
+        "plays": 1,
+        "last_watched": 1796239800,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1239281",
+        "type": "movie",
+        "title": "Bodycam",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/xFpBNcG3Dlr8mYF5Kz9Tizs3Pxn.jpg",
+        "overview": "Deux policiers répondent à un appel pour un différend domestique, la situation bascule dans la tragédie.",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 75,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-181256",
         "type": "movie",
         "title": "Les Gardiens de la Galaxie Vol. 2",
@@ -36301,6 +36777,25 @@
         "episodes_total": null
       },
       {
+        "id": "movie-73582",
+        "type": "movie",
+        "title": "Ant-Man",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/hAH2Rt2WvfMBK2tZDLMNuUTUwxG.jpg",
+        "overview": "L'histoire d'Ant-Man est celle d'un petit escroc du nom de Scott Lang. Doté d'une capacité étonnante - celle de rétrécir à volonté tout en démultipliant sa force - ce dernier doit embrasser la part de héros qui est en lui afin d'aider son mentor, le docteur Hank Pym, à protéger d'une nouvelle génération de redoutables menaces le secret du spectaculaire costume d'Ant-Man. Contre des obstacles en apparence insurmontables, Pym et Lang, doivent mettre au point - et réussir - un audacieux cambriolage qui pourrait sauver le monde d'une issue fatale…",
+        "genres": [
+          "Science-Fiction",
+          "Aventure",
+          "Action"
+        ],
+        "runtime": 118,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-50134",
         "type": "movie",
         "title": "Iron Man 3",
@@ -36313,6 +36808,43 @@
           "Science-Fiction"
         ],
         "runtime": 130,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-23734",
+        "type": "movie",
+        "title": "The Truman Show",
+        "year": 1998,
+        "poster": "https://image.tmdb.org/t/p/w342/cOkoQaOPZBxqxQYlGu2i0o00sLn.jpg",
+        "overview": "Il est la vedette d’un show télévisé - mais il ne le sait pas. Jim Carrey a conquis à la fois les critiques et le public pour sa prestation inoubliable dans ce chef-d'œuvre de Peter Weir. Il interprète Truman Burbank, un homme dont la vie entière est un show télévisé - Ses moindres faits et gestes sont filmés à son insu par un créateur/réalisateur/producteur avant-gardiste : la ville entière est un immense studio de cinéma ; ses voisins, ses collègues, ses amis et même sa femme sont des acteurs professionnels d’Hollywood. Un jour pourtant, Truman se doute de quelque chose. Sa réaction face à cette découverte vous fera rire, pleurer et vous émerveillera comme aucun film ne l’a jamais fait.",
+        "genres": [
+          "Comédie",
+          "Drame"
+        ],
+        "runtime": 102,
+        "plays": 1,
+        "last_watched": 1796239740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-762",
+        "type": "movie",
+        "title": "Cars : Quatre roues",
+        "year": 2006,
+        "poster": "https://image.tmdb.org/t/p/w342/hvHw7ASXEK8x3EawlOtwYXrovdo.jpg",
+        "overview": "Un champion de course, Flash McQueen vit à cent à l'heure jusqu’à ce qu’un détour le mène à Radiator Springs, une petite ville oubliée sur la Route 66. Il y rencontre Sally, Martin, Doc Hudson et un tas de personnages amusants qui l’aident à découvrir que la vie vaut plus que les trophées et la célébrité.",
+        "genres": [
+          "Animation",
+          "Aventure",
+          "Comédie"
+        ],
+        "runtime": 111,
         "plays": 1,
         "last_watched": 1796239740,
         "rating": null,
