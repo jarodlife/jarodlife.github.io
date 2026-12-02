@@ -705,7 +705,7 @@ function frame(){
 addEventListener("resize",()=>{size();if(still)frame()});size();frame();
 /* Vidéo de fond : mets ton fichier à côté de la page (nom ci-dessous). S’il est absent, l’animation reste. */
 const sp=()=>de.dataset.space==="films";
-const VF={light:"fond-films.mp4",dark:"fond-films.mp4"};
+const VF={light:"fond-films-clair.mp4",dark:"fond-films-sombre.mp4"};
 const VIDEO0="fond.mp4";
 const NIGHT0="fond-sombre.mp4",vid=$("#vid"),nc=$("#night"),nx=nc.getContext("2d"),de=document.documentElement;
 let nOn=false,nstars=[],nshoot=null;
@@ -724,7 +724,7 @@ function setBg(dark,init){
  if(still)return;
  vid.oncanplay=()=>{if(sp())de.classList.add("vf");vid.style.display="block";(dark?nc:cv).style.display="none";cosOn(false);nOn=false;stopBg=true;vid.play().catch(()=>{})};
  const std=dark?NIGHT0:VIDEO0;
- if(sp()){vid.onerror=()=>{vid.onerror=null;vid.src=std};vid.src=dark?VF.dark:VF.light}else{vid.onerror=null;vid.src=std}}
+ if(sp()){vid.onerror=()=>{vid.onerror=null;vid.removeAttribute("src");vid.load();vid.style.display="none"};vid.src=dark?VF.dark:VF.light}else{vid.onerror=null;vid.src=std}}
 /* Musique de fond : The Journey (clair) / Ether (sombre). Le navigateur exige un clic avant de jouer du son. */
 let VOL=.35;try{const v=parseFloat(localStorage.getItem("vol"));if(v>=0&&v<=1)VOL=v}catch(e){}
 const MUS={light:"musique-claire.mp3",dark:"musique-sombre.mp3"},MUSF={light:"musique-films-claire.mp3",dark:"musique-films-sombre.mp3"},au=new Audio();au.loop=true;au.volume=0;au.preload="auto";
