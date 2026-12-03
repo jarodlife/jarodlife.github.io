@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796312917,
+  "generated_at": 1796313262,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40343,24 +40343,6 @@
       }
     ],
     "playing": [
-      {
-        "id": "play-tv-283276",
-        "type": "show",
-        "title": "Un job mortel",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/fEOsnx6TAiHOno5Ez5k8cxMVrtF.jpg",
-        "overview": "Croulant sous les dettes, un jeune homme enchaîne les petits boulots très lucratifs que lui propose une mystérieuse agence, mais sa course à l'argent tourne au cauchemar.",
-        "genres": [
-          "Mystère",
-          "Drame"
-        ],
-        "runtime": null,
-        "playing": true,
-        "progress": 50,
-        "episode_label": "S1 · E2 · A Journey with a Pierrot",
-        "last_watched": 1796312906,
-        "episodes_total": 8
-      },
       {
         "id": "play-movie-996851",
         "type": "movie",
