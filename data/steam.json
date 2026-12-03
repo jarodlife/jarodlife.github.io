@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796335654,
+  "generated_at": 1796340771,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -33998,7 +33998,7 @@
     {
       "appid": "2416450",
       "name": "MOUSE: P.I. For Hire",
-      "playtime_minutes": 815,
+      "playtime_minutes": 903,
       "playtime_2weeks_minutes": 0,
       "img_icon_url": null,
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/2416450/header.jpg",
@@ -34026,8 +34026,8 @@
           "api_name": "ACHIEVEMENT_006",
           "display_name": "Babe Got Bat",
           "description": "Collect 10 Baseball Cards",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796340601,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/32d4f66880173f86fe129a747223a97bb64caf2e.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/3d41230d8e3b86cfc340f835cc8068f392aa9e8b.jpg"
         },
@@ -34311,10 +34311,10 @@
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 10,
+      "achievements_unlocked": 11,
       "achievements_total": 34,
       "source": "steam",
-      "last_played": "1796335372"
+      "last_played": "1796340681"
     },
     {
       "appid": "1499120",
