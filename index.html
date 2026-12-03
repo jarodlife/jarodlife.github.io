@@ -824,7 +824,7 @@ function frame(){
 addEventListener("resize",()=>{size();if(still)frame()});size();frame();
 /* Vidéo de fond : mets ton fichier à côté de la page (nom ci-dessous). S’il est absent, l’animation reste. */
 const sp=()=>de.dataset.space==="films";
-const VF={light:"fond-films-clair.mp4",dark:"fond-films-sombre.mp4"};
+const VF={light:"fond-films-clair.mp4",dark:"fond-films-sombre.mp4?v=2"};
 const VIDEO0="fond.mp4";
 const NIGHT0="fond-sombre.mp4",vid=$("#vid"),nc=$("#night"),nx=nc.getContext("2d"),de=document.documentElement;
 let nOn=false,nstars=[],nshoot=null;
