@@ -98,6 +98,7 @@ nav button{white-space:nowrap;padding:6px 9px;font-size:.84rem}nav{gap:4px}.top{
 .meta{padding:8px 2px 0;font-size:.88rem}
 .meta b{font-size:1rem}
 .meta div{color:var(--mute)}
+.tag.gone{margin-left:5px;opacity:.75;font-style:italic}
 .tag{display:inline-block;font-size:.75rem;font-weight:600;padding:1px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
 .tag.s{color:var(--teal);border-color:currentColor}
 .tag.g{color:var(--gold);border-color:currentColor}
@@ -488,7 +489,7 @@ function buildGFromData(sd,ud){
   const reviews=(ud&&ud.reviews)||{};
   const steamG=(sd.steam_games||[]).map(g=>{
     const rv=reviews[g.appid]||{};
-    const out={id:g.appid,t:g.name,s:'steam',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_played),ts:Number(g.last_played)||0,h2:hueFromString(g.name||''),img:g.header_image,r:rv.rating||0,v:rv.text||''};
+    const out={id:g.appid,t:g.name,s:'steam',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_played),ts:Number(g.last_played)||0,h2:hueFromString(g.name||''),img:g.header_image,r:rv.rating||0,v:rv.text||'',gone:g.gone?1:0};
     if(g.achievements_total){
       out.a=[g.achievements_unlocked||0,g.achievements_total];
       out.al=(g.achievements||[]).map(x=>({n:x.display_name,d:x.description,u:!!x.unlocked,t:x.unlock_time?new Date(x.unlock_time*1000).toISOString():null,i:x.icon,ig:x.icon_gray}));
@@ -497,7 +498,7 @@ function buildGFromData(sd,ud){
   });
   const horsG=(sd.non_steam_games||[]).map(g=>{
     const rv=reviews[g.shortcut_id]||{};
-    return {id:g.shortcut_id,t:g.name,s:'hors',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_play_time),ts:Number(g.last_play_time)||0,tag:g.launcher||'Hors Steam',approx:1,done:(g.completion_percent||0)>=100?1:0,h2:hueFromString(g.name||''),img:g.cover_url,r:rv.rating||0,v:rv.text||''};
+    return {id:g.shortcut_id,t:g.name,s:'hors',h:Math.round(((g.playtime_minutes||0)/60)*10)/10,d:daysSince(g.last_play_time),ts:Number(g.last_play_time)||0,tag:g.launcher||'Hors Steam',approx:1,done:(g.completion_percent||0)>=100?1:0,h2:hueFromString(g.name||''),img:g.cover_url,r:rv.rating||0,v:rv.text||'',gone:g.gone?1:0};
   });
   return steamG.concat(horsG);
 }
@@ -572,7 +573,7 @@ function rank(src,el,title){
 rank("steam","#rs","Sur Steam"); rank("hors","#rh","Hors Steam");
 
 /* 100 % et bibliothèque */
-const card=(g,i,gold)=>`<button class="card rv ${gold?"gold":""}" style="--d:${(i%6)*70}ms" data-i="${G.indexOf(g)}"><div class="tilt">${cover(g)}</div><div class="meta"><b>${g.approx?'≈ ':''}${g.h} h</b><div>${when(g.d)}</div><span class="tag ${gold?"g":g.s==="steam"?"s":""}">${gold?"100 %":g.s==="steam"?"Steam":"Hors Steam"}</span></div></button>`;
+const card=(g,i,gold)=>`<button class="card rv ${gold?"gold":""}" style="--d:${(i%6)*70}ms" data-i="${G.indexOf(g)}"><div class="tilt">${cover(g)}</div><div class="meta"><b>${g.approx?'≈ ':''}${g.h} h</b><div>${when(g.d)}</div><span class="tag ${gold?"g":g.s==="steam"?"s":""}">${gold?"100 %":g.s==="steam"?"Steam":"Hors Steam"}</span>${g.gone?'<span class="tag gone">plus installé</span>':''}</div></button>`;
 $("#done").innerHTML=rec.filter(isDone).map((g,i)=>card(g,i,1)).join("");
 let curF="all",qry="";
 const fold=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
