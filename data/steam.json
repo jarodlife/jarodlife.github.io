@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796269867,
+  "generated_at": 1796301488,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,24 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-283276",
+        "type": "show",
+        "title": "Un job mortel",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/fEOsnx6TAiHOno5Ez5k8cxMVrtF.jpg",
+        "overview": "Croulant sous les dettes, un jeune homme enchaîne les petits boulots très lucratifs que lui propose une mystérieuse agence, mais sa course à l'argent tourne au cauchemar.",
+        "genres": [
+          "Mystère",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 1,
+        "last_watched": 1796301360,
+        "rating": null,
+        "episodes_watched": 1,
+        "episodes_total": 8
+      },
+      {
         "id": "movie-370561",
         "type": "movie",
         "title": "Finch",
@@ -36449,6 +36467,24 @@
         "episodes_total": 8
       },
       {
+        "id": "show-145772",
+        "type": "show",
+        "title": "The Society",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/mxOlnFEQMpxjIltr9Ox06iyjjvK.jpg",
+        "overview": "Quand tous les autres habitants de leur riche bourgade disparaissent mystérieusement, les jeunes de West Ham doivent créer leur propre société pour survivre.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": 50,
+        "plays": 10,
+        "last_watched": 1796243940,
+        "rating": null,
+        "episodes_watched": 10,
+        "episodes_total": 10
+      },
+      {
         "id": "show-192936",
         "type": "show",
         "title": "The 8 Show",
@@ -36466,24 +36502,6 @@
         "rating": null,
         "episodes_watched": 8,
         "episodes_total": 8
-      },
-      {
-        "id": "show-145772",
-        "type": "show",
-        "title": "The Society",
-        "year": 2019,
-        "poster": "https://image.tmdb.org/t/p/w342/mxOlnFEQMpxjIltr9Ox06iyjjvK.jpg",
-        "overview": "Quand tous les autres habitants de leur riche bourgade disparaissent mystérieusement, les jeunes de West Ham doivent créer leur propre société pour survivre.",
-        "genres": [
-          "Drame",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": 50,
-        "plays": 10,
-        "last_watched": 1796243940,
-        "rating": null,
-        "episodes_watched": 10,
-        "episodes_total": 10
       },
       {
         "id": "show-162707",
