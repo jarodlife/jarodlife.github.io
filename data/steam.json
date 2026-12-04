@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796355637,
+  "generated_at": 1796356220,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40698,6 +40698,33 @@
       "night": 53,
       "day": 0,
       "days": 3,
+      "u": 11,
+      "hours": [
+        0,
+        5,
+        22,
+        20,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40955,20 +40982,75 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680",
           "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
-      ]
+      ],
+      "artists_n": 11,
+      "tracks_n": 11
     },
     "streak": {
       "now": 3,
-      "best": 3
+      "best": 3,
+      "to": "2026-12-04",
+      "from": "2026-12-02"
+    },
+    "records": {
+      "day_min": {
+        "d": "2026-12-04",
+        "min": 102,
+        "n": 29
+      },
+      "day_n": {
+        "d": "2026-12-04",
+        "n": 29
+      }
     },
     "months": [
       {
         "m": "2026-12",
         "n": 53,
         "min": 186,
-        "top_a": "CHIEF DORO",
-        "top_t": "can't get enough - Slowed",
-        "new": 11
+        "u": 11,
+        "new": 11,
+        "days": 3,
+        "ta": [
+          {
+            "a": "CHIEF DORO",
+            "n": 24,
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+          },
+          {
+            "a": "Luther",
+            "n": 12,
+            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+          },
+          {
+            "a": "Passion Pit",
+            "n": 8,
+            "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
+          }
+        ],
+        "tt": [
+          {
+            "a": "CHIEF DORO",
+            "t": "can't get enough - Slowed",
+            "n": 24,
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+            "id": "44zIjccyMvtC0P456Sf2b1"
+          },
+          {
+            "a": "Luther",
+            "t": "PABO",
+            "n": 12,
+            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+            "id": "5E2lhD5jMC6Ex8ijOgPNKv"
+          },
+          {
+            "a": "Passion Pit",
+            "t": "Sleepyhead",
+            "n": 8,
+            "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
+            "id": "4prEPl61C8qZpeo3IkYSMl"
+          }
+        ]
       }
     ],
     "discoveries": [
