@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796420095,
+  "generated_at": 1796420485,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 63,
-    "total_min": 220,
+    "total": 65,
+    "total_min": 228,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796420302,
+        "a": "shonci",
+        "t": "CHEGOU 3",
+        "al": "CHEGOU 3",
+        "img": "https://i.scdn.co/image/ab67616d00001e0283cf24814fcafff4c997b785",
+        "id": "0llzgiUXaGeoI4uN0rl8sn"
+      },
+      {
+        "ts": 1796420142,
+        "a": "NBSPLV",
+        "t": "The Lost Soul Down - Slowed & Reverb",
+        "al": "The Lost Soul Down (Slowed & Reverb)",
+        "img": "https://i.scdn.co/image/ab67616d00001e029d4a4d1d3df825f282f48c59",
+        "id": "5XtsfMFmpM401S6dbVaOQw"
+      },
       {
         "ts": 1796419901,
         "a": "xxanteria",
@@ -40673,32 +40689,16 @@
         "al": "Instinct",
         "img": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
         "id": "6OU27Zn7lEdPvp9waORiTO"
-      },
-      {
-        "ts": 1796263093,
-        "a": "Yves Tumor",
-        "t": "Limerence",
-        "al": "Mono No Aware",
-        "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3",
-        "id": "2wiV5iKq5F5A0KUee4OrlK"
-      },
-      {
-        "ts": 1796180730,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 63,
-      "min": 220,
+      "n": 65,
+      "min": 228,
       "night": 55,
-      "day": 8,
+      "day": 10,
       "days": 3,
-      "u": 17,
+      "u": 19,
       "hours": [
         0,
         5,
@@ -40722,7 +40722,7 @@
         1,
         0,
         0,
-        7,
+        9,
         0
       ],
       "artists": [
@@ -40792,7 +40792,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 63,
+      "n": 65,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40886,6 +40886,11 @@
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
         },
         {
+          "a": "NBSPLV",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
+        },
+        {
           "a": "Yves Tumor",
           "n": 1,
           "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3"
@@ -40904,11 +40909,6 @@
           "a": "forworn",
           "n": 1,
           "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73"
-        },
-        {
-          "a": "13 Miles",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680"
         }
       ],
       "tracks": [
@@ -40983,8 +40983,8 @@
           "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
       ],
-      "artists_n": 17,
-      "tracks_n": 17
+      "artists_n": 18,
+      "tracks_n": 19
     },
     "streak": {
       "now": 3,
@@ -40995,21 +40995,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-04",
-        "min": 133,
-        "n": 38
+        "min": 140,
+        "n": 40
       },
       "day_n": {
         "d": "2026-12-04",
-        "n": 38
+        "n": 40
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 63,
-        "min": 220,
-        "u": 17,
-        "new": 17,
+        "n": 65,
+        "min": 228,
+        "u": 19,
+        "new": 18,
         "days": 3,
         "ta": [
           {
@@ -41055,6 +41055,18 @@
     ],
     "discoveries": [
       {
+        "a": "shonci",
+        "t": "CHEGOU 3",
+        "img": "https://i.scdn.co/image/ab67616d00001e0283cf24814fcafff4c997b785",
+        "id": "0llzgiUXaGeoI4uN0rl8sn"
+      },
+      {
+        "a": "NBSPLV",
+        "t": "The Lost Soul Down - Slowed & Reverb",
+        "img": "https://i.scdn.co/image/ab67616d00001e029d4a4d1d3df825f282f48c59",
+        "id": "5XtsfMFmpM401S6dbVaOQw"
+      },
+      {
         "a": "xxanteria",
         "t": "FUNKED UP",
         "img": "https://i.scdn.co/image/ab67616d00001e026e415c25972cc9c91dd1034c",
@@ -41065,12 +41077,6 @@
         "t": "METAMORPHOSIS",
         "img": "https://i.scdn.co/image/ab67616d00001e02b852a616ae3a49a1f6b0f16e",
         "id": "2ksyzVfU0WJoBpu8otr4pz"
-      },
-      {
-        "a": "NBSPLV",
-        "t": "The Lost Soul Down",
-        "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db",
-        "id": "5dPy1CCYQ04xaQHpajf5CY"
       },
       {
         "a": "Canine",
@@ -41095,12 +41101,6 @@
         "t": "can't get enough - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "a": "longlost",
-        "t": "heartache",
-        "img": "https://i.scdn.co/image/ab67616d00001e02368e7383db66939579bc178d",
-        "id": "1UTP1pvfwPycPBjywQA0nD"
       }
     ],
     "playlists": [
