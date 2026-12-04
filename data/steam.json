@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796421267,
+  "generated_at": 1796421656,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 70,
-    "total_min": 245,
+    "total": 72,
+    "total_min": 252,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796421607,
+        "a": "Møme",
+        "t": "Aloha",
+        "al": "Panorama",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a8e47511dbd0d662ba807862",
+        "id": "7IfOWyh4jTfkcGVrXKVNq0"
+      },
+      {
+        "ts": 1796421388,
+        "a": "NBSPLV",
+        "t": "Lost Soul",
+        "al": "Jade Tape",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e0e586acb90c5adf541f0d20",
+        "id": "4mZ59jnHHvm3GR3oOwRwjA"
+      },
       {
         "ts": 1796421192,
         "a": "Britney Manson",
@@ -40673,32 +40689,16 @@
         "al": "EXIT",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
         "id": "5E2lhD5jMC6Ex8ijOgPNKv"
-      },
-      {
-        "ts": 1796346186,
-        "a": "Luther",
-        "t": "PABO",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
-      },
-      {
-        "ts": 1796346089,
-        "a": "Luther",
-        "t": "PABO",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 70,
-      "min": 245,
+      "n": 72,
+      "min": 252,
       "night": 55,
-      "day": 15,
+      "day": 17,
       "days": 3,
-      "u": 24,
+      "u": 26,
       "hours": [
         0,
         5,
@@ -40722,8 +40722,8 @@
         1,
         0,
         0,
-        14,
-        0
+        15,
+        1
       ],
       "artists": [
         {
@@ -40743,7 +40743,7 @@
         },
         {
           "a": "NBSPLV",
-          "n": 3,
+          "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
         },
         {
@@ -40792,7 +40792,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 70,
+      "n": 72,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40811,7 +40811,7 @@
         },
         {
           "a": "NBSPLV",
-          "n": 3,
+          "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
         },
         {
@@ -40877,7 +40877,7 @@
         },
         {
           "a": "NBSPLV",
-          "n": 3,
+          "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
         },
         {
@@ -40983,8 +40983,8 @@
           "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
       ],
-      "artists_n": 22,
-      "tracks_n": 24
+      "artists_n": 23,
+      "tracks_n": 26
     },
     "streak": {
       "now": 3,
@@ -40995,21 +40995,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-04",
-        "min": 158,
-        "n": 45
+        "min": 164,
+        "n": 47
       },
       "day_n": {
         "d": "2026-12-04",
-        "n": 45
+        "n": 47
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 70,
-        "min": 245,
-        "u": 24,
-        "new": 22,
+        "n": 72,
+        "min": 252,
+        "u": 26,
+        "new": 23,
         "days": 3,
         "ta": [
           {
@@ -41055,6 +41055,18 @@
     ],
     "discoveries": [
       {
+        "a": "Møme",
+        "t": "Aloha",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a8e47511dbd0d662ba807862",
+        "id": "7IfOWyh4jTfkcGVrXKVNq0"
+      },
+      {
+        "a": "NBSPLV",
+        "t": "Lost Soul",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e0e586acb90c5adf541f0d20",
+        "id": "4mZ59jnHHvm3GR3oOwRwjA"
+      },
+      {
         "a": "Britney Manson",
         "t": "FΛSHION - Slow",
         "img": "https://i.scdn.co/image/ab67616d00001e029cb78912cf417769c821cd1b",
@@ -41065,12 +41077,6 @@
         "t": "Ela Joga na Hora",
         "img": "https://i.scdn.co/image/ab67616d00001e02462ded042d0d02c14856f549",
         "id": "6hZGsChumRhWG24OEh698c"
-      },
-      {
-        "a": "NBSPLV",
-        "t": "The Lost Soul Down X Lost Soul",
-        "img": "https://i.scdn.co/image/ab67616d00001e024e150c941941594a25bec73f",
-        "id": "0kbBU3ey5IkKwPvDHXJOry"
       },
       {
         "a": "Example",
@@ -41095,12 +41101,6 @@
         "t": "FUNKED UP",
         "img": "https://i.scdn.co/image/ab67616d00001e026e415c25972cc9c91dd1034c",
         "id": "5NtwTPKQLkAG5XC0Vj6L2l"
-      },
-      {
-        "a": "INTERWORLD",
-        "t": "METAMORPHOSIS",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b852a616ae3a49a1f6b0f16e",
-        "id": "2ksyzVfU0WJoBpu8otr4pz"
       }
     ],
     "playlists": [
