@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796424744,
+  "generated_at": 1796425129,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,34 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 73,
-    "total_min": 256,
+    "total": 76,
+    "total_min": 266,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796425037,
+        "a": "érror",
+        "t": "Fine - Distorted + Best Part Looped",
+        "al": "Fine (Distorted + Best Part Looped)",
+        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
+        "id": "49AlnlXbWDHlvk8MKp4P1v"
+      },
+      {
+        "ts": 1796424900,
+        "a": "érror",
+        "t": "Fine - Distorted + Best Part Looped",
+        "al": "Fine (Distorted + Best Part Looped)",
+        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
+        "id": "49AlnlXbWDHlvk8MKp4P1v"
+      },
+      {
+        "ts": 1796424763,
+        "a": "érror",
+        "t": "Fine - Distorted + Best Part Looped",
+        "al": "Fine (Distorted + Best Part Looped)",
+        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
+        "id": "49AlnlXbWDHlvk8MKp4P1v"
+      },
       {
         "ts": 1796424536,
         "a": "Coldplay",
@@ -40665,38 +40689,14 @@
         "al": "EXIT",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
         "id": "5E2lhD5jMC6Ex8ijOgPNKv"
-      },
-      {
-        "ts": 1796346575,
-        "a": "Luther",
-        "t": "PABO",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
-      },
-      {
-        "ts": 1796346478,
-        "a": "Luther",
-        "t": "PABO",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
-      },
-      {
-        "ts": 1796346380,
-        "a": "Luther",
-        "t": "PABO",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 73,
-      "min": 256,
+      "n": 76,
+      "min": 266,
       "night": 55,
-      "day": 18,
+      "day": 21,
       "days": 3,
       "u": 27,
       "hours": [
@@ -40723,7 +40723,7 @@
         0,
         0,
         15,
-        2
+        5
       ],
       "artists": [
         {
@@ -40742,14 +40742,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "érror",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
+        },
+        {
           "a": "NBSPLV",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
-        },
-        {
-          "a": "IDEKI",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
         }
       ],
       "tracks": [
@@ -40775,24 +40775,24 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "érror",
+          "t": "Fine - Distorted + Best Part Looped",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
+          "id": "49AlnlXbWDHlvk8MKp4P1v"
+        },
+        {
           "a": "IDEKI",
           "t": "Break",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
           "id": "1OvTKO0cg0w9hjrKTbiZyV"
-        },
-        {
-          "a": "érror",
-          "t": "Fine - Distorted + Best Part Looped",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-          "id": "49AlnlXbWDHlvk8MKp4P1v"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 73,
+      "n": 76,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40810,14 +40810,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "érror",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
+        },
+        {
           "a": "NBSPLV",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
-        },
-        {
-          "a": "IDEKI",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
         }
       ],
       "tracks": [
@@ -40843,18 +40843,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "érror",
+          "t": "Fine - Distorted + Best Part Looped",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
+          "id": "49AlnlXbWDHlvk8MKp4P1v"
+        },
+        {
           "a": "IDEKI",
           "t": "Break",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
           "id": "1OvTKO0cg0w9hjrKTbiZyV"
-        },
-        {
-          "a": "érror",
-          "t": "Fine - Distorted + Best Part Looped",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-          "id": "49AlnlXbWDHlvk8MKp4P1v"
         }
       ]
     },
@@ -40876,6 +40876,11 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "érror",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
+        },
+        {
           "a": "NBSPLV",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
@@ -40884,11 +40889,6 @@
           "a": "IDEKI",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
-        },
-        {
-          "a": "érror",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
         },
         {
           "a": "Yves Tumor",
@@ -40934,18 +40934,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "érror",
+          "t": "Fine - Distorted + Best Part Looped",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
+          "id": "49AlnlXbWDHlvk8MKp4P1v"
+        },
+        {
           "a": "IDEKI",
           "t": "Break",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
           "id": "1OvTKO0cg0w9hjrKTbiZyV"
-        },
-        {
-          "a": "érror",
-          "t": "Fine - Distorted + Best Part Looped",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-          "id": "49AlnlXbWDHlvk8MKp4P1v"
         },
         {
           "a": "Yves Tumor",
@@ -40995,19 +40995,19 @@
     "records": {
       "day_min": {
         "d": "2026-12-04",
-        "min": 168,
-        "n": 48
+        "min": 178,
+        "n": 51
       },
       "day_n": {
         "d": "2026-12-04",
-        "n": 48
+        "n": 51
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 73,
-        "min": 256,
+        "n": 76,
+        "min": 266,
         "u": 27,
         "new": 24,
         "days": 3,
@@ -41055,6 +41055,12 @@
     ],
     "discoveries": [
       {
+        "a": "érror",
+        "t": "Fine - Distorted + Best Part Looped",
+        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
+        "id": "49AlnlXbWDHlvk8MKp4P1v"
+      },
+      {
         "a": "Coldplay",
         "t": "Adventure of a Lifetime",
         "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6",
@@ -41095,12 +41101,6 @@
         "t": "Roi - Instrumental (Slowed)",
         "img": "https://i.scdn.co/image/ab67616d00001e02df0db278bcdcc586736423b0",
         "id": "4d4gsVTCQJSGMSB1PudLnX"
-      },
-      {
-        "a": "shonci",
-        "t": "CHEGOU 3",
-        "img": "https://i.scdn.co/image/ab67616d00001e0283cf24814fcafff4c997b785",
-        "id": "0llzgiUXaGeoI4uN0rl8sn"
       }
     ],
     "playlists": [
