@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796408222,
+  "generated_at": 1796408575,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 54,
-    "total_min": 189,
+    "total": 55,
+    "total_min": 192,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796359446,
+        "a": "longlost",
+        "t": "heartache",
+        "al": "heartache",
+        "img": "https://i.scdn.co/image/ab67616d00001e02368e7383db66939579bc178d",
+        "id": "1UTP1pvfwPycPBjywQA0nD"
+      },
       {
         "ts": 1796355263,
         "a": "exhibit",
@@ -40681,31 +40689,23 @@
         "al": "can't get enough",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796179658,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 54,
-      "min": 189,
-      "night": 54,
+      "n": 55,
+      "min": 192,
+      "night": 55,
       "day": 0,
       "days": 3,
-      "u": 11,
+      "u": 12,
       "hours": [
         0,
         5,
         22,
         21,
         6,
-        0,
+        1,
         0,
         0,
         0,
@@ -40792,7 +40792,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 54,
+      "n": 55,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40983,8 +40983,8 @@
           "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
       ],
-      "artists_n": 11,
-      "tracks_n": 11
+      "artists_n": 12,
+      "tracks_n": 12
     },
     "streak": {
       "now": 3,
@@ -40995,21 +40995,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-04",
-        "min": 102,
-        "n": 29
+        "min": 105,
+        "n": 30
       },
       "day_n": {
         "d": "2026-12-04",
-        "n": 29
+        "n": 30
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 54,
-        "min": 189,
-        "u": 11,
-        "new": 11,
+        "n": 55,
+        "min": 192,
+        "u": 12,
+        "new": 12,
         "days": 3,
         "ta": [
           {
@@ -41055,6 +41055,12 @@
     ],
     "discoveries": [
       {
+        "a": "longlost",
+        "t": "heartache",
+        "img": "https://i.scdn.co/image/ab67616d00001e02368e7383db66939579bc178d",
+        "id": "1UTP1pvfwPycPBjywQA0nD"
+      },
+      {
         "a": "exhibit",
         "t": "moog city (ambient)",
         "img": "https://i.scdn.co/image/ab67616d00001e024d4bb59b873c30a83b54e611",
@@ -41095,12 +41101,6 @@
         "t": "PABO",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
         "id": "5E2lhD5jMC6Ex8ijOgPNKv"
-      },
-      {
-        "a": "IDEKI",
-        "t": "Break",
-        "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
-        "id": "1OvTKO0cg0w9hjrKTbiZyV"
       }
     ],
     "playlists": [
