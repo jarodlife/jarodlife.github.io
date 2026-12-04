@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796354955,
+  "generated_at": 1796355296,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 51,
-    "total_min": 178,
+    "total": 53,
+    "total_min": 186,
     "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796355263,
+        "a": "exhibit",
+        "t": "moog city (ambient)",
+        "al": "minecraft - volume alpha (nostalgic)",
+        "img": "https://i.scdn.co/image/ab67616d00001e024d4bb59b873c30a83b54e611",
+        "id": "56nVY6H9Ffuxjj6kpnqaEw"
+      },
+      {
+        "ts": 1796355119,
+        "a": "13 Miles",
+        "t": "xscape",
+        "al": "blue light",
+        "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680",
+        "id": "1KBFCXmzqxMBpc4RBJo3r3"
+      },
       {
         "ts": 1796354858,
         "a": "Passion Pit",
@@ -40673,29 +40689,13 @@
         "al": "can't get enough",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796179539,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796179420,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 51,
-      "min": 178,
-      "night": 51,
+      "n": 53,
+      "min": 186,
+      "night": 53,
       "day": 0,
       "days": 3,
       "artists": [
@@ -40765,7 +40765,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 51,
+      "n": 53,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40877,6 +40877,11 @@
           "a": "forworn",
           "n": 1,
           "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73"
+        },
+        {
+          "a": "13 Miles",
+          "n": 1,
+          "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680"
         }
       ],
       "tracks": [
@@ -40942,6 +40947,13 @@
           "n": 1,
           "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73",
           "id": "0BXxmb3Pr8haWgsY2kDP7b"
+        },
+        {
+          "a": "13 Miles",
+          "t": "xscape",
+          "n": 1,
+          "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680",
+          "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
       ]
     },
@@ -40952,14 +40964,26 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 51,
-        "min": 178,
+        "n": 53,
+        "min": 186,
         "top_a": "CHIEF DORO",
         "top_t": "can't get enough - Slowed",
-        "new": 9
+        "new": 11
       }
     ],
     "discoveries": [
+      {
+        "a": "exhibit",
+        "t": "moog city (ambient)",
+        "img": "https://i.scdn.co/image/ab67616d00001e024d4bb59b873c30a83b54e611",
+        "id": "56nVY6H9Ffuxjj6kpnqaEw"
+      },
+      {
+        "a": "13 Miles",
+        "t": "xscape",
+        "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680",
+        "id": "1KBFCXmzqxMBpc4RBJo3r3"
+      },
       {
         "a": "Passion Pit",
         "t": "Sleepyhead",
@@ -40995,18 +41019,6 @@
         "t": "Break",
         "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
         "id": "1OvTKO0cg0w9hjrKTbiZyV"
-      },
-      {
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "a": "Angèle",
-        "t": "On verra",
-        "img": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
-        "id": "6OU27Zn7lEdPvp9waORiTO"
       }
     ],
     "playlists": [
