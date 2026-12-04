@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796418042,
+  "generated_at": 1796419315,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,42 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 55,
-    "total_min": 192,
+    "total": 59,
+    "total_min": 206,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796419192,
+        "a": "Anti",
+        "t": "Fluxxwave - Lay with Me",
+        "al": "Fluxxwave (Lay With Me, Edits)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f95a3c5938d163ffb63a148b",
+        "id": "3gotmKvrKKjXVV7wYHLp9N"
+      },
+      {
+        "ts": 1796419012,
+        "a": "IDEKI",
+        "t": "Break",
+        "al": "Break",
+        "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
+        "id": "1OvTKO0cg0w9hjrKTbiZyV"
+      },
+      {
+        "ts": 1796418919,
+        "a": "CHIEF DORO",
+        "t": "can't get enough - Slowed",
+        "al": "can't get enough",
+        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+        "id": "44zIjccyMvtC0P456Sf2b1"
+      },
+      {
+        "ts": 1796410160,
+        "a": "CHIEF DORO",
+        "t": "can't get enough - Slowed",
+        "al": "can't get enough",
+        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+        "id": "44zIjccyMvtC0P456Sf2b1"
+      },
       {
         "ts": 1796359446,
         "a": "longlost",
@@ -40657,48 +40689,16 @@
         "al": "can't get enough",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796180135,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796180016,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796179897,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796179777,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 55,
-      "min": 192,
+      "n": 59,
+      "min": 206,
       "night": 55,
-      "day": 0,
+      "day": 4,
       "days": 3,
-      "u": 12,
+      "u": 13,
       "hours": [
         0,
         5,
@@ -40719,16 +40719,16 @@
         0,
         0,
         0,
+        1,
         0,
         0,
-        0,
-        0,
+        3,
         0
       ],
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40742,21 +40742,21 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "IDEKI",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
+        },
+        {
           "a": "érror",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
-        },
-        {
-          "a": "Yves Tumor",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3"
         }
       ],
       "tracks": [
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40775,28 +40775,28 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "IDEKI",
+          "t": "Break",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
+          "id": "1OvTKO0cg0w9hjrKTbiZyV"
+        },
+        {
           "a": "érror",
           "t": "Fine - Distorted + Best Part Looped",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
           "id": "49AlnlXbWDHlvk8MKp4P1v"
-        },
-        {
-          "a": "Yves Tumor",
-          "t": "Limerence",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3",
-          "id": "2wiV5iKq5F5A0KUee4OrlK"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 55,
+      "n": 59,
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40810,21 +40810,21 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "IDEKI",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
+        },
+        {
           "a": "érror",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
-        },
-        {
-          "a": "Yves Tumor",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3"
         }
       ],
       "tracks": [
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40843,18 +40843,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "IDEKI",
+          "t": "Break",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
+          "id": "1OvTKO0cg0w9hjrKTbiZyV"
+        },
+        {
           "a": "érror",
           "t": "Fine - Distorted + Best Part Looped",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
           "id": "49AlnlXbWDHlvk8MKp4P1v"
-        },
-        {
-          "a": "Yves Tumor",
-          "t": "Limerence",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3",
-          "id": "2wiV5iKq5F5A0KUee4OrlK"
         }
       ]
     },
@@ -40862,7 +40862,7 @@
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40874,6 +40874,11 @@
           "a": "Passion Pit",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
+        },
+        {
+          "a": "IDEKI",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
         },
         {
           "a": "érror",
@@ -40889,11 +40894,6 @@
           "a": "Angèle",
           "n": 1,
           "img": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6"
-        },
-        {
-          "a": "IDEKI",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
         },
         {
           "a": "Moha MMZ",
@@ -40915,7 +40915,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40932,6 +40932,13 @@
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
           "id": "4prEPl61C8qZpeo3IkYSMl"
+        },
+        {
+          "a": "IDEKI",
+          "t": "Break",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
+          "id": "1OvTKO0cg0w9hjrKTbiZyV"
         },
         {
           "a": "érror",
@@ -40955,13 +40962,6 @@
           "id": "6OU27Zn7lEdPvp9waORiTO"
         },
         {
-          "a": "IDEKI",
-          "t": "Break",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
-          "id": "1OvTKO0cg0w9hjrKTbiZyV"
-        },
-        {
           "a": "Moha MMZ",
           "t": "Mikasa",
           "n": 1,
@@ -40983,8 +40983,8 @@
           "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
       ],
-      "artists_n": 12,
-      "tracks_n": 12
+      "artists_n": 13,
+      "tracks_n": 13
     },
     "streak": {
       "now": 3,
@@ -40995,26 +40995,26 @@
     "records": {
       "day_min": {
         "d": "2026-12-04",
-        "min": 105,
-        "n": 30
+        "min": 119,
+        "n": 34
       },
       "day_n": {
         "d": "2026-12-04",
-        "n": 30
+        "n": 34
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 55,
-        "min": 192,
-        "u": 12,
-        "new": 12,
+        "n": 59,
+        "min": 206,
+        "u": 13,
+        "new": 13,
         "days": 3,
         "ta": [
           {
             "a": "CHIEF DORO",
-            "n": 25,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41032,7 +41032,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 25,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41054,6 +41054,24 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "Anti",
+        "t": "Fluxxwave - Lay with Me",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f95a3c5938d163ffb63a148b",
+        "id": "3gotmKvrKKjXVV7wYHLp9N"
+      },
+      {
+        "a": "IDEKI",
+        "t": "Break",
+        "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
+        "id": "1OvTKO0cg0w9hjrKTbiZyV"
+      },
+      {
+        "a": "CHIEF DORO",
+        "t": "can't get enough - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+        "id": "44zIjccyMvtC0P456Sf2b1"
+      },
       {
         "a": "longlost",
         "t": "heartache",
@@ -41083,24 +41101,6 @@
         "t": "effycore (slowed)",
         "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73",
         "id": "0BXxmb3Pr8haWgsY2kDP7b"
-      },
-      {
-        "a": "Moha MMZ",
-        "t": "Mikasa",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c514b03b4db1abfda411001d",
-        "id": "536FCnSIe6OFZnxjTixaVi"
-      },
-      {
-        "a": "érror",
-        "t": "Fine - Distorted + Best Part Looped",
-        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-        "id": "49AlnlXbWDHlvk8MKp4P1v"
-      },
-      {
-        "a": "Luther",
-        "t": "PABO",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
       }
     ],
     "playlists": [
