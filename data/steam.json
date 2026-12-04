@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796426820,
+  "generated_at": 1796428359,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 77,
-    "total_min": 270,
+    "total": 78,
+    "total_min": 273,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796427584,
+        "a": "IDEKI",
+        "t": "Break",
+        "al": "Break",
+        "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
+        "id": "1OvTKO0cg0w9hjrKTbiZyV"
+      },
       {
         "ts": 1796425170,
         "a": "CHIEF DORO",
@@ -40681,26 +40689,18 @@
         "al": "EXIT",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
         "id": "5E2lhD5jMC6Ex8ijOgPNKv"
-      },
-      {
-        "ts": 1796346769,
-        "a": "Luther",
-        "t": "PABO",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 77,
-      "min": 270,
-      "night": 55,
+      "n": 78,
+      "min": 273,
+      "night": 56,
       "day": 22,
-      "days": 3,
+      "days": 4,
       "u": 27,
       "hours": [
-        0,
+        1,
         5,
         22,
         21,
@@ -40784,7 +40784,7 @@
         {
           "a": "IDEKI",
           "t": "Break",
-          "n": 2,
+          "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
           "id": "1OvTKO0cg0w9hjrKTbiZyV"
         }
@@ -40792,7 +40792,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 77,
+      "n": 78,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40852,7 +40852,7 @@
         {
           "a": "IDEKI",
           "t": "Break",
-          "n": 2,
+          "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
           "id": "1OvTKO0cg0w9hjrKTbiZyV"
         }
@@ -40887,7 +40887,7 @@
         },
         {
           "a": "IDEKI",
-          "n": 2,
+          "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
         },
         {
@@ -40943,7 +40943,7 @@
         {
           "a": "IDEKI",
           "t": "Break",
-          "n": 2,
+          "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
           "id": "1OvTKO0cg0w9hjrKTbiZyV"
         },
@@ -40987,9 +40987,9 @@
       "tracks_n": 27
     },
     "streak": {
-      "now": 3,
-      "best": 3,
-      "to": "2026-12-04",
+      "now": 4,
+      "best": 4,
+      "to": "2026-12-05",
       "from": "2026-12-02"
     },
     "records": {
@@ -41006,11 +41006,11 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 77,
-        "min": 270,
+        "n": 78,
+        "min": 273,
         "u": 27,
         "new": 24,
-        "days": 3,
+        "days": 4,
         "ta": [
           {
             "a": "CHIEF DORO",
@@ -41055,6 +41055,12 @@
     ],
     "discoveries": [
       {
+        "a": "IDEKI",
+        "t": "Break",
+        "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
+        "id": "1OvTKO0cg0w9hjrKTbiZyV"
+      },
+      {
         "a": "CHIEF DORO",
         "t": "can't get enough - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
@@ -41095,12 +41101,6 @@
         "t": "Ela Joga na Hora",
         "img": "https://i.scdn.co/image/ab67616d00001e02462ded042d0d02c14856f549",
         "id": "6hZGsChumRhWG24OEh698c"
-      },
-      {
-        "a": "Example",
-        "t": "Won't Go Quietly",
-        "img": "https://i.scdn.co/image/ab67616d00001e023082ac1d91c56fb0e2908475",
-        "id": "2gxMvntCayGDmGuKCwW9B0"
       }
     ],
     "playlists": [
