@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796419708,
+  "generated_at": 1796420095,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 61,
-    "total_min": 214,
+    "total": 63,
+    "total_min": 220,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796419901,
+        "a": "xxanteria",
+        "t": "FUNKED UP",
+        "al": "FUNKED UP",
+        "img": "https://i.scdn.co/image/ab67616d00001e026e415c25972cc9c91dd1034c",
+        "id": "5NtwTPKQLkAG5XC0Vj6L2l"
+      },
+      {
+        "ts": 1796419796,
+        "a": "INTERWORLD",
+        "t": "METAMORPHOSIS",
+        "al": "METAMORPHOSIS",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b852a616ae3a49a1f6b0f16e",
+        "id": "2ksyzVfU0WJoBpu8otr4pz"
+      },
       {
         "ts": 1796419653,
         "a": "NBSPLV",
@@ -40673,32 +40689,16 @@
         "al": "can't get enough",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796180611,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796180492,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 61,
-      "min": 214,
+      "n": 63,
+      "min": 220,
       "night": 55,
-      "day": 6,
+      "day": 8,
       "days": 3,
-      "u": 15,
+      "u": 17,
       "hours": [
         0,
         5,
@@ -40722,7 +40722,7 @@
         1,
         0,
         0,
-        5,
+        7,
         0
       ],
       "artists": [
@@ -40792,7 +40792,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 61,
+      "n": 63,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40983,8 +40983,8 @@
           "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
       ],
-      "artists_n": 15,
-      "tracks_n": 15
+      "artists_n": 17,
+      "tracks_n": 17
     },
     "streak": {
       "now": 3,
@@ -40995,21 +40995,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-04",
-        "min": 126,
-        "n": 36
+        "min": 133,
+        "n": 38
       },
       "day_n": {
         "d": "2026-12-04",
-        "n": 36
+        "n": 38
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 61,
-        "min": 214,
-        "u": 15,
-        "new": 15,
+        "n": 63,
+        "min": 220,
+        "u": 17,
+        "new": 17,
         "days": 3,
         "ta": [
           {
@@ -41055,6 +41055,18 @@
     ],
     "discoveries": [
       {
+        "a": "xxanteria",
+        "t": "FUNKED UP",
+        "img": "https://i.scdn.co/image/ab67616d00001e026e415c25972cc9c91dd1034c",
+        "id": "5NtwTPKQLkAG5XC0Vj6L2l"
+      },
+      {
+        "a": "INTERWORLD",
+        "t": "METAMORPHOSIS",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b852a616ae3a49a1f6b0f16e",
+        "id": "2ksyzVfU0WJoBpu8otr4pz"
+      },
+      {
         "a": "NBSPLV",
         "t": "The Lost Soul Down",
         "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db",
@@ -41089,18 +41101,6 @@
         "t": "heartache",
         "img": "https://i.scdn.co/image/ab67616d00001e02368e7383db66939579bc178d",
         "id": "1UTP1pvfwPycPBjywQA0nD"
-      },
-      {
-        "a": "exhibit",
-        "t": "moog city (ambient)",
-        "img": "https://i.scdn.co/image/ab67616d00001e024d4bb59b873c30a83b54e611",
-        "id": "56nVY6H9Ffuxjj6kpnqaEw"
-      },
-      {
-        "a": "13 Miles",
-        "t": "xscape",
-        "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680",
-        "id": "1KBFCXmzqxMBpc4RBJo3r3"
       }
     ],
     "playlists": [
