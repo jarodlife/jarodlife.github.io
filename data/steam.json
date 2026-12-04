@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796378565,
+  "generated_at": 1796378917,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,9 +40366,9 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 53,
-    "total_min": 186,
-    "since": 1796178110,
+    "total": 54,
+    "total_min": 189,
+    "since": 1796177991,
     "recent": [
       {
         "ts": 1796355263,
@@ -40693,9 +40693,9 @@
     ],
     "month": {
       "m": "2026-12",
-      "n": 53,
-      "min": 186,
-      "night": 53,
+      "n": 54,
+      "min": 189,
+      "night": 54,
       "day": 0,
       "days": 3,
       "u": 11,
@@ -40703,7 +40703,7 @@
         0,
         5,
         22,
-        20,
+        21,
         6,
         0,
         0,
@@ -40728,7 +40728,7 @@
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40756,7 +40756,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40792,11 +40792,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 53,
+      "n": 54,
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40824,7 +40824,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40862,7 +40862,7 @@
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40915,7 +40915,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41006,15 +41006,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 53,
-        "min": 186,
+        "n": 54,
+        "min": 189,
         "u": 11,
         "new": 11,
         "days": 3,
         "ta": [
           {
             "a": "CHIEF DORO",
-            "n": 24,
+            "n": 25,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41032,7 +41032,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 24,
+            "n": 25,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
