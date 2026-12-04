@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<script>try{var m=sessionStorage.getItem('mode'),sp=sessionStorage.getItem('space');if(m)document.documentElement.classList.add('nogate');if(m&&!sp)document.documentElement.classList.add('pick');document.documentElement.dataset.space=sp||'games';document.documentElement.dataset.mode=m||'light'}catch(e){document.documentElement.dataset.mode='light'}</script>
+<script>try{var m=sessionStorage.getItem('mode'),sp=sessionStorage.getItem('space');if(m)document.documentElement.classList.add('nogate');if(m&&!sp)document.documentElement.classList.add('pick');document.documentElement.dataset.space=sp||'games';document.documentElement.dataset.mode=m||'light';if(sessionStorage.getItem('tx'))document.documentElement.classList.add('txin')}catch(e){document.documentElement.dataset.mode='light'}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mes jeux</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&family=Unbounded:wght@400;500;600&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -420,11 +420,24 @@ html[data-mode=dark] #gate2{--ink:#eef0ff;--mute:rgba(238,240,255,.62);--line:rg
 #gate2.leaving{pointer-events:none}#gate2.leaving .c3,#gate2.leaving .gh{opacity:0!important;transform:translateY(40px) scale(.92)!important;transition:opacity .55s,transform .7s var(--ease)!important}
 @media(max-width:700px){.gwrap{padding-bottom:4vh}#gate2 .cards{flex-direction:column;align-items:center;gap:12px}#gate2 .c3{width:88vw;aspect-ratio:16/6.4;min-width:0;padding:14px 18px;grid-template-rows:none;grid-template-columns:auto 1fr;align-items:center;gap:14px}#gate2 .art svg{width:52px;height:52px}#gate2 .go{display:none}}
 #flw{position:fixed;inset:0;width:100%;height:100%;z-index:998;display:none;opacity:0;transition:opacity .35s ease}#flw.on{opacity:1}#flw.out{opacity:0;transition:opacity .9s ease}
+html.txin::after{content:"";position:fixed;inset:0;background:#06060a;z-index:3000}
+#sbar{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:center;gap:clamp(26px,5vw,80px);padding:20px 0 40px;pointer-events:none;opacity:0;transition:opacity .5s}html.sbar #sbar{opacity:1}
+#sbar::before{content:"";position:absolute;left:0;right:0;top:0;height:104px;z-index:-1;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);-webkit-mask:linear-gradient(#000 45%,transparent);mask:linear-gradient(#000 45%,transparent);background:linear-gradient(rgba(0,0,0,.42),transparent)}
+#sbar a{pointer-events:none;font:600 clamp(11px,1vw,14px) "Unbounded",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55);text-decoration:none;cursor:pointer;white-space:nowrap;text-shadow:0 2px 14px rgba(0,0,0,.55);padding:10px 4px;position:relative;transition:color .35s,letter-spacing .35s}
+html.sbar #sbar a{pointer-events:auto}#sbar a:hover,#sbar a.on{color:#fff}#sbar a:hover{letter-spacing:.12em}
+#sbar a::after{content:"";position:absolute;left:50%;bottom:0;width:0;height:2px;margin-left:0;background:var(--sbc,#ff7ab8);box-shadow:0 0 12px var(--sbc,#ff7ab8);transition:width .45s cubic-bezier(.2,.8,.2,1),margin .45s cubic-bezier(.2,.8,.2,1)}
+#sbar a.on::after{width:60%;margin-left:-30%}#sbar a:hover::after{width:100%;margin-left:-50%}
+html[data-space=films] #sbar::before{backdrop-filter:none;-webkit-backdrop-filter:none;height:80px}html[data-space=games]{--sbc:#8a7bff}html[data-space=films]{--sbc:#ffb98a}
+.spbtn{display:none!important}.wrap{padding-top:82px}
+#gate2 .c3{width:min(340px,29vw);min-width:230px}#gate2 .c3.mus{--a:#ff6fae;--b:#ffb347}html[data-mode=light] #gate2 .c3.mus{--a:#d6336c}
+#gate2 .c3:hover .mnote{animation:rock 1.1s ease-in-out infinite;transform-origin:32px 40px}
+@media(max-width:800px){#sbar{padding:12px 0 30px;gap:0;justify-content:space-evenly}#sbar a{font-size:10px;letter-spacing:.1em}.wrap{padding-top:66px}html[data-space=films] #cbar{top:36px}html[data-space=films] .ctools{top:92px}}
+@media(max-width:700px){#gate2 .c3{width:88vw;min-width:0}}
 </style>
 </head>
 <body>
 <svg width='0' height='0' style='position:absolute' aria-hidden='true'><symbol id='st' viewBox='0 0 32 32' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'><circle cx='16' cy='16' r='14.5'/><circle cx='20.5' cy='12' r='4.6'/><circle cx='11' cy='21.5' r='2.8' fill='currentColor'/><path d='M12.5 19.5 17 15.5' stroke-width='3'/></symbol></svg><canvas id="bg"></canvas><video id="vid" muted loop playsinline autoplay></video><div class="fx"></div>
-<canvas id="night"></canvas><canvas id="cosmos"></canvas><div id="wipe"></div>
+<canvas id="night"></canvas><canvas id="cosmos"></canvas><div id="wipe"></div><nav id="sbar" aria-label="Espaces"><a data-s="games">Jeux</a><a data-s="films">Films &amp; séries</a><a data-s="music" href="musique.html">Musique</a></nav>
 <div id="gate" role="dialog" aria-label="Choisis ton ambiance"><canvas id="gbgm"></canvas><div id="gsunw"><canvas id="gbgs"></canvas></div><canvas id="gc"></canvas>
 <div class="glab" id="gls"><b>SOLEIL</b><small>CLAIR</small></div><div class="glab" id="glm"><b>LUNE</b><small>SOMBRE</small></div>
 <button class="ghalf" id="gsun" aria-label="Soleil, ambiance claire"></button><button class="ghalf" id="gmoon" aria-label="Lune, ambiance sombre"></button>
@@ -435,6 +448,7 @@ html[data-mode=dark] #gate2{--ink:#eef0ff;--mute:rgba(238,240,255,.62);--line:rg
 <canvas id="flw"></canvas><div id="gate2" role="dialog" aria-label="Choisis ton espace"><video id="gvid" muted loop playsinline preload="auto"></video><video id="gvid2" muted loop playsinline preload="auto"></video><canvas id="gbg"></canvas><div class="gwrap"><div class="gh">Que veux-tu voir ?</div><div class="cards">
 <button class="c3 g" id="pgames" aria-label="Jeux"><span class="stt" id="stg"></span><div class="art"><svg viewBox="0 0 64 64"><g class="pad"><path d="M21 17h22c6 0 9.5 3.6 11.4 10.6l3.6 13c1.4 5-.9 9.4-5.6 9.4-3 0-4.9-1.4-6.9-3.9L42 42H22l-3.5 3.9c-2 2.5-3.9 3.9-6.9 3.9C6.9 49.8 4.6 45.4 6 40.4l3.6-13C11.5 20.6 15 17 21 17z"/><path d="M22 27v10M17 32h10"/><circle cx="42.5" cy="29.5" r="1.9" fill="currentColor"/><circle cx="47.5" cy="34.5" r="1.9" fill="currentColor"/><circle cx="37.5" cy="34.5" r="1.9" fill="currentColor"/><circle cx="42.5" cy="39.5" r="1.9" fill="currentColor"/></g></svg></div><div class="rw"><b class="t">Jeux</b><div class="sb">Heures, succès, 100 %</div><span class="go">Entrer →</span></div></button>
 <button class="c3 f" id="pfilms" aria-label="Films et séries"><span class="stt" id="stf"></span><div class="art"><svg viewBox="0 0 64 64"><g class="reel"><circle cx="32" cy="32" r="23"/><circle cx="32" cy="32" r="4.2"/><circle cx="32" cy="17.5" r="4.6"/><circle cx="45.8" cy="27.5" r="4.6"/><circle cx="40.5" cy="43.7" r="4.6"/><circle cx="23.5" cy="43.7" r="4.6"/><circle cx="18.2" cy="27.5" r="4.6"/></g></svg></div><div class="rw"><b class="t">Films &amp; séries</b><div class="sb">Vus et en cours</div><span class="go">Entrer →</span></div></button>
+<button class="c3 mus" id="pmusic" aria-label="Musique"><div class="art"><svg viewBox="0 0 64 64"><g class="mnote"><path d="M26 45V15l25-6v30"/><circle cx="19" cy="47" r="7"/><circle cx="44" cy="41" r="7"/></g></svg></div><div class="rw"><b class="t">Musique</b><div class="sb">Mes écoutes, mes playlists</div><span class="go">Entrer →</span></div></button>
 </div></div></div>
 <div class="wrap">
   <header class="top glass">
@@ -1152,9 +1166,31 @@ function setSpace(f,keep){de.dataset.space=f?"films":"games";try{sessionStorage.
 $("#pgames").onclick=()=>pickGo(false);$("#pfilms").onclick=()=>pickGo(true);
 if(de.classList.contains("pick"))gStart();
 $("#spacebtn").onclick=()=>{if(FL.busy)return;if(still)setSpace(!sp());else FL.play(!sp())};
+function sbarUi(){const f=sp();$$("#sbar a").forEach(a=>a.classList.toggle("on",a.dataset.s===(f?"films":"games")))}
+const _spUi=spUi;spUi=function(){_spUi();sbarUi()};
+$$("#sbar a").forEach(a=>a.onclick=e=>{e.preventDefault();const k=a.dataset.s;if(k==="music"){if(FL.busy)return;TX.out(sp()?"films":"games",()=>{location.href="musique.html"});return}
+ if(FL.busy||(k==="films")===sp())return;if(still)setSpace(k==="films");else FL.play(k==="films")});
+$("#pmusic").onclick=()=>{$("#gate2").classList.add("leaving");TX.out("games",()=>{location.href="musique.html"})};
+setInterval(()=>{de.classList.toggle("sbar",!de.classList.contains("pick")&&!de.classList.contains("ghide")&&(de.classList.contains("nogate")||$("#gate").classList.contains("out")))},350);
 spUi();
 setBg(de.dataset.mode==="dark",true);
 if(de.classList.contains("nogate"))music(de.dataset.mode==="dark");else sndUi();
+/* ─── transitions entre les espaces : « games » = mosaïque de pixels, « films » = rideau de cinéma ─── */
+const TX=(()=>{const de=document.documentElement;let cv=null,x=null,seed=[];
+ const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+ function open(){cv=document.createElement("canvas");cv.style.cssText="position:fixed;inset:0;width:100%;height:100%;z-index:3001;pointer-events:none";cv.width=innerWidth;cv.height=innerHeight;document.body.appendChild(cv);x=cv.getContext("2d");seed=[]}
+ function draw(kind,p){const W=cv.width,H=cv.height;x.clearRect(0,0,W,H);if(p<=0)return;
+  if(kind==="games"){const C=Math.max(44,Math.round(W/22)),cols=Math.ceil(W/C),rows=Math.ceil(H/C);
+   for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const k=j*cols+i;if(seed[k]==null)seed[k]=Math.random();const s=Math.max(0,Math.min(1,p*1.7-seed[k]*.7));if(s<=0)continue;const e=ease(s),sz=C*e+(s>=1?2:0),cx=i*C+C/2,cy=j*C+C/2;
+    x.fillStyle="#06060a";x.fillRect(cx-sz/2,cy-sz/2,sz,sz);if(s<1){x.strokeStyle="hsl("+(215+seed[k]*110)+" 90% 66%)";x.lineWidth=2;x.strokeRect(cx-sz/2+1,cy-sz/2+1,sz-2,sz-2)}}}
+  else{const h=ease(p)*H/2+(p>=1?2:0);x.fillStyle="#06060a";x.fillRect(0,0,W,h);x.fillRect(0,H-h,W,h);
+   if(p<1){x.fillStyle="rgba(255,236,200,.85)";x.fillRect(0,h-2,W,2);x.fillRect(0,H-h,W,2);x.fillStyle="rgba(255,236,200,.16)";const n=Math.ceil(W/34);for(let i=0;i<n;i++){const o=((i*34+p*260)%W);x.fillRect(o,Math.max(0,h-20),14,10);x.fillRect(o,H-h+10,14,10)}}}}
+ function run(kind,dir,ms,done,keep){if(!keep)open();const t0=performance.now();const f=ts=>{const t=Math.min(1,(ts-t0)/ms);draw(kind,dir>0?t:1-t);if(t<1)requestAnimationFrame(f);else{if(dir<0){cv.remove();cv=null}done&&done()}};requestAnimationFrame(f)}
+ return{
+  out(kind,cb){try{sessionStorage.setItem("tx",kind)}catch(e){}run(kind,1,kind==="games"?760:900,cb)},
+  in(){let k=null;try{k=sessionStorage.getItem("tx");sessionStorage.removeItem("tx")}catch(e){}if(!k){de.classList.remove("txin");return}open();draw(k,1);de.classList.remove("txin");setTimeout(()=>run(k,-1,k==="games"?760:900,null,true),60)}}})();
+
+TX.in();
 
 })();
 </script>
