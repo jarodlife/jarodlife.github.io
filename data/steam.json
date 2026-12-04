@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796419315,
+  "generated_at": 1796419708,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40366,10 +40366,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 59,
-    "total_min": 206,
+    "total": 61,
+    "total_min": 214,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796419653,
+        "a": "NBSPLV",
+        "t": "The Lost Soul Down",
+        "al": "The Lost Soul Down",
+        "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db",
+        "id": "5dPy1CCYQ04xaQHpajf5CY"
+      },
+      {
+        "ts": 1796419459,
+        "a": "Canine",
+        "t": "Twin Shadow",
+        "al": "Dune",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ccd70479c69ddc92fe39ce58",
+        "id": "42rNUQpOZa7uM4ya4aqYr2"
+      },
       {
         "ts": 1796419192,
         "a": "Anti",
@@ -40673,32 +40689,16 @@
         "al": "can't get enough",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796180373,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796180254,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 59,
-      "min": 206,
+      "n": 61,
+      "min": 214,
       "night": 55,
-      "day": 4,
+      "day": 6,
       "days": 3,
-      "u": 13,
+      "u": 15,
       "hours": [
         0,
         5,
@@ -40722,7 +40722,7 @@
         1,
         0,
         0,
-        3,
+        5,
         0
       ],
       "artists": [
@@ -40792,7 +40792,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 59,
+      "n": 61,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40983,8 +40983,8 @@
           "id": "1KBFCXmzqxMBpc4RBJo3r3"
         }
       ],
-      "artists_n": 13,
-      "tracks_n": 13
+      "artists_n": 15,
+      "tracks_n": 15
     },
     "streak": {
       "now": 3,
@@ -40995,21 +40995,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-04",
-        "min": 119,
-        "n": 34
+        "min": 126,
+        "n": 36
       },
       "day_n": {
         "d": "2026-12-04",
-        "n": 34
+        "n": 36
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 59,
-        "min": 206,
-        "u": 13,
-        "new": 13,
+        "n": 61,
+        "min": 214,
+        "u": 15,
+        "new": 15,
         "days": 3,
         "ta": [
           {
@@ -41055,6 +41055,18 @@
     ],
     "discoveries": [
       {
+        "a": "NBSPLV",
+        "t": "The Lost Soul Down",
+        "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db",
+        "id": "5dPy1CCYQ04xaQHpajf5CY"
+      },
+      {
+        "a": "Canine",
+        "t": "Twin Shadow",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ccd70479c69ddc92fe39ce58",
+        "id": "42rNUQpOZa7uM4ya4aqYr2"
+      },
+      {
         "a": "Anti",
         "t": "Fluxxwave - Lay with Me",
         "img": "https://i.scdn.co/image/ab67616d00001e02f95a3c5938d163ffb63a148b",
@@ -41089,18 +41101,6 @@
         "t": "xscape",
         "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680",
         "id": "1KBFCXmzqxMBpc4RBJo3r3"
-      },
-      {
-        "a": "Passion Pit",
-        "t": "Sleepyhead",
-        "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
-        "id": "4prEPl61C8qZpeo3IkYSMl"
-      },
-      {
-        "a": "forworn",
-        "t": "effycore (slowed)",
-        "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73",
-        "id": "0BXxmb3Pr8haWgsY2kDP7b"
       }
     ],
     "playlists": [
