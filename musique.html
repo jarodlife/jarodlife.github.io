@@ -630,7 +630,7 @@ function audStep(t){const tr=ALL[PLY.k]||ALL[cur]||{},bpm=tr.bpm||120,gr=AUD.gr!
  const L=$("#layers").style;L.setProperty("--b",AUD.bass.toFixed(3));L.setProperty("--m",AUD.mid.toFixed(3));L.setProperty("--h",AUD.high.toFixed(3));L.setProperty("--s",AUD.swell.toFixed(3));L.setProperty("--e",AUD.E.toFixed(3))}
 /* ─── transitions entre les espaces : « games » = mosaïque de pixels, « films » = rideau de cinéma ─── */
 /* ===== Transition « Films » : main, flamme et fumée en lettres (rejoue la planche film-letters.webp) ===== */
-const FMK=(cfg)=>{const URL_=cfg.url,NF=cfg.NF,AC=cfg.AC||16,COLS=cfg.COLS,ROWS=cfg.ROWS,FPS=cfg.FPS,SWAP=cfg.SWAP,ARR=cfg.ARR,TEND=cfg.TEND,SPD=cfg.SPD,SQ=cfg.SEQ,SL=SQ.length,GS=cfg.S,GN=GS.length,ND=GS.indexOf("0"),GSC=cfg.gscale||1,SMK=!!cfg.smoke,RV=!!cfg.reveal,SAT=(cfg.sat||1).toFixed(3),GAM=(cfg.gam||1).toFixed(3),FD=cfg.fd||1.2,CF=(cfg.cfill||0).toFixed(3),GAIN=(cfg.gain||1.45).toFixed(3),GLW=(cfg.glow==null?.55:cfg.glow).toFixed(3),FOC=cfg.focus==null?.6:cfg.focus,vtime=cfg.vtime,TL=cfg.tl;
+const FMK=(cfg)=>{const URL_=cfg.url,NF=cfg.NF,AC=cfg.AC||16,COLS=cfg.COLS,ROWS=cfg.ROWS,FPS=cfg.FPS,SWAP=cfg.SWAP,ARR=cfg.ARR,TEND=cfg.TEND,SPD=cfg.SPD,SQ=cfg.SEQ,SL=SQ.length,GS=cfg.S,GN=GS.length,ND=GS.indexOf("0"),GSC=cfg.gscale||1,SMK=!!cfg.smoke,RU=!!cfg.rvup,CT=cfg.fit||0,RS=cfg.rs!=null?cfg.rs:GS.indexOf("0"),RN=(cfg.rn||10).toFixed(1),FIN=cfg.fin||0,RV=!!cfg.reveal,SAT=(cfg.sat||1).toFixed(3),GAM=(cfg.gam||1).toFixed(3),FD=cfg.fd||1.2,CF=(cfg.cfill||0).toFixed(3),GAIN=(cfg.gain||1.45).toFixed(3),GLW=(cfg.glow==null?.55:cfg.glow).toFixed(3),FOC=cfg.focus==null?.6:cfg.focus,vtime=cfg.vtime,TL=cfg.tl;
 const VS="#version 300 es\nvoid main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));gl_Position=vec4(p*2.-1.,0.,1.);}";
 const F1="#version 300 es\nprecision highp float;precision highp int;uniform sampler2D uAt;uniform ivec2 uOff;uniform float uF;uniform int uVR;uniform float uTs;uniform float uFill;uniform float uClr;out vec4 o;\n"+
 "vec3 cellAt(ivec2 v,float f){if(v.x<0||v.y<0||v.x>="+COLS+"||v.y>="+ROWS+")return vec3(0.);int fi=int(clamp(f,0.,"+(NF-1)+".));int r=fi/"+AC+",c=fi-r*"+AC+";return texelFetch(uAt,ivec2(c*"+COLS+"+v.x,r*"+ROWS+"+v.y),0).rgb;}\n"+
@@ -644,9 +644,9 @@ const F2="#version 300 es\nprecision highp float;precision highp int;uniform sam
 "const int SEQ["+SL+"]=int["+SL+"]("+SQ.join(",")+");float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}\n"+
 "void main(){vec2 q=gl_FragCoord.xy/uCell;ivec2 c=ivec2(floor(q));vec2 fr=fract(q);vec3 col0=texelFetch(uCt,c,0).rgb;vec3 gl3=texelFetch(uCg,c,0).rgb;float b=max(col0.r,max(col0.g,col0.b));\n"+
 "ivec2 v=ivec2(c.x+uOff.x,uOff.y+(uVR-1-c.y));int gi=SEQ[((v.x+v.y*5)%"+SL+"+"+SL+")%"+SL+"];float rnd=hash(vec2(v)+floor(uT*14.)*.37);\n"+
-"if(rnd<.04+.12*(1.-clamp(b*2.,0.,1.)))gi="+ND+"+int(floor(hash(vec2(v)*1.7+floor(uT*9.))*10.));float g=texture(uGl,vec2((float(gi)+clamp((fr.x-.5)/"+GSC.toFixed(3)+"+.5,0.,1.))/"+GN+".,1.-clamp((fr.y-.5)/"+GSC.toFixed(3)+"+.5,0.,1.))).r;\n"+
+"if(rnd<.02+.06*(1.-clamp(b*2.,0.,1.)))gi="+RS+"+int(floor(hash(vec2(v)*1.7+floor(uT*9.))*"+RN+"));float g=texture(uGl,vec2((float(gi)+clamp((fr.x-.5)/"+GSC.toFixed(3)+"+.5,0.,1.))/"+GN+".,1.-clamp((fr.y-.5)/"+GSC.toFixed(3)+"+.5,0.,1.))).r;\n"+
 "float sk=clamp((col0.b-col0.r)*9.+.25,0.,1.);float keep="+(RV?"1.":"mix(1.,sk,uSmk)")+";float inten=smoothstep(.025,.16,b)*keep;vec3 lc=min(col0*"+GAIN+"+vec3(.03)*step(.02,b),vec3(1.));\n"+
-"float lu=dot(lc,vec3(.3,.59,.11));lc=clamp(mix(vec3(lu),lc,"+SAT+"),0.,1.);lc=pow(lc,vec3("+GAM+"));\nvec3 glow=vec3(1.,.6,.2)*max(0.,gl3.r-gl3.b*1.1)*"+GLW+"*keep;float al=inten*(g+"+CF+"*(1.-g));vec3 rgb=glow+lc*al*1.2;float a=clamp(max(al,max(glow.r,max(glow.g,glow.b))),0.,1.);float bgA=uBg,mk=1.;\n"+(RV?"vec2 pq=(gl_FragCoord.xy/uRes-.5)*vec2(uRes.x/uRes.y,1.);float key=length(pq)*.55+hash(vec2(c))*.45;mk=smoothstep(uRv*1.2-.12,uRv*1.2,key);":"")+"a=a+bgA*(1.-a);rgb=min(rgb,vec3(a));o=vec4(rgb*uFade*mk,a*uFade*mk);}";
+"float lu=dot(lc,vec3(.3,.59,.11));lc=clamp(mix(vec3(lu),lc,"+SAT+"),0.,1.);lc=pow(lc,vec3("+GAM+"));\nvec3 glow=vec3(1.,.6,.2)*max(0.,gl3.r-gl3.b*1.1)*"+GLW+"*keep;g=smoothstep(.2,.7,g);float al=inten*(g+"+CF+"*(1.-g));vec3 rgb=glow+lc*al*1.2;float a=clamp(max(al,max(glow.r,max(glow.g,glow.b))),0.,1.);float bgA=uBg,mk=1.;\n"+(RV?"vec2 pq=(gl_FragCoord.xy/uRes-.5)*vec2(uRes.x/uRes.y,1.);float key="+(RU?"clamp(gl_FragCoord.y/uRes.y,0.,1.)*.62+hash(vec2(c))*.38":"length(pq)*.55+hash(vec2(c))*.45")+";float thr=uRv*1.25-.04;mk=smoothstep(thr-.1,thr,key);"+(RU?"float ed=exp(-pow((key-(thr-.05))/.045,2.));rgb+=vec3(.45,.85,1.)*ed*a*uFade;a=max(a,ed*.0);":"")+"":"")+"a=a+bgA*(1.-a);rgb=min(rgb,vec3(a));o=vec4(rgb*uFade*mk,a*uFade*mk);}";
 let gl=null,cv=null,P1,P2,P3,U={},at,gt,ct,cg,f1,f3,ready=false,loading=false,fail=false,busy=false,VCW=0,VRW=0,img=null;
 const cl=(v,a,b)=>Math.max(a,Math.min(b,v)),seg=(t,a,b)=>cl((t-a)/(b-a),0,1),s3=v=>v*v*(3-2*v);
 function sh(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));return o}
@@ -670,13 +670,13 @@ function sized(vc,vr){if(vc===VCW&&vr===VRW)return;VCW=vc;VRW=vr;
   [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(k=>gl.texParameteri(gl.TEXTURE_2D,k,fl));[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(k=>gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE));
   gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0)})}
 function render(t,fadeIn){const W=innerWidth,H=innerHeight;if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
- const CW=Math.max(W/COLS,H/ROWS/2),CH=CW*2,vc=Math.ceil(W/CW),vr=Math.ceil(H/CH),ox=Math.max(0,Math.floor((COLS-vc)*FOC)),oy=Math.max(0,Math.floor((ROWS-vr)*.5));sized(vc,vr);
+ const bmin=Math.min(W/COLS,H/ROWS/2),bmax=Math.max(W/COLS,H/ROWS/2),zz=cfg.zoom?s3(seg(t,cfg.zoom[0],cfg.zoom[1])):0,CW=(CT?(bmin*CT)*(1+(bmax/(bmin*CT)-1)*zz):bmax),CH=CW*2,vc=Math.ceil(W/CW),vr=Math.ceil(H/CH),ox=CT?Math.floor((COLS-vc)*FOC):Math.max(0,Math.floor((COLS-vc)*FOC)),oy=CT?Math.floor((ROWS-vr)*.5):Math.max(0,Math.floor((ROWS-vr)*.5));sized(vc,vr);
  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,at);gl.bindFramebuffer(gl.FRAMEBUFFER,f1);gl.viewport(0,0,vc,vr);gl.useProgram(P1);const a=U.p1;
  gl.uniform1i(a.uAt,0);gl.uniform2i(a.uOff,ox,oy);gl.uniform1f(a.uF,cl(vtime(t)*FPS,0,NF-2));gl.uniform1i(a.uVR,vr);gl.uniform1f(a.uTs,t);gl.uniform1f(a.uFill,SMK?s3(seg(t,12.2,14.3)):0);gl.uniform1f(a.uClr,SMK?s3(seg(t,SWAP+.4,18.4)):0);gl.drawArrays(gl.TRIANGLES,0,3);
  gl.bindFramebuffer(gl.FRAMEBUFFER,f3);gl.viewport(0,0,vc,vr);gl.useProgram(P3);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,ct);gl.uniform1i(U.p3.uCt,2);gl.uniform2f(U.p3.uSz,vc,vr);gl.drawArrays(gl.TRIANGLES,0,3);
  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.useProgram(P2);const b=U.p2;gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,gt);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,ct);gl.activeTexture(gl.TEXTURE3);gl.bindTexture(gl.TEXTURE_2D,cg);
  gl.uniform1i(b.uCt,2);gl.uniform1i(b.uCg,3);gl.uniform1i(b.uGl,1);gl.uniform2f(b.uCell,CW,CH);gl.uniform2i(b.uOff,ox,oy);gl.uniform1f(b.uT,t);gl.uniform1i(b.uVR,vr);
- gl.uniform1f(b.uFade,(1-seg(t,TEND-FD,TEND))*(fadeIn||1));gl.uniform1f(b.uBg,RV?1:1-seg(t,SWAP,SWAP+.9));gl.uniform1f(b.uRv,RV?seg(t,SWAP+.15,SWAP+1.5):0);gl.uniform2f(b.uRes,W,H);gl.uniform1f(b.uSmk,SMK?seg(t,SWAP,SWAP+.9):RV?seg(t,SWAP-.15,SWAP+.25):0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ gl.uniform1f(b.uFade,(1-seg(t,TEND-FD,TEND))*(fadeIn||1)*(FIN?seg(t,0,FIN):1));gl.uniform1f(b.uBg,RV?1:1-seg(t,SWAP,SWAP+.9));gl.uniform1f(b.uRv,RV?seg(t,SWAP+.1,SWAP+2.2):0);gl.uniform2f(b.uRes,W,H);gl.uniform1f(b.uSmk,SMK?seg(t,SWAP,SWAP+.9):RV?seg(t,SWAP-.15,SWAP+.25):0);gl.drawArrays(gl.TRIANGLES,0,3)}
 function play(o){o=o||{};if(busy||!ready||!init())return false;busy=true;const from=o.from||0,t0=performance.now()-from*1000/SPD;let sw=from>=SWAP;cv.width=innerWidth;cv.height=innerHeight;cv.style.display="block";
  const loop=ts=>{try{const t=Math.min(TEND,(ts-t0)/1000*SPD);if(t>=SWAP&&!sw){sw=true;o.swap&&o.swap();if(o.stopAtSwap){render(t);return}}
    render(t,o.fadeIn?seg(ts-t0,from*1000/SPD,from*1000/SPD+o.fadeIn):1);if(!o.started){o.started=true;o.onstart&&o.onstart()}
@@ -686,7 +686,7 @@ function wait(ms,cb){preload();const t0=performance.now();const g=()=>{if(ready&
 function show(t){if(!ready||!init())return;cv.style.display="block";render(t,1)}
 return{preload,play,arrive,show,wait,ok:()=>ready&&!busy,get ready(){return ready},get busy(){return busy}}};
 const FM=FMK({url:"film-letters.webp?v=2",NF:678,COLS:192,ROWS:54,FPS:30,SWAP:14.5,ARR:14.4,TEND:18.8,SPD:1.6,S:"inhalex 0123456789",SEQ:[0,1,2,3,4,5,7,5,6,2,3,4,5,7],smoke:true,focus:.6,vtime:t=>t<12?t:t<14.5?12+(t-12)*2.2:17.5+(t-14.5)*1.3});
-const BH=FMK({url:"trou-noir.webp?v=2",NF:335,AC:10,COLS:384,ROWS:120,FPS:15,SWAP:22.55,ARR:22.5,TEND:24.25,SPD:2.1,reveal:true,fd:.05,S:"event horizon 0123456789",SEQ:[0,1,2,3,4,5,6,7,8,9,10,11,12,13],smoke:false,glow:.12,cfill:.3,gain:1.2,sat:1.9,gam:1.25,focus:.5,gscale:.85,vtime:t=>t<22.1?t:t<22.3?22.15:t<22.8?3.3+(t-22.3)*.5:Math.min(4.6,3.55+(t-22.8)*.8)});
+const BF=FMK({url:"papillon.webp?v=3",NF:265,AC:11,COLS:352,ROWS:148,FPS:30,SWAP:8.7,ARR:8.55,TEND:11.1,SPD:1.15,rvup:true,zoom:[8.1,8.7],S:"become $@[]{}()<>?!+=*X/\\#%&0123456789",SEQ:[0,1,2,3,4,1,6],rs:7,rn:20,smoke:false,glow:0,reveal:true,fd:.05,fin:.4,fit:1.0,cfill:.22,gain:1.75,sat:1.0,gam:1.0,focus:.5,gscale:1.0,vtime:t=>Math.min(t,8.8)});
 
 const TX=(()=>{const de=document.documentElement;let cv=null,x=null,seed=[];
  const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
@@ -719,9 +719,9 @@ document.addEventListener("click",e=>{if(e.target.closest("#enter"))return;const
  const p=e.target.closest("[data-k]");if(p&&!document.body.classList.contains("edit"))openPlayer(+p.dataset.k,p.dataset.p==="live"?livePos()/1000:0)});
 /* ─── navigation ─── */
 links.forEach(a=>a.onclick=()=>{const n=a.dataset.n;if(n==="musique")return;if(TOKEN){alert("Sur le vrai site, ce lien ouvre « "+a.textContent+" » avec une transition.");return}const f=n==="films";try{sessionStorage.setItem("space",f?"films":"games")}catch(e){}
- if(FM.busy||BH.busy)return;const A=f?FM:BH,kd=f?"fm":"bh";
+ if(FM.busy||BF.busy)return;const A=f?FM:BF,kd=f?"fm":"bf";
  A.wait(2000,ok=>{if(ok&&A.play({stopAtSwap:true,swap:()=>{try{sessionStorage.setItem("tx",kd)}catch(e){}location.href="./"}}))return;TX.out(f?"films":"games",()=>{location.href="./"})})});
-setTimeout(()=>FM.preload(),2500);setTimeout(()=>BH.preload(),5000);
+setTimeout(()=>FM.preload(),2500);setTimeout(()=>BF.preload(),5000);
 /* ─── chargement ─── */
 async function jget(u){const r=await fetch(u+"?cb="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()}
 async function loadData(){try{const st=await jget("data/steam.json");M=st.music||null}catch(e){}try{NP=await jget("data/nowplaying.json")}catch(e){NP=null}}
