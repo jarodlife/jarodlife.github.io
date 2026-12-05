@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796467965,
+  "generated_at": 1796471077,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,9 +40384,9 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 90,
-    "total_min": 315,
-    "since": 1796177991,
+    "total": 89,
+    "total_min": 312,
+    "since": 1796178110,
     "recent": [
       {
         "ts": 1796443306,
@@ -40711,9 +40711,9 @@
     ],
     "month": {
       "m": "2026-12",
-      "n": 90,
-      "min": 315,
-      "night": 67,
+      "n": 89,
+      "min": 312,
+      "night": 66,
       "day": 23,
       "days": 4,
       "u": 38,
@@ -40721,7 +40721,7 @@
         2,
         5,
         22,
-        21,
+        20,
         14,
         3,
         0,
@@ -40746,7 +40746,7 @@
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40774,7 +40774,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40810,11 +40810,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 90,
+      "n": 89,
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40842,7 +40842,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40880,7 +40880,7 @@
       "artists": [
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40933,7 +40933,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41024,15 +41024,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 90,
-        "min": 315,
+        "n": 89,
+        "min": 312,
         "u": 38,
         "new": 35,
         "days": 4,
         "ta": [
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41050,7 +41050,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41122,6 +41122,46 @@
       }
     ],
     "playlists": [
+      {
+        "id": "37dsEZhnPyznO2yensS7pt",
+        "name": "(Chosic) JAMAIS À SEC 2 filtered by genre",
+        "img": "https://mosaic.scdn.co/640/ab67616d00001e026f9adc14c13a6d28854ddd17ab67616d00001e02aa1914d97e403f46aad1138cab67616d00001e02ad15045fe1aaa54728e2119eab67616d00001e02e2125aa00203c4361079d21b",
+        "n": 4,
+        "tracks": [
+          {
+            "id": "5LNyDHlIjDsrYrxII3MfEg",
+            "a": "63OG",
+            "t": "papier",
+            "al": "papier",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ad15045fe1aaa54728e2119e",
+            "d": 153514
+          },
+          {
+            "id": "5ZegRD2qterNC6zJLxI7sP",
+            "a": "Luv Resval",
+            "t": "Boosk'Anakin",
+            "al": "Boosk'Anakin",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aa1914d97e403f46aad1138c",
+            "d": 164933
+          },
+          {
+            "id": "1rGsM4uCZfTg4KwMvAtCb8",
+            "a": "Zola",
+            "t": "Booska'Sten",
+            "al": "Booska'Sten",
+            "img": "https://i.scdn.co/image/ab67616d00001e026f9adc14c13a6d28854ddd17",
+            "d": 130476
+          },
+          {
+            "id": "1HTGFKXcJVKfOnClT3CefP",
+            "a": "DIXONN",
+            "t": "JAMAIS À SEC 2",
+            "al": "JAMAIS À SEC 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e2125aa00203c4361079d21b",
+            "d": 147692
+          }
+        ]
+      },
       {
         "id": "5ngDrm4yYOfKvCvOkXqvtP",
         "name": "JAMAIS À SEC 2",
