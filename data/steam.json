@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796477748,
+  "generated_at": 1796478106,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 99,
-    "total_min": 346,
+    "total": 100,
+    "total_min": 350,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796477937,
+        "a": "Pirate",
+        "t": "Thanos",
+        "al": "KDO",
+        "img": "https://i.scdn.co/image/ab67616d00001e027ae99f948dbd51a1d281ae3b",
+        "id": "2Bbw9lPgRp6179xod3cvb7"
+      },
       {
         "ts": 1796476282,
         "a": "JETSYKO",
@@ -40699,24 +40707,16 @@
         "al": "The Lost Soul Down",
         "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db",
         "id": "5dPy1CCYQ04xaQHpajf5CY"
-      },
-      {
-        "ts": 1796419459,
-        "a": "Canine",
-        "t": "Twin Shadow",
-        "al": "Dune",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ccd70479c69ddc92fe39ce58",
-        "id": "42rNUQpOZa7uM4ya4aqYr2"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 99,
-      "min": 346,
+      "n": 100,
+      "min": 350,
       "night": 67,
-      "day": 32,
+      "day": 33,
       "days": 4,
-      "u": 47,
+      "u": 48,
       "hours": [
         2,
         5,
@@ -40732,7 +40732,7 @@
         0,
         1,
         6,
-        2,
+        3,
         0,
         0,
         0,
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 99,
+      "n": 100,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -41001,8 +41001,8 @@
           "id": "0BXxmb3Pr8haWgsY2kDP7b"
         }
       ],
-      "artists_n": 43,
-      "tracks_n": 47
+      "artists_n": 44,
+      "tracks_n": 48
     },
     "streak": {
       "now": 4,
@@ -41024,10 +41024,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 99,
-        "min": 346,
-        "u": 47,
-        "new": 43,
+        "n": 100,
+        "min": 350,
+        "u": 48,
+        "new": 44,
         "days": 4,
         "ta": [
           {
@@ -41073,6 +41073,12 @@
     ],
     "discoveries": [
       {
+        "a": "Pirate",
+        "t": "Thanos",
+        "img": "https://i.scdn.co/image/ab67616d00001e027ae99f948dbd51a1d281ae3b",
+        "id": "2Bbw9lPgRp6179xod3cvb7"
+      },
+      {
         "a": "JETSYKO",
         "t": "Nos pleurs",
         "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2",
@@ -41113,12 +41119,6 @@
         "t": "AJCENSION",
         "img": "https://i.scdn.co/image/ab67616d00001e02f88e9c6acb4b1306eea6beaf",
         "id": "5cpcdydvtRAnBvIWChQCDq"
-      },
-      {
-        "a": "Luther",
-        "t": "Yuto & Yugi",
-        "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c",
-        "id": "7tC7te6Lc8ZD0iS4ufVG1b"
       }
     ],
     "playlists": [
