@@ -233,6 +233,32 @@ body.viz #amlab{opacity:1!important;bottom:auto;top:22px}
 .edit .disc>.pk::after{right:8px;top:8px;transform:none}.edit .pk:hover::after{opacity:1}
 @media(max-width:820px){#dock{grid-template-columns:48px 1fr auto auto}.vol input{width:70px}}
 #amlab{position:fixed;left:22px;bottom:22px;z-index:40;font-family:var(--disp);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;opacity:0;transition:opacity .6s;pointer-events:none;text-shadow:0 2px 14px #000}
+
+/* ─── mini lecteur de la musique d'ambiance (en bas à droite, toujours visible) ─── */
+#mtop{display:none!important}
+#ambc{position:fixed;right:16px;bottom:16px;z-index:40;width:316px;padding:12px;border-radius:18px;background:rgba(12,12,16,.88);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.55);display:grid;grid-template-columns:52px 1fr;gap:6px 12px;align-items:center;overflow:hidden;isolation:isolate;transition:opacity .4s;--a1:#5b4dff;--a2:#ff7a3c;--a3:#ff3d81;--ap:0}
+#ambc>*{position:relative;z-index:1}
+#ambc::after{content:"";position:absolute;inset:0;z-index:0;background:rgba(10,10,16,.55);pointer-events:none}
+#ambc .aura{position:absolute;inset:-30%;z-index:0;pointer-events:none;filter:blur(26px);opacity:calc(.5 + var(--ap)*.45);transform:scale(calc(1 + var(--ap)*.2));transition:opacity .15s linear}
+#ambc .aura i{position:absolute;border-radius:50%;width:70%;height:70%;animation:ambdrift 14s ease-in-out infinite alternate}
+#ambc .aura i:nth-child(1){left:-5%;top:-10%;background:radial-gradient(circle,var(--a1),transparent 65%)}
+#ambc .aura i:nth-child(2){right:-10%;bottom:-15%;background:radial-gradient(circle,var(--a2),transparent 65%);animation-duration:18s;animation-delay:-6s}
+#ambc .aura i:nth-child(3){left:30%;top:20%;width:50%;height:50%;background:radial-gradient(circle,var(--a3),transparent 65%);animation-duration:22s;animation-delay:-11s}
+@keyframes ambdrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(28%,18%) scale(1.25)}100%{transform:translate(-14%,30%) scale(.9)}}
+#ambc.still .aura i{animation-play-state:paused}#ambc.still .aura{opacity:.3}
+#ambc.ext{opacity:.7}
+#ambc .cv{width:52px;height:52px;border-radius:10px;background:#1c1a4a;overflow:hidden}#ambc .cv img{width:100%;height:100%;object-fit:cover;display:block}
+#ambc .tt{min-width:0}#ambc .tt b{display:block;font-size:.92rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#ambc .tt small{display:block;color:var(--mu);font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ambc .tag{grid-column:1/-1;display:flex;justify-content:space-between;font-size:.68rem;letter-spacing:.06em;color:var(--mu);margin-top:2px}
+#ambc .bar{grid-column:1/-1;height:3px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden;cursor:pointer}#ambc .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a1),var(--a2))}
+#ambc .ctl{grid-column:1/-1;display:flex;align-items:center;gap:4px}
+#ambc button{font:inherit;border:0;background:transparent;color:#fff;cursor:pointer;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;flex:none;padding:0}#ambc button:hover{background:rgba(255,255,255,.14)}
+#ambc .amp{background:#fff;color:#000;width:36px;height:36px}#ambc .amp:hover{background:#e6e6e6}
+#ambc .tm{font-size:.72rem;color:var(--mu);font-variant-numeric:tabular-nums;margin:0 6px 0 4px;white-space:nowrap}
+#ambc .vo{margin-left:auto;display:flex;align-items:center;gap:2px}#ambc .vo svg{width:18px;height:18px}#ambc input{width:70px;accent-color:#fff;cursor:pointer}
+#spw.show~#ambc{opacity:0;pointer-events:none}
+@media(max-width:1380px){#dock{bottom:150px}}
+@media(prefers-reduced-motion:reduce){#ambc .aura i{animation:none}}
 /* panneau aperçu */
 #dev{position:fixed;right:14px;bottom:14px;z-index:40;background:rgba(10,10,14,.82);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px 14px;font-size:.72rem;display:grid;gap:8px;width:min(360px,calc(100vw - 28px));max-height:46vh;overflow:auto}
 #dev b{letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);font-size:.62rem;cursor:pointer}
@@ -312,7 +338,12 @@ html.txin::after{content:"";position:fixed;inset:0;background:#06060a;z-index:30
 <div id="dock"><img id="dkImg" alt=""><div><b id="dkT"></b><small id="dkA"></small><div class="dbar"><i id="dkB"></i></div><div class="dtime"><small id="dkC">0:00</small><small id="dkN"></small></div></div><button id="dkP">❚❚</button><button id="dkX" title="Fermer">×</button>
  <div class="drow"><div id="dkS"></div><span id="dkV" style="display:none"></span><input id="dkR" type="hidden" value="80"><span id="dkL"></span></div></div>
 <div id="viz"><div class="vzi"><img id="vzImg" alt=""><div><b id="vzT"></b><small id="vzA"></small></div></div><div class="vzc"><button id="vzP">❚❚</button><label class="vol"><span>🔊</span><input id="vzR" type="range" min="0" max="100" value="80"></label><button class="t" id="vzN">↻ Autre fond</button><button class="t" id="vzX">Quitter ✕</button></div></div>
-<div id="hid"></div><div id="amlab"></div><div id="spw"><div id="spf"></div></div><div id="mtop"><button id="mI" type="button" title="Couper / remettre le son"></button><input id="mR" type="range" min="0" max="100" value="80" title="Volume de la page"></div><button id="edbtn" type="button">✎ Masquer des sons</button>
+<div id="hid"></div><div id="amlab"></div><div id="spw"><div id="spf"></div></div><div id="ambc" aria-label="Musique d'ambiance"><div class="aura"><i></i><i></i><i></i></div>
+ <div class="cv"><img id="amCv" alt=""></div><div class="tt"><b id="amT"></b><small id="amA"></small></div>
+ <div class="tag"><span>Musique d'ambiance du site</span><span id="amN"></span></div>
+ <div class="bar" id="amB"><i id="amF"></i></div>
+ <div class="ctl"><button id="amPrev" type="button" title="Musique précédente">⏮</button><button class="amp" id="amPlay" type="button" title="Pause / lecture">▶</button><button id="amNext" type="button" title="Musique suivante">⏭</button>
+  <span class="tm" id="amTm">0:00</span><span class="vo"><button id="amMu" type="button" title="Couper / remettre le son"></button><input id="amVol" type="range" min="0" max="100" value="50" title="Volume"></span></div></div><div id="mtop"><button id="mI" type="button" title="Couper / remettre le son"></button><input id="mR" type="range" min="0" max="100" value="80" title="Volume de la page"></div><button id="edbtn" type="button">✎ Masquer des sons</button>
 <div id="enter"><div class="ent"><img alt=""><div><b></b><small></small></div><button type="button">▶ Écouter</button></div></div>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -557,9 +588,9 @@ PAGES.forEach(p=>{let q=0;p.addEventListener("scroll",()=>{if(q)return;q=request
 const fmt=x=>Math.floor(x/60)+":"+String(Math.floor(x%60)).padStart(2,"0");let PLY={k:0,m:"bg",t:0,dur:30,on:false};
 const A={ctx:null,bg:null,g:null,an:null,buf:null,vol:.8,xf:0},ANA={on:false,mx:[.2,.2,.2],sm:.3},SP={c:null,ready:false,pos:0,dur:30,paused:true,stamp:0,alive:false,had:false,last:0,q:null,first:null,tm:0,id:""};
 function applyPal(t){const r=document.documentElement.style;r.setProperty('--c1',t.c[0]);r.setProperty('--c2',t.c[1]);r.setProperty('--c3',t.c[2]);const b=t.bg||t.c[2];r.setProperty('--bg',b);PAL=t.c.map(rgb);BG=rgb(b);setScr();glTex(t.img,t);if(CVM.has(amb))cvReset()}
-const MPL=[["ambiance-1.m4a","Resonance","Home"],["ambiance-2.m4a","Metadata","Willix, zmb.rchv"],["ambiance-3.m4a","Asleep In Space","Zachariehs"],["ambiance-4.m4a","retire (final)","Alvedon"]];
+const MPL=[["ambiance-1.m4a","Resonance","Home","ambiance-1.jpg",["#8c6753","#8c5f59","#878c73"]],["ambiance-2.m4a","Metadata","Willix, zmb.rchv","ambiance-2.jpg",["#ab1cb6","#78008c","#49078c"]],["ambiance-3.m4a","Asleep In Space","Zachariehs","ambiance-3.jpg",["#e08f9d","#8c354f","#8c3269"]],["ambiance-4.m4a","retire (final)","Alvedon","ambiance-4.jpg",["#9b9ba2","#8d8a93","#c0c0be"]]];
 let MPI=0,MPT=0;try{MPI=parseInt(localStorage.getItem("mpli"))||0;MPT=parseFloat(localStorage.getItem("mplt"))||0;if(MPI<0||MPI>=MPL.length){MPI=0;MPT=0}}catch(e){}
-function mplSet(i,t){MPI=i;MPT=t||0;const k=MPL[MPI];A.bg.src=k[0];if(typeof AMB!=="undefined"){AMB.t=k[1];AMB.a=k[2]}
+function mplSet(i,t){MPI=i;MPT=t||0;const k=MPL[MPI];A.bg.src=k[0];if(typeof AMB!=="undefined"){AMB.t=k[1];AMB.a=k[2];AMB.img=k[3]}try{ambUI()}catch(e){}
  A.bg.onloadedmetadata=()=>{A.bg.onloadedmetadata=null;if(MPT>0&&MPT<(A.bg.duration||0)-3){try{A.bg.currentTime=MPT}catch(e){}}MPT=0}}
 function mplInit(){mplSet(MPI,MPT);A.bg.onended=()=>{mplSet((MPI+1)%MPL.length,0);try{localStorage.setItem("mpli",String(MPI));localStorage.setItem("mplt","0")}catch(e){}
   const p=A.bg.play();if(p&&p.catch)p.catch(()=>{});if(PLY.m==="bg"){try{dockAmb()}catch(e){}}};
@@ -572,7 +603,7 @@ function initAudio(){if(A.ctx)return A.ctx.state;try{A.ctx=new(window.AudioConte
 function bgTo(v,sec){if(!A.bg)return;if(A.g){const n=A.ctx.currentTime;A.g.gain.cancelScheduledValues(n);A.g.gain.setValueAtTime(A.g.gain.value,n);A.g.gain.linearRampToValueAtTime(v,n+Math.max(.02,sec))}
  else{clearInterval(A.fi);const v0=A.bg.volume,t0=performance.now();A.fi=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/(Math.max(.02,sec)*1000));A.bg.volume=Math.max(0,Math.min(1,v0+(v-v0)*k));if(k>=1)clearInterval(A.fi)},50)}}
 const AMB={t:"Moog City (Ambient)",a:"Exhibit, Analoq.",img:"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%232b1d6e'/><stop offset='1' stop-color='%230b1030'/></linearGradient></defs><rect width='120' height='120' fill='url(%23g)'/><g fill='none' stroke='%239ad8ff' stroke-width='5' stroke-linecap='round'><path d='M46 82V38l34-8v44'/><circle cx='38' cy='84' r='9' fill='%239ad8ff'/><circle cx='72' cy='76' r='9' fill='%239ad8ff'/></g></svg>"};
-function dockAmb(){$("#dock").classList.add("on");document.body.classList.add("has-play");$("#dkImg").src=AMB.img;$("#vzImg").src=AMB.img;$("#dkT").textContent=$("#vzT").textContent=AMB.t;$("#dkA").textContent=$("#vzA").textContent=AMB.a;
+function dockAmb(){$("#dock").classList.remove("on");document.body.classList.add("has-play");try{ambUI()}catch(e){}$("#dkImg").src=AMB.img;$("#vzImg").src=AMB.img;$("#dkT").textContent=$("#vzT").textContent=AMB.t;$("#dkA").textContent=$("#vzA").textContent=AMB.a;
  const q=encodeURIComponent(AMB.t+" "+AMB.a);$("#dkL").innerHTML=`<a class="lk" target="_blank" rel="noopener" href="https://open.spotify.com/search/${q}">↗ Chercher sur Spotify</a><a class="lk" target="_blank" rel="noopener" href="https://music.youtube.com/search?q=${q}">↗ Chercher sur YouTube Music</a>`}
 const bgLevel=()=>A.vol*.75;
 function bgOn(sec,keepMode){if(!A.bg)return;try{A.ctx&&A.ctx.resume()}catch(e){}clearTimeout(A.pt);
@@ -590,9 +621,9 @@ function spPlay(id,pos,fresh){SP.ign=performance.now()+(fresh?0:900);SP.id=id;SP
 function onSp(e){if(performance.now()<(SP.ign||0))return;const d=e.data||{};SP.alive=true;SP.pos=(d.position||0)/1000;SP.dur=(d.duration||30000)/1000;SP.paused=!!d.isPaused;SP.stamp=performance.now();
  if(!d.isPaused&&!d.isBuffering&&!SP.had){SP.had=true;SP.last=0;$("#spw").classList.remove("show");PLY.m="sp";PLY.on=true;A.xf=0;clearTimeout(A.pt);bgOff(.7);$("#dkN").textContent=SP.dur>35?"Spotify · titre complet":"Extrait Spotify · 30 s";setPB()}
  if(SP.had){SP.last=Math.max(SP.last,SP.pos);const end=(SP.dur||30);if(SP.pos>=end-.4||(d.isPaused&&SP.last>5&&SP.pos<.6)||(d.isPaused&&SP.dur>35&&SP.last>=28.5&&SP.last<=31.5))extractDone()}}
-function extractDone(){if(!SP.had)return;SP.had=false;try{SP.c.pause()}catch(e){}A.xf=0;bgOn(2.5)}
+function extractDone(){if(!SP.had)return;SP.had=false;try{SP.c.pause()}catch(e){}A.xf=0;if(A.up){PLY.m="bg";PLY.on=false;dockAmb();setPB()}else bgOn(2.5)}
 function spTick(){if(PLY.m==="sp"&&SP.had){const p=SP.pos+(SP.paused?0:(performance.now()-SP.stamp)/1000),end=(SP.dur||30);PLY.t=Math.min(p,end);PLY.dur=end;PLY.on=!SP.paused;
-  if(!SP.paused&&end-p<2.8&&!A.xf){A.xf=1;bgOn(2.8,true)}if(!SP.paused&&p>=end+.4)extractDone()}
+  if(!SP.paused&&end-p<2.8&&!A.xf){A.xf=1;if(!A.up)bgOn(2.8,true)}if(!SP.paused&&p>=end+.4)extractDone()}
  else if(PLY.m==="bg"&&A.bg){PLY.t=A.bg.currentTime||0;PLY.dur=A.bg.duration||149;PLY.on=!A.bg.paused}
  {const b=$("#dkS button");if(b){const x=PLY.m==="bg"?"Musique d'ambiance":(SP.dur>35?"Spotify · titre complet":"Spotify · extrait 30 s");if(b.textContent!==x)b.textContent=x}}$("#dkB").style.width=(PLY.dur?PLY.t/PLY.dur*100:0)+"%";$("#dkC").textContent=fmt(PLY.t)+" / "+fmt(PLY.dur);setPB()}
 setInterval(spTick,250);
@@ -607,15 +638,34 @@ function openPlayer(k,pos,auto,bgOnly){const t=ALL[k];if(!t)return;PLY.k=k;apply
  if(SP.ready)spPlay(t.id,pos,false);else{SP.q={id:t.id,pos:pos};loadSpApi()}}
 function tog(){initAudio();if(PLY.m==="sp"&&SP.c&&SP.had){try{SP.c.togglePlay()}catch(e){}}
  else if(PLY.m==="sp"&&SP.c&&!SP.had){try{SP.c.play()}catch(e){}}
- else if(A.bg){if(A.bg.paused){bgOn(1)}else{bgTo(0,.3);setTimeout(()=>A.bg.pause(),350);PLY.on=false;setPB()}}}
+ else if(A.bg){if(A.bg.paused){A.up=0;bgOn(1)}else{A.up=1;bgTo(0,.3);setTimeout(()=>A.bg.pause(),350);PLY.on=false;setPB()}}}
 $("#dkP").onclick=tog;$("#vzP").onclick=tog;
 const SPK=v=>`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" fill="currentColor" stroke="none"/>${v==0?'<path d="M16 9.5l5 5M21 9.5l-5 5"/>':'<path d="M15.5 9.2a4 4 0 010 5.6"/>'+(v>=40?'<path d="M18.2 6.6a7.8 7.8 0 010 10.8"/>':"")}</svg>`;
-function vol(v){AUD.vol=v/100;A.vol=v/100;["#dkR","#vzR","#mR"].forEach(q=>{const e=$(q);if(e)e.value=v});const ic=v==0?"🔇":v<40?"🔉":"🔊";$("#dkV").textContent=ic;$("#mI").innerHTML=SPK(v);if(PLY.m==="bg"||A.xf)bgTo(bgLevel(),.15);
+function vol(v){AUD.vol=v/100;A.vol=v/100;["#dkR","#vzR","#mR","#amVol"].forEach(q=>{const e=$(q);if(e)e.value=v});try{$("#amMu").innerHTML=SPK(v)}catch(e){}const ic=v==0?"🔇":v<40?"🔉":"🔊";$("#dkV").textContent=ic;$("#mI").innerHTML=SPK(v);if(PLY.m==="bg"||A.xf)bgTo(bgLevel(),.15);
  if(v==0&&PLY.m==="sp"&&SP.had){try{SP.c.pause()}catch(e){}}try{localStorage.setItem("mvol2",v)}catch(e){}}
 $("#mR").oninput=e=>vol(+e.target.value);$("#mI").onclick=()=>{const c=+$("#mR").value;if(c>0){vol._p=c;vol(0)}else vol(vol._p||80)};
 $("#dkR").oninput=e=>vol(+e.target.value);$("#vzR").oninput=e=>vol(+e.target.value);
+/* ─── mini lecteur d'ambiance : affichage, boutons, aura qui pulse avec le son ─── */
+const amSt=()=>PLY.m==="sp";
+function ambUI(){const k=MPL[MPI]||MPL[0],c=$("#ambc");if(!c)return;if(c.dataset.i!==String(MPI)){c.dataset.i=MPI;$("#amT").textContent=k[1];$("#amA").textContent=k[2];$("#amCv").src=k[3];$("#amN").textContent=(MPI+1)+" / "+MPL.length;c.style.setProperty("--a1",k[4][0]);c.style.setProperty("--a2",k[4][1]);c.style.setProperty("--a3",k[4][2])}
+ const on=!!(A.bg&&!A.bg.paused)&&!amSt();$("#amPlay").textContent=on?"❚❚":"▶";c.classList.toggle("still",!on);c.classList.toggle("ext",amSt())}
+function ambGo(d){if(amSt())return;initAudio();if(!A.bg)return;const was=!A.bg.paused,n=MPL.length;
+ if(d<0&&(A.bg.currentTime||0)>3){A.bg.currentTime=0;return}
+ mplSet((MPI+d+n)%n,0);try{localStorage.setItem("mpli",String(MPI));localStorage.setItem("mplt","0")}catch(e){}
+ if(was){const p=A.bg.play();if(p&&p.catch)p.catch(()=>{})}ambUI()}
+function ambTog(){if(amSt())return;initAudio();tog();ambUI()}
+$("#amPlay").onclick=ambTog;$("#amNext").onclick=()=>ambGo(1);$("#amPrev").onclick=()=>ambGo(-1);
+$("#amVol").oninput=e=>vol(+e.target.value);$("#amMu").onclick=()=>{const c=+$("#amVol").value;if(c>0){vol._p=c;vol(0)}else vol(vol._p||80)};
+$("#amB").onclick=e=>{if(!A.bg||amSt())return;const r=e.currentTarget.getBoundingClientRect(),d=A.bg.duration;if(d&&isFinite(d))A.bg.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*d};
+let AMBB=null,AMBP=0;
+setInterval(()=>{const c=$("#ambc");if(!c)return;
+ if(A.bg&&!A.bg.paused&&!amSt()&&A.an&&ANA.on){AMBB=AMBB||new Uint8Array(A.an.frequencyBinCount);A.an.getByteFrequencyData(AMBB);let s=0;for(let i=1;i<10;i++)s+=AMBB[i];const v=Math.min(1,s/9/255*1.5);AMBP+=(v-AMBP)*(v>AMBP?.6:.12)}else AMBP*=.85;
+ c.style.setProperty("--ap",AMBP.toFixed(3))},70);
+setInterval(()=>{const c=$("#ambc");if(!c)return;const d=A.bg&&A.bg.duration;$("#amF").style.width=(d&&isFinite(d)?(A.bg.currentTime||0)/d*100:0)+"%";$("#amTm").textContent=A.bg?fmt(A.bg.currentTime||0)+" / "+fmt(d&&isFinite(d)?d:0):"0:00";ambUI()},250);
+try{ambUI();$("#amMu").innerHTML=SPK(+$("#amVol").value)}catch(e){}
+
 $("#dkX").onclick=()=>{$("#spw").classList.remove("show");$("#dock").classList.remove("on");document.body.classList.remove("has-play");vizOff();
- if(PLY.m==="sp"&&SP.had){extractDone()}else if(A.bg&&A.bg.paused&&A.vol>0){bgOn(1.5)}}
+ if(PLY.m==="sp"&&SP.had){extractDone()}else if(A.bg&&A.bg.paused&&A.vol>0&&!A.up){bgOn(1.5)}}
 function anaRead(){A.an.getByteFrequencyData(A.buf);const bin=A.ctx.sampleRate/A.an.fftSize,n=A.buf.length;const av=(a,b)=>{let s=0,c=0;for(let i=Math.max(1,Math.floor(a/bin));i<=Math.min(n-1,Math.ceil(b/bin));i++){s+=A.buf[i];c++}return c?s/c/255:0};
  const raw=[av(35,160),av(160,2200),av(2200,11000)],o=raw.map((v,i)=>{ANA.mx[i]=Math.max(ANA.mx[i]*.9993,v,.12);return Math.pow(Math.min(1,v/(ANA.mx[i]*.95)),1.7)});
  ANA.sm+=((raw[0]+raw[1]+raw[2])/3-ANA.sm)*.01;return[o[0],o[1],o[2],Math.min(1,.15+ANA.sm*2.4)]}
