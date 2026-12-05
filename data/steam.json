@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796441935,
+  "generated_at": 1796442280,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 81,
-    "total_min": 284,
+    "total": 83,
+    "total_min": 290,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796442200,
+        "a": "Bhertuy",
+        "t": "haven",
+        "al": "haven",
+        "img": "https://i.scdn.co/image/ab67616d00001e02529b0a2be4e55ed42ef2bcd7",
+        "id": "1OHbWof0dTq3lQop7ofTXb"
+      },
+      {
+        "ts": 1796442055,
+        "a": "Worry Club",
+        "t": "Nothin",
+        "al": "All Frogs Go To Heaven",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e57bd4d4f03e164d6c4bb04e",
+        "id": "1JfqcAPVPJ2PYdylkxUIKZ"
+      },
       {
         "ts": 1796441887,
         "a": "James Ivy",
@@ -40691,38 +40707,22 @@
         "al": "effycore (remixes)",
         "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73",
         "id": "0BXxmb3Pr8haWgsY2kDP7b"
-      },
-      {
-        "ts": 1796347552,
-        "a": "Moha MMZ",
-        "t": "Mikasa",
-        "al": "Mikasa",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c514b03b4db1abfda411001d",
-        "id": "536FCnSIe6OFZnxjTixaVi"
-      },
-      {
-        "ts": 1796347361,
-        "a": "érror",
-        "t": "Fine - Distorted + Best Part Looped",
-        "al": "Fine (Distorted + Best Part Looped)",
-        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-        "id": "49AlnlXbWDHlvk8MKp4P1v"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 81,
-      "min": 284,
-      "night": 58,
+      "n": 83,
+      "min": 290,
+      "night": 60,
       "day": 23,
       "days": 4,
-      "u": 29,
+      "u": 31,
       "hours": [
         2,
         5,
         22,
         21,
-        7,
+        9,
         1,
         0,
         0,
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 81,
+      "n": 83,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -41001,8 +41001,8 @@
           "id": "0BXxmb3Pr8haWgsY2kDP7b"
         }
       ],
-      "artists_n": 26,
-      "tracks_n": 29
+      "artists_n": 28,
+      "tracks_n": 31
     },
     "streak": {
       "now": 4,
@@ -41024,10 +41024,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 81,
-        "min": 284,
-        "u": 29,
-        "new": 26,
+        "n": 83,
+        "min": 290,
+        "u": 31,
+        "new": 28,
         "days": 4,
         "ta": [
           {
@@ -41073,6 +41073,18 @@
     ],
     "discoveries": [
       {
+        "a": "Bhertuy",
+        "t": "haven",
+        "img": "https://i.scdn.co/image/ab67616d00001e02529b0a2be4e55ed42ef2bcd7",
+        "id": "1OHbWof0dTq3lQop7ofTXb"
+      },
+      {
+        "a": "Worry Club",
+        "t": "Nothin",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e57bd4d4f03e164d6c4bb04e",
+        "id": "1JfqcAPVPJ2PYdylkxUIKZ"
+      },
+      {
         "a": "James Ivy",
         "t": "Involved",
         "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
@@ -41107,18 +41119,6 @@
         "t": "Adventure of a Lifetime",
         "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6",
         "id": "69uxyAqqPIsUyTO8txoP2M"
-      },
-      {
-        "a": "Møme",
-        "t": "Aloha",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a8e47511dbd0d662ba807862",
-        "id": "7IfOWyh4jTfkcGVrXKVNq0"
-      },
-      {
-        "a": "NBSPLV",
-        "t": "Lost Soul",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e0e586acb90c5adf541f0d20",
-        "id": "4mZ59jnHHvm3GR3oOwRwjA"
       }
     ],
     "playlists": [
