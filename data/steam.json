@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796498855,
+  "generated_at": 1796499543,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,24 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-283276",
+        "type": "show",
+        "title": "Un job mortel",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/fEOsnx6TAiHOno5Ez5k8cxMVrtF.jpg",
+        "overview": "Croulant sous les dettes, un jeune homme enchaîne les petits boulots très lucratifs que lui propose une mystérieuse agence, mais sa course à l'argent tourne au cauchemar.",
+        "genres": [
+          "Mystère",
+          "Drame"
+        ],
+        "runtime": null,
+        "plays": 6,
+        "last_watched": 1796499180,
+        "rating": null,
+        "episodes_watched": 6,
+        "episodes_total": 8
+      },
+      {
         "id": "show-204875",
         "type": "show",
         "title": "Le Jeu de la mort",
@@ -36297,24 +36315,6 @@
         "last_watched": 1796428800,
         "rating": null,
         "episodes_watched": 8,
-        "episodes_total": 8
-      },
-      {
-        "id": "show-283276",
-        "type": "show",
-        "title": "Un job mortel",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/fEOsnx6TAiHOno5Ez5k8cxMVrtF.jpg",
-        "overview": "Croulant sous les dettes, un jeune homme enchaîne les petits boulots très lucratifs que lui propose une mystérieuse agence, mais sa course à l'argent tourne au cauchemar.",
-        "genres": [
-          "Mystère",
-          "Drame"
-        ],
-        "runtime": null,
-        "plays": 6,
-        "last_watched": 1796387400,
-        "rating": null,
-        "episodes_watched": 6,
         "episodes_total": 8
       },
       {
