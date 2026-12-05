@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796504012,
+  "generated_at": 1796504359,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 114,
-    "total_min": 399,
+    "total": 116,
+    "total_min": 406,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796504288,
+        "a": "dobi",
+        "t": "playwright",
+        "al": "playwright",
+        "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
+        "id": "7ovpSIOvtdqNc1kipdCCHE"
+      },
+      {
+        "ts": 1796504037,
+        "a": "James Ivy",
+        "t": "Involved",
+        "al": "Involved",
+        "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
+        "id": "6XOE7ep2RZLh4C3LEtzvU6"
+      },
       {
         "ts": 1796493103,
         "a": "Luther",
@@ -40691,30 +40707,14 @@
         "al": "Fine (Distorted + Best Part Looped)",
         "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
         "id": "49AlnlXbWDHlvk8MKp4P1v"
-      },
-      {
-        "ts": 1796424900,
-        "a": "érror",
-        "t": "Fine - Distorted + Best Part Looped",
-        "al": "Fine (Distorted + Best Part Looped)",
-        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-        "id": "49AlnlXbWDHlvk8MKp4P1v"
-      },
-      {
-        "ts": 1796424763,
-        "a": "érror",
-        "t": "Fine - Distorted + Best Part Looped",
-        "al": "Fine (Distorted + Best Part Looped)",
-        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-        "id": "49AlnlXbWDHlvk8MKp4P1v"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 114,
-      "min": 399,
+      "n": 116,
+      "min": 406,
       "night": 68,
-      "day": 46,
+      "day": 48,
       "days": 4,
       "u": 61,
       "hours": [
@@ -40739,7 +40739,7 @@
         4,
         1,
         0,
-        0,
+        2,
         15,
         7
       ],
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 114,
+      "n": 116,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40909,6 +40909,11 @@
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
         },
         {
+          "a": "James Ivy",
+          "n": 3,
+          "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d"
+        },
+        {
           "a": "JETSYKO",
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2"
@@ -40922,11 +40927,6 @@
           "a": "Coldplay",
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6"
-        },
-        {
-          "a": "James Ivy",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d"
         }
       ],
       "tracks": [
@@ -40966,6 +40966,13 @@
           "id": "1OvTKO0cg0w9hjrKTbiZyV"
         },
         {
+          "a": "James Ivy",
+          "t": "Involved",
+          "n": 3,
+          "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
+          "id": "6XOE7ep2RZLh4C3LEtzvU6"
+        },
+        {
           "a": "Coldplay",
           "t": "Adventure of a Lifetime",
           "n": 2,
@@ -40973,11 +40980,11 @@
           "id": "69uxyAqqPIsUyTO8txoP2M"
         },
         {
-          "a": "James Ivy",
-          "t": "Involved",
+          "a": "dobi",
+          "t": "playwright",
           "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
-          "id": "6XOE7ep2RZLh4C3LEtzvU6"
+          "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
+          "id": "7ovpSIOvtdqNc1kipdCCHE"
         },
         {
           "a": "Yves Tumor",
@@ -40992,13 +40999,6 @@
           "n": 1,
           "img": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
           "id": "6OU27Zn7lEdPvp9waORiTO"
-        },
-        {
-          "a": "Moha MMZ",
-          "t": "Mikasa",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e02c514b03b4db1abfda411001d",
-          "id": "536FCnSIe6OFZnxjTixaVi"
         }
       ],
       "artists_n": 49,
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 114,
-        "min": 399,
+        "n": 116,
+        "min": 406,
         "u": 61,
         "new": 49,
         "days": 4,
@@ -41073,6 +41073,18 @@
     ],
     "discoveries": [
       {
+        "a": "dobi",
+        "t": "playwright",
+        "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
+        "id": "7ovpSIOvtdqNc1kipdCCHE"
+      },
+      {
+        "a": "James Ivy",
+        "t": "Involved",
+        "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
+        "id": "6XOE7ep2RZLh4C3LEtzvU6"
+      },
+      {
         "a": "Luther",
         "t": "LE SANG",
         "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
@@ -41107,18 +41119,6 @@
         "t": "SUZUKI",
         "img": "https://i.scdn.co/image/ab67616d00001e02644765f0867e5ba243ff9fb6",
         "id": "59OgJOOlnJaT0PKIlD7Q8t"
-      },
-      {
-        "a": "Swing",
-        "t": "S'en aller",
-        "img": "https://i.scdn.co/image/ab67616d00001e021ffd66985f8e92a6225ffccf",
-        "id": "5Ea38RCmV570c6Sj4EUqIq"
-      },
-      {
-        "a": "Pirate",
-        "t": "Thanos",
-        "img": "https://i.scdn.co/image/ab67616d00001e027ae99f948dbd51a1d281ae3b",
-        "id": "2Bbw9lPgRp6179xod3cvb7"
       }
     ],
     "playlists": [
