@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796479830,
+  "generated_at": 1796480182,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -41123,6 +41123,22 @@
     ],
     "playlists": [
       {
+        "id": "3Dsc0NreCLBvUbaLLSl2eI",
+        "name": "US",
+        "img": "https://i.scdn.co/image/ab67616d00001e023a2d2b9621ef645380c63c16",
+        "n": 1,
+        "tracks": [
+          {
+            "id": "2rJvc7nSYWBKAuNUMx1Cr2",
+            "a": "Kanye West",
+            "t": "Don't Like.1",
+            "al": "Kanye West Presents Good Music Cruel Summer",
+            "img": "https://i.scdn.co/image/ab67616d00001e023a2d2b9621ef645380c63c16",
+            "d": 283653
+          }
+        ]
+      },
+      {
         "id": "2HK9ailwTBEfHHdXnH8ilo",
         "name": "Pixy.exe",
         "img": "https://i.scdn.co/image/ab67616d00001e0245b423aa287b0483e9468666",
@@ -41141,8 +41157,8 @@
       {
         "id": "3kbzm9g3pUzCR3c8sxM6zL",
         "name": "carefree",
-        "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
-        "n": 5,
+        "img": "https://mosaic.scdn.co/640/ab67616d00001e0237589a024ac5d8a4d4403c7eab67616d00001e024948d3e945b1be5ff9547c6eab67616d00001e025e2ae76d1043b29297b012abab67616d00001e02f98ea390bcaca869a807e7ba",
+        "n": 7,
         "tracks": [
           {
             "id": "6mLmGeq3SQqoVErnCDIzzj",
@@ -41183,6 +41199,22 @@
             "al": "m cai d afuera",
             "img": "https://i.scdn.co/image/ab67616d00001e024948d3e945b1be5ff9547c6e",
             "d": 111716
+          },
+          {
+            "id": "15uq77MdhAjrnBuumngIsz",
+            "a": "noturgf",
+            "t": "Suffocation - Slowed",
+            "al": "Suffocation (Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e027a51aedc645476b60321758c",
+            "d": 64842
+          },
+          {
+            "id": "2jkyPVk1nbpsZD0KAS98Zw",
+            "a": "ThxSoMch",
+            "t": "SPIT IN MY FACE!",
+            "al": "SPIT IN MY FACE!",
+            "img": "https://i.scdn.co/image/ab67616d00001e028871ccba23d6c8f3e4763a8a",
+            "d": 147874
           }
         ]
       },
@@ -41229,8 +41261,8 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
-        "n": 15,
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "n": 16,
         "tracks": [
           {
             "id": "5kXIyjUqRZFAKtvqNI9zJR",
@@ -41351,6 +41383,14 @@
             "al": "Lxve",
             "img": "https://i.scdn.co/image/ab67616d00001e024375d6f6c4c9873807da90bf",
             "d": 126000
+          },
+          {
+            "id": "5qVSAlaXWbGY3Y6gXRxbAM",
+            "a": "VØJ",
+            "t": "Memory Reboot - Over Slowed",
+            "al": "Memory Reboot (Over Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e045aabfb8a1fa3370dc50d",
+            "d": 282610
           }
         ]
       },
@@ -41358,7 +41398,7 @@
         "id": "5O2vXfir3Re20pKvSLG7kp",
         "name": "Vibing",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e021ceb35636eb66fb8115a3443ab67616d00001e0221f6a230468bfa62efe65ff0ab67616d00001e022d38f415aab015135c802947ab67616d00001e02935cb2dc7b7875fd015fd3c0",
-        "n": 33,
+        "n": 37,
         "tracks": [
           {
             "id": "09xhawlPUifhftf8zuie7w",
@@ -41623,6 +41663,38 @@
             "al": "No Role Modelz (Sped Up)",
             "img": "https://i.scdn.co/image/ab67616d00001e02cc0e5da8f80a75f04b42edc7",
             "d": 216229
+          },
+          {
+            "id": "3oUmK7ux9mLwrNsls99TQB",
+            "a": "Wicca Phase Springs Eternal",
+            "t": "I Want To Go Out Tonight",
+            "al": "This Moment I Miss",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b2ce08afc19e22cdeef9dfa0",
+            "d": 188458
+          },
+          {
+            "id": "2jkyPVk1nbpsZD0KAS98Zw",
+            "a": "ThxSoMch",
+            "t": "SPIT IN MY FACE!",
+            "al": "SPIT IN MY FACE!",
+            "img": "https://i.scdn.co/image/ab67616d00001e028871ccba23d6c8f3e4763a8a",
+            "d": 147874
+          },
+          {
+            "id": "4gh0ZnHzaTMT1sDga7Ek0N",
+            "a": "Travis Scott",
+            "t": "sdp interlude",
+            "al": "Birds In The Trap Sing McKnight",
+            "img": "https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53",
+            "d": 191622
+          },
+          {
+            "id": "16wGBUyKAGQ4Pm6grlY9eU",
+            "a": "LandonBeck",
+            "t": "Prada - Radio Edit",
+            "al": "Prada (Radio Edit)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0218d8594d85740f3d94b5d6db",
+            "d": 142685
           }
         ]
       },
@@ -41686,7 +41758,7 @@
         "id": "5cucxKD9eZmgK5a3wW2hCk",
         "name": "House like",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e0255df2a167c69e753e7e0ea18ab67616d00001e025e2d556b8d172a10ae34147eab67616d00001e028d084bda59b228e4c4cadd90ab67616d00001e02e60c1f420290b4bbbf66a8c2",
-        "n": 20,
+        "n": 23,
         "tracks": [
           {
             "id": "1QWb95yxLb5cud9kTiE78t",
@@ -41847,6 +41919,30 @@
             "al": "Dark Side Of The Moon",
             "img": "https://i.scdn.co/image/ab67616d00001e0226e7ec2275e8058ff2da38af",
             "d": 168572
+          },
+          {
+            "id": "5TdCqexejpQKupiQm9nkoF",
+            "a": "noturgf",
+            "t": "Do Ya Like X Resonance - Sped Up",
+            "al": "Do Ya Like X Resonance (Sped Up)",
+            "img": "https://i.scdn.co/image/ab67616d00001e028321bcf4f230db9c182c3734",
+            "d": 142339
+          },
+          {
+            "id": "5qVSAlaXWbGY3Y6gXRxbAM",
+            "a": "VØJ",
+            "t": "Memory Reboot - Over Slowed",
+            "al": "Memory Reboot (Over Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e045aabfb8a1fa3370dc50d",
+            "d": 282610
+          },
+          {
+            "id": "1sxfSip524RUcbnhlqPZ4w",
+            "a": "LXRY PXNK",
+            "t": "Loneliness",
+            "al": "Loneliness",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f72ae2caa9fee37d5dd70945",
+            "d": 133090
           }
         ]
       },
@@ -41902,7 +41998,7 @@
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
         "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
-        "n": 54,
+        "n": 56,
         "tracks": [
           {
             "id": "4njWL2Grrko35G8fK36Z93",
@@ -42335,13 +42431,29 @@
             "al": "Odyssey",
             "img": "https://i.scdn.co/image/ab67616d00001e02fae65e5717bdab6ec896cc15",
             "d": 212881
+          },
+          {
+            "id": "5MfcL2x1IOt3H9akcJJMZ3",
+            "a": "noturgf",
+            "t": "Do Ya Like X Resonance - Slowed",
+            "al": "Do Ya Like X Resonance (Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02518dbe13e729d3cdfd1aef7f",
+            "d": 252191
+          },
+          {
+            "id": "2jUPTRuTyMo8pfLN97yFuY",
+            "a": "noturgf",
+            "t": "Resonance - Slowed & Reverb",
+            "al": "Resonance (Slowed & Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0213f4b44e69d237778bf5cc8c",
+            "d": 318133
           }
         ]
       },
       {
         "id": "4qIGuehUJvXF1Lybh6y2Mz",
         "name": "alibi",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e024a45582a4833bc9cb17ed257ab67616d00001e0278707b9389a9bece6d463db7ab67616d00001e0292eebc30c9473421646324c2ab67616d00001e02ffbb36a99c383eb53a00bab4",
+        "img": "https://mosaic.scdn.co/640/ab67616d00001e020424fd392dd8116a2866fd00ab67616d00001e023497fee91b47ba061c2164adab67616d00001e023a2d2b9621ef645380c63c16ab67616d00001e025a28eebff443272383630382",
         "n": 300,
         "tracks": [
           {
@@ -42385,260 +42497,12 @@
             "d": 192052
           },
           {
-            "id": "16M4uDA2E7nmo52w4dap0O",
-            "a": "twst",
-            "t": "Girl On Your TV (feat. Clams Casino)",
-            "al": "Girl On Your TV (feat. Clams Casino)",
-            "img": "https://i.scdn.co/image/ab67616d00001e026de80ab57850d07523e48d33",
-            "d": 213634
-          },
-          {
-            "id": "1JbJgmV4Nv10BbEZqPTVrQ",
-            "a": "Ziak",
-            "t": "LG",
-            "al": "LG",
-            "img": "https://i.scdn.co/image/ab67616d00001e0278707b9389a9bece6d463db7",
-            "d": 163100
-          },
-          {
-            "id": "4vbwM41Crq07uXdmIp0cMw",
-            "a": "Djavann",
-            "t": "No Wave",
-            "al": "No Wave",
-            "img": "https://i.scdn.co/image/ab67616d00001e0292eebc30c9473421646324c2",
-            "d": 100631
-          },
-          {
-            "id": "65r94rVdiMwqXyQFEr3tqT",
-            "a": "Home",
-            "t": "Resonance",
-            "al": "Odyssey",
-            "img": "https://i.scdn.co/image/ab67616d00001e02fae65e5717bdab6ec896cc15",
-            "d": 212881
-          },
-          {
-            "id": "1IutoMzbuf3hVtP4KS9W37",
-            "a": "ThxSoMch",
-            "t": "Spiral",
-            "al": "Spiral",
-            "img": "https://i.scdn.co/image/ab67616d00001e0229de80676b5f3e40d45b58b9",
-            "d": 168221
-          },
-          {
-            "id": "2ZZJdsQwyJvQ2OlbN2B4Oq",
-            "a": "Jewel Usain",
-            "t": "Skateboard",
-            "al": "Skateboard",
-            "img": "https://i.scdn.co/image/ab67616d00001e02ab464a541ed19c0195ba4a89",
-            "d": 213975
-          },
-          {
-            "id": "47DBrb7NP2hSqLYfs9cLeP",
-            "a": "Worry Club",
-            "t": "Same Name",
-            "al": "All Frogs Go to Heaven",
-            "img": "https://i.scdn.co/image/ab67616d00001e02b1f486c4260f95c1dcb95856",
-            "d": 252631
-          },
-          {
-            "id": "6JKivxC5AoxLDoiIXTIs53",
-            "a": "tommy oeffling",
-            "t": "scout the dog",
-            "al": "several headaches",
-            "img": "https://i.scdn.co/image/ab67616d00001e029d8c632b08c0f24577d32828",
-            "d": 100720
-          },
-          {
-            "id": "1pVfFV0ywuF1K4I8978H4R",
-            "a": "suisside",
-            "t": "Dark Side Of The Moon",
-            "al": "Dark Side Of The Moon",
-            "img": "https://i.scdn.co/image/ab67616d00001e0226e7ec2275e8058ff2da38af",
-            "d": 168572
-          },
-          {
-            "id": "2e0baZehjiXyY5zUdNErrr",
-            "a": "ASHE 22",
-            "t": "GO",
-            "al": "KH-22",
-            "img": "https://i.scdn.co/image/ab67616d00001e029b4511e2d0b422d6455cf426",
-            "d": 152383
-          },
-          {
-            "id": "21NGjx3wUcaeo9XaVxvZAP",
-            "a": "re6ce",
-            "t": "teeth (you)",
-            "al": "teeth (you)",
-            "img": "https://i.scdn.co/image/ab67616d00001e023d0c2f1fe97274938f5fbc46",
-            "d": 121624
-          },
-          {
-            "id": "0hhRtMKkOnEMICKbpykQmZ",
-            "a": "ONIBI",
-            "t": "No Role Modelz - Sped Up",
-            "al": "No Role Modelz (Sped Up)",
-            "img": "https://i.scdn.co/image/ab67616d00001e02cc0e5da8f80a75f04b42edc7",
-            "d": 216229
-          },
-          {
-            "id": "56YnSY2VyWLJPijfrzK6Gc",
-            "a": "lucidbeatz",
-            "t": "die (sped up)",
-            "al": "die",
-            "img": "https://i.scdn.co/image/ab67616d00001e02ea774057b4d01dd7c0c9f68e",
-            "d": 90937
-          },
-          {
-            "id": "0959IwUZbO0Fl0g01MByeu",
-            "a": "Larry",
-            "t": "INDICA",
-            "al": "INDICA",
-            "img": "https://i.scdn.co/image/ab67616d00001e025664e0f36ae12638b7e6b319",
-            "d": 154480
-          },
-          {
-            "id": "4xPgfGrQG903WogMxtbLJ0",
-            "a": "Swing",
-            "t": "N.",
-            "al": "ALT F4",
-            "img": "https://i.scdn.co/image/ab67616d00001e021ffd66985f8e92a6225ffccf",
-            "d": 229000
-          },
-          {
-            "id": "4Rgb4JMqW2WyTkseioLXi7",
-            "a": "defsharp",
-            "t": "offense mechanism",
-            "al": "offense mechanism",
-            "img": "https://i.scdn.co/image/ab67616d00001e027eab97b24d60651a83ef0aef",
-            "d": 259671
-          },
-          {
-            "id": "5TdCqexejpQKupiQm9nkoF",
-            "a": "noturgf",
-            "t": "Do Ya Like X Resonance - Sped Up",
-            "al": "Do Ya Like X Resonance (Sped Up)",
-            "img": "https://i.scdn.co/image/ab67616d00001e028321bcf4f230db9c182c3734",
-            "d": 142339
-          },
-          {
-            "id": "1hwX5UMu9aUV44INM8GdPv",
-            "a": "Alvedon",
-            "t": "retire (final)",
-            "al": "hurry up mixtape",
-            "img": "https://i.scdn.co/image/ab67616d00001e021b278d8f47d499341d552719",
-            "d": 214588
-          },
-          {
-            "id": "6moq1tqcuva009QzFoNW5V",
-            "a": "Scarlxrd",
-            "t": "Red Light",
-            "al": "Dxxm II",
-            "img": "https://i.scdn.co/image/ab67616d00001e02e981d74d5b92000700e7074d",
-            "d": 138501
-          },
-          {
-            "id": "3GAQozMaLyhbWfN3fVfzH4",
-            "a": "vhs ghost",
-            "t": "I Can’t Leave Here",
-            "al": "Getting Better",
-            "img": "https://i.scdn.co/image/ab67616d00001e0295b6843fc5ad691e9cf11abc",
-            "d": 129381
-          },
-          {
-            "id": "15uq77MdhAjrnBuumngIsz",
-            "a": "noturgf",
-            "t": "Suffocation - Slowed",
-            "al": "Suffocation (Slowed)",
-            "img": "https://i.scdn.co/image/ab67616d00001e027a51aedc645476b60321758c",
-            "d": 64842
-          },
-          {
-            "id": "1bAudSgo0M1K3wAutaWrD9",
-            "a": "Benny Benji",
-            "t": "Hole In Wall",
-            "al": "la c'est bon (girl steps on ant)",
-            "img": "https://i.scdn.co/image/ab67616d00001e028c4158149ce07fcb33664a0d",
-            "d": 141532
-          },
-          {
-            "id": "6Wr3rfpw7tiRdrRWaIcDHA",
-            "a": "Larry",
-            "t": "3PRL",
-            "al": "3PRL",
-            "img": "https://i.scdn.co/image/ab67616d00001e02c90ed8dc44c64e06b5c40dd1",
-            "d": 160875
-          },
-          {
-            "id": "3oUmK7ux9mLwrNsls99TQB",
-            "a": "Wicca Phase Springs Eternal",
-            "t": "I Want To Go Out Tonight",
-            "al": "This Moment I Miss",
-            "img": "https://i.scdn.co/image/ab67616d00001e02b2ce08afc19e22cdeef9dfa0",
-            "d": 188458
-          },
-          {
-            "id": "02dMsBTNB8DYatj9v6eCax",
-            "a": "Beendo Z",
-            "t": "Garde à vue",
-            "al": "De la fontaine",
-            "img": "https://i.scdn.co/image/ab67616d00001e0251b7175f318028dcd4e09691",
-            "d": 143225
-          },
-          {
-            "id": "5qVSAlaXWbGY3Y6gXRxbAM",
-            "a": "VØJ",
-            "t": "Memory Reboot - Over Slowed",
-            "al": "Memory Reboot (Over Slowed)",
-            "img": "https://i.scdn.co/image/ab67616d00001e029e045aabfb8a1fa3370dc50d",
-            "d": 282610
-          },
-          {
-            "id": "3cFkhVnnj7Zak7u7RhAsir",
-            "a": "Clams Casino",
-            "t": "Leaf",
-            "al": "Instrumental Relics",
-            "img": "https://i.scdn.co/image/ab67616d00001e02d57e3b601a8171f7e122b2ea",
-            "d": 200506
-          },
-          {
-            "id": "5MfcL2x1IOt3H9akcJJMZ3",
-            "a": "noturgf",
-            "t": "Do Ya Like X Resonance - Slowed",
-            "al": "Do Ya Like X Resonance (Slowed)",
-            "img": "https://i.scdn.co/image/ab67616d00001e02518dbe13e729d3cdfd1aef7f",
-            "d": 252191
-          },
-          {
             "id": "0mgyROJtOKWRLyVGSUvWnf",
             "a": "SYDS",
             "t": "AUTREMENT",
             "al": "EUX M'APPELLENT AUTREMENT",
             "img": "https://i.scdn.co/image/ab67616d00001e028137c96099037f77952ecf64",
             "d": 136107
-          },
-          {
-            "id": "1GgcnKOCGxusSimXFOPFbM",
-            "a": "Micah Preite",
-            "t": "Their name sticks out",
-            "al": "The Pain of Two Legs",
-            "img": "https://i.scdn.co/image/ab67616d00001e0211f53ddc9a00d59789a4ce1d",
-            "d": 75980
-          },
-          {
-            "id": "4njWL2Grrko35G8fK36Z93",
-            "a": "MISOGI",
-            "t": "Clairvoyant",
-            "al": "Clairvoyant",
-            "img": "https://i.scdn.co/image/ab67616d00001e02a22214e983f84e29da6621eb",
-            "d": 256615
-          },
-          {
-            "id": "4MUucJaEZHVzvdaS53eBvg",
-            "a": "Micah Preite",
-            "t": "Has to come up for air",
-            "al": "Cheer to Fear",
-            "img": "https://i.scdn.co/image/ab67616d00001e022c05d2d5ceabcdd194b0b99d",
-            "d": 72380
           },
           {
             "id": "3yfkrKBV2qJyap0I5cF36b",
@@ -42649,100 +42513,12 @@
             "d": 168528
           },
           {
-            "id": "0y1WXH5gcAFDNiVnwlxv8g",
-            "a": "Favé",
-            "t": "Mode Avion",
-            "al": "Mode Avion",
-            "img": "https://i.scdn.co/image/ab67616d00001e023acdd6f7d428e8f1ce109652",
-            "d": 153246
-          },
-          {
             "id": "2ExyP3v1lkF6lGtJEqOt0F",
             "a": "Taj Louat",
             "t": "Tell Me About You",
             "al": "Tell Me About You",
             "img": "https://i.scdn.co/image/ab67616d00001e029b8f0001e701e4f1e63ba816",
             "d": 128586
-          },
-          {
-            "id": "2mZaUAjM2b6GUGwHMOjgQf",
-            "a": "Josman",
-            "t": "P.O.V.",
-            "al": "J.000.$",
-            "img": "https://i.scdn.co/image/ab67616d00001e02595e4ab724c3b5e07bc7bcaf",
-            "d": 201746
-          },
-          {
-            "id": "03taSSoKs2Q6Y0oH5t78Kt",
-            "a": "Josman",
-            "t": "Cotton Club Freestyle - Remix",
-            "al": "J.000.$",
-            "img": "https://i.scdn.co/image/ab67616d00001e02595e4ab724c3b5e07bc7bcaf",
-            "d": 70813
-          },
-          {
-            "id": "2jUPTRuTyMo8pfLN97yFuY",
-            "a": "noturgf",
-            "t": "Resonance - Slowed & Reverb",
-            "al": "Resonance (Slowed & Reverb)",
-            "img": "https://i.scdn.co/image/ab67616d00001e0213f4b44e69d237778bf5cc8c",
-            "d": 318133
-          },
-          {
-            "id": "4HaUo85YnV2xXhLWyq92Nv",
-            "a": "postcard nowhere",
-            "t": "parasite",
-            "al": "parasite",
-            "img": "https://i.scdn.co/image/ab67616d00001e0274685a4fc1422ac3ed68eb7d",
-            "d": 151364
-          },
-          {
-            "id": "2jkyPVk1nbpsZD0KAS98Zw",
-            "a": "ThxSoMch",
-            "t": "SPIT IN MY FACE!",
-            "al": "SPIT IN MY FACE!",
-            "img": "https://i.scdn.co/image/ab67616d00001e028871ccba23d6c8f3e4763a8a",
-            "d": 147874
-          },
-          {
-            "id": "1sxfSip524RUcbnhlqPZ4w",
-            "a": "LXRY PXNK",
-            "t": "Loneliness",
-            "al": "Loneliness",
-            "img": "https://i.scdn.co/image/ab67616d00001e02f72ae2caa9fee37d5dd70945",
-            "d": 133090
-          },
-          {
-            "id": "4gh0ZnHzaTMT1sDga7Ek0N",
-            "a": "Travis Scott",
-            "t": "sdp interlude",
-            "al": "Birds In The Trap Sing McKnight",
-            "img": "https://i.scdn.co/image/ab67616d00001e028752a7355996e64709247c53",
-            "d": 191622
-          },
-          {
-            "id": "7uWJbF2gmQlcuhLrFnxGsV",
-            "a": "Trippie Redd",
-            "t": "Everything BoZ (feat. Coi Leray)",
-            "al": "!",
-            "img": "https://i.scdn.co/image/ab67616d00001e02da0e5478a5892a16818a13b5",
-            "d": 205701
-          },
-          {
-            "id": "2IvnDjlgH8yy70Nz99UdcJ",
-            "a": "Nicholas Britell",
-            "t": "Agape",
-            "al": "If Beale Street Could Talk (Original Motion Picture Score)",
-            "img": "https://i.scdn.co/image/ab67616d00001e02d8be3798399b637599dcab05",
-            "d": 175752
-          },
-          {
-            "id": "16wGBUyKAGQ4Pm6grlY9eU",
-            "a": "LandonBeck",
-            "t": "Prada - Radio Edit",
-            "al": "Prada (Radio Edit)",
-            "img": "https://i.scdn.co/image/ab67616d00001e0218d8594d85740f3d94b5d6db",
-            "d": 142685
           },
           {
             "id": "2rJvc7nSYWBKAuNUMx1Cr2",
@@ -44743,6 +44519,342 @@
             "al": "Hatchback",
             "img": "https://i.scdn.co/image/ab67616d00001e023537b3d50c46a06edf049c52",
             "d": 149145
+          },
+          {
+            "id": "4yQLLbAfcLB3hXuvzONxVp",
+            "a": "BłADE",
+            "t": "Ultimate RÅGE",
+            "al": "The chaos within",
+            "img": "https://i.scdn.co/image/ab67616d00001e024242732d40ffcfe2a49bba22",
+            "d": 135634
+          },
+          {
+            "id": "5LdDcqaBBeSVxPFNVh7Pvg",
+            "a": "Pluxry SkUrt",
+            "t": "Payday",
+            "al": "Payday",
+            "img": "https://i.scdn.co/image/ab67616d00001e028de9b18ee15628cb560a0795",
+            "d": 144000
+          },
+          {
+            "id": "72iyEnh9p6PoyJoEnAJDjO",
+            "a": "SCXR SOUL",
+            "t": "DEMONS IN MY SOUL",
+            "al": "DEMONS IN MY SOUL",
+            "img": "https://i.scdn.co/image/ab67616d00001e0211a251e6fb6000b821a5eba3",
+            "d": 117637
+          },
+          {
+            "id": "52oUDxzoJlMcSx2mIQ7JnJ",
+            "a": "Nikitata",
+            "t": "ESCORT",
+            "al": "LXVE SXMPLES",
+            "img": "https://i.scdn.co/image/ab67616d00001e0251a255028816efecf86ef4ab",
+            "d": 130487
+          },
+          {
+            "id": "4B8gtpBuEtU9XUizl6BK2W",
+            "a": "MoonDeity",
+            "t": "WAKE UP!",
+            "al": "WAKE UP!",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a3a0d9665cc88b29b1d69f8f",
+            "d": 142940
+          },
+          {
+            "id": "17WozAQm86Wccc1lD0aysU",
+            "a": "ONIMXRU",
+            "t": "PSYCHO CRUISE - Sped Up",
+            "al": "PSYCHO CRUISE (Sped Up)",
+            "img": "https://i.scdn.co/image/ab67616d00001e025804f5b6b4e96951cde18194",
+            "d": 136052
+          },
+          {
+            "id": "1tkHHqMZaVoNtQvC32Om8X",
+            "a": "ONIMXRU",
+            "t": "PSYCHO CRUISE",
+            "al": "PSYCHO CRUISE",
+            "img": "https://i.scdn.co/image/ab67616d00001e029073535218e4738c94516416",
+            "d": 151213
+          },
+          {
+            "id": "4NgherJDfCXWBZBYheM4jK",
+            "a": "KXLLSWXTCH",
+            "t": "WASTE",
+            "al": "DISORDER",
+            "img": "https://i.scdn.co/image/ab67616d00001e02933ae980d2d8a06b53226231",
+            "d": 120428
+          },
+          {
+            "id": "1uHzQ4s3LJ5WxcBTxisE1N",
+            "a": "HOSPICEMANE",
+            "t": "DANGER",
+            "al": "DANGER",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a19f78fa858d3cd7b66f000f",
+            "d": 122791
+          },
+          {
+            "id": "0DGXJPr1hYaDk1Q7jfUSCr",
+            "a": "HOSPICEMANE",
+            "t": "DEVIL MEAN",
+            "al": "DEVIL MEAN",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bb5b9ef695d1aa0a45abb798",
+            "d": 128901
+          },
+          {
+            "id": "45vLFHAxjCRVtr9qtwUNyi",
+            "a": "Antent",
+            "t": "Where Are You?",
+            "al": "Where Are You?",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a66c9b9398cdec565ddd886d",
+            "d": 137345
+          },
+          {
+            "id": "72h4rIS8OEjFy7DSkbbyNN",
+            "a": "Spacyboi",
+            "t": "Not Alone - Sped Up",
+            "al": "Not Alone (Sped Up)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0219f38163f7b170914b5a3aea",
+            "d": 154408
+          },
+          {
+            "id": "0qqRNnwh86N1XBV94GVgQN",
+            "a": "FrankJavCee",
+            "t": "SimpsonWave1995",
+            "al": "FrankJavCee Collection, Vol. 1, Pt. II",
+            "img": "https://i.scdn.co/image/ab67616d00001e029eb3c3b18536522601ca8731",
+            "d": 142602
+          },
+          {
+            "id": "1bbnzRWj8vuOBQmoHFfqOg",
+            "a": "Wilee",
+            "t": "nightriders",
+            "al": "nightriders",
+            "img": "https://i.scdn.co/image/ab67616d00001e028ba84b2550594ce8711bdf6c",
+            "d": 122020
+          },
+          {
+            "id": "6WUgqFZhbNRaeBuzG2ahfJ",
+            "a": "Øneheart",
+            "t": "apathy",
+            "al": "apathy",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d3ecc4ae0df54fce4742f2eb",
+            "d": 117073
+          },
+          {
+            "id": "6GyFP1nfCDB8lbD2bG0Hq9",
+            "a": "M83",
+            "t": "Midnight City",
+            "al": "Hurry up, We're Dreaming",
+            "img": "https://i.scdn.co/image/ab67616d00001e0262100064780b1d919a95fcf4",
+            "d": 243960
+          },
+          {
+            "id": "0sf08ejiyPaY9vcIzuTonK",
+            "a": "Home",
+            "t": "Resonance",
+            "al": "Resonance",
+            "img": "https://i.scdn.co/image/ab67616d00001e021a4241436ede05aecdf3371e",
+            "d": 212903
+          },
+          {
+            "id": "02oUvHd9QhVUO4YYb7t9JM",
+            "a": "INTERWORLD",
+            "t": "METAMORPHOSIS - Slowed + Reverb",
+            "al": "METAMORPHOSIS (Slowed + Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02841e18c8db404401967bb429",
+            "d": 172219
+          },
+          {
+            "id": "6re9QycMAhxkZTJHemxuHJ",
+            "a": "Dorian Papiez",
+            "t": "sky",
+            "al": "sky",
+            "img": "https://i.scdn.co/image/ab67616d00001e022f163573df093035511375d9",
+            "d": 83665
+          },
+          {
+            "id": "2AWdLK9zIWZEk8jsSL7SUx",
+            "a": "MoonDeity",
+            "t": "I'M BETTER",
+            "al": "SIGMA",
+            "img": "https://i.scdn.co/image/ab67616d00001e0285ee6d8f982eeceefe415c22",
+            "d": 154576
+          },
+          {
+            "id": "2wGnZ4Dq2LKKyJ7fy7kv2H",
+            "a": "MoonDeity",
+            "t": "NEON BLADE 2",
+            "al": "NEON BLADE 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e0200c44aebaaa37ef468709f01",
+            "d": 187779
+          },
+          {
+            "id": "2REq597W1UwW66BWqMRfJY",
+            "a": "Fxbii",
+            "t": "Crazy Phonk - Remix",
+            "al": "Phonk MixTape (Remix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e029ac16af98b8764861f4c6636",
+            "d": 117434
+          },
+          {
+            "id": "223S2WFDE2uHtVwHhywrk1",
+            "a": "Wilee",
+            "t": "Genesis",
+            "al": "Beside",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ad662cfc8c6d8ff7c51bb970",
+            "d": 192021
+          },
+          {
+            "id": "5QmdK8QFbY8TLVKPuJzexD",
+            "a": "Pastel Ghost",
+            "t": "Dark Beach",
+            "al": "Abyss",
+            "img": "https://i.scdn.co/image/ab67616d00001e02070a284ad6bfc08feee2b2e7",
+            "d": 222000
+          },
+          {
+            "id": "23OXdR7YuUBVWh5hSnYJau",
+            "a": "Twenty One Pilots",
+            "t": "Chlorine",
+            "al": "Trench",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d1d301e737da4324479c6660",
+            "d": 324466
+          },
+          {
+            "id": "2QJEVdIX5xuBGrDSpPjocC",
+            "a": "Øneheart",
+            "t": "distorted memories",
+            "al": "distorted memories",
+            "img": "https://i.scdn.co/image/ab67616d00001e02beab7971a535a77c1a1d2d44",
+            "d": 110571
+          },
+          {
+            "id": "4xF4ZBGPZKxECeDFrqSAG4",
+            "a": "Øneheart",
+            "t": "snowfall",
+            "al": "snowfall",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ed50c8fe9503fd8d73d82f9f",
+            "d": 124065
+          },
+          {
+            "id": "5ehVOwEZ1Q7Ckkdtq0dY1W",
+            "a": "WYS",
+            "t": "Snowman",
+            "al": "1 Am. Study Session",
+            "img": "https://i.scdn.co/image/ab67616d00001e0280db5f1340bc1170a22d8e2c",
+            "d": 195136
+          },
+          {
+            "id": "79ilEKIBX0a03chBgjgONr",
+            "a": "STAYSOLD",
+            "t": "TOTALITARIANISM",
+            "al": "TOTALITARIANISM",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c255358e17cb01e18b7d6b9e",
+            "d": 133307
+          },
+          {
+            "id": "6iqAyzW5xRCF5PqzLKjsKg",
+            "a": "Portwave",
+            "t": "Shadow Lady - DePaul Remix",
+            "al": "Shadow Lady (DePaul Remix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e027c558132a38fb07fe4fd5548",
+            "d": 173296
+          },
+          {
+            "id": "3W9jnJBPYeihwNSXsr65f9",
+            "a": "Lil Mabu",
+            "t": "NO SNITCHING (with Dusty Locane)",
+            "al": "DOUBLE M'S",
+            "img": "https://i.scdn.co/image/ab67616d00001e027fae2c9e35be6529ec9de4cd",
+            "d": 160000
+          },
+          {
+            "id": "7kEva2rxsNMn07fyfZMRRn",
+            "a": "AURORA",
+            "t": "Cure For Me",
+            "al": "Cure For Me",
+            "img": "https://i.scdn.co/image/ab67616d00001e025ba4cc0508ba66eb8f099c9e",
+            "d": 201640
+          },
+          {
+            "id": "7hmbNUJ809IIbp1aLo6Ptq",
+            "a": "Zyrex",
+            "t": "Love Me",
+            "al": "Love Me",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cc990423fe434967afb7cbd5",
+            "d": 166354
+          },
+          {
+            "id": "1PmIXXi8zlZZ3cM2vbLNcC",
+            "a": "Tokyomane",
+            "t": "PUSHER",
+            "al": "PUSHER",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ad9d2798f255ffb30b107811",
+            "d": 128888
+          },
+          {
+            "id": "2gam98EZKrF9XuOkU13ApN",
+            "a": "Nelly Furtado",
+            "t": "Promiscuous",
+            "al": "Loose",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2",
+            "d": 242293
+          },
+          {
+            "id": "3UEnF6y5tyHVtMzldS3svp",
+            "a": "Unlike Pluto",
+            "t": "Everything Black",
+            "al": "Everything Black",
+            "img": "https://i.scdn.co/image/ab67616d00001e0296957b0279e407485635f831",
+            "d": 228979
+          },
+          {
+            "id": "0G17UriYHMjXnZE2OJJSMR",
+            "a": "Xantesha",
+            "t": "SUNRISE (Slowed + Reverb)",
+            "al": "SUNRISE (Slowed + Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02747e65c4c7def3b336bb2205",
+            "d": 138857
+          },
+          {
+            "id": "2kx5sQgmjYug0GiDh1a4sU",
+            "a": "Cheriimoya",
+            "t": "Living Life, In The Night",
+            "al": "Living Life, In The Night",
+            "img": "https://i.scdn.co/image/ab67616d00001e02494b0f45343c9fa9d8c38cd6",
+            "d": 122517
+          },
+          {
+            "id": "2FSVMyqLldC36p0deIYvI9",
+            "a": "NF",
+            "t": "TRUST",
+            "al": "CLOUDS (THE MIXTAPE)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e0783b9378aa3857b8a9d24d",
+            "d": 264415
+          },
+          {
+            "id": "5DHQKZCOZhGNTbYBCekWx0",
+            "a": "NF",
+            "t": "Paralyzed",
+            "al": "Mansion",
+            "img": "https://i.scdn.co/image/ab67616d00001e0295d5d85909d5deb5cee9f311",
+            "d": 270453
+          },
+          {
+            "id": "321PCApeQiLLrf03k83cCb",
+            "a": "Øneheart",
+            "t": "watching the stars",
+            "al": "watching the stars",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e0d746e5aa2b299cbc5ecdff",
+            "d": 99146
+          },
+          {
+            "id": "4aYamw19Hloc6hQlJwWM1y",
+            "a": "Kordhell",
+            "t": "LAND OF FIRE",
+            "al": "LAND OF FIRE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c2c8cfd3f522e17789b17686",
+            "d": 153600
           }
         ]
       },
@@ -44750,7 +44862,7 @@
         "id": "6BY4BPPhQg4qNZpFztvpRS",
         "name": "🔆FREE💤 ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e024a41ed550aa0d6566e43b3f2ab67616d00001e02af10dd64654c62eb04f10018ab67616d00001e02ea31069f4465e9c70cb83840ab67616d00001e02ed50c8fe9503fd8d73d82f9f",
-        "n": 20,
+        "n": 22,
         "tracks": [
           {
             "id": "0X4YYZtZcvqNqYIpMd93IT",
@@ -44911,6 +45023,22 @@
             "al": "Minecraft - Volume Alpha",
             "img": "https://i.scdn.co/image/ab67616d00001e02aaeb5c9fb6131977995b7f0e",
             "d": 208562
+          },
+          {
+            "id": "3GAQozMaLyhbWfN3fVfzH4",
+            "a": "vhs ghost",
+            "t": "I Can’t Leave Here",
+            "al": "Getting Better",
+            "img": "https://i.scdn.co/image/ab67616d00001e0295b6843fc5ad691e9cf11abc",
+            "d": 129381
+          },
+          {
+            "id": "2IvnDjlgH8yy70Nz99UdcJ",
+            "a": "Nicholas Britell",
+            "t": "Agape",
+            "al": "If Beale Street Could Talk (Original Motion Picture Score)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d8be3798399b637599dcab05",
+            "d": 175752
           }
         ]
       },
@@ -44918,7 +45046,7 @@
         "id": "3nOhnC4uyuGgOwWEyAUY8b",
         "name": "Ryth",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e0218238d9729b1ce64f33bea27ab67616d00001e02644765f0867e5ba243ff9fb6ab67616d00001e02d94d8257e952f96f74823cfaab67616d00001e02f612c3e18ac2f5af57a52128",
-        "n": 17,
+        "n": 18,
         "tracks": [
           {
             "id": "1Jf70cWtoyZxOJnotryPod",
@@ -45055,6 +45183,14 @@
             "al": "KH-22",
             "img": "https://i.scdn.co/image/ab67616d00001e029b4511e2d0b422d6455cf426",
             "d": 152383
+          },
+          {
+            "id": "5He81oTzSEw6t7DL3ApKjC",
+            "a": "winnterzuko",
+            "t": "115",
+            "al": "VON",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b5d527c71d0ad658a191e053",
+            "d": 184666
           }
         ]
       },
@@ -45062,7 +45198,7 @@
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
         "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
-        "n": 179,
+        "n": 186,
         "tracks": [
           {
             "id": "1hh4I80Aw00tYrSbkA4Mf7",
@@ -46495,13 +46631,69 @@
             "al": "KH-22",
             "img": "https://i.scdn.co/image/ab67616d00001e029b4511e2d0b422d6455cf426",
             "d": 152383
+          },
+          {
+            "id": "0959IwUZbO0Fl0g01MByeu",
+            "a": "Larry",
+            "t": "INDICA",
+            "al": "INDICA",
+            "img": "https://i.scdn.co/image/ab67616d00001e025664e0f36ae12638b7e6b319",
+            "d": 154480
+          },
+          {
+            "id": "6Wr3rfpw7tiRdrRWaIcDHA",
+            "a": "Larry",
+            "t": "3PRL",
+            "al": "3PRL",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c90ed8dc44c64e06b5c40dd1",
+            "d": 160875
+          },
+          {
+            "id": "02dMsBTNB8DYatj9v6eCax",
+            "a": "Beendo Z",
+            "t": "Garde à vue",
+            "al": "De la fontaine",
+            "img": "https://i.scdn.co/image/ab67616d00001e0251b7175f318028dcd4e09691",
+            "d": 143225
+          },
+          {
+            "id": "0y1WXH5gcAFDNiVnwlxv8g",
+            "a": "Favé",
+            "t": "Mode Avion",
+            "al": "Mode Avion",
+            "img": "https://i.scdn.co/image/ab67616d00001e023acdd6f7d428e8f1ce109652",
+            "d": 153246
+          },
+          {
+            "id": "2mZaUAjM2b6GUGwHMOjgQf",
+            "a": "Josman",
+            "t": "P.O.V.",
+            "al": "J.000.$",
+            "img": "https://i.scdn.co/image/ab67616d00001e02595e4ab724c3b5e07bc7bcaf",
+            "d": 201746
+          },
+          {
+            "id": "03taSSoKs2Q6Y0oH5t78Kt",
+            "a": "Josman",
+            "t": "Cotton Club Freestyle - Remix",
+            "al": "J.000.$",
+            "img": "https://i.scdn.co/image/ab67616d00001e02595e4ab724c3b5e07bc7bcaf",
+            "d": 70813
+          },
+          {
+            "id": "5NTcAjEViSsE3w6SbNLRgB",
+            "a": "Djavann",
+            "t": "ZÉROS",
+            "al": "ZÉROS",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f5aeb48e8f01e9652a76396c",
+            "d": 155491
           }
         ]
       },
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
