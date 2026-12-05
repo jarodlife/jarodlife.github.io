@@ -1226,9 +1226,9 @@ function setSpace(f,keep){de.dataset.space=f?"films":"games";try{sessionStorage.
 $("#pgames").onclick=()=>pickGo(false);$("#pfilms").onclick=()=>pickGo(true);
 if(de.classList.contains("pick"))gStart();
 let MF=null,MFREADY=false,musIn=false;
-function mkMus(){if(MF||still&&false)return;MF=document.createElement("iframe");MF.id="mfr";MF.src="musique.html?emb=1";MF.setAttribute("allow","autoplay; encrypted-media; fullscreen");MF.setAttribute("title","Musique");MF.style.cssText="position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2500;visibility:hidden;pointer-events:none;background:#06060a";document.body.appendChild(MF)}
+function mkMus(){if(MF||still&&false)return;MF=document.createElement("iframe");MF.id="mfr";MF.src="musique.html?emb=1&cb="+Date.now();MF.setAttribute("allow","autoplay; encrypted-media; fullscreen");MF.setAttribute("title","Musique");MF.style.cssText="position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2500;visibility:hidden;pointer-events:none;background:#06060a";document.body.appendChild(MF)}
 addEventListener("message",e=>{if(MF&&e.source===MF.contentWindow&&e.data&&e.data.mus==="ready"){MFREADY=true}});
-function showMus(){if(musIn||!MF)return;musIn=true;MF.style.visibility="visible";MF.style.pointerEvents="auto";try{fade(0,300,()=>au.pause());sndUi()}catch(e){}
+window.__MF=()=>({ready:MFREADY,shown:musIn,has:!!MF});function showMus(){if(musIn||!MF)return;musIn=true;MF.style.visibility="visible";MF.style.pointerEvents="auto";try{fade(0,300,()=>au.pause());sndUi()}catch(e){}
  try{MF.contentWindow.__musShow();MF.contentWindow.focus()}catch(e){}}
 function hideMus(){if(!musIn||!MF)return;musIn=false;try{MF.contentWindow.__musHide()}catch(e){}MF.style.visibility="hidden";MF.style.pointerEvents="none";try{music(de.dataset.mode==="dark")}catch(e){}}
 window.__fromMusic=toFilms=>{if(!musIn||FM.busy||BF.busy||BR.busy||FL.busy)return;const A=toFilms?FM:BF;try{sessionStorage.setItem("space",toFilms?"films":"games")}catch(e){}
