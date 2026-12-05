@@ -630,7 +630,7 @@ function audStep(t){const tr=ALL[PLY.k]||ALL[cur]||{},bpm=tr.bpm||120,gr=AUD.gr!
  const L=$("#layers").style;L.setProperty("--b",AUD.bass.toFixed(3));L.setProperty("--m",AUD.mid.toFixed(3));L.setProperty("--h",AUD.high.toFixed(3));L.setProperty("--s",AUD.swell.toFixed(3));L.setProperty("--e",AUD.E.toFixed(3))}
 /* ─── transitions entre les espaces : « games » = mosaïque de pixels, « films » = rideau de cinéma ─── */
 /* ===== Transition « Films » : main, flamme et fumée en lettres (rejoue la planche film-letters.webp) ===== */
-const FM=(()=>{const URL_="film-letters.webp?v=2",NF=678,AC=16,COLS=192,ROWS=54,FPS=30,SWAP=14.5,ARR=14.4,TEND=18.8;
+const FM=(()=>{const URL_="film-letters.webp?v=2",NF=678,AC=16,COLS=192,ROWS=54,FPS=30,SWAP=14.5,ARR=14.4,TEND=18.8,SPD=1.6;
 const VS="#version 300 es\nvoid main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));gl_Position=vec4(p*2.-1.,0.,1.);}";
 const F1="#version 300 es\nprecision highp float;precision highp int;uniform sampler2D uAt;uniform ivec2 uOff;uniform float uF;uniform int uVR;uniform float uTs;uniform float uFill;uniform float uClr;out vec4 o;\n"+
 "vec3 cellAt(ivec2 v,float f){if(v.x<0||v.y<0||v.x>="+COLS+"||v.y>="+ROWS+")return vec3(0.);int fi=int(clamp(f,0.,"+(NF-1)+".));int r=fi/"+AC+",c=fi-r*"+AC+";return texelFetch(uAt,ivec2(c*"+COLS+"+v.x,r*"+ROWS+"+v.y),0).rgb;}\n"+
@@ -678,9 +678,9 @@ function render(t,fadeIn){const W=innerWidth,H=innerHeight;if(cv.width!==W||cv.h
  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.useProgram(P2);const b=U.p2;gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,gt);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,ct);gl.activeTexture(gl.TEXTURE3);gl.bindTexture(gl.TEXTURE_2D,cg);
  gl.uniform1i(b.uCt,2);gl.uniform1i(b.uCg,3);gl.uniform1i(b.uGl,1);gl.uniform2f(b.uCell,CW,CH);gl.uniform2i(b.uOff,ox,oy);gl.uniform1f(b.uT,t);gl.uniform1i(b.uVR,vr);
  gl.uniform1f(b.uFade,(1-seg(t,TEND-1.2,TEND))*(fadeIn||1));gl.uniform1f(b.uBg,1-seg(t,SWAP,SWAP+.9));gl.uniform1f(b.uSmk,seg(t,SWAP,SWAP+.9));gl.drawArrays(gl.TRIANGLES,0,3)}
-function play(o){o=o||{};if(busy||!ready||!init())return false;busy=true;const from=o.from||0,t0=performance.now()-from*1000;let sw=from>=SWAP;cv.width=innerWidth;cv.height=innerHeight;cv.style.display="block";
- const loop=ts=>{try{const t=Math.min(TEND,(ts-t0)/1000);if(t>=SWAP&&!sw){sw=true;o.swap&&o.swap();if(o.stopAtSwap){render(t);return}}
-   render(t,o.fadeIn?seg(ts-t0,from*1000,from*1000+o.fadeIn):1);if(!o.started){o.started=true;o.onstart&&o.onstart()}
+function play(o){o=o||{};if(busy||!ready||!init())return false;busy=true;const from=o.from||0,t0=performance.now()-from*1000/SPD;let sw=from>=SWAP;cv.width=innerWidth;cv.height=innerHeight;cv.style.display="block";
+ const loop=ts=>{try{const t=Math.min(TEND,(ts-t0)/1000*SPD);if(t>=SWAP&&!sw){sw=true;o.swap&&o.swap();if(o.stopAtSwap){render(t);return}}
+   render(t,o.fadeIn?seg(ts-t0,from*1000/SPD,from*1000/SPD+o.fadeIn):1);if(!o.started){o.started=true;o.onstart&&o.onstart()}
    if(t<TEND)requestAnimationFrame(loop);else{cv.style.display="none";busy=false;o.done&&o.done()}}catch(e){cv.style.display="none";busy=false;if(!sw)o.swap&&o.swap();o.done&&o.done()}};requestAnimationFrame(loop);return true}
 function arrive(cb){preload();const t0=performance.now();const go=()=>{if(ready){if(!play({from:ARR,fadeIn:380,onstart:cb,done:null}))cb&&cb()}else if(fail||performance.now()-t0>6000)cb&&cb();else setTimeout(go,60)};go()}
 return{preload,play,arrive,ok:()=>ready&&!busy,get busy(){return busy}}})();
