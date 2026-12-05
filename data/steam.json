@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796496790,
+  "generated_at": 1796497832,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,8 +40384,8 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 112,
-    "total_min": 392,
+    "total": 113,
+    "total_min": 396,
     "since": 1796177991,
     "recent": [
       {
@@ -40565,6 +40565,14 @@
         "id": "2SoTMWxjbvz80sbCge0Mla"
       },
       {
+        "ts": 1796443675,
+        "a": "James Ivy",
+        "t": "Involved",
+        "al": "Involved",
+        "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
+        "id": "6XOE7ep2RZLh4C3LEtzvU6"
+      },
+      {
         "ts": 1796443306,
         "a": "wifiskeleton",
         "t": "Nope your too late i already died",
@@ -40699,21 +40707,13 @@
         "al": "A Head Full of Dreams",
         "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6",
         "id": "69uxyAqqPIsUyTO8txoP2M"
-      },
-      {
-        "ts": 1796421652,
-        "a": "Coldplay",
-        "t": "Adventure of a Lifetime",
-        "al": "A Head Full of Dreams",
-        "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6",
-        "id": "69uxyAqqPIsUyTO8txoP2M"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 112,
-      "min": 392,
-      "night": 67,
+      "n": 113,
+      "min": 396,
+      "night": 68,
       "day": 45,
       "days": 4,
       "u": 60,
@@ -40723,7 +40723,7 @@
         22,
         21,
         14,
-        3,
+        4,
         0,
         0,
         0,
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 112,
+      "n": 113,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40924,9 +40924,9 @@
           "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6"
         },
         {
-          "a": "Yves Tumor",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3"
+          "a": "James Ivy",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d"
         }
       ],
       "tracks": [
@@ -40973,6 +40973,13 @@
           "id": "69uxyAqqPIsUyTO8txoP2M"
         },
         {
+          "a": "James Ivy",
+          "t": "Involved",
+          "n": 2,
+          "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
+          "id": "6XOE7ep2RZLh4C3LEtzvU6"
+        },
+        {
           "a": "Yves Tumor",
           "t": "Limerence",
           "n": 1,
@@ -40992,13 +40999,6 @@
           "n": 1,
           "img": "https://i.scdn.co/image/ab67616d00001e02c514b03b4db1abfda411001d",
           "id": "536FCnSIe6OFZnxjTixaVi"
-        },
-        {
-          "a": "forworn",
-          "t": "effycore (slowed)",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73",
-          "id": "0BXxmb3Pr8haWgsY2kDP7b"
         }
       ],
       "artists_n": 49,
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 112,
-        "min": 392,
+        "n": 113,
+        "min": 396,
         "u": 60,
         "new": 49,
         "days": 4,
@@ -41845,7 +41845,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42165,7 +42165,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -48229,7 +48229,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
