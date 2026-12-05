@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796472467,
+  "generated_at": 1796473165,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -42173,7 +42173,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e024a45582a4833bc9cb17ed257ab67616d00001e02841e18c8db404401967bb429ab67616d00001e029eb3c3b18536522601ca8731ab67616d00001e02a22214e983f84e29da6621eb",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 37,
         "tracks": [
           {
@@ -45150,7 +45150,7 @@
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "❌❌❌ ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e023370da5263930474c0915cc5ab67616d00001e023ad276259dfaa6b35f7b5650ab67616d00001e02442aec5874353572f22ce2bcab67616d00001e02ece7e0cb6a8803fde0d4a6ca",
-        "n": 115,
+        "n": 116,
         "tracks": [
           {
             "id": "1hh4I80Aw00tYrSbkA4Mf7",
@@ -46071,14 +46071,22 @@
             "al": "BRUT4L",
             "img": "https://i.scdn.co/image/ab67616d00001e02e45d375217dbb9513cdfd267",
             "d": 143892
+          },
+          {
+            "id": "2MQuAyJthNIHzSLNGR3WMm",
+            "a": "Ziak",
+            "t": "Même pas un grincement",
+            "al": "Chrome",
+            "img": "https://i.scdn.co/image/ab67616d00001e0270439261dd728e9ea9ad9206",
+            "d": 225413
           }
         ]
       },
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
-        "n": 10,
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "n": 16,
         "tracks": [
           {
             "id": "78n3IB6qQdLLHGd5VjLg6s",
@@ -46159,14 +46167,62 @@
             "al": "feel right",
             "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
             "d": 90400
+          },
+          {
+            "id": "6ZrrebxmnlDOYLn7yF4NJR",
+            "a": "ghostsocial",
+            "t": "disavow",
+            "al": "disavow",
+            "img": "https://i.scdn.co/image/ab67616d00001e0229f3b9ae851a8b974b9532b7",
+            "d": 136226
+          },
+          {
+            "id": "39DmNKAnxCaJcHBJm5vwSK",
+            "a": "Loser",
+            "t": "EASY",
+            "al": "EASY",
+            "img": "https://i.scdn.co/image/ab67616d00001e0204cc2eab2fb398d381983fc2",
+            "d": 176000
+          },
+          {
+            "id": "5mACCBJ7Xj5uP6NewPPTNo",
+            "a": "driftcat",
+            "t": "heal",
+            "al": "All Nighter, Vol. 6",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f0dc00240d79c533e8db2fdd",
+            "d": 193460
+          },
+          {
+            "id": "5jG0L1IDUetPl6HIlumnPc",
+            "a": "aftrr!",
+            "t": "One Man Army",
+            "al": "One Man Army",
+            "img": "https://i.scdn.co/image/ab67616d00001e027610e56189daac25f9939aa8",
+            "d": 191372
+          },
+          {
+            "id": "6Y7vnTPMGIuNP9w0r9FEQ4",
+            "a": "aldn",
+            "t": "push you away",
+            "al": "push you away",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e7d880cf0cdc86d3cf112301",
+            "d": 139742
+          },
+          {
+            "id": "4oD3bVwTFYTNwlJ98tQEdC",
+            "a": "Whirr",
+            "t": "Crush Tones",
+            "al": "Raw Blue",
+            "img": "https://i.scdn.co/image/ab67616d00001e029a417333c347ac283b99206c",
+            "d": 251683
           }
         ]
       },
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a18ade64210677d345755c39",
-        "n": 9,
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a18ade64210677d345755c39",
+        "n": 7,
         "tracks": [
           {
             "id": "4Rgb4JMqW2WyTkseioLXi7",
@@ -46193,36 +46249,12 @@
             "d": 162395
           },
           {
-            "id": "1CZzQ84m7NTdPqXJBDpv5o",
-            "a": "Whirr",
-            "t": "Busy",
-            "al": "Raw Blue (Deluxe Edition)",
-            "img": "https://i.scdn.co/image/ab67616d00001e0217f3d3af7d1cb5d8e822dfc1",
-            "d": 288060
-          },
-          {
             "id": "5dwbmjYCDkBWOgoS7yMEhJ",
             "a": "Glare",
             "t": "Floating",
             "al": "Floating",
             "img": "https://i.scdn.co/image/ab67616d00001e0242976df6d86e88a72f025cb0",
             "d": 197647
-          },
-          {
-            "id": "6Y7vnTPMGIuNP9w0r9FEQ4",
-            "a": "aldn",
-            "t": "push you away",
-            "al": "push you away",
-            "img": "https://i.scdn.co/image/ab67616d00001e02e7d880cf0cdc86d3cf112301",
-            "d": 139742
-          },
-          {
-            "id": "4oD3bVwTFYTNwlJ98tQEdC",
-            "a": "Whirr",
-            "t": "Crush Tones",
-            "al": "Raw Blue",
-            "img": "https://i.scdn.co/image/ab67616d00001e029a417333c347ac283b99206c",
-            "d": 251683
           },
           {
             "id": "60impkxd1hjNYkkkFm3LgA",
@@ -46239,6 +46271,14 @@
             "al": "HIATUS",
             "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2",
             "d": 167253
+          },
+          {
+            "id": "1CZzQ84m7NTdPqXJBDpv5o",
+            "a": "Whirr",
+            "t": "Busy",
+            "al": "Raw Blue (Deluxe Edition)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0217f3d3af7d1cb5d8e822dfc1",
+            "d": 288060
           }
         ]
       },
@@ -46246,7 +46286,7 @@
         "id": "3UBDT6PxLdnJENzKTVqTpN",
         "name": "🪬Jarod🪬 ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e020cc53b9e31007099f8a672dbab67616d00001e02b852a616ae3a49a1f6b0f16eab67616d00001e02ccd70479c69ddc92fe39ce58ab67616d00001e02f95a3c5938d163ffb63a148b",
-        "n": 72,
+        "n": 71,
         "tracks": [
           {
             "id": "0x7vZzsUlG1vFPE9IOZ70Q",
@@ -46761,14 +46801,6 @@
             "d": 98406
           },
           {
-            "id": "5jG0L1IDUetPl6HIlumnPc",
-            "a": "aftrr!",
-            "t": "One Man Army",
-            "al": "One Man Army",
-            "img": "https://i.scdn.co/image/ab67616d00001e027610e56189daac25f9939aa8",
-            "d": 191372
-          },
-          {
             "id": "2bxSKW7drgKFdSbkmfrcYo",
             "a": "akiaura",
             "t": "If You Care - Slowed",
@@ -46829,257 +46861,9 @@
       {
         "id": "21N4GJ7wfstQ8pt8JRmiaA",
         "name": "Swipefy",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e02330f8747cb4cd3dfeba4eb68ab67616d00001e028fadf09bbe8425095f6ce5caab67616d00001e02be083efd8c8296f62481afe9ab67616d00001e02ce00bc3318c626e282bf462f",
-        "n": 100,
+        "img": "https://mosaic.scdn.co/640/ab67616d00001e021693395ac3b8c019c55e2b4aab67616d00001e0226d57815409cff49463df65cab67616d00001e0283c72d428fa4a9210bb01a93ab67616d00001e02e8fc0c95a04a17caf24373f5",
+        "n": 69,
         "tracks": [
-          {
-            "id": "0ZjLBEnKVKPhoa1tLtdPgB",
-            "a": "my head is empty",
-            "t": "we're all we've got",
-            "al": "nothing is real, part XXI",
-            "img": "https://i.scdn.co/image/ab67616d00001e02330f8747cb4cd3dfeba4eb68",
-            "d": 118656
-          },
-          {
-            "id": "2cEx1clRbBjO6KKF1BPTEc",
-            "a": "deneb",
-            "t": "comeback where i belong",
-            "al": "comeback where i belong",
-            "img": "https://i.scdn.co/image/ab67616d00001e02be083efd8c8296f62481afe9",
-            "d": 101151
-          },
-          {
-            "id": "4aOsP7IdsiPY3S49j5L8hi",
-            "a": "my head is empty",
-            "t": "miserable paradise",
-            "al": "miserable paradise",
-            "img": "https://i.scdn.co/image/ab67616d00001e02631f5d6eebefa4e603881f49",
-            "d": 91029
-          },
-          {
-            "id": "5Xalcu7sSUbt2QKItWY782",
-            "a": "thenian",
-            "t": "river's end",
-            "al": "river's end",
-            "img": "https://i.scdn.co/image/ab67616d00001e02ce00bc3318c626e282bf462f",
-            "d": 214750
-          },
-          {
-            "id": "0vXLs4M0Z9oEuVAzsXf6Rm",
-            "a": "thenian",
-            "t": "eternal",
-            "al": "eternal",
-            "img": "https://i.scdn.co/image/ab67616d00001e02b021153fd17c270b9f7ef260",
-            "d": 224000
-          },
-          {
-            "id": "1BxwzDgYQFdYWsrrpkLPF8",
-            "a": "Saraphina Echoes",
-            "t": "i miss her",
-            "al": "i miss her",
-            "img": "https://i.scdn.co/image/ab67616d00001e0297735c31af8b3098d7039033",
-            "d": 98962
-          },
-          {
-            "id": "1tSKCqJaaiK0cmOBMfPogX",
-            "a": "Willix",
-            "t": "memory_02",
-            "al": "memory_02",
-            "img": "https://i.scdn.co/image/ab67616d00001e02daf39f6fa67fe205460aa5b9",
-            "d": 143169
-          },
-          {
-            "id": "3Dh4Gb2Pbw9yNkRsBDQvkN",
-            "a": "remind me",
-            "t": "far away now",
-            "al": "far away now",
-            "img": "https://i.scdn.co/image/ab67616d00001e029f52e84edcc76d5d02c79b16",
-            "d": 122352
-          },
-          {
-            "id": "2lPUIRI7Id3EesLksotoBB",
-            "a": "Willix",
-            "t": "my little winter (slowed)",
-            "al": "my little winter (slowed)",
-            "img": "https://i.scdn.co/image/ab67616d00001e022749548bf433e8f382bb1728",
-            "d": 263267
-          },
-          {
-            "id": "6ZrrebxmnlDOYLn7yF4NJR",
-            "a": "ghostsocial",
-            "t": "disavow",
-            "al": "disavow",
-            "img": "https://i.scdn.co/image/ab67616d00001e0229f3b9ae851a8b974b9532b7",
-            "d": 136226
-          },
-          {
-            "id": "39DmNKAnxCaJcHBJm5vwSK",
-            "a": "Loser",
-            "t": "EASY",
-            "al": "EASY",
-            "img": "https://i.scdn.co/image/ab67616d00001e0204cc2eab2fb398d381983fc2",
-            "d": 176000
-          },
-          {
-            "id": "4hvbNDIVp8j4MEVCcFbqZy",
-            "a": "savesomeone",
-            "t": "devil in her eyes",
-            "al": "devil in her eyes",
-            "img": "https://i.scdn.co/image/ab67616d00001e022446b6b9342e111d03bdca76",
-            "d": 97582
-          },
-          {
-            "id": "5mACCBJ7Xj5uP6NewPPTNo",
-            "a": "driftcat",
-            "t": "heal",
-            "al": "All Nighter, Vol. 6",
-            "img": "https://i.scdn.co/image/ab67616d00001e02f0dc00240d79c533e8db2fdd",
-            "d": 193460
-          },
-          {
-            "id": "2zc5uLpBqYBG7e6J0yPRl7",
-            "a": "tosaku",
-            "t": "defile",
-            "al": "defile",
-            "img": "https://i.scdn.co/image/ab67616d00001e02a29b56b0057fb60d655e06a4",
-            "d": 172423
-          },
-          {
-            "id": "1ZwOmkV3Onf3rN6EnwPeau",
-            "a": "savesomeone",
-            "t": "feel right",
-            "al": "feel right",
-            "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
-            "d": 90400
-          },
-          {
-            "id": "5jG0L1IDUetPl6HIlumnPc",
-            "a": "aftrr!",
-            "t": "One Man Army",
-            "al": "One Man Army",
-            "img": "https://i.scdn.co/image/ab67616d00001e027610e56189daac25f9939aa8",
-            "d": 191372
-          },
-          {
-            "id": "3CZPeqocNSxet69g4covGX",
-            "a": "Bhertuy",
-            "t": "one kiss",
-            "al": "one kiss",
-            "img": "https://i.scdn.co/image/ab67616d00001e028927d433c00374a2d02ae450",
-            "d": 136120
-          },
-          {
-            "id": "5rYLYMcMzSHhTPN1z7d9Dl",
-            "a": "Instupendo",
-            "t": "Paranoi",
-            "al": "Ripstupendo",
-            "img": "https://i.scdn.co/image/ab67616d00001e02edc4c7d7450ce4c04abc533c",
-            "d": 171214
-          },
-          {
-            "id": "6Y7vnTPMGIuNP9w0r9FEQ4",
-            "a": "aldn",
-            "t": "push you away",
-            "al": "push you away",
-            "img": "https://i.scdn.co/image/ab67616d00001e02e7d880cf0cdc86d3cf112301",
-            "d": 139742
-          },
-          {
-            "id": "1CZzQ84m7NTdPqXJBDpv5o",
-            "a": "Whirr",
-            "t": "Busy",
-            "al": "Raw Blue (Deluxe Edition)",
-            "img": "https://i.scdn.co/image/ab67616d00001e0217f3d3af7d1cb5d8e822dfc1",
-            "d": 288060
-          },
-          {
-            "id": "4oD3bVwTFYTNwlJ98tQEdC",
-            "a": "Whirr",
-            "t": "Crush Tones",
-            "al": "Raw Blue",
-            "img": "https://i.scdn.co/image/ab67616d00001e029a417333c347ac283b99206c",
-            "d": 251683
-          },
-          {
-            "id": "5dwbmjYCDkBWOgoS7yMEhJ",
-            "a": "Glare",
-            "t": "Floating",
-            "al": "Floating",
-            "img": "https://i.scdn.co/image/ab67616d00001e0242976df6d86e88a72f025cb0",
-            "d": 197647
-          },
-          {
-            "id": "4FAcATRikgQJjc5UVh4mKq",
-            "a": "Poupy",
-            "t": "STICKY",
-            "al": "STICKY",
-            "img": "https://i.scdn.co/image/ab67616d00001e029e26507bf93e24e0b265838c",
-            "d": 138395
-          },
-          {
-            "id": "0vKLfjSeOSjeV2uB1DP7T2",
-            "a": "PUSH & GIO",
-            "t": "GRV PAS LE TEMPS",
-            "al": "LETS GO",
-            "img": "https://i.scdn.co/image/ab67616d00001e020521e74124cafc13a90b00b8",
-            "d": 151817
-          },
-          {
-            "id": "63I4C5xG19tso3rNdPdpyN",
-            "a": "Zeu",
-            "t": "CAPTAIN TSUBASA",
-            "al": "WATERGATE",
-            "img": "https://i.scdn.co/image/ab67616d00001e02448972450d7f27cdb5f92991",
-            "d": 145655
-          },
-          {
-            "id": "7KdkaXmyBg5CgvnwSEfamE",
-            "a": "Lp2.0",
-            "t": "Mentale 2 Batard #4",
-            "al": "INDIFFÉRENT",
-            "img": "https://i.scdn.co/image/ab67616d00001e02d58c0bf9096212cc4a3691bc",
-            "d": 148965
-          },
-          {
-            "id": "2MQuAyJthNIHzSLNGR3WMm",
-            "a": "Ziak",
-            "t": "Même pas un grincement",
-            "al": "Chrome",
-            "img": "https://i.scdn.co/image/ab67616d00001e0270439261dd728e9ea9ad9206",
-            "d": 225413
-          },
-          {
-            "id": "3YTiyaUlDHWFXDQPolcSUa",
-            "a": "Luther",
-            "t": "Kamado",
-            "al": "Trame",
-            "img": "https://i.scdn.co/image/ab67616d00001e02cdca339aaf59b08fdc41329c",
-            "d": 176004
-          },
-          {
-            "id": "4WeX6PP6iT1AxUrQkg4IBn",
-            "a": "Dexa.",
-            "t": "235NORD",
-            "al": "235NORD",
-            "img": "https://i.scdn.co/image/ab67616d00001e026ac82abca7ad2758e357daf4",
-            "d": 121600
-          },
-          {
-            "id": "1ZPBNpoO6wbmFBhOFewSUR",
-            "a": "Kanoé",
-            "t": "JM TROP",
-            "al": "NOÉ",
-            "img": "https://i.scdn.co/image/ab67616d00001e021cce34a544e1ccc77bef4a26",
-            "d": 195923
-          },
-          {
-            "id": "1sYqRfiMSeYlIK8UnRnoT4",
-            "a": "Luther",
-            "t": "Montrer les dents",
-            "al": "Montrer les dents",
-            "img": "https://i.scdn.co/image/ab67616d00001e025cc6cd7c38c27e05789ac3c7",
-            "d": 259058
-          },
           {
             "id": "2kq0xnEbQXQM5jUZ57ylEW",
             "a": "808NOCHE",
