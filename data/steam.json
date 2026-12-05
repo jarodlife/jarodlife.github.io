@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796475263,
+  "generated_at": 1796475628,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 95,
-    "total_min": 332,
+    "total": 97,
+    "total_min": 340,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796475540,
+        "a": "Jeune Lion",
+        "t": "ARGENT DIAMANT OR",
+        "al": "BEFORE BABYLONE BURNT",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e5c0c6b5506c1c593e624b81",
+        "id": "1ZStQG7IfO8jhj4u0nDlzl"
+      },
+      {
+        "ts": 1796475377,
+        "a": "ACHIM",
+        "t": "vienjetediunsecret",
+        "al": "icare.",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f5430c838f7695c179381a0b",
+        "id": "6ekoxkssLcfctEfGycP2zT"
+      },
       {
         "ts": 1796475185,
         "a": "still shadows",
@@ -40691,32 +40707,16 @@
         "al": "Break",
         "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
         "id": "1OvTKO0cg0w9hjrKTbiZyV"
-      },
-      {
-        "ts": 1796418919,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796410160,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 95,
-      "min": 332,
+      "n": 97,
+      "min": 340,
       "night": 67,
-      "day": 28,
+      "day": 30,
       "days": 4,
-      "u": 43,
+      "u": 45,
       "hours": [
         2,
         5,
@@ -40731,7 +40731,7 @@
         0,
         0,
         1,
-        4,
+        6,
         0,
         0,
         0,
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 95,
+      "n": 97,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -41001,8 +41001,8 @@
           "id": "0BXxmb3Pr8haWgsY2kDP7b"
         }
       ],
-      "artists_n": 39,
-      "tracks_n": 43
+      "artists_n": 41,
+      "tracks_n": 45
     },
     "streak": {
       "now": 4,
@@ -41024,10 +41024,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 95,
-        "min": 332,
-        "u": 43,
-        "new": 39,
+        "n": 97,
+        "min": 340,
+        "u": 45,
+        "new": 41,
         "days": 4,
         "ta": [
           {
@@ -41073,6 +41073,18 @@
     ],
     "discoveries": [
       {
+        "a": "Jeune Lion",
+        "t": "ARGENT DIAMANT OR",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e5c0c6b5506c1c593e624b81",
+        "id": "1ZStQG7IfO8jhj4u0nDlzl"
+      },
+      {
+        "a": "ACHIM",
+        "t": "vienjetediunsecret",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f5430c838f7695c179381a0b",
+        "id": "6ekoxkssLcfctEfGycP2zT"
+      },
+      {
         "a": "still shadows",
         "t": "tread softly",
         "img": "https://i.scdn.co/image/ab67616d00001e02a4a72092db6ad5b32f370ac9",
@@ -41107,18 +41119,6 @@
         "t": "Nope your too late i already died",
         "img": "https://i.scdn.co/image/ab67616d00001e020713102d7bb855a4796f7cdc",
         "id": "0hta2Lb2zKJ7kEnAEZEE3G"
-      },
-      {
-        "a": "savesomeone",
-        "t": "feel right",
-        "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
-        "id": "1ZwOmkV3Onf3rN6EnwPeau"
-      },
-      {
-        "a": "Abby Roberts",
-        "t": "lose myself in you",
-        "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
-        "id": "6xuOyswMC7oj12UcGXrGXx"
       }
     ],
     "playlists": [
