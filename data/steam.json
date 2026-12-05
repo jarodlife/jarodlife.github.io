@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796499887,
+  "generated_at": 1796500237,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 113,
-    "total_min": 396,
+    "total": 114,
+    "total_min": 399,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796493103,
+        "a": "Luther",
+        "t": "LE SANG",
+        "al": "GARÇON",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
+        "id": "6t7gRJZjDjRY81MLBihbmh"
+      },
       {
         "ts": 1796491830,
         "a": "FEROE",
@@ -40699,24 +40707,16 @@
         "al": "Fine (Distorted + Best Part Looped)",
         "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
         "id": "49AlnlXbWDHlvk8MKp4P1v"
-      },
-      {
-        "ts": 1796424536,
-        "a": "Coldplay",
-        "t": "Adventure of a Lifetime",
-        "al": "A Head Full of Dreams",
-        "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6",
-        "id": "69uxyAqqPIsUyTO8txoP2M"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 113,
-      "min": 396,
+      "n": 114,
+      "min": 399,
       "night": 68,
-      "day": 45,
+      "day": 46,
       "days": 4,
-      "u": 60,
+      "u": 61,
       "hours": [
         2,
         5,
@@ -40736,7 +40736,7 @@
         4,
         5,
         0,
-        3,
+        4,
         1,
         0,
         0,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 16,
+          "n": 17,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 113,
+      "n": 114,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 16,
+          "n": 17,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 16,
+          "n": 17,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41002,7 +41002,7 @@
         }
       ],
       "artists_n": 49,
-      "tracks_n": 60
+      "tracks_n": 61
     },
     "streak": {
       "now": 4,
@@ -41024,9 +41024,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 113,
-        "min": 396,
-        "u": 60,
+        "n": 114,
+        "min": 399,
+        "u": 61,
         "new": 49,
         "days": 4,
         "ta": [
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 16,
+            "n": 17,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41073,16 +41073,16 @@
     ],
     "discoveries": [
       {
+        "a": "Luther",
+        "t": "LE SANG",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
+        "id": "6t7gRJZjDjRY81MLBihbmh"
+      },
+      {
         "a": "FEROE",
         "t": "DARK FANTASY",
         "img": "https://i.scdn.co/image/ab67616d00001e0291f7c8aa3957f0456b03a3f2",
         "id": "3RwEbmIBNxDpTnB9OyvztS"
-      },
-      {
-        "a": "Luther",
-        "t": "T3",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5OysBDhR9Da8Aw1WvzAzUc"
       },
       {
         "a": "JETSYKO",
