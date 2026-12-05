@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796471425,
+  "generated_at": 1796472119,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 90,
-    "total_min": 315,
+    "total": 92,
+    "total_min": 322,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796472038,
+        "a": "Luther",
+        "t": "Yuto & Yugi",
+        "al": "IDD",
+        "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c",
+        "id": "7tC7te6Lc8ZD0iS4ufVG1b"
+      },
+      {
+        "ts": 1796471901,
+        "a": "abel31",
+        "t": "le vide",
+        "al": "0010",
+        "img": "https://i.scdn.co/image/ab67616d00001e0274f7e9cd1b10220b706f74c3",
+        "id": "2SoTMWxjbvz80sbCge0Mla"
+      },
       {
         "ts": 1796443306,
         "a": "wifiskeleton",
@@ -40691,32 +40707,16 @@
         "al": "blue light",
         "img": "https://i.scdn.co/image/ab67616d00001e02259bfa91e2890f66a7b32680",
         "id": "1KBFCXmzqxMBpc4RBJo3r3"
-      },
-      {
-        "ts": 1796354858,
-        "a": "Passion Pit",
-        "t": "Sleepyhead",
-        "al": "Manners",
-        "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
-        "id": "4prEPl61C8qZpeo3IkYSMl"
-      },
-      {
-        "ts": 1796349283,
-        "a": "Passion Pit",
-        "t": "Sleepyhead",
-        "al": "Manners",
-        "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
-        "id": "4prEPl61C8qZpeo3IkYSMl"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 90,
-      "min": 315,
+      "n": 92,
+      "min": 322,
       "night": 67,
-      "day": 23,
+      "day": 25,
       "days": 4,
-      "u": 38,
+      "u": 40,
       "hours": [
         2,
         5,
@@ -40730,8 +40730,8 @@
         0,
         0,
         0,
-        0,
-        0,
+        1,
+        1,
         0,
         0,
         0,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 12,
+          "n": 13,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 90,
+      "n": 92,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 12,
+          "n": 13,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 12,
+          "n": 13,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41001,8 +41001,8 @@
           "id": "0BXxmb3Pr8haWgsY2kDP7b"
         }
       ],
-      "artists_n": 35,
-      "tracks_n": 38
+      "artists_n": 36,
+      "tracks_n": 40
     },
     "streak": {
       "now": 4,
@@ -41024,10 +41024,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 90,
-        "min": 315,
-        "u": 38,
-        "new": 35,
+        "n": 92,
+        "min": 322,
+        "u": 40,
+        "new": 36,
         "days": 4,
         "ta": [
           {
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 12,
+            "n": 13,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41073,6 +41073,18 @@
     ],
     "discoveries": [
       {
+        "a": "Luther",
+        "t": "Yuto & Yugi",
+        "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c",
+        "id": "7tC7te6Lc8ZD0iS4ufVG1b"
+      },
+      {
+        "a": "abel31",
+        "t": "le vide",
+        "img": "https://i.scdn.co/image/ab67616d00001e0274f7e9cd1b10220b706f74c3",
+        "id": "2SoTMWxjbvz80sbCge0Mla"
+      },
+      {
         "a": "wifiskeleton",
         "t": "Nope your too late i already died",
         "img": "https://i.scdn.co/image/ab67616d00001e020713102d7bb855a4796f7cdc",
@@ -41107,61 +41119,9 @@
         "t": "insides",
         "img": "https://i.scdn.co/image/ab67616d00001e026311f59ba33f1171819ad12a",
         "id": "52dEwKfcbFB1d0Qxnm1RGY"
-      },
-      {
-        "a": "tosaku",
-        "t": "defile",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a29b56b0057fb60d655e06a4",
-        "id": "2zc5uLpBqYBG7e6J0yPRl7"
-      },
-      {
-        "a": "Bhertuy",
-        "t": "haven",
-        "img": "https://i.scdn.co/image/ab67616d00001e02529b0a2be4e55ed42ef2bcd7",
-        "id": "1OHbWof0dTq3lQop7ofTXb"
       }
     ],
     "playlists": [
-      {
-        "id": "37dsEZhnPyznO2yensS7pt",
-        "name": "(Chosic) JAMAIS À SEC 2 filtered by genre",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e026f9adc14c13a6d28854ddd17ab67616d00001e02aa1914d97e403f46aad1138cab67616d00001e02ad15045fe1aaa54728e2119eab67616d00001e02e2125aa00203c4361079d21b",
-        "n": 4,
-        "tracks": [
-          {
-            "id": "5LNyDHlIjDsrYrxII3MfEg",
-            "a": "63OG",
-            "t": "papier",
-            "al": "papier",
-            "img": "https://i.scdn.co/image/ab67616d00001e02ad15045fe1aaa54728e2119e",
-            "d": 153514
-          },
-          {
-            "id": "5ZegRD2qterNC6zJLxI7sP",
-            "a": "Luv Resval",
-            "t": "Boosk'Anakin",
-            "al": "Boosk'Anakin",
-            "img": "https://i.scdn.co/image/ab67616d00001e02aa1914d97e403f46aad1138c",
-            "d": 164933
-          },
-          {
-            "id": "1rGsM4uCZfTg4KwMvAtCb8",
-            "a": "Zola",
-            "t": "Booska'Sten",
-            "al": "Booska'Sten",
-            "img": "https://i.scdn.co/image/ab67616d00001e026f9adc14c13a6d28854ddd17",
-            "d": 130476
-          },
-          {
-            "id": "1HTGFKXcJVKfOnClT3CefP",
-            "a": "DIXONN",
-            "t": "JAMAIS À SEC 2",
-            "al": "JAMAIS À SEC 2",
-            "img": "https://i.scdn.co/image/ab67616d00001e02e2125aa00203c4361079d21b",
-            "d": 147692
-          }
-        ]
-      },
       {
         "id": "5ngDrm4yYOfKvCvOkXqvtP",
         "name": "JAMAIS À SEC 2",
@@ -42212,7 +42172,7 @@
       },
       {
         "id": "54POZZimYchGDnZSqGLMSP",
-        "name": "chill music (2)",
+        "name": "chill music ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e024a45582a4833bc9cb17ed257ab67616d00001e02841e18c8db404401967bb429ab67616d00001e029eb3c3b18536522601ca8731ab67616d00001e02a22214e983f84e29da6621eb",
         "n": 37,
         "tracks": [
@@ -46117,8 +46077,8 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
-        "n": 11,
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "n": 10,
         "tracks": [
           {
             "id": "78n3IB6qQdLLHGd5VjLg6s",
@@ -46199,21 +46159,13 @@
             "al": "feel right",
             "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
             "d": 90400
-          },
-          {
-            "id": "0hta2Lb2zKJ7kEnAEZEE3G",
-            "a": "wifiskeleton",
-            "t": "Nope your too late i already died",
-            "al": "suburban daredevil",
-            "img": "https://i.scdn.co/image/ab67616d00001e020713102d7bb855a4796f7cdc",
-            "d": 90067
           }
         ]
       },
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a18ade64210677d345755c39",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a18ade64210677d345755c39",
         "n": 9,
         "tracks": [
           {
@@ -47797,25 +47749,9 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e021ffd66985f8e92a6225ffccfab67616d00001e0297f1e5def11eb0601d996d2eab67616d00001e02e1761695fe96a8698651ee75ab67616d00001e02e5fbbefd7e509b69cf3a329c",
-        "n": 9,
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "n": 6,
         "tracks": [
-          {
-            "id": "6VZLBBAAHktmOIDh1gGjYG",
-            "a": "Austin.",
-            "t": "Sous l'averse",
-            "al": "Lutèce",
-            "img": "https://i.scdn.co/image/ab67616d00001e02e5fbbefd7e509b69cf3a329c",
-            "d": 215378
-          },
-          {
-            "id": "4xPgfGrQG903WogMxtbLJ0",
-            "a": "Swing",
-            "t": "N.",
-            "al": "ALT F4",
-            "img": "https://i.scdn.co/image/ab67616d00001e021ffd66985f8e92a6225ffccf",
-            "d": 229000
-          },
           {
             "id": "19IXf8nLEi2soPnaDwlMcG",
             "a": "Kanoé",
@@ -47855,14 +47791,6 @@
             "al": "Le jour se lève",
             "img": "https://i.scdn.co/image/ab67616d00001e029f291b19a9baba243f10d8e2",
             "d": 157994
-          },
-          {
-            "id": "4ZItYrkpZfuh2L3C7P8qm3",
-            "a": "ACHIM",
-            "t": "mikado",
-            "al": "Ariane",
-            "img": "https://i.scdn.co/image/ab67616d00001e023ad276259dfaa6b35f7b5650",
-            "d": 150857
           },
           {
             "id": "2SoTMWxjbvz80sbCge0Mla",
