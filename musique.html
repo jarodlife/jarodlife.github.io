@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Musique</title><script>try{if(sessionStorage.getItem("tx"))document.documentElement.classList.add("txin")}catch(e){}</script>
+<title>Musique</title><script>try{if(sessionStorage.getItem("tx"))document.documentElement.classList.add("txin")}catch(e){}window.EMB=(window.parent!==window&&/[?&]emb=1/.test(location.search));if(window.EMB)document.documentElement.classList.remove("txin")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -720,25 +720,29 @@ document.addEventListener("click",e=>{if(e.target.closest("#enter"))return;const
  if(TOKEN&&document.body.classList.contains("edit")&&hp){const k=+hp.dataset.k,t=ALL[k];if(t&&t.t){HID.add(keyOf(k));applyHidden();owner("/api/musique-mask",{a:t.a,t:t.t,on:true})}return}
  const p=e.target.closest("[data-k]");if(p&&!document.body.classList.contains("edit"))openPlayer(+p.dataset.k,p.dataset.p==="live"?livePos()/1000:0)});
 /* ─── navigation ─── */
-links.forEach(a=>a.onclick=()=>{const n=a.dataset.n;if(n==="musique")return;if(TOKEN){alert("Sur le vrai site, ce lien ouvre « "+a.textContent+" » avec une transition.");return}const f=n==="films";try{sessionStorage.setItem("space",f?"films":"games")}catch(e){}
+links.forEach(a=>a.onclick=()=>{const n=a.dataset.n;if(n==="musique")return;if(TOKEN){alert("Sur le vrai site, ce lien ouvre « "+a.textContent+" » avec une transition.");return}const f=n==="films";if(EMB){try{parent.__fromMusic(f)}catch(e){location.href="./"}return}try{sessionStorage.setItem("space",f?"films":"games")}catch(e){}
  if(FM.busy||BF.busy)return;const A=f?FM:BF,kd=f?"fm":"bf";
  A.wait(2000,ok=>{if(ok&&A.play({stopAtSwap:true,light:(function(){try{return sessionStorage.getItem("mode")==="light"}catch(e){return false}})(),swap:()=>{try{sessionStorage.setItem("tx",kd)}catch(e){}location.href="./"}}))return;TX.out(f?"films":"games",()=>{location.href="./"})})});
-setTimeout(()=>FM.preload(),2500);setTimeout(()=>BF.preload(),5000);
+if(!EMB){setTimeout(()=>FM.preload(),2500);setTimeout(()=>BF.preload(),5000)}
 /* ─── chargement ─── */
 async function jget(u){const r=await fetch(u+"?cb="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()}
 async function loadData(){try{const st=await jget("data/steam.json");M=st.music||null}catch(e){}try{NP=await jget("data/nowplaying.json")}catch(e){NP=null}}
 function emptyPage(){$("#ttl").textContent="Bientôt de la musique";$("#art").textContent="Les écoutes arrivent dès que Spotify est connecté.";$("#kl").textContent="";$(".prog").style.display="none";$("#pfull").style.display="none";$("#pbtn").style.display="none";$("#vizBtn").style.display="none"}
 let started=false;
 function enter(){if($("#enter"))$("#enter").remove();started=true;openPlayer(cur,0,true,true)}
-(async()=>{await loadData();setAmb("nebula");go(1);TX.in();
+window.__musShow=()=>{if(!window.__booted){window.__booted=true;window.__musBoot&&window.__musBoot()}else if(window.__was&&!PLY.on){try{tog()}catch(e){}}};
+window.__musHide=()=>{window.__was=!!PLY.on;if(PLY.on){try{tog()}catch(e){}}};
+(async()=>{await loadData();setAmb("nebula");go(1);if(EMB){try{parent.postMessage({mus:"ready"},"*")}catch(e){}}else TX.in();
  if(!M||!M.total){emptyPage();return}
  try{renderAll()}catch(e){console.error("all",e)}try{renderMain()}catch(e){console.error("main",e)}
  if(!setHero()){emptyPage();return}
  if(TOKEN)applyHidden();setTimeout(()=>PAGES.forEach(check),500);
  /* entrée : si le navigateur autorise le son tout de suite, la musique démarre ; sinon un clic sur « Écouter » suffit */
- initAudio();const ok=A.ctx&&A.ctx.state==="running";
+ const boot=()=>{initAudio();const dec=()=>{const ok=A.ctx&&A.ctx.state==="running";
  if(ok&&navigator.userActivation&&navigator.userActivation.hasBeenActive)enter();
- else{$("#enter").style.display="flex";$("#enter img").src=ALL[cur].img;$("#enter b").textContent="Ma musique";$("#enter small").textContent="Dernière écoute : "+ALL[cur].t+" — "+ALL[cur].a;$("#enter button").textContent="▶ Entrer";$("#enter button").onclick=enter}
+ else{$("#enter").style.display="flex";$("#enter img").src=ALL[cur].img;$("#enter b").textContent="Ma musique";$("#enter small").textContent="Dernière écoute : "+ALL[cur].t+" — "+ALL[cur].a;$("#enter button").textContent="▶ Entrer";$("#enter button").onclick=enter}};
+ if(EMB&&A.ctx&&A.ctx.resume){A.ctx.resume().then(dec,dec)}else dec()};
+ if(EMB)window.__musBoot=boot;else boot();
  setInterval(async()=>{const o=NP&&NP.id+":"+NP.playing;try{NP=await jget("data/nowplaying.json")}catch(e){}if(NP&&(NP.id+":"+NP.playing)!==o&&M)setHero()},8000);
  setInterval(async()=>{const o=M&&M.total;try{const st=await jget("data/steam.json");if(st.music&&st.music.total!==o){M=st.music;renderAll();renderMain();setHero();setTimeout(()=>PAGES.forEach(check),200)}}catch(e){}},120000);
 })();
