@@ -238,17 +238,17 @@ body.viz #amlab{opacity:1!important;bottom:auto;top:22px}
 #mtop{display:none!important}
 #ambc{position:fixed;right:16px;bottom:16px;z-index:40;width:316px;padding:12px;border-radius:18px;background:rgba(12,12,16,.88);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.55);display:grid;grid-template-columns:52px 1fr;gap:6px 12px;align-items:center;overflow:hidden;isolation:isolate;transition:opacity .4s;--a1:#5b4dff;--a2:#ff7a3c;--a3:#ff3d81;--ap:0}
 #ambc>*{position:relative;z-index:1}
-#ambc::after{content:"";position:absolute;inset:0;z-index:0;background:rgba(10,10,16,.55);pointer-events:none}
-#ambc .aura{position:absolute;inset:-30%;z-index:0;pointer-events:none;filter:blur(26px);opacity:calc(.5 + var(--ap)*.45);transform:scale(calc(1 + var(--ap)*.2));transition:opacity .15s linear}
+#ambc::after{content:"";position:absolute;inset:0;z-index:0;background:rgba(10,10,16,.18);pointer-events:none}
+#ambc .aura{position:absolute;inset:-30%;z-index:0;pointer-events:none;filter:blur(26px);opacity:calc(.8 + var(--ap)*.2);transform:scale(calc(1 + var(--ap)*.2));transition:opacity .15s linear}
 #ambc .aura i{position:absolute;border-radius:50%;width:70%;height:70%;animation:ambdrift 14s ease-in-out infinite alternate}
-#ambc .aura i:nth-child(1){left:-5%;top:-10%;background:radial-gradient(circle,var(--a1),transparent 65%)}
-#ambc .aura i:nth-child(2){right:-10%;bottom:-15%;background:radial-gradient(circle,var(--a2),transparent 65%);animation-duration:18s;animation-delay:-6s}
-#ambc .aura i:nth-child(3){left:30%;top:20%;width:50%;height:50%;background:radial-gradient(circle,var(--a3),transparent 65%);animation-duration:22s;animation-delay:-11s}
+#ambc .aura i:nth-child(1){left:-5%;top:-10%;background:radial-gradient(circle,var(--a1),transparent 75%)}
+#ambc .aura i:nth-child(2){right:-10%;bottom:-15%;background:radial-gradient(circle,var(--a2),transparent 75%);animation-duration:18s;animation-delay:-6s}
+#ambc .aura i:nth-child(3){left:30%;top:20%;width:50%;height:50%;background:radial-gradient(circle,var(--a3),transparent 75%);animation-duration:22s;animation-delay:-11s}
 @keyframes ambdrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(28%,18%) scale(1.25)}100%{transform:translate(-14%,30%) scale(.9)}}
-#ambc.still .aura i{animation-play-state:paused}#ambc.still .aura{opacity:.3}
+#ambc.still .aura i{animation-play-state:paused}#ambc.still .aura{opacity:.6}
 #ambc.ext{opacity:.7}
 #ambc .cv{width:52px;height:52px;border-radius:10px;background:#1c1a4a;overflow:hidden}#ambc .cv img{width:100%;height:100%;object-fit:cover;display:block}
-#ambc .tt{min-width:0}#ambc .tt b{display:block;font-size:.92rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#ambc .tt small{display:block;color:var(--mu);font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ambc .tt{min-width:0}#ambc .tt b{display:block;font-size:.92rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#ambc .tt small{display:block;color:rgba(255,255,255,.8);font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #ambc .tag{grid-column:1/-1;display:flex;justify-content:space-between;font-size:.68rem;letter-spacing:.06em;color:var(--mu);margin-top:2px}
 #ambc .bar{grid-column:1/-1;height:3px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden;cursor:pointer}#ambc .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a1),var(--a2))}
 #ambc .ctl{grid-column:1/-1;display:flex;align-items:center;gap:4px}
@@ -588,7 +588,7 @@ PAGES.forEach(p=>{let q=0;p.addEventListener("scroll",()=>{if(q)return;q=request
 const fmt=x=>Math.floor(x/60)+":"+String(Math.floor(x%60)).padStart(2,"0");let PLY={k:0,m:"bg",t:0,dur:30,on:false};
 const A={ctx:null,bg:null,g:null,an:null,buf:null,vol:.8,xf:0},ANA={on:false,mx:[.2,.2,.2],sm:.3},SP={c:null,ready:false,pos:0,dur:30,paused:true,stamp:0,alive:false,had:false,last:0,q:null,first:null,tm:0,id:""};
 function applyPal(t){const r=document.documentElement.style;r.setProperty('--c1',t.c[0]);r.setProperty('--c2',t.c[1]);r.setProperty('--c3',t.c[2]);const b=t.bg||t.c[2];r.setProperty('--bg',b);PAL=t.c.map(rgb);BG=rgb(b);setScr();glTex(t.img,t);if(CVM.has(amb))cvReset()}
-const MPL=[["ambiance-1.m4a","Resonance","Home","ambiance-1.jpg",["#8c6753","#8c5f59","#878c73"]],["ambiance-2.m4a","Metadata","Willix, zmb.rchv","ambiance-2.jpg",["#ab1cb6","#78008c","#49078c"]],["ambiance-3.m4a","Asleep In Space","Zachariehs","ambiance-3.jpg",["#e08f9d","#8c354f","#8c3269"]],["ambiance-4.m4a","retire (final)","Alvedon","ambiance-4.jpg",["#9b9ba2","#8d8a93","#c0c0be"]]];
+const MPL=[["ambiance-1.m4a","Resonance","Home","ambiance-1.jpg",["#e0944f","#c9605a","#8fb86a"]],["ambiance-2.m4a","Metadata","Willix, zmb.rchv","ambiance-2.jpg",["#c63ad6","#8a12a8","#5a1cc0"]],["ambiance-3.m4a","Asleep In Space","Zachariehs","ambiance-3.jpg",["#f09aae","#c0446a","#b03a90"]],["ambiance-4.m4a","retire (final)","Alvedon","ambiance-4.jpg",["#8da6d8","#d4e29a","#7285b8"]]];
 let MPI=0,MPT=0;try{MPI=parseInt(localStorage.getItem("mpli"))||0;MPT=parseFloat(localStorage.getItem("mplt"))||0;if(MPI<0||MPI>=MPL.length){MPI=0;MPT=0}}catch(e){}
 function mplSet(i,t){MPI=i;MPT=t||0;const k=MPL[MPI];A.bg.src=k[0];if(typeof AMB!=="undefined"){AMB.t=k[1];AMB.a=k[2];AMB.img=k[3]}try{ambUI()}catch(e){}
  A.bg.onloadedmetadata=()=>{A.bg.onloadedmetadata=null;if(MPT>0&&MPT<(A.bg.duration||0)-3){try{A.bg.currentTime=MPT}catch(e){}}MPT=0}}
