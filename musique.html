@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Musique</title><script>try{if(sessionStorage.getItem("tx"))document.documentElement.classList.add("txin")}catch(e){}window.EMB=(window.parent!==window&&/[?&]emb=1/.test(location.search));if(window.EMB)document.documentElement.classList.remove("txin")</script>
+<title>Musique</title><script>try{if(sessionStorage.getItem("tx"))document.documentElement.classList.add("txin")}catch(e){}window.EMB=(window.parent!==window&&/[?&]emb=1/.test(location.search));if(window.EMB){document.documentElement.classList.remove("txin");(function(){var raf=window.requestAnimationFrame.bind(window),q=[];window.__paused=true;window.requestAnimationFrame=function(cb){if(!window.__paused)return raf(cb);q.push(cb);return 0};window.__resumeRaf=function(){window.__paused=false;var a=q;q=[];a.forEach(function(cb){raf(cb)})}})()}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -730,9 +730,9 @@ async function loadData(){try{const st=await jget("data/steam.json");M=st.music|
 function emptyPage(){$("#ttl").textContent="Bientôt de la musique";$("#art").textContent="Les écoutes arrivent dès que Spotify est connecté.";$("#kl").textContent="";$(".prog").style.display="none";$("#pfull").style.display="none";$("#pbtn").style.display="none";$("#vizBtn").style.display="none"}
 let started=false;
 function enter(){if($("#enter"))$("#enter").remove();started=true;openPlayer(cur,0,true,true)}
-window.__musShow=()=>{if(!window.__booted){window.__booted=true;window.__musBoot&&window.__musBoot()}else if(window.__was&&!PLY.on){try{tog()}catch(e){}}};
-window.__musHide=()=>{window.__was=!!PLY.on;if(PLY.on){try{tog()}catch(e){}}};
-(async()=>{await loadData();setAmb("nebula");go(1);if(EMB){try{parent.postMessage({mus:"ready"},"*")}catch(e){}}else TX.in();
+window.__musShow=()=>{if(window.__resumeRaf)window.__resumeRaf();if(!window.__booted){window.__booted=true;window.__musBoot&&window.__musBoot()}else if(window.__was&&!PLY.on){try{tog()}catch(e){}}};
+window.__musHide=()=>{window.__paused=true;window.__was=!!PLY.on;if(PLY.on){try{tog()}catch(e){}}};
+(async()=>{await loadData();setAmb("nebula");go(1);if(EMB){try{initAudio()}catch(e){}try{parent.postMessage({mus:"ready"},"*")}catch(e){}}else TX.in();
  if(!M||!M.total){emptyPage();return}
  try{renderAll()}catch(e){console.error("all",e)}try{renderMain()}catch(e){console.error("main",e)}
  if(!setHero()){emptyPage();return}
