@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796428359,
+  "generated_at": 1796429122,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36282,6 +36282,24 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-204875",
+        "type": "show",
+        "title": "Le Jeu de la mort",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/jSuqT8Zovh6Cvi4mxguLTR63gpt.jpg",
+        "overview": "Confronté à une série d'échecs, un homme décide de se suicider. Cependant, il va devoir faire l'expérience de la mort à plusieurs reprises dans d'autres vies afin d'obtenir une autre chance de survivre.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": 53,
+        "plays": 8,
+        "last_watched": 1796428800,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
         "id": "show-283276",
         "type": "show",
         "title": "Un job mortel",
@@ -36467,24 +36485,6 @@
         "episodes_total": 8
       },
       {
-        "id": "show-145772",
-        "type": "show",
-        "title": "The Society",
-        "year": 2019,
-        "poster": "https://image.tmdb.org/t/p/w342/mxOlnFEQMpxjIltr9Ox06iyjjvK.jpg",
-        "overview": "Quand tous les autres habitants de leur riche bourgade disparaissent mystérieusement, les jeunes de West Ham doivent créer leur propre société pour survivre.",
-        "genres": [
-          "Drame",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": 50,
-        "plays": 10,
-        "last_watched": 1796243940,
-        "rating": null,
-        "episodes_watched": 10,
-        "episodes_total": 10
-      },
-      {
         "id": "show-192936",
         "type": "show",
         "title": "The 8 Show",
@@ -36502,6 +36502,24 @@
         "rating": null,
         "episodes_watched": 8,
         "episodes_total": 8
+      },
+      {
+        "id": "show-145772",
+        "type": "show",
+        "title": "The Society",
+        "year": 2019,
+        "poster": "https://image.tmdb.org/t/p/w342/mxOlnFEQMpxjIltr9Ox06iyjjvK.jpg",
+        "overview": "Quand tous les autres habitants de leur riche bourgade disparaissent mystérieusement, les jeunes de West Ham doivent créer leur propre société pour survivre.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": 50,
+        "plays": 10,
+        "last_watched": 1796243940,
+        "rating": null,
+        "episodes_watched": 10,
+        "episodes_total": 10
       },
       {
         "id": "show-162707",
@@ -36635,24 +36653,6 @@
         "episodes_total": 8
       },
       {
-        "id": "show-166099",
-        "type": "show",
-        "title": "Resident Evil",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/tQprVBqg9ANfZZ0KNN6WQ5QP6X4.jpg",
-        "overview": "Des années après une apocalypse mondiale causée par un virus mortel, Jade Wesker jure de faire tomber les responsables, tout en s'efforçant d'échapper aux infectés.",
-        "genres": [
-          "Drame",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": null,
-        "plays": 8,
-        "last_watched": 1796243580,
-        "rating": null,
-        "episodes_watched": 8,
-        "episodes_total": 8
-      },
-      {
         "id": "show-148570",
         "type": "show",
         "title": "Ragnarök",
@@ -36670,6 +36670,24 @@
         "rating": null,
         "episodes_watched": 18,
         "episodes_total": 18
+      },
+      {
+        "id": "show-166099",
+        "type": "show",
+        "title": "Resident Evil",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/tQprVBqg9ANfZZ0KNN6WQ5QP6X4.jpg",
+        "overview": "Des années après une apocalypse mondiale causée par un virus mortel, Jade Wesker jure de faire tomber les responsables, tout en s'efforçant d'échapper aux infectés.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796243580,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
       },
       {
         "id": "show-182138",
@@ -36766,6 +36784,24 @@
         "episodes_total": 16
       },
       {
+        "id": "show-173337",
+        "type": "show",
+        "title": "1883",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/3VSB4OPwPBs6TJPwx0nZqlaEdsz.jpg",
+        "overview": "Suivez la famille Dutton dans son voyage vers l'ouest, à travers les grandes plaines, vers le dernier bastion de l'Amérique sauvage. Un récit brutal de l'expansion de l'Ouest, et une étude intense d'une famille fuyant la pauvreté pour chercher un avenir meilleur dans la terre promise de l'Amérique : le Montana.",
+        "genres": [
+          "Drame",
+          "Western"
+        ],
+        "runtime": null,
+        "plays": 10,
+        "last_watched": 1796243220,
+        "rating": null,
+        "episodes_watched": 10,
+        "episodes_total": 10
+      },
+      {
         "id": "show-233619",
         "type": "show",
         "title": "The Amazing Digital Circus",
@@ -36785,76 +36821,22 @@
         "episodes_total": 9
       },
       {
-        "id": "show-173337",
+        "id": "show-162098",
         "type": "show",
-        "title": "1883",
+        "title": "Sweet Tooth",
         "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/3VSB4OPwPBs6TJPwx0nZqlaEdsz.jpg",
-        "overview": "Suivez la famille Dutton dans son voyage vers l'ouest, à travers les grandes plaines, vers le dernier bastion de l'Amérique sauvage. Un récit brutal de l'expansion de l'Ouest, et une étude intense d'une famille fuyant la pauvreté pour chercher un avenir meilleur dans la terre promise de l'Amérique : le Montana.",
+        "poster": "https://image.tmdb.org/t/p/w342/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
+        "overview": "Dans un monde post-apocalyptique, une adorable créature mi-cerf, mi-garçon part à l'aventure en quête d'une famille et d'un foyer, aux côtés d'un protecteur bourru.",
         "genres": [
           "Drame",
-          "Western"
+          "Science-Fiction & Fantastique"
         ],
         "runtime": null,
-        "plays": 10,
-        "last_watched": 1796243220,
-        "rating": null,
-        "episodes_watched": 10,
-        "episodes_total": 10
-      },
-      {
-        "id": "show-230892",
-        "type": "show",
-        "title": "Adolescence",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/v2Hb2UhkN73OEUd3fsmQOtiZqqs.jpg",
-        "overview": "Lorsqu'un ado de 13 ans est accusé de meurtre, sa famille, une psychologue clinicienne et l'inspecteur chargé de l'affaire se demandent ce qui s'est vraiment passé.",
-        "genres": [
-          "Drame",
-          "Crime"
-        ],
-        "runtime": null,
-        "plays": 4,
+        "plays": 24,
         "last_watched": 1796243160,
         "rating": null,
-        "episodes_watched": 4,
-        "episodes_total": 4
-      },
-      {
-        "id": "show-128262",
-        "type": "show",
-        "title": "Perdus dans l'espace",
-        "year": 2018,
-        "poster": "https://image.tmdb.org/t/p/w342/kGsvgzshpCu5vRVQBNV4OWmdj79.jpg",
-        "overview": "Après s'être écrasée sur une planète inconnue, la famille Robinson lutte avec détermination pour survivre et fuir. Mais de mystérieux dangers l'entourent.",
-        "genres": [
-          "Science-Fiction & Fantastique",
-          "Action & Adventure",
-          "Drame"
-        ],
-        "runtime": 56,
-        "plays": 28,
-        "last_watched": 1796243160,
-        "rating": null,
-        "episodes_watched": 28,
-        "episodes_total": 28
-      },
-      {
-        "id": "show-195458",
-        "type": "show",
-        "title": "ted",
-        "year": 2024,
-        "poster": "https://image.tmdb.org/t/p/w342/cPn71YFDENH0JkWUezlsLyWmLfN.jpg",
-        "overview": "En 1993, l’ours Ted vit dans un quartier ouvrier de Boston avec son meilleur ami, John Bennett, 16 ans, ses parents et sa cousine. Ted n’a peut-être pas la meilleure influence sur John, mais au bout du compte, il est prêt à prendre tous les risques pour aider son ami et sa famille.",
-        "genres": [
-          "Comédie"
-        ],
-        "runtime": null,
-        "plays": 15,
-        "last_watched": 1796243160,
-        "rating": null,
-        "episodes_watched": 15,
-        "episodes_total": 15
+        "episodes_watched": 24,
+        "episodes_total": 24
       },
       {
         "id": "show-62958",
@@ -36876,22 +36858,58 @@
         "episodes_total": 78
       },
       {
-        "id": "show-162098",
+        "id": "show-230892",
         "type": "show",
-        "title": "Sweet Tooth",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
-        "overview": "Dans un monde post-apocalyptique, une adorable créature mi-cerf, mi-garçon part à l'aventure en quête d'une famille et d'un foyer, aux côtés d'un protecteur bourru.",
+        "title": "Adolescence",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/v2Hb2UhkN73OEUd3fsmQOtiZqqs.jpg",
+        "overview": "Lorsqu'un ado de 13 ans est accusé de meurtre, sa famille, une psychologue clinicienne et l'inspecteur chargé de l'affaire se demandent ce qui s'est vraiment passé.",
         "genres": [
           "Drame",
-          "Science-Fiction & Fantastique"
+          "Crime"
         ],
         "runtime": null,
-        "plays": 24,
+        "plays": 4,
         "last_watched": 1796243160,
         "rating": null,
-        "episodes_watched": 24,
-        "episodes_total": 24
+        "episodes_watched": 4,
+        "episodes_total": 4
+      },
+      {
+        "id": "show-195458",
+        "type": "show",
+        "title": "ted",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/cPn71YFDENH0JkWUezlsLyWmLfN.jpg",
+        "overview": "En 1993, l’ours Ted vit dans un quartier ouvrier de Boston avec son meilleur ami, John Bennett, 16 ans, ses parents et sa cousine. Ted n’a peut-être pas la meilleure influence sur John, mais au bout du compte, il est prêt à prendre tous les risques pour aider son ami et sa famille.",
+        "genres": [
+          "Comédie"
+        ],
+        "runtime": null,
+        "plays": 15,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 15,
+        "episodes_total": 15
+      },
+      {
+        "id": "show-128262",
+        "type": "show",
+        "title": "Perdus dans l'espace",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/kGsvgzshpCu5vRVQBNV4OWmdj79.jpg",
+        "overview": "Après s'être écrasée sur une planète inconnue, la famille Robinson lutte avec détermination pour survivre et fuir. Mais de mystérieux dangers l'entourent.",
+        "genres": [
+          "Science-Fiction & Fantastique",
+          "Action & Adventure",
+          "Drame"
+        ],
+        "runtime": 56,
+        "plays": 28,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 28,
+        "episodes_total": 28
       },
       {
         "id": "show-134526",
@@ -36931,33 +36949,16 @@
         "episodes_total": 50
       },
       {
-        "id": "show-118193",
+        "id": "show-169972",
         "type": "show",
-        "title": "The Sinner",
-        "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
-        "overview": "Série d'anthologie qui explore les raisons pour lesquelles des personnes ordinaires peuvent commettre l'irréparable.\n\nL'inspecteur Harry Ambrose enquête sur Cora Tannetti, une jeune mère qui commet soudainement un acte de grande violence en public, sans pouvoir expliquer pourquoi.",
+        "title": "Le Problème à 3 corps",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/vnSDwnLpi8bxbkjOHMFdbRUySZ8.jpg",
+        "overview": "Dans la Chine des années 60, une jeune femme prend une décision dont les répercussions à travers le temps et l'espace vont affecter le monde d'aujourd'hui. Lorsque les lois de la nature se délitent inexplicablement sous les yeux d'un groupe soudé de brillants scientifiques, ils unissent leurs forces à celles d'un inspecteur peu orthodoxe pour affronter la plus grande menace de l'histoire de l'humanité.",
         "genres": [
-          "Crime",
+          "Science-Fiction & Fantastique",
+          "Mystère",
           "Drame"
-        ],
-        "runtime": null,
-        "plays": 32,
-        "last_watched": 1796242980,
-        "rating": null,
-        "episodes_watched": 32,
-        "episodes_total": 32
-      },
-      {
-        "id": "show-297898",
-        "type": "show",
-        "title": "Monstre : L'Histoire de Lizzie Borden",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/ruw68QldiWzOjUdKX9hUFT1pjv.jpg",
-        "overview": "Prisonnière d'une cruelle famille victorienne, Lizzie Borden massacre ses parents à la hache dans un crime sanglant qui choque toute une nation.",
-        "genres": [
-          "Drame",
-          "Crime"
         ],
         "runtime": null,
         "plays": 8,
@@ -36985,16 +36986,15 @@
         "episodes_total": 16
       },
       {
-        "id": "show-169972",
+        "id": "show-297898",
         "type": "show",
-        "title": "Le Problème à 3 corps",
-        "year": 2024,
-        "poster": "https://image.tmdb.org/t/p/w342/vnSDwnLpi8bxbkjOHMFdbRUySZ8.jpg",
-        "overview": "Dans la Chine des années 60, une jeune femme prend une décision dont les répercussions à travers le temps et l'espace vont affecter le monde d'aujourd'hui. Lorsque les lois de la nature se délitent inexplicablement sous les yeux d'un groupe soudé de brillants scientifiques, ils unissent leurs forces à celles d'un inspecteur peu orthodoxe pour affronter la plus grande menace de l'histoire de l'humanité.",
+        "title": "Monstre : L'Histoire de Lizzie Borden",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/ruw68QldiWzOjUdKX9hUFT1pjv.jpg",
+        "overview": "Prisonnière d'une cruelle famille victorienne, Lizzie Borden massacre ses parents à la hache dans un crime sanglant qui choque toute une nation.",
         "genres": [
-          "Science-Fiction & Fantastique",
-          "Mystère",
-          "Drame"
+          "Drame",
+          "Crime"
         ],
         "runtime": null,
         "plays": 8,
@@ -37004,23 +37004,22 @@
         "episodes_total": 8
       },
       {
-        "id": "show-97548",
+        "id": "show-118193",
         "type": "show",
-        "title": "One-Punch Man",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
-        "overview": "Saitama vient d'essuyer un énième refus d'embauche… Dépité, il voit sa vie basculer lorsqu'un homme-crabe menace sous ses yeux un garçon à tête de cul ! Il le sauve, et c'est la révélation. Il devient super-héros ! Encore un ? Non pas vraiment. Lui, c'est un anti-héros complètement à côté de la plaque. Son super pouvoir est de terrasser n'importe quel ennemi en un seul coup de poing. Quel ennui d'être si puissant… Saitama parviendra-t-il à enfin retrouver l'extase du combat en rencontrant un adversaire à sa mesure ?!",
+        "title": "The Sinner",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
+        "overview": "Série d'anthologie qui explore les raisons pour lesquelles des personnes ordinaires peuvent commettre l'irréparable.\n\nL'inspecteur Harry Ambrose enquête sur Cora Tannetti, une jeune mère qui commet soudainement un acte de grande violence en public, sans pouvoir expliquer pourquoi.",
         "genres": [
-          "Animation",
-          "Comédie",
-          "Action & Adventure"
+          "Crime",
+          "Drame"
         ],
-        "runtime": 24,
-        "plays": 36,
-        "last_watched": 1796242920,
+        "runtime": null,
+        "plays": 32,
+        "last_watched": 1796242980,
         "rating": null,
-        "episodes_watched": 36,
-        "episodes_total": 36
+        "episodes_watched": 32,
+        "episodes_total": 32
       },
       {
         "id": "show-137198",
@@ -37035,6 +37034,25 @@
           "Drame"
         ],
         "runtime": null,
+        "plays": 36,
+        "last_watched": 1796242920,
+        "rating": null,
+        "episodes_watched": 36,
+        "episodes_total": 36
+      },
+      {
+        "id": "show-97548",
+        "type": "show",
+        "title": "One-Punch Man",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
+        "overview": "Saitama vient d'essuyer un énième refus d'embauche… Dépité, il voit sa vie basculer lorsqu'un homme-crabe menace sous ses yeux un garçon à tête de cul ! Il le sauve, et c'est la révélation. Il devient super-héros ! Encore un ? Non pas vraiment. Lui, c'est un anti-héros complètement à côté de la plaque. Son super pouvoir est de terrasser n'importe quel ennemi en un seul coup de poing. Quel ennui d'être si puissant… Saitama parviendra-t-il à enfin retrouver l'extase du combat en rencontrant un adversaire à sa mesure ?!",
+        "genres": [
+          "Animation",
+          "Comédie",
+          "Action & Adventure"
+        ],
+        "runtime": 24,
         "plays": 36,
         "last_watched": 1796242920,
         "rating": null,
