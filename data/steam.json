@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796441213,
+  "generated_at": 1796441578,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -41123,13 +41123,6 @@
     ],
     "playlists": [
       {
-        "id": "6yYnY4iE9OZbwnnNTCpDAR",
-        "name": "My Playlist #41",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
         "id": "5ngDrm4yYOfKvCvOkXqvtP",
         "name": "JAMAIS À SEC 2",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e026f9adc14c13a6d28854ddd17ab67616d00001e02aa1914d97e403f46aad1138cab67616d00001e02ad15045fe1aaa54728e2119eab67616d00001e02e2125aa00203c4361079d21b",
@@ -46082,116 +46075,804 @@
         ]
       },
       {
-        "id": "1xldSpE0hN3XBtgDkaONia",
-        "name": "🧤",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "6fqmE7Y6MmFjZVYBzTxD6h",
-        "name": "🧤",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "5CXkDjfKRfUPsaBb33nNcI",
-        "name": "🧤",
-        "img": "https://i.scdn.co/image/ab67616d00001e025fcf6add4b8bb7f63d357408",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "23wmnP3Z0soxlI81u16mCu",
-        "name": "🧤",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "1FYszA7jqnh6x7Fq8qWkQh",
-        "name": "🧤",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "4bJCeyw2fE6ciLWGD7wZyj",
-        "name": "Mamie coco",
-        "img": "https://i.scdn.co/image/ab67616d00001e02147e35fd67f22f92cb587c3b",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "0mXAEfpvaHT4WmM0BIceB8",
-        "name": "Transite intesti gros zizi",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e02806c160566580d6335d1f16cab67616d00001e02daec894c14c0ca42d76eeb32ab67616d00001e02e71ccb392305961631deb63bab67616d00001e02f8000675abb4d2d1f4543fc4",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "68qFhA93kY8bcxMxXZ6GS6",
-        "name": "The baptou prime",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e020c956815f213a20562ccc7d4ab67616d00001e02cd50778737821ab6f73946fbab67616d00001e02e1761695fe96a8698651ee75ab67616d00001e02e32f34f39f47ce1e6f81e275",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "0ZTPyvsXt172kIg3h6LNkY",
-        "name": "Tecca transitions  (Swipefy copy)",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "62vJ45GrOo1vv29WVxKmAH",
-        "name": "DeezNut (Swipefy copy)",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "4vyZomFlTg2BCYZlHzt4ai",
-        "name": "DeezNut (Swipefy copy)",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "5uso2LK9XwF5cWRBjJP8Dq",
-        "name": "DeezNut (Swipefy copy)",
-        "img": "",
-        "n": 0,
-        "tracks": []
-      },
-      {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "❌❌❌ (Swipefy copy)",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e023370da5263930474c0915cc5ab67616d00001e023ad276259dfaa6b35f7b5650ab67616d00001e02442aec5874353572f22ce2bcab67616d00001e02ece7e0cb6a8803fde0d4a6ca",
-        "n": 0,
-        "tracks": []
-      },
-      {
-        "id": "7lR2G2Sf7IADaR15YTZAVp",
-        "name": "🎥",
-        "img": "https://i.scdn.co/image/ab67616d00001e02dfb2cbea1d91b33ea760fd80",
-        "n": 0,
-        "tracks": []
+        "n": 77,
+        "tracks": [
+          {
+            "id": "1hh4I80Aw00tYrSbkA4Mf7",
+            "a": "Dinos",
+            "t": "STACKS",
+            "al": "KINTSUGI",
+            "img": "https://i.scdn.co/image/ab67616d00001e02442aec5874353572f22ce2bc",
+            "d": 220160
+          },
+          {
+            "id": "7ax16NvlA4tGBCE4YJGC1o",
+            "a": "La Fève",
+            "t": "7W",
+            "al": "24",
+            "img": "https://i.scdn.co/image/ab67616d00001e023370da5263930474c0915cc5",
+            "d": 129308
+          },
+          {
+            "id": "4GtRESkRuv8fBGJlIZWgNt",
+            "a": "La Fève",
+            "t": "L'AFFAMÉ",
+            "al": "L'AFFAMÉ",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ece7e0cb6a8803fde0d4a6ca",
+            "d": 157927
+          },
+          {
+            "id": "6VtWWNBWqb21olIacrmzeu",
+            "a": "ACHIM",
+            "t": "gelegele",
+            "al": "Ariane",
+            "img": "https://i.scdn.co/image/ab67616d00001e023ad276259dfaa6b35f7b5650",
+            "d": 180511
+          },
+          {
+            "id": "4NfWdZqCpLzkdTM19rrD4u",
+            "a": "ALOw",
+            "t": "ACN",
+            "al": "L'Antagoniste",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c5c7e058a001583d3c830a3a",
+            "d": 126596
+          },
+          {
+            "id": "50MqZttaClW6PjgsugWGlg",
+            "a": "NeS",
+            "t": "VENDREDI À LONDRES",
+            "al": "POUR 2 VRAI",
+            "img": "https://i.scdn.co/image/ab67616d00001e0266de6b067b3c045a27a8d0cb",
+            "d": 178864
+          },
+          {
+            "id": "1ggP9Xrw7TuV8rgzEgMbZn",
+            "a": "Yvnnis",
+            "t": "PAULETA",
+            "al": "PAULETA",
+            "img": "https://i.scdn.co/image/ab67616d00001e0293fe46104974a7b11b8a7dbf",
+            "d": 137754
+          },
+          {
+            "id": "6AzLKOoOuDELNmLFW9LUQi",
+            "a": "Jeune Lion",
+            "t": "SOUL",
+            "al": "HIGHLY SPIRITUAL",
+            "img": "https://i.scdn.co/image/ab67616d00001e0232e52f38b7af55440d15f013",
+            "d": 164971
+          },
+          {
+            "id": "6ekoxkssLcfctEfGycP2zT",
+            "a": "ACHIM",
+            "t": "vienjetediunsecret",
+            "al": "icare.",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f5430c838f7695c179381a0b",
+            "d": 155593
+          },
+          {
+            "id": "7DZAHYiKd6nVo6hIBmI0bX",
+            "a": "ACHIM",
+            "t": "SPRING",
+            "al": "SPRING",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e713ba5ded23559bd19de9e9",
+            "d": 158024
+          },
+          {
+            "id": "2eHvvToj3UHF6gJfrRH0Wm",
+            "a": "La Fève",
+            "t": "BALENCIAGA",
+            "al": "BIGLAF",
+            "img": "https://i.scdn.co/image/ab67616d00001e0265f997a5926743671d25cb2a",
+            "d": 126733
+          },
+          {
+            "id": "0gCwo6Qgpqa2nIgpMDGeum",
+            "a": "BU$HI",
+            "t": "Parachute",
+            "al": "Bushi Tape 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b40ea9d07130fa85057af4e4",
+            "d": 171075
+          },
+          {
+            "id": "5UkwGNjJx8ydBFj0vlCu5N",
+            "a": "La Fève",
+            "t": "SUITE",
+            "al": "24",
+            "img": "https://i.scdn.co/image/ab67616d00001e023370da5263930474c0915cc5",
+            "d": 172372
+          },
+          {
+            "id": "77UO6aKVkrwzD2rEDnl6im",
+            "a": "La Fève",
+            "t": "MA CHIENNE DE TRAPLIFE",
+            "al": "24",
+            "img": "https://i.scdn.co/image/ab67616d00001e023370da5263930474c0915cc5",
+            "d": 247747
+          },
+          {
+            "id": "4b1jt55JqzBKWlpA4cr7v0",
+            "a": "La Fève",
+            "t": "LA FOUDRE",
+            "al": "KOLAF",
+            "img": "https://i.scdn.co/image/ab67616d00001e026d59695e16cdf5e16d423e63",
+            "d": 118400
+          },
+          {
+            "id": "1iUVsMz0TYlRAca6JKUOBv",
+            "a": "La Fève",
+            "t": "RIP DOLPH",
+            "al": "24",
+            "img": "https://i.scdn.co/image/ab67616d00001e023370da5263930474c0915cc5",
+            "d": 191955
+          },
+          {
+            "id": "7mUInnsod3FH86XiLdLyvY",
+            "a": "La Fève",
+            "t": "BIG LOUIS",
+            "al": "EMPTY THE BIN VOL. 4",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b258b1c4d7510d1b236b0cc2",
+            "d": 176303
+          },
+          {
+            "id": "2HtLEBcHtlwr6yRaxEekTz",
+            "a": "HOUDI",
+            "t": "LAISSE MOI",
+            "al": "LE DERNIER RAYON DE SOLEIL",
+            "img": "https://i.scdn.co/image/ab67616d00001e029fd9c8100b1ada9984550ae1",
+            "d": 150826
+          },
+          {
+            "id": "6cwvYbtZhyEMhttWk4lSkZ",
+            "a": "Rounhaa",
+            "t": "fantom",
+            "al": "fantom",
+            "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
+            "d": 152567
+          },
+          {
+            "id": "0e6jsCCVET3FhQTn9RqqYl",
+            "a": "$outhMafia",
+            "t": "HIDDEN #khemmem",
+            "al": "#WinterArc",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f9e6440ba9704907c532ca78",
+            "d": 96068
+          },
+          {
+            "id": "3syceGoja7WGYnGgNRppSj",
+            "a": "HOUDI",
+            "t": "OP",
+            "al": "HOOD VOLUME.1",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c0716293d2dfe98b9caa7c90",
+            "d": 171707
+          },
+          {
+            "id": "1ctBCtfBono1uLefg6P4Su",
+            "a": "34murphy",
+            "t": "adrénaline",
+            "al": "34",
+            "img": "https://i.scdn.co/image/ab67616d00001e0212fde1e2c0cbfcf2a2f92e8b",
+            "d": 156705
+          },
+          {
+            "id": "1qmEJ2IEUopIL3xrtmnMDk",
+            "a": "Rounhaa",
+            "t": "sasori",
+            "al": "sasori + fantom",
+            "img": "https://i.scdn.co/image/ab67616d00001e02884fd1469745637e8ffcd075",
+            "d": 121219
+          },
+          {
+            "id": "6t7gRJZjDjRY81MLBihbmh",
+            "a": "Luther",
+            "t": "LE SANG",
+            "al": "GARÇON",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
+            "d": 169234
+          },
+          {
+            "id": "1W2zRAejDGNLqtqXpcrhVw",
+            "a": "OBOY",
+            "t": "Tout y est",
+            "al": "Tout y est",
+            "img": "https://i.scdn.co/image/ab67616d00001e0213d3f8937e920e11fae0e4a4",
+            "d": 167226
+          },
+          {
+            "id": "3mfEErh2onwtaWlL7ZtNsl",
+            "a": "Soso Maness",
+            "t": "FOUDRE",
+            "al": "FOUDRE",
+            "img": "https://i.scdn.co/image/ab67616d00001e028d195c36614a2e1e87d1f646",
+            "d": 147187
+          },
+          {
+            "id": "4FAcATRikgQJjc5UVh4mKq",
+            "a": "Poupy",
+            "t": "STICKY",
+            "al": "STICKY",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e26507bf93e24e0b265838c",
+            "d": 138395
+          },
+          {
+            "id": "0vKLfjSeOSjeV2uB1DP7T2",
+            "a": "PUSH & GIO",
+            "t": "GRV PAS LE TEMPS",
+            "al": "LETS GO",
+            "img": "https://i.scdn.co/image/ab67616d00001e020521e74124cafc13a90b00b8",
+            "d": 151817
+          },
+          {
+            "id": "63I4C5xG19tso3rNdPdpyN",
+            "a": "Zeu",
+            "t": "CAPTAIN TSUBASA",
+            "al": "WATERGATE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02448972450d7f27cdb5f92991",
+            "d": 145655
+          },
+          {
+            "id": "3YTiyaUlDHWFXDQPolcSUa",
+            "a": "Luther",
+            "t": "Kamado",
+            "al": "Trame",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cdca339aaf59b08fdc41329c",
+            "d": 176004
+          },
+          {
+            "id": "4WeX6PP6iT1AxUrQkg4IBn",
+            "a": "Dexa.",
+            "t": "235NORD",
+            "al": "235NORD",
+            "img": "https://i.scdn.co/image/ab67616d00001e026ac82abca7ad2758e357daf4",
+            "d": 121600
+          },
+          {
+            "id": "1ZPBNpoO6wbmFBhOFewSUR",
+            "a": "Kanoé",
+            "t": "JM TROP",
+            "al": "NOÉ",
+            "img": "https://i.scdn.co/image/ab67616d00001e021cce34a544e1ccc77bef4a26",
+            "d": 195923
+          },
+          {
+            "id": "1sYqRfiMSeYlIK8UnRnoT4",
+            "a": "Luther",
+            "t": "Montrer les dents",
+            "al": "Montrer les dents",
+            "img": "https://i.scdn.co/image/ab67616d00001e025cc6cd7c38c27e05789ac3c7",
+            "d": 259058
+          },
+          {
+            "id": "1fgS2lRuKsIq9qG4hZErEw",
+            "a": "Ajna",
+            "t": "b&b",
+            "al": "Boys & Basement",
+            "img": "https://i.scdn.co/image/ab67616d00001e020636f5de56d3fe52a4cb6ae4",
+            "d": 129024
+          },
+          {
+            "id": "3B5HGVDOfA9ANoOTLsKDfz",
+            "a": "Youv Dee",
+            "t": "La vie de luxe",
+            "al": "La vie de luxe",
+            "img": "https://i.scdn.co/image/ab67616d00001e0285d6107b529aea6760bcd4fc",
+            "d": 224178
+          },
+          {
+            "id": "6FLC4oiKKC7Bk4I6IFo8es",
+            "a": "menace Santana",
+            "t": "Six",
+            "al": "Freestyle Covid Part. 3",
+            "img": "https://i.scdn.co/image/ab67616d00001e020fab1304007832ff72698047",
+            "d": 135334
+          },
+          {
+            "id": "4TBBg78xzmGNfKTN1hDzjr",
+            "a": "menace Santana",
+            "t": "Uncensored",
+            "al": "Freestyle Covid Part. 3",
+            "img": "https://i.scdn.co/image/ab67616d00001e020fab1304007832ff72698047",
+            "d": 153674
+          },
+          {
+            "id": "1ewPTOTSn29HUy2IHou6MS",
+            "a": "menace Santana",
+            "t": "¿",
+            "al": "Freestyle Covid Part. 3",
+            "img": "https://i.scdn.co/image/ab67616d00001e020fab1304007832ff72698047",
+            "d": 156757
+          },
+          {
+            "id": "1Jf70cWtoyZxOJnotryPod",
+            "a": "Luther",
+            "t": "uSQUAD",
+            "al": "EXIT",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+            "d": 206423
+          },
+          {
+            "id": "41hl3QWKVaFZMZTNZhrARK",
+            "a": "Luther",
+            "t": "ALED",
+            "al": "EXIT",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+            "d": 200996
+          },
+          {
+            "id": "2kq0xnEbQXQM5jUZ57ylEW",
+            "a": "808NOCHE",
+            "t": "+33",
+            "al": "808 BPM",
+            "img": "https://i.scdn.co/image/ab67616d00001e0283c72d428fa4a9210bb01a93",
+            "d": 214026
+          },
+          {
+            "id": "2EhBZcqXlFkSgO2t9ada8b",
+            "a": "Jolagreen23",
+            "t": "1.2.3 (2023VERSION) (feat. Adèle Castillon)",
+            "al": "+99XP",
+            "img": "https://i.scdn.co/image/ab67616d00001e0226d57815409cff49463df65c",
+            "d": 184160
+          },
+          {
+            "id": "2VECwYev5HIyQ1kURcHYxd",
+            "a": "Rounhaa",
+            "t": "2B2T",
+            "al": "JAAFAR",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c286086504aeb46e25a2e7a0",
+            "d": 156401
+          },
+          {
+            "id": "5mssFobZ5mko27Yq8eolks",
+            "a": "WAWESS",
+            "t": "Many men",
+            "al": "Many men",
+            "img": "https://i.scdn.co/image/ab67616d00001e021b68b732de5993baaec25b3f",
+            "d": 168387
+          },
+          {
+            "id": "6GuEojbFIVPNtMRRUH6nRv",
+            "a": "Henri Bleu",
+            "t": "Blair Witch",
+            "al": "Jette moi le sort",
+            "img": "https://i.scdn.co/image/ab67616d00001e0209447059b9785c646b30647a",
+            "d": 151490
+          },
+          {
+            "id": "0SReXrt8JwUSthmxaEPd3z",
+            "a": "Rounhaa",
+            "t": "KONTAKT",
+            "al": "JAAFAR",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c286086504aeb46e25a2e7a0",
+            "d": 132396
+          },
+          {
+            "id": "6DGfdhWpUCfMLlxBI0Qmj6",
+            "a": "Jok'air",
+            "t": "Big Daddy Jok",
+            "al": "Big Daddy Jok",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ea16539723f6a010fb6e3e58",
+            "d": 206000
+          },
+          {
+            "id": "6ITAPTyMajzhyDqrpcFLBo",
+            "a": "808NOCHE",
+            "t": "Stella",
+            "al": "STELLA",
+            "img": "https://i.scdn.co/image/ab67616d00001e0289aab7902fcdc163da00e621",
+            "d": 191250
+          },
+          {
+            "id": "0HO2eFYV68KGkBy4xH6LYR",
+            "a": "Jarod",
+            "t": "BIG - Face A",
+            "al": "Face A",
+            "img": "https://i.scdn.co/image/ab67616d00001e02228c53551f1225fa23bb9cbe",
+            "d": 169846
+          },
+          {
+            "id": "0NiQaItV4gojcbG1DKR51i",
+            "a": "Jarod",
+            "t": "Prince de la ville - Face B",
+            "al": "Face B",
+            "img": "https://i.scdn.co/image/ab67616d00001e021bcaf243e8fddffe9fcdb6a8",
+            "d": 262837
+          },
+          {
+            "id": "7LPJ5wxFOl7TrC92nsaxNq",
+            "a": "Gambi",
+            "t": "ON S'TAILLE",
+            "al": "LA VIE EST BELLE",
+            "img": "https://i.scdn.co/image/ab67616d00001e027ae6f60c9407183522815516",
+            "d": 131240
+          },
+          {
+            "id": "4oE7a1UOxmBVP7iFGpYajC",
+            "a": "Ajna",
+            "t": "inside feelings",
+            "al": "Boys & Basement",
+            "img": "https://i.scdn.co/image/ab67616d00001e020636f5de56d3fe52a4cb6ae4",
+            "d": 132653
+          },
+          {
+            "id": "3FrbLRZXo94g9dnJzxQLNP",
+            "a": "13 Block",
+            "t": "Babi",
+            "al": "BLO II",
+            "img": "https://i.scdn.co/image/ab67616d00001e02830c4fb0c8d106c0813562bc",
+            "d": 259986
+          },
+          {
+            "id": "4sfaf8BPwjoR0nfY4KXnu2",
+            "a": "Lorenzo",
+            "t": "Légende Vivante",
+            "al": "Légende Vivante",
+            "img": "https://i.scdn.co/image/ab67616d00001e027dfb2cbea4cdb69a132cb2a9",
+            "d": 139920
+          },
+          {
+            "id": "0JdenmYxTIFX86iCQ7EBIY",
+            "a": "KRYPTOO",
+            "t": "Plus de love",
+            "al": "Plus de love",
+            "img": "https://i.scdn.co/image/ab67616d00001e025ac453fcb2f35cc1ae5d9c4a",
+            "d": 170000
+          },
+          {
+            "id": "5VR7WGpKXzmUoGUnTq991u",
+            "a": "Ysos",
+            "t": "OUTRO",
+            "al": "OUTRO",
+            "img": "https://i.scdn.co/image/ab67616d00001e024fb8c880f7cb3d38f0f9c7bf",
+            "d": 152047
+          },
+          {
+            "id": "6Mxsg88vEWwurUPjVtpRyQ",
+            "a": "menace Santana",
+            "t": "MaDrug",
+            "al": "MaDrug",
+            "img": "https://i.scdn.co/image/ab67616d00001e0295a087fab897b83745e1b13a",
+            "d": 76525
+          },
+          {
+            "id": "14j9HbZoSdTooGK12uTNRc",
+            "a": "Alonzo",
+            "t": "HASTA LA VISTA",
+            "al": "HASTA LA VISTA",
+            "img": "https://i.scdn.co/image/ab67616d00001e025204e27007fc636a8d8ab3d7",
+            "d": 199666
+          },
+          {
+            "id": "1IoWViiBciQXBQuJTRMfjD",
+            "a": "Chanceko",
+            "t": "Terrasse, Vin blanc",
+            "al": "La voix dans ma tête",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f1ebe64a5df338689469df91",
+            "d": 120816
+          },
+          {
+            "id": "5AUm2Uy54KJXu0IxdDzOaq",
+            "a": "La Rvfleuze",
+            "t": "P.I.B",
+            "al": "P.I.B",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f97cd3af7d87c3a5652478c3",
+            "d": 132413
+          },
+          {
+            "id": "5xjZayFgMiq4WYSfAp7LKy",
+            "a": "OBOY",
+            "t": "Saint Laurent",
+            "al": "Saint Laurent",
+            "img": "https://i.scdn.co/image/ab67616d00001e023bedb6ef46e1ecf64f4ac68c",
+            "d": 165671
+          },
+          {
+            "id": "6CY06pLHk0uBNhYKcKXea8",
+            "a": "Orco",
+            "t": "FINESSE",
+            "al": "FINESSE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a3691e85b304b63b73ccc3be",
+            "d": 159000
+          },
+          {
+            "id": "10wkj4wIyGlQx7rfqy3fdY",
+            "a": "KIK",
+            "t": "Logo ami",
+            "al": "ADIEU (Version Feats)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fd27c80a6cc42461bfac4e9b",
+            "d": 152204
+          },
+          {
+            "id": "3RwEbmIBNxDpTnB9OyvztS",
+            "a": "FEROE",
+            "t": "DARK FANTASY",
+            "al": "DARK FANTASY",
+            "img": "https://i.scdn.co/image/ab67616d00001e0291f7c8aa3957f0456b03a3f2",
+            "d": 93760
+          },
+          {
+            "id": "1p37i9VbLZIArJU6edxPub",
+            "a": "La Hasba22",
+            "t": "Can-Am",
+            "al": "Can-Am",
+            "img": "https://i.scdn.co/image/ab67616d00001e022c9e3f4cfdc5f49993af1490",
+            "d": 170212
+          },
+          {
+            "id": "0o6RHuMfMAQyM2607ZDSyT",
+            "a": "Jnr Slice",
+            "t": "HENNESSY",
+            "al": "HENNESSY",
+            "img": "https://i.scdn.co/image/ab67616d00001e0218238d9729b1ce64f33bea27",
+            "d": 147625
+          },
+          {
+            "id": "4I6mGPQXw1dxLXbRN6H4hv",
+            "a": "Stony Stone",
+            "t": "SORS DE MA TÊTE",
+            "al": "ROUGE RED ROSSO",
+            "img": "https://i.scdn.co/image/ab67616d00001e024f815d04e00a74d415787c80",
+            "d": 157738
+          },
+          {
+            "id": "5sD5Ee7owEXhN46QGaebi6",
+            "a": "Guy2Bezbar",
+            "t": "Nouvelle R",
+            "al": "Nouvelle R",
+            "img": "https://i.scdn.co/image/ab67616d00001e02779e0e3cf242d5fd8ff550dc",
+            "d": 108571
+          },
+          {
+            "id": "4Xg9YXVnDKzzIrsz5mOjID",
+            "a": "808NOCHE",
+            "t": "ALY",
+            "al": "ALY",
+            "img": "https://i.scdn.co/image/ab67616d00001e021bce924186c03117623f048e",
+            "d": 218880
+          },
+          {
+            "id": "14cBDY6FEZHd88BXQzYUYE",
+            "a": "Kpri",
+            "t": "Ma Leugeu",
+            "al": "Kpri Tape, vol. 4",
+            "img": "https://i.scdn.co/image/ab67616d00001e0221f6a230468bfa62efe65ff0",
+            "d": 135651
+          },
+          {
+            "id": "0QsTLIHOS5UuxzuOrTqiak",
+            "a": "winnterzuko",
+            "t": "AntiHero",
+            "al": "Salieri",
+            "img": "https://i.scdn.co/image/ab67616d00001e026d59bcc5597edcfa17787218",
+            "d": 159586
+          },
+          {
+            "id": "6GsaCHR0nZG5IXB3cRozMw",
+            "a": "emuhes",
+            "t": "TOI",
+            "al": "TOI",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bf8254545956dbf128f265bb",
+            "d": 148671
+          },
+          {
+            "id": "1hC93cJywbwhb5uPT4xDid",
+            "a": "Mora",
+            "t": "MAL",
+            "al": "J'LEUR AI SOURI TOUTE MA VIE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fcafbe45c1c74082c922c9cc",
+            "d": 138845
+          },
+          {
+            "id": "4I4tqcq7gWy5ltCpdJNwsK",
+            "a": "Irko",
+            "t": "lineal transfer (feat. 111SYRI)",
+            "al": "DANGER RAPPROCHÉ",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fdbcbca21b0585febfaae78d",
+            "d": 121554
+          },
+          {
+            "id": "2NTMce5mAX17V0ZqLjqB5d",
+            "a": "Mora",
+            "t": "SORRY",
+            "al": "J'LEUR AI SOURI TOUTE MA VIE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fcafbe45c1c74082c922c9cc",
+            "d": 162652
+          },
+          {
+            "id": "7vPpHZyVxTvkuiWQgRUOkS",
+            "a": "JETSYKO",
+            "t": "C1-2",
+            "al": "HIATUS",
+            "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2",
+            "d": 167253
+          },
+          {
+            "id": "63lhF2q9E7GH42oh73WzS3",
+            "a": "samayusi",
+            "t": "Jamais je m'arrête",
+            "al": "FRACTALE",
+            "img": "https://i.scdn.co/image/ab67616d00001e022a7a0f776fbc10810bae294a",
+            "d": 151000
+          }
+        ]
       },
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
-        "n": 0,
-        "tracks": []
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "n": 11,
+        "tracks": [
+          {
+            "id": "78n3IB6qQdLLHGd5VjLg6s",
+            "a": "James Ivy",
+            "t": "Involved",
+            "al": "Everything Perfect",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d4ecd8b8e294b1a10e804227",
+            "d": 307000
+          },
+          {
+            "id": "5B8YgxWQB7DJixto3dMXga",
+            "a": "Worry Club",
+            "t": "Nothin",
+            "al": "Nothin",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d0e39264e15f942cb51401d2",
+            "d": 167112
+          },
+          {
+            "id": "1OHbWof0dTq3lQop7ofTXb",
+            "a": "Bhertuy",
+            "t": "haven",
+            "al": "haven",
+            "img": "https://i.scdn.co/image/ab67616d00001e02529b0a2be4e55ed42ef2bcd7",
+            "d": 143971
+          },
+          {
+            "id": "2zc5uLpBqYBG7e6J0yPRl7",
+            "a": "tosaku",
+            "t": "defile",
+            "al": "defile",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a29b56b0057fb60d655e06a4",
+            "d": 172423
+          },
+          {
+            "id": "52dEwKfcbFB1d0Qxnm1RGY",
+            "a": "4cf",
+            "t": "insides",
+            "al": "insides",
+            "img": "https://i.scdn.co/image/ab67616d00001e026311f59ba33f1171819ad12a",
+            "d": 168000
+          },
+          {
+            "id": "2eCxBZc1M0zle44ASK29N6",
+            "a": "phobia",
+            "t": "Get Out Of My Head",
+            "al": "Get Out Of My Head",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a9b670f9456291bd61ad3bc3",
+            "d": 157245
+          },
+          {
+            "id": "2UDrBIctO85nZ3aFQmhUxx",
+            "a": "Oklou",
+            "t": "want to wanna come back",
+            "al": "choke enough",
+            "img": "https://i.scdn.co/image/ab67616d00001e0282cd01439c783e21898a9f84",
+            "d": 166341
+          },
+          {
+            "id": "7ovpSIOvtdqNc1kipdCCHE",
+            "a": "dobi",
+            "t": "playwright",
+            "al": "playwright",
+            "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
+            "d": 217498
+          },
+          {
+            "id": "6xuOyswMC7oj12UcGXrGXx",
+            "a": "Abby Roberts",
+            "t": "lose myself in you",
+            "al": "lose myself in you",
+            "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
+            "d": 198533
+          },
+          {
+            "id": "1ZwOmkV3Onf3rN6EnwPeau",
+            "a": "savesomeone",
+            "t": "feel right",
+            "al": "feel right",
+            "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
+            "d": 90400
+          },
+          {
+            "id": "0hta2Lb2zKJ7kEnAEZEE3G",
+            "a": "wifiskeleton",
+            "t": "Nope your too late i already died",
+            "al": "suburban daredevil",
+            "img": "https://i.scdn.co/image/ab67616d00001e020713102d7bb855a4796f7cdc",
+            "d": 90067
+          }
+        ]
       },
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
         "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84b82cc17ece3647b8faafc119",
-        "n": 0,
-        "tracks": []
+        "n": 9,
+        "tracks": [
+          {
+            "id": "4Rgb4JMqW2WyTkseioLXi7",
+            "a": "defsharp",
+            "t": "offense mechanism",
+            "al": "offense mechanism",
+            "img": "https://i.scdn.co/image/ab67616d00001e027eab97b24d60651a83ef0aef",
+            "d": 259671
+          },
+          {
+            "id": "2Rj3EZ54okcxxpdH4qSllN",
+            "a": "still shadows",
+            "t": "tread softly",
+            "al": "tread softly",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a4a72092db6ad5b32f370ac9",
+            "d": 202667
+          },
+          {
+            "id": "2Kb2k2knWDjfefN2eSLv5V",
+            "a": "defsharp",
+            "t": "common courtesy",
+            "al": "common courtesy",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e4b9510ac3a356fcaa3c8fe",
+            "d": 162395
+          },
+          {
+            "id": "1CZzQ84m7NTdPqXJBDpv5o",
+            "a": "Whirr",
+            "t": "Busy",
+            "al": "Raw Blue (Deluxe Edition)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0217f3d3af7d1cb5d8e822dfc1",
+            "d": 288060
+          },
+          {
+            "id": "5dwbmjYCDkBWOgoS7yMEhJ",
+            "a": "Glare",
+            "t": "Floating",
+            "al": "Floating",
+            "img": "https://i.scdn.co/image/ab67616d00001e0242976df6d86e88a72f025cb0",
+            "d": 197647
+          },
+          {
+            "id": "6Y7vnTPMGIuNP9w0r9FEQ4",
+            "a": "aldn",
+            "t": "push you away",
+            "al": "push you away",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e7d880cf0cdc86d3cf112301",
+            "d": 139742
+          },
+          {
+            "id": "4oD3bVwTFYTNwlJ98tQEdC",
+            "a": "Whirr",
+            "t": "Crush Tones",
+            "al": "Raw Blue",
+            "img": "https://i.scdn.co/image/ab67616d00001e029a417333c347ac283b99206c",
+            "d": 251683
+          },
+          {
+            "id": "60impkxd1hjNYkkkFm3LgA",
+            "a": "defsharp",
+            "t": "to get older",
+            "al": "to get older",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
+            "d": 237311
+          },
+          {
+            "id": "7vPpHZyVxTvkuiWQgRUOkS",
+            "a": "JETSYKO",
+            "t": "C1-2",
+            "al": "HIATUS",
+            "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2",
+            "d": 167253
+          }
+        ]
       },
       {
         "id": "4WJ4htwltWgcUh39Q3Dnmb",
@@ -46204,36 +46885,1745 @@
         "id": "3UBDT6PxLdnJENzKTVqTpN",
         "name": "🪬Jarod🪬 (Swipefy copy)",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e020cc53b9e31007099f8a672dbab67616d00001e02b852a616ae3a49a1f6b0f16eab67616d00001e02ccd70479c69ddc92fe39ce58ab67616d00001e02f95a3c5938d163ffb63a148b",
-        "n": 0,
-        "tracks": []
+        "n": 72,
+        "tracks": [
+          {
+            "id": "0x7vZzsUlG1vFPE9IOZ70Q",
+            "a": "Anti",
+            "t": "Fluxxwave (Lay With Me)",
+            "al": "Fluxxwave (Lay With Me)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02adce455820fb14eb89bb9eee",
+            "d": 168750
+          },
+          {
+            "id": "42rNUQpOZa7uM4ya4aqYr2",
+            "a": "Canine",
+            "t": "Twin Shadow",
+            "al": "Dune",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ccd70479c69ddc92fe39ce58",
+            "d": 266666
+          },
+          {
+            "id": "5dPy1CCYQ04xaQHpajf5CY",
+            "a": "NBSPLV",
+            "t": "The Lost Soul Down",
+            "al": "The Lost Soul Down",
+            "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db",
+            "d": 192940
+          },
+          {
+            "id": "2ksyzVfU0WJoBpu8otr4pz",
+            "a": "INTERWORLD",
+            "t": "METAMORPHOSIS",
+            "al": "METAMORPHOSIS",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b852a616ae3a49a1f6b0f16e",
+            "d": 142839
+          },
+          {
+            "id": "5NtwTPKQLkAG5XC0Vj6L2l",
+            "a": "xxanteria",
+            "t": "FUNKED UP",
+            "al": "FUNKED UP",
+            "img": "https://i.scdn.co/image/ab67616d00001e026e415c25972cc9c91dd1034c",
+            "d": 103958
+          },
+          {
+            "id": "5XtsfMFmpM401S6dbVaOQw",
+            "a": "NBSPLV",
+            "t": "The Lost Soul Down - Slowed & Reverb",
+            "al": "The Lost Soul Down (Slowed & Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e029d4a4d1d3df825f282f48c59",
+            "d": 241111
+          },
+          {
+            "id": "3Pd1MwrGRhEzjiO7njmlbi",
+            "a": "shonci",
+            "t": "CHEGOU 3",
+            "al": "CHEGOU 3",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c1d1135010f6ce47bd3c1e42",
+            "d": 159456
+          },
+          {
+            "id": "4d4gsVTCQJSGMSB1PudLnX",
+            "a": "Luke Willies",
+            "t": "Roi - Instrumental (Slowed)",
+            "al": "Roi - Instrumental",
+            "img": "https://i.scdn.co/image/ab67616d00001e02df0db278bcdcc586736423b0",
+            "d": 200587
+          },
+          {
+            "id": "1Lh8sjpvViWNcczPY4pbbo",
+            "a": "Example",
+            "t": "Won't Go Quietly",
+            "al": "Won't Go Quietly",
+            "img": "https://i.scdn.co/image/ab67616d00001e0216a7b71782fa0d8d30d697e7",
+            "d": 242053
+          },
+          {
+            "id": "0kbBU3ey5IkKwPvDHXJOry",
+            "a": "NBSPLV",
+            "t": "The Lost Soul Down X Lost Soul",
+            "al": "The Lost Soul Down X Lost Soul",
+            "img": "https://i.scdn.co/image/ab67616d00001e024e150c941941594a25bec73f",
+            "d": 151348
+          },
+          {
+            "id": "6hZGsChumRhWG24OEh698c",
+            "a": "Mc Pogba",
+            "t": "Ela Joga na Hora",
+            "al": "Ela Joga na Hora",
+            "img": "https://i.scdn.co/image/ab67616d00001e02462ded042d0d02c14856f549",
+            "d": 132922
+          },
+          {
+            "id": "73PYyeg1BaHxPnlGJ4Rymu",
+            "a": "Britney Manson",
+            "t": "FΛSHION - Slow",
+            "al": "FASHION (Slow + Speed Up Edit)",
+            "img": "https://i.scdn.co/image/ab67616d00001e029cb78912cf417769c821cd1b",
+            "d": 160839
+          },
+          {
+            "id": "4mZ59jnHHvm3GR3oOwRwjA",
+            "a": "NBSPLV",
+            "t": "Lost Soul",
+            "al": "Jade Tape",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e0e586acb90c5adf541f0d20",
+            "d": 195044
+          },
+          {
+            "id": "7IfOWyh4jTfkcGVrXKVNq0",
+            "a": "Møme",
+            "t": "Aloha",
+            "al": "Panorama",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a8e47511dbd0d662ba807862",
+            "d": 218480
+          },
+          {
+            "id": "69uxyAqqPIsUyTO8txoP2M",
+            "a": "Coldplay",
+            "t": "Adventure of a Lifetime",
+            "al": "A Head Full of Dreams",
+            "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6",
+            "d": 263786
+          },
+          {
+            "id": "4k6Uh1HXdhtusDW5y8Gbvy",
+            "a": "Steve Lacy",
+            "t": "Bad Habit",
+            "al": "Gemini Rights",
+            "img": "https://i.scdn.co/image/ab67616d00001e026938311000a0e494a26986e5",
+            "d": 232114
+          },
+          {
+            "id": "00RLNHc2jkEjUoCUlFgPVT",
+            "a": "Dream, Ivory",
+            "t": "welcome and goodbye",
+            "al": "welcome and goodbye",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ec5c5ec0da8942e4b03254f3",
+            "d": 140643
+          },
+          {
+            "id": "3hNBtLLUYOf2nRpIJ02jzY",
+            "a": "jxdn",
+            "t": "BETTER OFF DEAD",
+            "al": "drivers license",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f87be5c7590d79b828fc58ad",
+            "d": 155673
+          },
+          {
+            "id": "4CIyxiObT9G35HrSItAblR",
+            "a": "Lil Tecca",
+            "t": "HVN ON EARTH (with Kodak Black)",
+            "al": "TEC",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c4e6adea69105e6b6e214b96",
+            "d": 188870
+          },
+          {
+            "id": "3mkz6eI4Sram8UhO3teU76",
+            "a": "jxdn",
+            "t": "ANGELS & DEMONS",
+            "al": "Tell Me About Tomorrow",
+            "img": "https://i.scdn.co/image/ab67616d00001e021bd9b985d3f9e7e3cad95e4f",
+            "d": 160119
+          },
+          {
+            "id": "1N8TTK1Uoy7UvQNUazfUt5",
+            "a": "ThxSoMch",
+            "t": "SPIT IN MY FACE!",
+            "al": "SPIT IN MY FACE!",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c2ca118136d81cbd2f3deefd",
+            "d": 147874
+          },
+          {
+            "id": "2fJcCZXjaPx86LQymV6Ufu",
+            "a": "Medasin",
+            "t": "magic",
+            "al": "sounds",
+            "img": "https://i.scdn.co/image/ab67616d00001e0294e3acb1fff7cd1439d87c76",
+            "d": 356990
+          },
+          {
+            "id": "0GG2gti97dewq9Sfn5iwkJ",
+            "a": "Demon",
+            "t": "You Are My High (Extended Version) - 2024 Remastered",
+            "al": "You Are My High - EP",
+            "img": "https://i.scdn.co/image/ab67616d00001e0284c2e35658118fe5b24ec904",
+            "d": 328773
+          },
+          {
+            "id": "7hybMCISjxWbl6YusifGZE",
+            "a": "Vyrum Foster",
+            "t": "m cai d afuera",
+            "al": "m cai d afuera",
+            "img": "https://i.scdn.co/image/ab67616d00001e024948d3e945b1be5ff9547c6e",
+            "d": 111716
+          },
+          {
+            "id": "1IPHnu3hVkawJMzkP97tcm",
+            "a": "akiaura",
+            "t": "Sleepwalker",
+            "al": "Ketamine Girl",
+            "img": "https://i.scdn.co/image/ab67616d00001e029af30a81d157270592634f4a",
+            "d": 212000
+          },
+          {
+            "id": "1JgknGBbrfmEHeOZH051SS",
+            "a": "SUICIDAL-IDOL",
+            "t": "ecstacy - slowed",
+            "al": "ecstacy (slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cddfe70492c57a78e4d86b1c",
+            "d": 119120
+          },
+          {
+            "id": "1Qv9RlQrACS2sIvuVZQHiO",
+            "a": "sho",
+            "t": "noir",
+            "al": "noir",
+            "img": "https://i.scdn.co/image/ab67616d00001e024d91e9d7144fea71057c2e66",
+            "d": 97711
+          },
+          {
+            "id": "6twB0uYXJYW9t5GHfYaQ3i",
+            "a": "Fred again..",
+            "t": "ten",
+            "al": "ten days",
+            "img": "https://i.scdn.co/image/ab67616d00001e029574df129a4a2f4fa4990286",
+            "d": 181545
+          },
+          {
+            "id": "1rf4SX7dduNbrNnOmupLzi",
+            "a": "Fred again..",
+            "t": "adore u",
+            "al": "ten days",
+            "img": "https://i.scdn.co/image/ab67616d00001e029574df129a4a2f4fa4990286",
+            "d": 220653
+          },
+          {
+            "id": "7zQA4eKmteefDP77okHvLx",
+            "a": "AURORA",
+            "t": "Black Water Lilies",
+            "al": "All My Demons Greeting Me As A Friend (Deluxe)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bb60dcba1e590b902b169315",
+            "d": 282840
+          },
+          {
+            "id": "0g5EKLgdKvNlln7TNqBByK",
+            "a": "DJ Snake",
+            "t": "Middle",
+            "al": "Encore",
+            "img": "https://i.scdn.co/image/ab67616d00001e02212d776c31027c511f0ee3bc",
+            "d": 220573
+          },
+          {
+            "id": "1Vyw4Qw0y0T80BPSIDnkXa",
+            "a": "DIMEWORLD",
+            "t": "Another Night!",
+            "al": "Another Night!",
+            "img": "https://i.scdn.co/image/ab67616d00001e02505f84812703fee80172358f",
+            "d": 117551
+          },
+          {
+            "id": "0I4cfb7ATp8pC2w6OKk8al",
+            "a": "ODECORE",
+            "t": "KEEP UP - Slowed & Reverbed",
+            "al": "KEEP UP // FROSTBITE (ODECORE MIX)",
+            "img": "https://i.scdn.co/image/ab67616d00001e025c5e68d6c6bc4107747556a8",
+            "d": 155431
+          },
+          {
+            "id": "54L7uacUGRkvoLokUlNWfH",
+            "a": "Lilithzplug",
+            "t": "CLEARED - Remix",
+            "al": "Meet The Lilithz",
+            "img": "https://i.scdn.co/image/ab67616d00001e02512182affbc08e57eeb89681",
+            "d": 126481
+          },
+          {
+            "id": "5cjRF0yXxYvqzmJfUbq9AW",
+            "a": "akiaura",
+            "t": "Sleepwalker - Slowed",
+            "al": "Sleepwalker (Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e021d93ddc540c76c8ff34a6498",
+            "d": 258008
+          },
+          {
+            "id": "3djuAEm8miwAn93JISOb7V",
+            "a": "Miguel Angeles",
+            "t": "PROTECTION CHARM - SLOW & HARD VERSION",
+            "al": "PROTECTION CHARM (SLOW & HARD VERSION)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1b81322a76efedc9296226b",
+            "d": 210757
+          },
+          {
+            "id": "0FVuyC9RP5MACjp4lgU3qZ",
+            "a": "Clams Casino",
+            "t": "I'm God",
+            "al": "Instrumental Relics",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d57e3b601a8171f7e122b2ea",
+            "d": 277710
+          },
+          {
+            "id": "3HvnYVNNNJ1YC4zRNi1Aox",
+            "a": "Quavo",
+            "t": "Tough - Gravagerz Remix",
+            "al": "Tough (Gravagerz Remix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e021e6c5a44601796b397de35c2",
+            "d": 219792
+          },
+          {
+            "id": "7LPGJhkRDEW6KopWhD8DbX",
+            "a": "Videoclub",
+            "t": "Roi",
+            "al": "Euphories",
+            "img": "https://i.scdn.co/image/ab67616d00001e021f74480c2297fe08d015a3a6",
+            "d": 224226
+          },
+          {
+            "id": "1Q68oodivzKjIDnPTXFy83",
+            "a": "VØJ",
+            "t": "Memory Reboot",
+            "al": "Memory Reboot",
+            "img": "https://i.scdn.co/image/ab67616d00001e028e04b5ec21c60f8745a435e5",
+            "d": 209416
+          },
+          {
+            "id": "6HOayGkNBNZABbSyfQwCSh",
+            "a": "Soft Blade",
+            "t": "Yugoslavskiy Groove - Slowed + Reverb",
+            "al": "Yugoslavskiy Groove (Slowed + Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aba7ae8b500dddc24f915a33",
+            "d": 67200
+          },
+          {
+            "id": "04e2Qtfge87Nr7CDIGZCfp",
+            "a": "JOYCA",
+            "t": "Need U",
+            "al": "Need U",
+            "img": "https://i.scdn.co/image/ab67616d00001e0225cd5adc5a4444224099464e",
+            "d": 177479
+          },
+          {
+            "id": "0lzBpyUVrAkwghrswpoylX",
+            "a": "Clovis Reyes",
+            "t": "Fluxxwave (Super Slowed)",
+            "al": "Fluxxwave (Super Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0244fda7a472bbd2b0bab8c222",
+            "d": 184950
+          },
+          {
+            "id": "68Dni7IE4VyPkTOH9mRWHr",
+            "a": "J. Cole",
+            "t": "No Role Modelz",
+            "al": "2014 Forest Hills Drive",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c6e0948bbb0681ff29cdbae8",
+            "d": 292799
+          },
+          {
+            "id": "7zCpwiggEU7rH4u26QMiRo",
+            "a": "13Aurora",
+            "t": "Under Your Spell - Slowed + Reverb",
+            "al": "Under Your Spell (Slowed + Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e024c3df7ad6b7ef83a337d54e1",
+            "d": 226033
+          },
+          {
+            "id": "118gRefQ0kM94buPzK7Kec",
+            "a": "DJZRX",
+            "t": "School Rooftop Funk",
+            "al": "School Rooftop Funk",
+            "img": "https://i.scdn.co/image/ab67616d00001e020d99638d6c2e77d5fc1412d7",
+            "d": 192004
+          },
+          {
+            "id": "5EatdVuQjBK6jPW2tVlawv",
+            "a": "VDYCD",
+            "t": "L’Étoile d’Afrique, Pt. 2",
+            "al": "L’Étoile d’Afrique, Pt. 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e021b9b245e20dbb07b82db5ce7",
+            "d": 164009
+          },
+          {
+            "id": "4Rgb4JMqW2WyTkseioLXi7",
+            "a": "defsharp",
+            "t": "offense mechanism",
+            "al": "offense mechanism",
+            "img": "https://i.scdn.co/image/ab67616d00001e027eab97b24d60651a83ef0aef",
+            "d": 259671
+          },
+          {
+            "id": "5h8mMDgymYYbKfdqhrdwZY",
+            "a": "Max Fry",
+            "t": "zombie",
+            "al": "zombie",
+            "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
+            "d": 131433
+          },
+          {
+            "id": "7icQPo2P0hH7bskJS9WhLN",
+            "a": "Headie One",
+            "t": "50s - headiokart remix",
+            "al": "50s (headiokart remix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02968f9ac451030761f23f8e9c",
+            "d": 166285
+          },
+          {
+            "id": "7Js278ET3O52ymQd8LU5bq",
+            "a": "Sol Rising",
+            "t": "The Journey",
+            "al": "Soul Vibrations",
+            "img": "https://i.scdn.co/image/ab67616d00001e023acc61a60a6a45d423190aef",
+            "d": 231649
+          },
+          {
+            "id": "1XW1YK1IVm7qQIn3Snhjqn",
+            "a": "Diplo",
+            "t": "Wish - Sped Up",
+            "al": "Wish (Sped Up)",
+            "img": "https://i.scdn.co/image/ab67616d00001e020ad5bdf41fa39c6493977389",
+            "d": 152411
+          },
+          {
+            "id": "0VaeksJaXy5R1nvcTMh3Xk",
+            "a": "Tyler, The Creator",
+            "t": "Darling, I (feat. Teezo Touchdown)",
+            "al": "CHROMAKOPIA",
+            "img": "https://i.scdn.co/image/ab67616d00001e02084a94988541c2402615d014",
+            "d": 253834
+          },
+          {
+            "id": "61iJknbAXSuBflDz3vSQ0b",
+            "a": "Cult Member",
+            "t": "U Weren't Here I Really Miss You",
+            "al": "U Weren't Here I Really Miss You",
+            "img": "https://i.scdn.co/image/ab67616d00001e025e2d556b8d172a10ae34147e",
+            "d": 160194
+          },
+          {
+            "id": "5H7JrQsT47tMwNFiPLSnEi",
+            "a": "ONEFOUR",
+            "t": "Spinnin (feat. Nemzzz) - Segway Remix",
+            "al": "SPINNIN (Segway Remix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c16a46456c512bf475a211f7",
+            "d": 162253
+          },
+          {
+            "id": "20pHAF3KUkAys9uaFJDUIv",
+            "a": "adore",
+            "t": "did i tell u that i miss u",
+            "al": "did i tell u that i miss u",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d65903910b7f78d62d7c215f",
+            "d": 115921
+          },
+          {
+            "id": "6I184loW1MvmI9IPDUpL8j",
+            "a": "S4nri0",
+            "t": "MAZKO - Slowed",
+            "al": "MAZKO",
+            "img": "https://i.scdn.co/image/ab67616d00001e0252ee7cdba039596030ee8ab2",
+            "d": 84980
+          },
+          {
+            "id": "6DRZmJa38MaMNthwG3fCBD",
+            "a": "bbno$",
+            "t": "two",
+            "al": "two",
+            "img": "https://i.scdn.co/image/ab67616d00001e0251c9a03736674f07f081d940",
+            "d": 135212
+          },
+          {
+            "id": "7cmFEZ81b4S2u6MIHiCIba",
+            "a": "VALORANT",
+            "t": "Ticking Away",
+            "al": "VALORANT Sounds Vol. 1",
+            "img": "https://i.scdn.co/image/ab67616d00001e025eb2199eddeefec51dd17a0a",
+            "d": 205270
+          },
+          {
+            "id": "3sK8wGT43QFpWrvNQsrQya",
+            "a": "Bad Bunny",
+            "t": "DtMF",
+            "al": "DeBÍ TiRAR MáS FOToS",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411",
+            "d": 237117
+          },
+          {
+            "id": "0K2fUhtLKjPn3ZlljVszWr",
+            "a": "DJ DYLANFK",
+            "t": "Montagem Lunar Diamante - Slowed",
+            "al": "Montagem Lunar Diamante",
+            "img": "https://i.scdn.co/image/ab67616d00001e022e3a906d1931864dda05148f",
+            "d": 185245
+          },
+          {
+            "id": "4J2HQow52pFt9olOHnYTbk",
+            "a": "Joji",
+            "t": "Your Man",
+            "al": "Nectar",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f733e50079838090eebc3fe4",
+            "d": 163758
+          },
+          {
+            "id": "0Mhf469z0m7WeulF41zda1",
+            "a": "DudePlaya",
+            "t": "DEAD END - slowed",
+            "al": "DEAD END",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
+            "d": 123716
+          },
+          {
+            "id": "2jSwvgoZ5AVAh7ihwpUK8E",
+            "a": "UdieNnx",
+            "t": "ACIDO - Super Slowed",
+            "al": "ACIDO",
+            "img": "https://i.scdn.co/image/ab67616d00001e0223940e6c2a660abff3fd6415",
+            "d": 98406
+          },
+          {
+            "id": "5jG0L1IDUetPl6HIlumnPc",
+            "a": "aftrr!",
+            "t": "One Man Army",
+            "al": "One Man Army",
+            "img": "https://i.scdn.co/image/ab67616d00001e027610e56189daac25f9939aa8",
+            "d": 191372
+          },
+          {
+            "id": "2bxSKW7drgKFdSbkmfrcYo",
+            "a": "akiaura",
+            "t": "If You Care - Slowed",
+            "al": "If You Care (Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e649280e94d3b7d3723f48c",
+            "d": 200169
+          },
+          {
+            "id": "0hta2Lb2zKJ7kEnAEZEE3G",
+            "a": "wifiskeleton",
+            "t": "Nope your too late i already died",
+            "al": "suburban daredevil",
+            "img": "https://i.scdn.co/image/ab67616d00001e020713102d7bb855a4796f7cdc",
+            "d": 90067
+          },
+          {
+            "id": "5inKSD0Oz1NXIrph2SiaBv",
+            "a": "plenka",
+            "t": "Nightmare - Slowed",
+            "al": "Slowed, Sped Up",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fbb350115ffdf59ad1709584",
+            "d": 240644
+          },
+          {
+            "id": "0YLHyxLJViaLW7BKx9yVRl",
+            "a": "adore",
+            "t": "did i tell u that i miss u - slowed",
+            "al": "did i tell u that i miss u",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e5db09ae4a2813a1b2b342a5",
+            "d": 137854
+          },
+          {
+            "id": "3wnwq6OjbXRkmPaXy5blR6",
+            "a": "M.I.A.",
+            "t": "Paper Planes",
+            "al": "Kala",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ef898368e411364834f9f005",
+            "d": 205200
+          },
+          {
+            "id": "6IdWInD56LLoTYajq7x0Zl",
+            "a": "UdieNnx",
+            "t": "HAZA - Tiktok Version",
+            "al": "HAZA",
+            "img": "https://i.scdn.co/image/ab67616d00001e026e8404916fce8eac43cd0ce2",
+            "d": 118918
+          },
+          {
+            "id": "0lIk8y1IWq3yesP2c472b6",
+            "a": "Teddybears",
+            "t": "Punkrocker (feat. Iggy Pop)",
+            "al": "Superman (Original Motion Picture Soundtrack)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f593ae7ad8def7387ad87398",
+            "d": 246786
+          }
+        ]
       },
       {
         "id": "21N4GJ7wfstQ8pt8JRmiaA",
         "name": "Swipefy",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e02330f8747cb4cd3dfeba4eb68ab67616d00001e028fadf09bbe8425095f6ce5caab67616d00001e02be083efd8c8296f62481afe9ab67616d00001e02ce00bc3318c626e282bf462f",
-        "n": 0,
-        "tracks": []
+        "n": 100,
+        "tracks": [
+          {
+            "id": "0ZjLBEnKVKPhoa1tLtdPgB",
+            "a": "my head is empty",
+            "t": "we're all we've got",
+            "al": "nothing is real, part XXI",
+            "img": "https://i.scdn.co/image/ab67616d00001e02330f8747cb4cd3dfeba4eb68",
+            "d": 118656
+          },
+          {
+            "id": "2cEx1clRbBjO6KKF1BPTEc",
+            "a": "deneb",
+            "t": "comeback where i belong",
+            "al": "comeback where i belong",
+            "img": "https://i.scdn.co/image/ab67616d00001e02be083efd8c8296f62481afe9",
+            "d": 101151
+          },
+          {
+            "id": "4aOsP7IdsiPY3S49j5L8hi",
+            "a": "my head is empty",
+            "t": "miserable paradise",
+            "al": "miserable paradise",
+            "img": "https://i.scdn.co/image/ab67616d00001e02631f5d6eebefa4e603881f49",
+            "d": 91029
+          },
+          {
+            "id": "5Xalcu7sSUbt2QKItWY782",
+            "a": "thenian",
+            "t": "river's end",
+            "al": "river's end",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ce00bc3318c626e282bf462f",
+            "d": 214750
+          },
+          {
+            "id": "0vXLs4M0Z9oEuVAzsXf6Rm",
+            "a": "thenian",
+            "t": "eternal",
+            "al": "eternal",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b021153fd17c270b9f7ef260",
+            "d": 224000
+          },
+          {
+            "id": "1BxwzDgYQFdYWsrrpkLPF8",
+            "a": "Saraphina Echoes",
+            "t": "i miss her",
+            "al": "i miss her",
+            "img": "https://i.scdn.co/image/ab67616d00001e0297735c31af8b3098d7039033",
+            "d": 98962
+          },
+          {
+            "id": "1tSKCqJaaiK0cmOBMfPogX",
+            "a": "Willix",
+            "t": "memory_02",
+            "al": "memory_02",
+            "img": "https://i.scdn.co/image/ab67616d00001e02daf39f6fa67fe205460aa5b9",
+            "d": 143169
+          },
+          {
+            "id": "3Dh4Gb2Pbw9yNkRsBDQvkN",
+            "a": "remind me",
+            "t": "far away now",
+            "al": "far away now",
+            "img": "https://i.scdn.co/image/ab67616d00001e029f52e84edcc76d5d02c79b16",
+            "d": 122352
+          },
+          {
+            "id": "2lPUIRI7Id3EesLksotoBB",
+            "a": "Willix",
+            "t": "my little winter (slowed)",
+            "al": "my little winter (slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e022749548bf433e8f382bb1728",
+            "d": 263267
+          },
+          {
+            "id": "6ZrrebxmnlDOYLn7yF4NJR",
+            "a": "ghostsocial",
+            "t": "disavow",
+            "al": "disavow",
+            "img": "https://i.scdn.co/image/ab67616d00001e0229f3b9ae851a8b974b9532b7",
+            "d": 136226
+          },
+          {
+            "id": "39DmNKAnxCaJcHBJm5vwSK",
+            "a": "Loser",
+            "t": "EASY",
+            "al": "EASY",
+            "img": "https://i.scdn.co/image/ab67616d00001e0204cc2eab2fb398d381983fc2",
+            "d": 176000
+          },
+          {
+            "id": "4hvbNDIVp8j4MEVCcFbqZy",
+            "a": "savesomeone",
+            "t": "devil in her eyes",
+            "al": "devil in her eyes",
+            "img": "https://i.scdn.co/image/ab67616d00001e022446b6b9342e111d03bdca76",
+            "d": 97582
+          },
+          {
+            "id": "5mACCBJ7Xj5uP6NewPPTNo",
+            "a": "driftcat",
+            "t": "heal",
+            "al": "All Nighter, Vol. 6",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f0dc00240d79c533e8db2fdd",
+            "d": 193460
+          },
+          {
+            "id": "2zc5uLpBqYBG7e6J0yPRl7",
+            "a": "tosaku",
+            "t": "defile",
+            "al": "defile",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a29b56b0057fb60d655e06a4",
+            "d": 172423
+          },
+          {
+            "id": "1ZwOmkV3Onf3rN6EnwPeau",
+            "a": "savesomeone",
+            "t": "feel right",
+            "al": "feel right",
+            "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
+            "d": 90400
+          },
+          {
+            "id": "5jG0L1IDUetPl6HIlumnPc",
+            "a": "aftrr!",
+            "t": "One Man Army",
+            "al": "One Man Army",
+            "img": "https://i.scdn.co/image/ab67616d00001e027610e56189daac25f9939aa8",
+            "d": 191372
+          },
+          {
+            "id": "3CZPeqocNSxet69g4covGX",
+            "a": "Bhertuy",
+            "t": "one kiss",
+            "al": "one kiss",
+            "img": "https://i.scdn.co/image/ab67616d00001e028927d433c00374a2d02ae450",
+            "d": 136120
+          },
+          {
+            "id": "5rYLYMcMzSHhTPN1z7d9Dl",
+            "a": "Instupendo",
+            "t": "Paranoi",
+            "al": "Ripstupendo",
+            "img": "https://i.scdn.co/image/ab67616d00001e02edc4c7d7450ce4c04abc533c",
+            "d": 171214
+          },
+          {
+            "id": "6Y7vnTPMGIuNP9w0r9FEQ4",
+            "a": "aldn",
+            "t": "push you away",
+            "al": "push you away",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e7d880cf0cdc86d3cf112301",
+            "d": 139742
+          },
+          {
+            "id": "1CZzQ84m7NTdPqXJBDpv5o",
+            "a": "Whirr",
+            "t": "Busy",
+            "al": "Raw Blue (Deluxe Edition)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0217f3d3af7d1cb5d8e822dfc1",
+            "d": 288060
+          },
+          {
+            "id": "4oD3bVwTFYTNwlJ98tQEdC",
+            "a": "Whirr",
+            "t": "Crush Tones",
+            "al": "Raw Blue",
+            "img": "https://i.scdn.co/image/ab67616d00001e029a417333c347ac283b99206c",
+            "d": 251683
+          },
+          {
+            "id": "5dwbmjYCDkBWOgoS7yMEhJ",
+            "a": "Glare",
+            "t": "Floating",
+            "al": "Floating",
+            "img": "https://i.scdn.co/image/ab67616d00001e0242976df6d86e88a72f025cb0",
+            "d": 197647
+          },
+          {
+            "id": "4FAcATRikgQJjc5UVh4mKq",
+            "a": "Poupy",
+            "t": "STICKY",
+            "al": "STICKY",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e26507bf93e24e0b265838c",
+            "d": 138395
+          },
+          {
+            "id": "0vKLfjSeOSjeV2uB1DP7T2",
+            "a": "PUSH & GIO",
+            "t": "GRV PAS LE TEMPS",
+            "al": "LETS GO",
+            "img": "https://i.scdn.co/image/ab67616d00001e020521e74124cafc13a90b00b8",
+            "d": 151817
+          },
+          {
+            "id": "63I4C5xG19tso3rNdPdpyN",
+            "a": "Zeu",
+            "t": "CAPTAIN TSUBASA",
+            "al": "WATERGATE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02448972450d7f27cdb5f92991",
+            "d": 145655
+          },
+          {
+            "id": "7KdkaXmyBg5CgvnwSEfamE",
+            "a": "Lp2.0",
+            "t": "Mentale 2 Batard #4",
+            "al": "INDIFFÉRENT",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d58c0bf9096212cc4a3691bc",
+            "d": 148965
+          },
+          {
+            "id": "2MQuAyJthNIHzSLNGR3WMm",
+            "a": "Ziak",
+            "t": "Même pas un grincement",
+            "al": "Chrome",
+            "img": "https://i.scdn.co/image/ab67616d00001e0270439261dd728e9ea9ad9206",
+            "d": 225413
+          },
+          {
+            "id": "3YTiyaUlDHWFXDQPolcSUa",
+            "a": "Luther",
+            "t": "Kamado",
+            "al": "Trame",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cdca339aaf59b08fdc41329c",
+            "d": 176004
+          },
+          {
+            "id": "4WeX6PP6iT1AxUrQkg4IBn",
+            "a": "Dexa.",
+            "t": "235NORD",
+            "al": "235NORD",
+            "img": "https://i.scdn.co/image/ab67616d00001e026ac82abca7ad2758e357daf4",
+            "d": 121600
+          },
+          {
+            "id": "1ZPBNpoO6wbmFBhOFewSUR",
+            "a": "Kanoé",
+            "t": "JM TROP",
+            "al": "NOÉ",
+            "img": "https://i.scdn.co/image/ab67616d00001e021cce34a544e1ccc77bef4a26",
+            "d": 195923
+          },
+          {
+            "id": "1sYqRfiMSeYlIK8UnRnoT4",
+            "a": "Luther",
+            "t": "Montrer les dents",
+            "al": "Montrer les dents",
+            "img": "https://i.scdn.co/image/ab67616d00001e025cc6cd7c38c27e05789ac3c7",
+            "d": 259058
+          },
+          {
+            "id": "2kq0xnEbQXQM5jUZ57ylEW",
+            "a": "808NOCHE",
+            "t": "+33",
+            "al": "808 BPM",
+            "img": "https://i.scdn.co/image/ab67616d00001e0283c72d428fa4a9210bb01a93",
+            "d": 214026
+          },
+          {
+            "id": "00SXhEM3k7zetWjrDTt0Jo",
+            "a": "Fresh",
+            "t": "PROBLEM",
+            "al": "P.M.R.",
+            "img": "https://i.scdn.co/image/ab67616d00001e021693395ac3b8c019c55e2b4a",
+            "d": 142280
+          },
+          {
+            "id": "2EhBZcqXlFkSgO2t9ada8b",
+            "a": "Jolagreen23",
+            "t": "1.2.3 (2023VERSION) (feat. Adèle Castillon)",
+            "al": "+99XP",
+            "img": "https://i.scdn.co/image/ab67616d00001e0226d57815409cff49463df65c",
+            "d": 184160
+          },
+          {
+            "id": "6woLe6dqAdDlA3yxmkR4EO",
+            "a": "Mairo",
+            "t": "Fast Learner",
+            "al": "La solution",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e8fc0c95a04a17caf24373f5",
+            "d": 188202
+          },
+          {
+            "id": "2VECwYev5HIyQ1kURcHYxd",
+            "a": "Rounhaa",
+            "t": "2B2T",
+            "al": "JAAFAR",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c286086504aeb46e25a2e7a0",
+            "d": 156401
+          },
+          {
+            "id": "2SoTMWxjbvz80sbCge0Mla",
+            "a": "abel31",
+            "t": "le vide",
+            "al": "0010",
+            "img": "https://i.scdn.co/image/ab67616d00001e0274f7e9cd1b10220b706f74c3",
+            "d": 127191
+          },
+          {
+            "id": "5mssFobZ5mko27Yq8eolks",
+            "a": "WAWESS",
+            "t": "Many men",
+            "al": "Many men",
+            "img": "https://i.scdn.co/image/ab67616d00001e021b68b732de5993baaec25b3f",
+            "d": 168387
+          },
+          {
+            "id": "6GuEojbFIVPNtMRRUH6nRv",
+            "a": "Henri Bleu",
+            "t": "Blair Witch",
+            "al": "Jette moi le sort",
+            "img": "https://i.scdn.co/image/ab67616d00001e0209447059b9785c646b30647a",
+            "d": 151490
+          },
+          {
+            "id": "5inKSD0Oz1NXIrph2SiaBv",
+            "a": "plenka",
+            "t": "Nightmare - Slowed",
+            "al": "Slowed, Sped Up",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fbb350115ffdf59ad1709584",
+            "d": 240644
+          },
+          {
+            "id": "0YLHyxLJViaLW7BKx9yVRl",
+            "a": "adore",
+            "t": "did i tell u that i miss u - slowed",
+            "al": "did i tell u that i miss u",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e5db09ae4a2813a1b2b342a5",
+            "d": 137854
+          },
+          {
+            "id": "6gSfry3sTanMgypiVRYkAb",
+            "a": "arøne",
+            "t": "10 étages",
+            "al": "toutes mes larmes",
+            "img": "https://i.scdn.co/image/ab67616d00001e0265b9b26144d7e100a92c2dc1",
+            "d": 209526
+          },
+          {
+            "id": "6ITAPTyMajzhyDqrpcFLBo",
+            "a": "808NOCHE",
+            "t": "Stella",
+            "al": "STELLA",
+            "img": "https://i.scdn.co/image/ab67616d00001e0289aab7902fcdc163da00e621",
+            "d": 191250
+          },
+          {
+            "id": "7LPJ5wxFOl7TrC92nsaxNq",
+            "a": "Gambi",
+            "t": "ON S'TAILLE",
+            "al": "LA VIE EST BELLE",
+            "img": "https://i.scdn.co/image/ab67616d00001e027ae6f60c9407183522815516",
+            "d": 131240
+          },
+          {
+            "id": "3FrbLRZXo94g9dnJzxQLNP",
+            "a": "13 Block",
+            "t": "Babi",
+            "al": "BLO II",
+            "img": "https://i.scdn.co/image/ab67616d00001e02830c4fb0c8d106c0813562bc",
+            "d": 259986
+          },
+          {
+            "id": "4sfaf8BPwjoR0nfY4KXnu2",
+            "a": "Lorenzo",
+            "t": "Légende Vivante",
+            "al": "Légende Vivante",
+            "img": "https://i.scdn.co/image/ab67616d00001e027dfb2cbea4cdb69a132cb2a9",
+            "d": 139920
+          },
+          {
+            "id": "0JdenmYxTIFX86iCQ7EBIY",
+            "a": "KRYPTOO",
+            "t": "Plus de love",
+            "al": "Plus de love",
+            "img": "https://i.scdn.co/image/ab67616d00001e025ac453fcb2f35cc1ae5d9c4a",
+            "d": 170000
+          },
+          {
+            "id": "5VR7WGpKXzmUoGUnTq991u",
+            "a": "Ysos",
+            "t": "OUTRO",
+            "al": "OUTRO",
+            "img": "https://i.scdn.co/image/ab67616d00001e024fb8c880f7cb3d38f0f9c7bf",
+            "d": 152047
+          },
+          {
+            "id": "6Mxsg88vEWwurUPjVtpRyQ",
+            "a": "menace Santana",
+            "t": "MaDrug",
+            "al": "MaDrug",
+            "img": "https://i.scdn.co/image/ab67616d00001e0295a087fab897b83745e1b13a",
+            "d": 76525
+          },
+          {
+            "id": "2Bj1aOo1mosWTWHAx0qBgL",
+            "a": "Sublime",
+            "t": "baume",
+            "al": "baume",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d7bd5a06268bff6929a7055d",
+            "d": 177146
+          },
+          {
+            "id": "7GvHX07OtObZJz2racqcGC",
+            "a": "La Chine",
+            "t": "NONCHALANT 3",
+            "al": "NONCHALANT 3",
+            "img": "https://i.scdn.co/image/ab67616d00001e02834eb5045f43a9ed9634ee84",
+            "d": 160010
+          },
+          {
+            "id": "3HqOlPlqvE2l1Y5lgKVt4K",
+            "a": "Rounhaa",
+            "t": "ILLÉGAL TRISTE",
+            "al": "MÖBIUS",
+            "img": "https://i.scdn.co/image/ab67616d00001e023e17314c59c5892d139a801d",
+            "d": 199630
+          },
+          {
+            "id": "0yrfN0pLwYe9QJmON6wdm7",
+            "a": "Zola",
+            "t": "GAS (feat. PRINC€) - FREESTYLE SKYROCK",
+            "al": "DIAMANT DU BLED",
+            "img": "https://i.scdn.co/image/ab67616d00001e0272397921165a97ee43bba844",
+            "d": 134186
+          },
+          {
+            "id": "1ZStQG7IfO8jhj4u0nDlzl",
+            "a": "Jeune Lion",
+            "t": "ARGENT DIAMANT OR",
+            "al": "BEFORE BABYLONE BURNT",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e5c0c6b5506c1c593e624b81",
+            "d": 162857
+          },
+          {
+            "id": "0U2UnMjB2QKWDh7E6ZPNeG",
+            "a": "Zola",
+            "t": "Booska Rocket",
+            "al": "Booska Rocket",
+            "img": "https://i.scdn.co/image/ab67616d00001e027ba0aa3d60f1e1daa082d26d",
+            "d": 138127
+          },
+          {
+            "id": "5NuYn0bWeu16I82PunvqJZ",
+            "a": "Jeune Lion",
+            "t": "TAKORADI",
+            "al": "TAKORADI",
+            "img": "https://i.scdn.co/image/ab67616d00001e02eae623517b547d9ccffe9942",
+            "d": 162696
+          },
+          {
+            "id": "3DgJPZUvRGnlWeolTQTOR1",
+            "a": "Tarik Azzouz",
+            "t": "YENS EUROS DOLLARS",
+            "al": "Chaque Jour",
+            "img": "https://i.scdn.co/image/ab67616d00001e026d5e779922ca1d2bb0585b50",
+            "d": 202941
+          },
+          {
+            "id": "38hudIw9MSzzzLaBiDmerO",
+            "a": "Ajna",
+            "t": "MUD",
+            "al": "LE HOMA",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d668da8503207c5a951fc493",
+            "d": 173500
+          },
+          {
+            "id": "38IJMs8DrqKkdxLlR2zUU7",
+            "a": "Gemen",
+            "t": "RADIO",
+            "al": "SAVOIR (S')AIMER C'EST TOUT",
+            "img": "https://i.scdn.co/image/ab67616d00001e02250c58212803ead4cdc1f0c6",
+            "d": 165000
+          },
+          {
+            "id": "4hNSfkzwEAsj5y86J3CYEd",
+            "a": "Shiny",
+            "t": "AFFECTUEUX",
+            "al": "DISTINCT",
+            "img": "https://i.scdn.co/image/ab67616d00001e024c3ac8fdd41f7c4759087a70",
+            "d": 183956
+          },
+          {
+            "id": "24xXVBDOrobIqjnzplJrR6",
+            "a": "808NOCHE",
+            "t": "GTO",
+            "al": "MORPHO",
+            "img": "https://i.scdn.co/image/ab67616d00001e0276830ff7712753b24a3ce959",
+            "d": 172500
+          },
+          {
+            "id": "5BXTvXgYIVlP1zCNhWsCw0",
+            "a": "808NOCHE",
+            "t": "Cinéma",
+            "al": "MORPHO",
+            "img": "https://i.scdn.co/image/ab67616d00001e0276830ff7712753b24a3ce959",
+            "d": 182857
+          },
+          {
+            "id": "7DnqMtzJCSLIi06Xq96asN",
+            "a": "808NOCHE",
+            "t": "Comme si",
+            "al": "808 BPM",
+            "img": "https://i.scdn.co/image/ab67616d00001e0283c72d428fa4a9210bb01a93",
+            "d": 147876
+          },
+          {
+            "id": "4xNneu52LzdPR69srzLYp6",
+            "a": "Gio",
+            "t": "MOTO rouge",
+            "al": "score Z",
+            "img": "https://i.scdn.co/image/ab67616d00001e0260df86e399e2f19d69b7cea1",
+            "d": 129022
+          },
+          {
+            "id": "31fX9PyiSY5N29ndv5giql",
+            "a": "Advm",
+            "t": ".AUTARCIE.",
+            "al": ".DEMAIN C'EST MIEUX.",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ccaba32109ee6855df2155b9",
+            "d": 177049
+          },
+          {
+            "id": "0HjQL9UZStf3qYxN0BVYco",
+            "a": "La Kadrilla",
+            "t": "Machine A Production",
+            "al": "M.A.P",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c890ea25de28106f2e6c0f1f",
+            "d": 169998
+          },
+          {
+            "id": "0iqEFZNg5IPRd8kortyFRJ",
+            "a": "winnterzuko",
+            "t": "New Wave",
+            "al": "2036",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa",
+            "d": 192024
+          },
+          {
+            "id": "0JjI9VLauq4DaqtChLtzjk",
+            "a": "ROBB",
+            "t": "NOKTO",
+            "al": "NOKTO",
+            "img": "https://i.scdn.co/image/ab67616d00001e0215c7bd94a84d750a0e17c54e",
+            "d": 181294
+          },
+          {
+            "id": "5HaNlA9EzGxbH5zwb03M7t",
+            "a": "BU$HI",
+            "t": "FERME LES YEUX",
+            "al": "ÉPILOGUE",
+            "img": "https://i.scdn.co/image/ab67616d00001e0202168dc03eeac41655f99068",
+            "d": 190247
+          },
+          {
+            "id": "7uc3BvBI0xNeDXCSLGJMRG",
+            "a": "thenian",
+            "t": "you left me on suicide sunday",
+            "al": "you left me on suicide sunday",
+            "img": "https://i.scdn.co/image/ab67616d00001e020415dc8ba402b5ceea072386",
+            "d": 156000
+          },
+          {
+            "id": "0TqH59gzhO5WAGCliTani5",
+            "a": "BAYLE",
+            "t": "COUP2PELLE",
+            "al": "PLEASE MIND THE GAP",
+            "img": "https://i.scdn.co/image/ab67616d00001e0275c7038efafdb17cd2375905",
+            "d": 139623
+          },
+          {
+            "id": "7fvnsXPfxy3Ukln2R26GAZ",
+            "a": "Leo SVR",
+            "t": "Maniac",
+            "al": "SVR EFFECT",
+            "img": "https://i.scdn.co/image/ab67616d00001e024f5a54be68446aca337bac62",
+            "d": 111496
+          },
+          {
+            "id": "6sDtjaeIOXILQdfwjNnJkn",
+            "a": "HOUDI",
+            "t": "HOUDSIDER",
+            "al": "HOUDSIDER",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bd567f805506c4e8cfa085e2",
+            "d": 97627
+          },
+          {
+            "id": "6pUoIOnzPw19UdPw3rlJWL",
+            "a": "Ajna",
+            "t": "Formol",
+            "al": "Before The Antidote",
+            "img": "https://i.scdn.co/image/ab67616d00001e02eed32720965298871270f6ac",
+            "d": 141692
+          },
+          {
+            "id": "6SWGe5q594qJTw2ghsjwVj",
+            "a": "Roshi",
+            "t": "Yes 2 fois",
+            "al": "SOMOTRO",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bd59cd0df1069137920c4131",
+            "d": 143950
+          },
+          {
+            "id": "6gy7MeUdRylMsu6Nbd7jtb",
+            "a": "808NOCHE",
+            "t": "HS 808 #5",
+            "al": "HS 808 #4 / HS 808 #5",
+            "img": "https://i.scdn.co/image/ab67616d00001e023499be238863b9f310655285",
+            "d": 111891
+          },
+          {
+            "id": "1C6q7wSnseRX1HsD9qrhWB",
+            "a": "ver2gris",
+            "t": "RATURES",
+            "al": "RATURES",
+            "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
+            "d": 103488
+          },
+          {
+            "id": "7dR9FZQfh1z0w5tS7TYapj",
+            "a": "Huntrill",
+            "t": "J'RECOMPTE",
+            "al": "Nouvelle Trap 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f926957c92bf774a3f3f802a",
+            "d": 130554
+          },
+          {
+            "id": "7ftimUupzPRi0m8z3WaXvw",
+            "a": "Zola",
+            "t": "L1 L2",
+            "al": "Cicatrices",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a368216ac157a8629178b500",
+            "d": 147760
+          },
+          {
+            "id": "4oE7a1UOxmBVP7iFGpYajC",
+            "a": "Ajna",
+            "t": "inside feelings",
+            "al": "Boys & Basement",
+            "img": "https://i.scdn.co/image/ab67616d00001e020636f5de56d3fe52a4cb6ae4",
+            "d": 132653
+          },
+          {
+            "id": "22NbUMjKBrqndMfR3fd2sP",
+            "a": "Jolagreen23",
+            "t": "M98B",
+            "al": "23",
+            "img": "https://i.scdn.co/image/ab67616d00001e025852787cdc1ab8f4e78d6c74",
+            "d": 126160
+          },
+          {
+            "id": "2Mg4MmkmxTYMtakVF4Zcfn",
+            "a": "1863",
+            "t": "Pas lâcher",
+            "al": "Tambora",
+            "img": "https://i.scdn.co/image/ab67616d00001e02699a9d40d29ed7ebcf8b3873",
+            "d": 154908
+          },
+          {
+            "id": "3hsDKoxHa6Ra9Z68UoZPAr",
+            "a": "Zola",
+            "t": "Mojo",
+            "al": "Cicatrices",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a368216ac157a8629178b500",
+            "d": 175368
+          },
+          {
+            "id": "2SIMnYcmeQy4TXtlA7CM1N",
+            "a": "Nono La Grinta",
+            "t": "LA QUOI ? (feat. La Mano 1.9)",
+            "al": "LA QUOIII ?",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e898da18a0ab16f7ee0f2de2",
+            "d": 192340
+          },
+          {
+            "id": "1rGsM4uCZfTg4KwMvAtCb8",
+            "a": "Zola",
+            "t": "Booska'Sten",
+            "al": "Booska'Sten",
+            "img": "https://i.scdn.co/image/ab67616d00001e026f9adc14c13a6d28854ddd17",
+            "d": 130476
+          },
+          {
+            "id": "6TcgX7tL87zD4Kdwo7SIex",
+            "a": "Unfamouslouie",
+            "t": "Up Next !",
+            "al": "Forever Unfamous",
+            "img": "https://i.scdn.co/image/ab67616d00001e02629c300e8cc4066feca71a52",
+            "d": 136997
+          },
+          {
+            "id": "01IF5qnKP7ghECCRrbl3Ms",
+            "a": "BLOODY$ANJI",
+            "t": "EUTHANASIE",
+            "al": "KILL TO LIVE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d3bac999b6ae041c50f365d1",
+            "d": 148728
+          },
+          {
+            "id": "30xezgodRAxpEf28kkikx3",
+            "a": "Luv Resval",
+            "t": "Les Borgia",
+            "al": "Etoile Noire",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f8703a930521cdb7521738f1",
+            "d": 177531
+          },
+          {
+            "id": "6PGjux3Tn9rAvTwDp17dng",
+            "a": "Zola",
+            "t": "Le sauveur",
+            "al": "Survie",
+            "img": "https://i.scdn.co/image/ab67616d00001e0262f07175768f95e22709892e",
+            "d": 164179
+          },
+          {
+            "id": "6cZOKdgKJfnKPGZ8AvRBEf",
+            "a": "Zola",
+            "t": "Money Train",
+            "al": "Survie",
+            "img": "https://i.scdn.co/image/ab67616d00001e0262f07175768f95e22709892e",
+            "d": 167326
+          },
+          {
+            "id": "0wvKrBlHk1OhpZuNsEkSN9",
+            "a": "HOUDI",
+            "t": "BONUS EFFRAYANT",
+            "al": "LA BÊTE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e5968b186ca0926b5984c574",
+            "d": 121756
+          },
+          {
+            "id": "3bwwIbo3BDWFBZcFjAcSi4",
+            "a": "Luv Resval",
+            "t": "Picsou",
+            "al": "Etoile Noire",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f8703a930521cdb7521738f1",
+            "d": 162075
+          },
+          {
+            "id": "3LFGrzZWXACJM5NN0NzRIW",
+            "a": "La Fève",
+            "t": "LANGUE DES CHÈVRES",
+            "al": "EMPTY THE BIN VOL. 4",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b258b1c4d7510d1b236b0cc2",
+            "d": 170181
+          },
+          {
+            "id": "7I6GKxpq3d8nanrfmAQUCz",
+            "a": "Beendo Z",
+            "t": "Prada",
+            "al": "PROPA",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b5e048acc04bbe9557d2d140",
+            "d": 149188
+          },
+          {
+            "id": "1e5RiOW7VX9ReKNT91FTkW",
+            "a": "Jolagreen23",
+            "t": "JOLAF (feat. La Fève)",
+            "al": "23 JOURS PLUS TARD",
+            "img": "https://i.scdn.co/image/ab67616d00001e025dbc79d210951a7f3d2087d5",
+            "d": 223946
+          },
+          {
+            "id": "5PPmiCbjIMIWNbD1qIooa8",
+            "a": "Kosei",
+            "t": "Overdose",
+            "al": "RAZZIA",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a4716b78f6ba0474f7e492fd",
+            "d": 137476
+          },
+          {
+            "id": "7FiNHDD7zKDFmnHqdX8H1y",
+            "a": "Nae",
+            "t": "EYES CONTACT",
+            "al": "EYES CONTACT",
+            "img": "https://i.scdn.co/image/ab67616d00001e029457e9f3123154d26dc7f0d0",
+            "d": 134545
+          },
+          {
+            "id": "4AhnCnAEpcVDZry8pcY4nP",
+            "a": "COEURCO",
+            "t": "GEEKBAR MANGO",
+            "al": "2016émotif",
+            "img": "https://i.scdn.co/image/ab67616d00001e0215304f9a161ab361d908fc7d",
+            "d": 145466
+          },
+          {
+            "id": "7MfWr5xcEYTKAjB7Dta3DQ",
+            "a": "Rounhaa",
+            "t": "LOVE DEATH ROBOTS",
+            "al": "JAAFAR",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c286086504aeb46e25a2e7a0",
+            "d": 168495
+          },
+          {
+            "id": "7iCQKQWsbpnuoFLmjk8tpc",
+            "a": "Gemroz",
+            "t": "Plus Tard",
+            "al": "Plus Tard",
+            "img": "https://i.scdn.co/image/ab67616d00001e021f08912d133fa4a23ad2c10d",
+            "d": 93496
+          }
+        ]
       },
       {
         "id": "3XdKZCLCjluyhQO7UV8n80",
         "name": "戻ってきてジャロッド ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e020d936691a7d68f970c9e7a8bab67616d00001e02330f8747cb4cd3dfeba4eb68ab67616d00001e029a339eaaa6ba340ba4a78072ab67616d00001e02d14bd40090fa049c60cfde47",
-        "n": 0,
-        "tracks": []
+        "n": 13,
+        "tracks": [
+          {
+            "id": "2JkeLbjmFANt3dc8BkkdSU",
+            "a": "Antent",
+            "t": "Far Away",
+            "al": "Far Away",
+            "img": "https://i.scdn.co/image/ab67616d00001e020d936691a7d68f970c9e7a8b",
+            "d": 112033
+          },
+          {
+            "id": "41acNEhmTK9W0ifrcOQceh",
+            "a": "Mylesxiety",
+            "t": "You will be okay",
+            "al": "You will be okay",
+            "img": "https://i.scdn.co/image/ab67616d00001e029a339eaaa6ba340ba4a78072",
+            "d": 136744
+          },
+          {
+            "id": "4cwny8THnk8bxFUkUnnC2N",
+            "a": "hozuki",
+            "t": "oblivion",
+            "al": "oblivion",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d14bd40090fa049c60cfde47",
+            "d": 146206
+          },
+          {
+            "id": "0ZjLBEnKVKPhoa1tLtdPgB",
+            "a": "my head is empty",
+            "t": "we're all we've got",
+            "al": "nothing is real, part XXI",
+            "img": "https://i.scdn.co/image/ab67616d00001e02330f8747cb4cd3dfeba4eb68",
+            "d": 118656
+          },
+          {
+            "id": "2cEx1clRbBjO6KKF1BPTEc",
+            "a": "deneb",
+            "t": "comeback where i belong",
+            "al": "comeback where i belong",
+            "img": "https://i.scdn.co/image/ab67616d00001e02be083efd8c8296f62481afe9",
+            "d": 101151
+          },
+          {
+            "id": "4aOsP7IdsiPY3S49j5L8hi",
+            "a": "my head is empty",
+            "t": "miserable paradise",
+            "al": "miserable paradise",
+            "img": "https://i.scdn.co/image/ab67616d00001e02631f5d6eebefa4e603881f49",
+            "d": 91029
+          },
+          {
+            "id": "5Xalcu7sSUbt2QKItWY782",
+            "a": "thenian",
+            "t": "river's end",
+            "al": "river's end",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ce00bc3318c626e282bf462f",
+            "d": 214750
+          },
+          {
+            "id": "0vXLs4M0Z9oEuVAzsXf6Rm",
+            "a": "thenian",
+            "t": "eternal",
+            "al": "eternal",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b021153fd17c270b9f7ef260",
+            "d": 224000
+          },
+          {
+            "id": "1BxwzDgYQFdYWsrrpkLPF8",
+            "a": "Saraphina Echoes",
+            "t": "i miss her",
+            "al": "i miss her",
+            "img": "https://i.scdn.co/image/ab67616d00001e0297735c31af8b3098d7039033",
+            "d": 98962
+          },
+          {
+            "id": "1tSKCqJaaiK0cmOBMfPogX",
+            "a": "Willix",
+            "t": "memory_02",
+            "al": "memory_02",
+            "img": "https://i.scdn.co/image/ab67616d00001e02daf39f6fa67fe205460aa5b9",
+            "d": 143169
+          },
+          {
+            "id": "3Dh4Gb2Pbw9yNkRsBDQvkN",
+            "a": "remind me",
+            "t": "far away now",
+            "al": "far away now",
+            "img": "https://i.scdn.co/image/ab67616d00001e029f52e84edcc76d5d02c79b16",
+            "d": 122352
+          },
+          {
+            "id": "2lPUIRI7Id3EesLksotoBB",
+            "a": "Willix",
+            "t": "my little winter (slowed)",
+            "al": "my little winter (slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e022749548bf433e8f382bb1728",
+            "d": 263267
+          },
+          {
+            "id": "5JzZ7rWfx1V1O5tbdEYsbR",
+            "a": "Endless810",
+            "t": "Closer (Deep Slowed)",
+            "al": "Closer (Deep Slowed)",
+            "img": "https://i.scdn.co/image/ab67616d00001e023fcb49bfefe8eed4b55b4c87",
+            "d": 371728
+          }
+        ]
       },
       {
         "id": "3DRkY1ZzrsFr87DAp1D12o",
         "name": "Mes titres Shazam",
         "img": "https://i.scdn.co/image/ab67616d00001e02f665c6f3218650867fbfb55d",
-        "n": 0,
-        "tracks": []
+        "n": 1,
+        "tracks": [
+          {
+            "id": "0ZFQxmNIOj03o7OMaiPcVX",
+            "a": "LUCKI",
+            "t": "Alternative Outro",
+            "al": "Alternative Trap",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f665c6f3218650867fbfb55d",
+            "d": 290063
+          }
+        ]
       },
       {
         "id": "5M0BcT9NIwUm9iNc5o0vg7",
         "name": "waveSound🪁",
         "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84bcecc543d74b5d4ef5d634b0",
-        "n": 0,
-        "tracks": []
+        "n": 27,
+        "tracks": [
+          {
+            "id": "4njWL2Grrko35G8fK36Z93",
+            "a": "MISOGI",
+            "t": "Clairvoyant",
+            "al": "Clairvoyant",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a22214e983f84e29da6621eb",
+            "d": 256615
+          },
+          {
+            "id": "0sf08ejiyPaY9vcIzuTonK",
+            "a": "Home",
+            "t": "Resonance",
+            "al": "Resonance",
+            "img": "https://i.scdn.co/image/ab67616d00001e021a4241436ede05aecdf3371e",
+            "d": 212903
+          },
+          {
+            "id": "4xF4ZBGPZKxECeDFrqSAG4",
+            "a": "Øneheart",
+            "t": "snowfall",
+            "al": "snowfall",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ed50c8fe9503fd8d73d82f9f",
+            "d": 124065
+          },
+          {
+            "id": "4wHkfOTO5XpTrVn1bHxR18",
+            "a": "DVRST",
+            "t": "Dream Space",
+            "al": "Dream Space",
+            "img": "https://i.scdn.co/image/ab67616d00001e022b34c85713d5555e7db88cb4",
+            "d": 171466
+          },
+          {
+            "id": "02oUvHd9QhVUO4YYb7t9JM",
+            "a": "INTERWORLD",
+            "t": "METAMORPHOSIS - Slowed + Reverb",
+            "al": "METAMORPHOSIS (Slowed + Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02841e18c8db404401967bb429",
+            "d": 172219
+          },
+          {
+            "id": "0qqRNnwh86N1XBV94GVgQN",
+            "a": "FrankJavCee",
+            "t": "SimpsonWave1995",
+            "al": "FrankJavCee Collection, Vol. 1, Pt. II",
+            "img": "https://i.scdn.co/image/ab67616d00001e029eb3c3b18536522601ca8731",
+            "d": 142602
+          },
+          {
+            "id": "76jvDw4SkNvBFJCXfsqSV6",
+            "a": "Hotel Pools",
+            "t": "Horizon",
+            "al": "Fall",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d684cb8d0d0c358973474b3d",
+            "d": 166588
+          },
+          {
+            "id": "2cSdAkzAf2T4j4aLvx4LLz",
+            "a": "Disco Lines",
+            "t": "Baby Girl",
+            "al": "Baby Girl",
+            "img": "https://i.scdn.co/image/ab67616d00001e027b0cbc69fe31ee3bc72c0c6a",
+            "d": 111074
+          },
+          {
+            "id": "1nF4zPk2OAofqzTP75xdsT",
+            "a": "l y n x",
+            "t": "with you",
+            "al": "with you",
+            "img": "https://i.scdn.co/image/ab67616d00001e025bf033319073e710b94ab5f4",
+            "d": 144000
+          },
+          {
+            "id": "2ksyzVfU0WJoBpu8otr4pz",
+            "a": "INTERWORLD",
+            "t": "METAMORPHOSIS",
+            "al": "METAMORPHOSIS",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b852a616ae3a49a1f6b0f16e",
+            "d": 142839
+          },
+          {
+            "id": "2zG8L9QM7FnlKkLQYirIxh",
+            "a": "Mo Beats",
+            "t": "Righteous",
+            "al": "Righteous",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a2fcc0e3c3a094f5b37b3321",
+            "d": 163910
+          },
+          {
+            "id": "72qSU1mTkBpwokctNf6KNv",
+            "a": "noturgf",
+            "t": "Resonance - Slowed & Reverb",
+            "al": "Resonance (Slowed & Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a16abf0dad97fd3f1ef06ebc",
+            "d": 318169
+          },
+          {
+            "id": "2uaZ7mvmbNAHRqXgOQ7DsC",
+            "a": "LLusion",
+            "t": "Meh (Banakula)",
+            "al": "Banakula @ Meh (Original)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02396fc2b5db7810f717de62e7",
+            "d": 89900
+          },
+          {
+            "id": "2L52NkXrarZ4kxCCQ5B3r4",
+            "a": "Hotel Pools",
+            "t": "Nightshade",
+            "al": "Nightshade",
+            "img": "https://i.scdn.co/image/ab67616d00001e0265c43b2498302f02b568dd77",
+            "d": 208695
+          },
+          {
+            "id": "0aswWa6WvtPPCNSDTneSay",
+            "a": "LLusion",
+            "t": "Meh (Banakula) - Slowed",
+            "al": "Banakula @ Meh (Original)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02396fc2b5db7810f717de62e7",
+            "d": 106867
+          },
+          {
+            "id": "1Zz00tnUReSpvswEgC29D7",
+            "a": "A.L.I.S.O.N",
+            "t": "Passenger",
+            "al": "Space Station",
+            "img": "https://i.scdn.co/image/ab67616d00001e0202d257b8ed2aebcefb110a25",
+            "d": 259462
+          },
+          {
+            "id": "0cdhEOHPO1unKhef9RRvZ1",
+            "a": "ghostlycheeks",
+            "t": "Let Go - Slowed To Perfection",
+            "al": "Let Go (Slowed To Perfection)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0226a8a68e39d933c69ab0c6a4",
+            "d": 210000
+          },
+          {
+            "id": "549jMl2ucEAENN44VPFb5v",
+            "a": "ciaffa.mp3",
+            "t": "Resonance, sped up + reversed",
+            "al": "Resonance, sped up + reversed",
+            "img": "https://i.scdn.co/image/ab67616d00001e023162ddccbdd89b055bf0802c",
+            "d": 106137
+          },
+          {
+            "id": "4h3K5he5ItFqJB1MVHMKJV",
+            "a": "Willix",
+            "t": "Metadata",
+            "al": "Metadata",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e00794ad25cff82fb773ed17",
+            "d": 108518
+          },
+          {
+            "id": "2kNmRkCF76KljDNfFgcTfo",
+            "a": "JOIE GREY",
+            "t": "Untitled - Slowed & Reverb",
+            "al": "Untitled",
+            "img": "https://i.scdn.co/image/ab67616d00001e0234ea134effd24d7b008aed3a",
+            "d": 222840
+          },
+          {
+            "id": "2mOKreNkWfAzBUEkJxs7S7",
+            "a": "Unjaps",
+            "t": "Resonance x Genesis x Not Allowed",
+            "al": "Resonance x Genesis x Not Allowed",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d5cbebcf02a0f1c833356b37",
+            "d": 235043
+          },
+          {
+            "id": "5XtsfMFmpM401S6dbVaOQw",
+            "a": "NBSPLV",
+            "t": "The Lost Soul Down - Slowed & Reverb",
+            "al": "The Lost Soul Down (Slowed & Reverb)",
+            "img": "https://i.scdn.co/image/ab67616d00001e029d4a4d1d3df825f282f48c59",
+            "d": 241111
+          },
+          {
+            "id": "1VLlxxQ6bH0cNa12o5VhBq",
+            "a": "dinuwar",
+            "t": "Never Knew Her Name",
+            "al": "Never Knew Her Name",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a13246b6aad2f3b286a37a1e",
+            "d": 131295
+          },
+          {
+            "id": "6jvfh0I4rJvrEW4P4YrZFY",
+            "a": "Willix",
+            "t": "Miami 1984",
+            "al": "Miami 1984",
+            "img": "https://i.scdn.co/image/ab67616d00001e0279061d6ca81ad190ee29f32f",
+            "d": 234665
+          },
+          {
+            "id": "521GGfFjVFjW1nF903905L",
+            "a": "hamzati",
+            "t": "Never Knew Her Name - Looped",
+            "al": "Never Knew Her Name (Deleted) [Looped]",
+            "img": "https://i.scdn.co/image/ab67616d00001e024d36aadbd94c3536eb3b9f56",
+            "d": 134673
+          },
+          {
+            "id": "5Sz28eZicqSUkbw3zqw7SU",
+            "a": "mikeeysmind",
+            "t": "Molly - Slowed + Reverb",
+            "al": "Molly",
+            "img": "https://i.scdn.co/image/ab67616d00001e023052f829fbf911fadeb9e785",
+            "d": 163913
+          },
+          {
+            "id": "42FQ6SWMnzb6QAVEuTBTiO",
+            "a": "mikeeysmind",
+            "t": "Resonance x Genesis x Not allowed - Slowed",
+            "al": "Resonance x Genesis x Not allowed",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f6bda9e64ed0ee73bbff71da",
+            "d": 293407
+          }
+        ]
       }
     ]
   }
