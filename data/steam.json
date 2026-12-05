@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796477384,
+  "generated_at": 1796477748,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -41123,6 +41123,54 @@
     ],
     "playlists": [
       {
+        "id": "3kbzm9g3pUzCR3c8sxM6zL",
+        "name": "carefree",
+        "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
+        "n": 5,
+        "tracks": [
+          {
+            "id": "6mLmGeq3SQqoVErnCDIzzj",
+            "a": "АДЛИН",
+            "t": "Иней (Speed Up)",
+            "al": "Иней",
+            "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
+            "d": 119206
+          },
+          {
+            "id": "4sxVOhysVI1Axe7HOurbbs",
+            "a": "АДЛИН",
+            "t": "Иней (Super Slowed)",
+            "al": "Иней",
+            "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
+            "d": 149968
+          },
+          {
+            "id": "0A5lVfze9ToK6fUe7kAGHy",
+            "a": "АДЛИН",
+            "t": "Иней",
+            "al": "Иней",
+            "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
+            "d": 133636
+          },
+          {
+            "id": "6kXzrO543706djEOntBSh9",
+            "a": "Nikitata",
+            "t": "РАЗ ЛЮБИ",
+            "al": "РАЗ ЛЮБИ",
+            "img": "https://i.scdn.co/image/ab67616d00001e0237589a024ac5d8a4d4403c7e",
+            "d": 146557
+          },
+          {
+            "id": "7hybMCISjxWbl6YusifGZE",
+            "a": "Vyrum Foster",
+            "t": "m cai d afuera",
+            "al": "m cai d afuera",
+            "img": "https://i.scdn.co/image/ab67616d00001e024948d3e945b1be5ff9547c6e",
+            "d": 111716
+          }
+        ]
+      },
+      {
         "id": "3ZEUJyremPiuibxYwQ7F9c",
         "name": "be kind",
         "img": "https://i.scdn.co/image/ab67616d00001e029e1466e4e4b559227cc5b689",
@@ -41141,8 +41189,8 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
-        "n": 10,
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "n": 11,
         "tracks": [
           {
             "id": "5kXIyjUqRZFAKtvqNI9zJR",
@@ -41223,6 +41271,14 @@
             "al": "MAZKO",
             "img": "https://i.scdn.co/image/ab67616d00001e0252ee7cdba039596030ee8ab2",
             "d": 84980
+          },
+          {
+            "id": "2qjQ40vdnsWsCo3JCiZ4q6",
+            "a": "krush",
+            "t": "Death Is No More - Slowed",
+            "al": "Death Is No More",
+            "img": "https://i.scdn.co/image/ab67616d00001e0211af847e96301cf6667fba54",
+            "d": 189403
           }
         ]
       },
@@ -41230,7 +41286,7 @@
         "id": "5O2vXfir3Re20pKvSLG7kp",
         "name": "Vibing",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e021ceb35636eb66fb8115a3443ab67616d00001e0221f6a230468bfa62efe65ff0ab67616d00001e022d38f415aab015135c802947ab67616d00001e02935cb2dc7b7875fd015fd3c0",
-        "n": 20,
+        "n": 24,
         "tracks": [
           {
             "id": "09xhawlPUifhftf8zuie7w",
@@ -41391,6 +41447,38 @@
             "al": "SPRING",
             "img": "https://i.scdn.co/image/ab67616d00001e02e713ba5ded23559bd19de9e9",
             "d": 158024
+          },
+          {
+            "id": "4WhC725Xas40LVGIl03wDs",
+            "a": "Mikeysem",
+            "t": "Sport",
+            "al": "Sport",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b9157fcf70f9c29f1cbf123e",
+            "d": 222830
+          },
+          {
+            "id": "7CIERzyqIwLVKGp00YbHRO",
+            "a": "PinkPantheress",
+            "t": "Pain",
+            "al": "Pain",
+            "img": "https://i.scdn.co/image/ab67616d00001e0228976d0c0940104dbb85ce09",
+            "d": 98544
+          },
+          {
+            "id": "40OUHVIdAecDoSjGkzzyGb",
+            "a": "Kaël",
+            "t": "Bonsoir Madame",
+            "al": "Bonsoir Madame",
+            "img": "https://i.scdn.co/image/ab67616d00001e0292b8433360966f64eef20046",
+            "d": 146328
+          },
+          {
+            "id": "5RqFxqgj8HsvU98ZNW0Z16",
+            "a": "K Suave",
+            "t": "2:32 am",
+            "al": "Thot Slayer 2 Deluxe",
+            "img": "https://i.scdn.co/image/ab67616d00001e025d4030696a63d9ee050ebb5b",
+            "d": 219428
           }
         ]
       },
@@ -41446,7 +41534,7 @@
         "id": "5cucxKD9eZmgK5a3wW2hCk",
         "name": "House like",
         "img": "https://i.scdn.co/image/ab67616d00001e028d084bda59b228e4c4cadd90",
-        "n": 2,
+        "n": 3,
         "tracks": [
           {
             "id": "1QWb95yxLb5cud9kTiE78t",
@@ -41463,6 +41551,14 @@
             "al": "U Weren't Here I Really Miss You",
             "img": "https://i.scdn.co/image/ab67616d00001e025e2d556b8d172a10ae34147e",
             "d": 160194
+          },
+          {
+            "id": "7k5tAo1fAZnJdkdKjzmvwr",
+            "a": "lucidbeatz",
+            "t": "you & i",
+            "al": "you & i",
+            "img": "https://i.scdn.co/image/ab67616d00001e0255df2a167c69e753e7e0ea18",
+            "d": 145889
           }
         ]
       },
@@ -41517,8 +41613,8 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
-        "n": 40,
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "n": 41,
         "tracks": [
           {
             "id": "4njWL2Grrko35G8fK36Z93",
@@ -41839,13 +41935,21 @@
             "al": "minecraft - volume alpha (nostalgic)",
             "img": "https://i.scdn.co/image/ab67616d00001e02b8c299996c60c9cd5e268467",
             "d": 149078
+          },
+          {
+            "id": "4XpJxc4YfVvbJY69shxi1y",
+            "a": "SHAMMY",
+            "t": "Koi Pond",
+            "al": "Koi Pond",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aaeb27f0f6b65664bb39cd53",
+            "d": 169193
           }
         ]
       },
       {
         "id": "4qIGuehUJvXF1Lybh6y2Mz",
         "name": "alibi",
-        "img": "https://mosaic.scdn.co/640/ab67616d00001e0237589a024ac5d8a4d4403c7eab67616d00001e024948d3e945b1be5ff9547c6eab67616d00001e025e2ae76d1043b29297b012abab67616d00001e02e1761695fe96a8698651ee75",
+        "img": "https://mosaic.scdn.co/640/ab67616d00001e02173253b184f1cd1435299d1fab67616d00001e0229a04a57e8d08783afd49e8dab67616d00001e0255df2a167c69e753e7e0ea18ab67616d00001e02770a25d3de105d4693ab3620",
         "n": 300,
         "tracks": [
           {
@@ -41863,214 +41967,6 @@
             "al": "Lowmid",
             "img": "https://i.scdn.co/image/ab67616d00001e0270802a706aa877205de1df41",
             "d": 122697
-          },
-          {
-            "id": "6t7gRJZjDjRY81MLBihbmh",
-            "a": "Luther",
-            "t": "LE SANG",
-            "al": "GARÇON",
-            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
-            "d": 169234
-          },
-          {
-            "id": "6mLmGeq3SQqoVErnCDIzzj",
-            "a": "АДЛИН",
-            "t": "Иней (Speed Up)",
-            "al": "Иней",
-            "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
-            "d": 119206
-          },
-          {
-            "id": "4sxVOhysVI1Axe7HOurbbs",
-            "a": "АДЛИН",
-            "t": "Иней (Super Slowed)",
-            "al": "Иней",
-            "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
-            "d": 149968
-          },
-          {
-            "id": "0A5lVfze9ToK6fUe7kAGHy",
-            "a": "АДЛИН",
-            "t": "Иней",
-            "al": "Иней",
-            "img": "https://i.scdn.co/image/ab67616d00001e025e2ae76d1043b29297b012ab",
-            "d": 133636
-          },
-          {
-            "id": "6kXzrO543706djEOntBSh9",
-            "a": "Nikitata",
-            "t": "РАЗ ЛЮБИ",
-            "al": "РАЗ ЛЮБИ",
-            "img": "https://i.scdn.co/image/ab67616d00001e0237589a024ac5d8a4d4403c7e",
-            "d": 146557
-          },
-          {
-            "id": "7hybMCISjxWbl6YusifGZE",
-            "a": "Vyrum Foster",
-            "t": "m cai d afuera",
-            "al": "m cai d afuera",
-            "img": "https://i.scdn.co/image/ab67616d00001e024948d3e945b1be5ff9547c6e",
-            "d": 111716
-          },
-          {
-            "id": "4WhC725Xas40LVGIl03wDs",
-            "a": "Mikeysem",
-            "t": "Sport",
-            "al": "Sport",
-            "img": "https://i.scdn.co/image/ab67616d00001e02b9157fcf70f9c29f1cbf123e",
-            "d": 222830
-          },
-          {
-            "id": "4l2mk2vwThnlnOdJEzQclY",
-            "a": "Kalash Criminel",
-            "t": "ENCORE LES PROBLÈMES",
-            "al": "ENCORE LES PROBLÈMES",
-            "img": "https://i.scdn.co/image/ab67616d00001e02cf7384c9930d4cf706207b26",
-            "d": 184404
-          },
-          {
-            "id": "7CIERzyqIwLVKGp00YbHRO",
-            "a": "PinkPantheress",
-            "t": "Pain",
-            "al": "Pain",
-            "img": "https://i.scdn.co/image/ab67616d00001e0228976d0c0940104dbb85ce09",
-            "d": 98544
-          },
-          {
-            "id": "1RBbulGkrpTYB7EMMaRirv",
-            "a": "Kalash Criminel",
-            "t": "AVERTISSEMENT DE BAVARDAGE",
-            "al": "BON COURAGE",
-            "img": "https://i.scdn.co/image/ab67616d00001e028aec9d014ab636732bcd799f",
-            "d": 174448
-          },
-          {
-            "id": "1Zb6CnZ5k3EYOZwP7iGUT1",
-            "a": "Kalash Criminel",
-            "t": "T'ES PAS D'LA FAMILLE",
-            "al": "BON COURAGE",
-            "img": "https://i.scdn.co/image/ab67616d00001e028aec9d014ab636732bcd799f",
-            "d": 201904
-          },
-          {
-            "id": "2MlOFHc3MfkTIRVGGCM4HL",
-            "a": "Jakob Ahlbom",
-            "t": "Ether",
-            "al": "Ether",
-            "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408",
-            "d": 189040
-          },
-          {
-            "id": "5YrQI4K59HhRSwToj0toW4",
-            "a": "Kerchak",
-            "t": "Ferrero (feat. Gambi)",
-            "al": "Saison 2",
-            "img": "https://i.scdn.co/image/ab67616d00001e025a5e7a76693dec2ea592798f",
-            "d": 141893
-          },
-          {
-            "id": "2qjQ40vdnsWsCo3JCiZ4q6",
-            "a": "krush",
-            "t": "Death Is No More - Slowed",
-            "al": "Death Is No More",
-            "img": "https://i.scdn.co/image/ab67616d00001e0211af847e96301cf6667fba54",
-            "d": 189403
-          },
-          {
-            "id": "7ffl6rwOxt5nmJuXXI2qhG",
-            "a": "dj gummy bear",
-            "t": "I Know I Failed You",
-            "al": "I Know I Failed You",
-            "img": "https://i.scdn.co/image/ab67616d00001e02e5bf4648287efd90ec977bf3",
-            "d": 292800
-          },
-          {
-            "id": "6Nle9hKrkL1wQpwNfEkxjh",
-            "a": "Frank Ocean",
-            "t": "Chanel",
-            "al": "Chanel",
-            "img": "https://i.scdn.co/image/ab67616d00001e02a0b780c23fc3c19bd412b234",
-            "d": 210285
-          },
-          {
-            "id": "7fylxHRzBHyobjN3ATcD42",
-            "a": "Peezy",
-            "t": "Cruise",
-            "al": "ONLY BUILT 4 DIAMOND LINKS",
-            "img": "https://i.scdn.co/image/ab67616d00001e02753712ec1ae69a2c0eb8ff35",
-            "d": 168649
-          },
-          {
-            "id": "2kCrdfsm7Ejx3Y6TRgN8IA",
-            "a": "Luv Resval",
-            "t": "Thor (feat. Diddi Trix)",
-            "al": "Thor (feat. Diddi Trix)",
-            "img": "https://i.scdn.co/image/ab67616d00001e02fc84845fc76ebad70d0e7a18",
-            "d": 172826
-          },
-          {
-            "id": "4XpJxc4YfVvbJY69shxi1y",
-            "a": "SHAMMY",
-            "t": "Koi Pond",
-            "al": "Koi Pond",
-            "img": "https://i.scdn.co/image/ab67616d00001e02aaeb27f0f6b65664bb39cd53",
-            "d": 169193
-          },
-          {
-            "id": "4gYIYShPz6RecXVTHElByD",
-            "a": "A$AP ANT",
-            "t": "Tekken Tag",
-            "al": "Lil Black Jean Jacket 2 (Ruby Edition)",
-            "img": "https://i.scdn.co/image/ab67616d00001e02cfc12d66f926e95fe8dc7f29",
-            "d": 113592
-          },
-          {
-            "id": "3h5ku4XTdsAytU9m1Kypqh",
-            "a": "Bonjr",
-            "t": "and for a brief moment, we were—",
-            "al": "and for a brief moment, we were—",
-            "img": "https://i.scdn.co/image/ab67616d00001e02f08a844a7caafdc2531ca602",
-            "d": 149760
-          },
-          {
-            "id": "1OJxI8lIWRqBvouJxW1nzN",
-            "a": "C418",
-            "t": "Subwoofer Lullaby",
-            "al": "Minecraft - Volume Alpha",
-            "img": "https://i.scdn.co/image/ab67616d00001e02aaeb5c9fb6131977995b7f0e",
-            "d": 208562
-          },
-          {
-            "id": "3Z8v6V6tfW8TqhgVuVLtWW",
-            "a": "Austin.",
-            "t": "K7",
-            "al": "K7",
-            "img": "https://i.scdn.co/image/ab67616d00001e02510a712539655c64018ee5b9",
-            "d": 212571
-          },
-          {
-            "id": "68gzf3AleOyt4NlKwpV0MY",
-            "a": "Kyle Dixon & Michael Stein",
-            "t": "Kids",
-            "al": "Stranger Things, Vol. 1 (A Netflix Original Series Soundtrack)",
-            "img": "https://i.scdn.co/image/ab67616d00001e023fbdbf37626f8bee2abe8a39",
-            "d": 158000
-          },
-          {
-            "id": "40OUHVIdAecDoSjGkzzyGb",
-            "a": "Kaël",
-            "t": "Bonsoir Madame",
-            "al": "Bonsoir Madame",
-            "img": "https://i.scdn.co/image/ab67616d00001e0292b8433360966f64eef20046",
-            "d": 146328
-          },
-          {
-            "id": "5RqFxqgj8HsvU98ZNW0Z16",
-            "a": "K Suave",
-            "t": "2:32 am",
-            "al": "Thot Slayer 2 Deluxe",
-            "img": "https://i.scdn.co/image/ab67616d00001e025d4030696a63d9ee050ebb5b",
-            "d": 219428
           },
           {
             "id": "7k5tAo1fAZnJdkdKjzmvwr",
@@ -44247,6 +44143,214 @@
             "al": "Dreamscape",
             "img": "https://i.scdn.co/image/ab67616d00001e029951ad4d57d35371195d42b2",
             "d": 65142
+          },
+          {
+            "id": "5jjZikDrEd0by1o7V3fO4y",
+            "a": "Royal & the Serpent",
+            "t": "overwhelmed",
+            "al": "Overwhelmed",
+            "img": "https://i.scdn.co/image/ab67616d00001e02779861c2d3ea29bd3d5b6161",
+            "d": 159293
+          },
+          {
+            "id": "3hySeWiuSYBnF3dItYG82i",
+            "a": "Boostee",
+            "t": "Pop Corn",
+            "al": "Bluesky",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e8503e6d356f7d5311261397",
+            "d": 183280
+          },
+          {
+            "id": "0oxYB9GoOIDrdzniNdKC44",
+            "a": "Slowdive",
+            "t": "When the Sun Hits",
+            "al": "Souvlaki",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f6e31941d10e4819d290af41",
+            "d": 285906
+          },
+          {
+            "id": "4CXKO1MtmMVOr5JHV1IemA",
+            "a": "Slayeur Slace",
+            "t": "CASTLE BRAVO",
+            "al": "PROJET SANG BOUILLANT",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cd8cdc0b79fa3cbde813e824",
+            "d": 140281
+          },
+          {
+            "id": "3KzATjMuGKO2vrXFrunrcv",
+            "a": "SLANDER",
+            "t": "Potions - Mazare Remix",
+            "al": "Potions (Mazare Remix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b4fb4cea2d82dbe610ea26a1",
+            "d": 215454
+          },
+          {
+            "id": "4wH4dJgrsxONID6KS2tDQM",
+            "a": "Nelly Furtado",
+            "t": "Maneater",
+            "al": "Loose",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a6f439c8957170652f9410e2",
+            "d": 258893
+          },
+          {
+            "id": "7nDFTHHwfe32a8qdp9XqPy",
+            "a": "Noah Kahan",
+            "t": "False Confidence",
+            "al": "Busyhead",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a82b6363eb1895f2e9aae530",
+            "d": 223400
+          },
+          {
+            "id": "6B1AbagW1UULiUPtOhNf32",
+            "a": "Blaze n Vill",
+            "t": "Heroes",
+            "al": "The Lego Ninjago Movie (Original Motion Picture Soundtrack)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02270528ae1f41b12f3536185d",
+            "d": 206346
+          },
+          {
+            "id": "0FpTIiUKTVI2VRfZMxXYJk",
+            "a": "The Fold",
+            "t": "LEGO NINJAGO - THE GHOST WHIP - Remix by Krügersound",
+            "al": "LEGO NINJAGO - THE GHOST WHIP (remix by Krügersound)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02340227a6b331b389d2f25b16",
+            "d": 227538
+          },
+          {
+            "id": "3K8Iec6qaIpcVgyWs0hOYq",
+            "a": "Gazo",
+            "t": "TCHIN 2X",
+            "al": "DRILL FR",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f696625dffd9914c6bb44292",
+            "d": 223561
+          },
+          {
+            "id": "1ZZsrabE9iRenoiinrbsjb",
+            "a": "Luc Slothouwer",
+            "t": "resonance reverie",
+            "al": "resonance reverie",
+            "img": "https://i.scdn.co/image/ab67616d00001e02859860f7aefb37a313adf53f",
+            "d": 150229
+          },
+          {
+            "id": "3K8lY9UZKNeQJ6GzPJd6cV",
+            "a": "Cromka1",
+            "t": "Death Is No More - TikTok Remix",
+            "al": "Death Is No More (TikTok Remix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02647de9a644224e8ec8e6e7af",
+            "d": 189117
+          },
+          {
+            "id": "5XXAkqaDUHTVyBCuVBzCWF",
+            "a": "mikeeysmind",
+            "t": "VVV",
+            "al": "VVV",
+            "img": "https://i.scdn.co/image/ab67616d00001e026da6183c5d6b8e757f2885a2",
+            "d": 227612
+          },
+          {
+            "id": "7vPHiwgCOAjSBRjAirbMvS",
+            "a": "Cocteau Twins",
+            "t": "Sea, Swallow Me",
+            "al": "The Moon and the Melodies",
+            "img": "https://i.scdn.co/image/ab67616d00001e022bace4cf1388fa974fcdc14c",
+            "d": 189040
+          },
+          {
+            "id": "6weBb1pjXXZ6q1vsVPd7z1",
+            "a": "Nelsoshi",
+            "t": "Busta",
+            "al": "Downshift",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b33e3dd12cb4e85089c0c6a0",
+            "d": 251843
+          },
+          {
+            "id": "5Sz28eZicqSUkbw3zqw7SU",
+            "a": "mikeeysmind",
+            "t": "Molly - Slowed + Reverb",
+            "al": "Molly",
+            "img": "https://i.scdn.co/image/ab67616d00001e023052f829fbf911fadeb9e785",
+            "d": 163913
+          },
+          {
+            "id": "6OfdYicqb81dajVyhd8Lcq",
+            "a": "Immoral Freak",
+            "t": "Emptiness",
+            "al": "Emptiness",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aabbdbf63ea2becf65f9a111",
+            "d": 117297
+          },
+          {
+            "id": "3HlqOKYnN3YVyidIpwDgyV",
+            "a": "DWLLRS",
+            "t": "This Heaven's Tall",
+            "al": "This Heaven's Tall",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e707ed4ef96881b259305035",
+            "d": 214915
+          },
+          {
+            "id": "5fqjfiMOFapIb8uFcxBStH",
+            "a": "C418",
+            "t": "Mice on Venus",
+            "al": "Minecraft - Volume Alpha",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aaeb5c9fb6131977995b7f0e",
+            "d": 281500
+          },
+          {
+            "id": "3g8fOJW5ZX1ORboYc9pcJ1",
+            "a": "223 Jam",
+            "t": "Rockstar Status",
+            "al": "N2 THE REALM",
+            "img": "https://i.scdn.co/image/ab67616d00001e024a9279d88c2ea6d678b5a037",
+            "d": 180864
+          },
+          {
+            "id": "28cXE0VifdhEXyyvMaJpsI",
+            "a": "Purrple Cat",
+            "t": "Wanderlust",
+            "al": "Tranquil Trails",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b36860889c11d9e6f9a9176e",
+            "d": 184312
+          },
+          {
+            "id": "4wmIX7t9IVHHiGZqEzEcoY",
+            "a": "snafu",
+            "t": "✿‧̥°̩̥˚̩̩̥͙°̩̥‧̥·̊‧̥°̩̥‧̥·̊✿°̩̥‧̥‧̥ ‧̥˚̩̩̥͙·‧̥·̊‧̥✿‧̥°̩̥˚̩̩̥͙°̩̥‧̥·̊˚̩̩̥͙°̩̥‧̥✿·̊·̊‧̥··̊‧̥°̩̥✿˚̩̩̥͙·",
+            "al": "✿‧̥°̩̥˚̩̩̥͙°̩̥‧̥·̊‧̥°̩̥‧̥·̊✿°̩̥‧̥‧̥ ‧̥˚̩̩̥͙·‧̥·̊‧̥✿‧̥°̩̥˚̩̩̥͙°̩̥‧̥·̊˚̩̩̥͙°̩̥‧̥✿·̊·̊‧̥··̊‧̥°̩̥✿˚̩̩̥͙·",
+            "img": "https://i.scdn.co/image/ab67616d00001e02638a353a5545ac6544f01630",
+            "d": 176030
+          },
+          {
+            "id": "0GuSAoQ8qoUehpTxFhJpEd",
+            "a": "Favé",
+            "t": "DERNIERE CHANCE",
+            "al": "IL LE FALLAIT",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bed20ca2a508148c3f8cffd8",
+            "d": 226666
+          },
+          {
+            "id": "0gZQUM9iyApI7Xdxw5dCp9",
+            "a": "Kordhell",
+            "t": "MURDER WAS THE CASE THAT THEY GAVE ME",
+            "al": "A MILLION WAYS TO MURDER",
+            "img": "https://i.scdn.co/image/ab67616d00001e02490cc9e1da51740ebb549b4b",
+            "d": 144795
+          },
+          {
+            "id": "2SXG2Vmtn4S1lsbQkuWKBS",
+            "a": "TV Girl",
+            "t": "Talk to Strangers",
+            "al": "French Exit",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1bc1af856b42dd7fdba9f84",
+            "d": 177693
+          },
+          {
+            "id": "76INB0muX53JLR1AEpdXls",
+            "a": "grayera",
+            "t": "DustyRoad",
+            "al": "WITHERED",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c45f06609e6da7a9971ba2cc",
+            "d": 116870
           }
         ]
       },
@@ -44254,7 +44358,7 @@
         "id": "6BY4BPPhQg4qNZpFztvpRS",
         "name": "🔆FREE💤 ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e024a41ed550aa0d6566e43b3f2ab67616d00001e02af10dd64654c62eb04f10018ab67616d00001e02ea31069f4465e9c70cb83840ab67616d00001e02ed50c8fe9503fd8d73d82f9f",
-        "n": 18,
+        "n": 20,
         "tracks": [
           {
             "id": "0X4YYZtZcvqNqYIpMd93IT",
@@ -44399,6 +44503,22 @@
             "al": "a way out",
             "img": "https://i.scdn.co/image/ab67616d00001e0240ecf477593d753e81506368",
             "d": 135418
+          },
+          {
+            "id": "2MlOFHc3MfkTIRVGGCM4HL",
+            "a": "Jakob Ahlbom",
+            "t": "Ether",
+            "al": "Ether",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408",
+            "d": 189040
+          },
+          {
+            "id": "1OJxI8lIWRqBvouJxW1nzN",
+            "a": "C418",
+            "t": "Subwoofer Lullaby",
+            "al": "Minecraft - Volume Alpha",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aaeb5c9fb6131977995b7f0e",
+            "d": 208562
           }
         ]
       },
@@ -44406,7 +44526,7 @@
         "id": "3nOhnC4uyuGgOwWEyAUY8b",
         "name": "Ryth",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e0218238d9729b1ce64f33bea27ab67616d00001e02644765f0867e5ba243ff9fb6ab67616d00001e02d94d8257e952f96f74823cfaab67616d00001e02f612c3e18ac2f5af57a52128",
-        "n": 10,
+        "n": 11,
         "tracks": [
           {
             "id": "1Jf70cWtoyZxOJnotryPod",
@@ -44487,6 +44607,14 @@
             "al": "Tout y est",
             "img": "https://i.scdn.co/image/ab67616d00001e0213d3f8937e920e11fae0e4a4",
             "d": 167226
+          },
+          {
+            "id": "5YrQI4K59HhRSwToj0toW4",
+            "a": "Kerchak",
+            "t": "Ferrero (feat. Gambi)",
+            "al": "Saison 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e025a5e7a76693dec2ea592798f",
+            "d": 141893
           }
         ]
       },
@@ -44494,7 +44622,7 @@
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
         "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
-        "n": 138,
+        "n": 145,
         "tracks": [
           {
             "id": "1hh4I80Aw00tYrSbkA4Mf7",
@@ -45599,6 +45727,62 @@
             "al": "Ariane",
             "img": "https://i.scdn.co/image/ab67616d00001e023ad276259dfaa6b35f7b5650",
             "d": 150857
+          },
+          {
+            "id": "4WhC725Xas40LVGIl03wDs",
+            "a": "Mikeysem",
+            "t": "Sport",
+            "al": "Sport",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b9157fcf70f9c29f1cbf123e",
+            "d": 222830
+          },
+          {
+            "id": "4l2mk2vwThnlnOdJEzQclY",
+            "a": "Kalash Criminel",
+            "t": "ENCORE LES PROBLÈMES",
+            "al": "ENCORE LES PROBLÈMES",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cf7384c9930d4cf706207b26",
+            "d": 184404
+          },
+          {
+            "id": "1RBbulGkrpTYB7EMMaRirv",
+            "a": "Kalash Criminel",
+            "t": "AVERTISSEMENT DE BAVARDAGE",
+            "al": "BON COURAGE",
+            "img": "https://i.scdn.co/image/ab67616d00001e028aec9d014ab636732bcd799f",
+            "d": 174448
+          },
+          {
+            "id": "1Zb6CnZ5k3EYOZwP7iGUT1",
+            "a": "Kalash Criminel",
+            "t": "T'ES PAS D'LA FAMILLE",
+            "al": "BON COURAGE",
+            "img": "https://i.scdn.co/image/ab67616d00001e028aec9d014ab636732bcd799f",
+            "d": 201904
+          },
+          {
+            "id": "5YrQI4K59HhRSwToj0toW4",
+            "a": "Kerchak",
+            "t": "Ferrero (feat. Gambi)",
+            "al": "Saison 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e025a5e7a76693dec2ea592798f",
+            "d": 141893
+          },
+          {
+            "id": "2kCrdfsm7Ejx3Y6TRgN8IA",
+            "a": "Luv Resval",
+            "t": "Thor (feat. Diddi Trix)",
+            "al": "Thor (feat. Diddi Trix)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fc84845fc76ebad70d0e7a18",
+            "d": 172826
+          },
+          {
+            "id": "40OUHVIdAecDoSjGkzzyGb",
+            "a": "Kaël",
+            "t": "Bonsoir Madame",
+            "al": "Bonsoir Madame",
+            "img": "https://i.scdn.co/image/ab67616d00001e0292b8433360966f64eef20046",
+            "d": 146328
           }
         ]
       },
@@ -46017,14 +46201,6 @@
             "d": 328773
           },
           {
-            "id": "7hybMCISjxWbl6YusifGZE",
-            "a": "Vyrum Foster",
-            "t": "m cai d afuera",
-            "al": "m cai d afuera",
-            "img": "https://i.scdn.co/image/ab67616d00001e024948d3e945b1be5ff9547c6e",
-            "d": 111716
-          },
-          {
             "id": "1IPHnu3hVkawJMzkP97tcm",
             "a": "akiaura",
             "t": "Sleepwalker",
@@ -46257,44 +46433,12 @@
             "d": 253834
           },
           {
-            "id": "61iJknbAXSuBflDz3vSQ0b",
-            "a": "Cult Member",
-            "t": "U Weren't Here I Really Miss You",
-            "al": "U Weren't Here I Really Miss You",
-            "img": "https://i.scdn.co/image/ab67616d00001e025e2d556b8d172a10ae34147e",
-            "d": 160194
-          },
-          {
-            "id": "5H7JrQsT47tMwNFiPLSnEi",
-            "a": "ONEFOUR",
-            "t": "Spinnin (feat. Nemzzz) - Segway Remix",
-            "al": "SPINNIN (Segway Remix)",
-            "img": "https://i.scdn.co/image/ab67616d00001e02c16a46456c512bf475a211f7",
-            "d": 162253
-          },
-          {
             "id": "20pHAF3KUkAys9uaFJDUIv",
             "a": "adore",
             "t": "did i tell u that i miss u",
             "al": "did i tell u that i miss u",
             "img": "https://i.scdn.co/image/ab67616d00001e02d65903910b7f78d62d7c215f",
             "d": 115921
-          },
-          {
-            "id": "6I184loW1MvmI9IPDUpL8j",
-            "a": "S4nri0",
-            "t": "MAZKO - Slowed",
-            "al": "MAZKO",
-            "img": "https://i.scdn.co/image/ab67616d00001e0252ee7cdba039596030ee8ab2",
-            "d": 84980
-          },
-          {
-            "id": "6DRZmJa38MaMNthwG3fCBD",
-            "a": "bbno$",
-            "t": "two",
-            "al": "two",
-            "img": "https://i.scdn.co/image/ab67616d00001e0251c9a03736674f07f081d940",
-            "d": 135212
           },
           {
             "id": "7cmFEZ81b4S2u6MIHiCIba",
@@ -46329,22 +46473,6 @@
             "d": 163758
           },
           {
-            "id": "0Mhf469z0m7WeulF41zda1",
-            "a": "DudePlaya",
-            "t": "DEAD END - slowed",
-            "al": "DEAD END",
-            "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
-            "d": 123716
-          },
-          {
-            "id": "2jSwvgoZ5AVAh7ihwpUK8E",
-            "a": "UdieNnx",
-            "t": "ACIDO - Super Slowed",
-            "al": "ACIDO",
-            "img": "https://i.scdn.co/image/ab67616d00001e0223940e6c2a660abff3fd6415",
-            "d": 98406
-          },
-          {
             "id": "2bxSKW7drgKFdSbkmfrcYo",
             "a": "akiaura",
             "t": "If You Care - Slowed",
@@ -46377,22 +46505,6 @@
             "d": 205200
           },
           {
-            "id": "6IdWInD56LLoTYajq7x0Zl",
-            "a": "UdieNnx",
-            "t": "HAZA - Tiktok Version",
-            "al": "HAZA",
-            "img": "https://i.scdn.co/image/ab67616d00001e026e8404916fce8eac43cd0ce2",
-            "d": 118918
-          },
-          {
-            "id": "0lIk8y1IWq3yesP2c472b6",
-            "a": "Teddybears",
-            "t": "Punkrocker (feat. Iggy Pop)",
-            "al": "Superman (Original Motion Picture Soundtrack)",
-            "img": "https://i.scdn.co/image/ab67616d00001e02f593ae7ad8def7387ad87398",
-            "d": 246786
-          },
-          {
             "id": "6gSfry3sTanMgypiVRYkAb",
             "a": "arøne",
             "t": "10 étages",
@@ -46423,6 +46535,78 @@
             "al": "MORPHO",
             "img": "https://i.scdn.co/image/ab67616d00001e0276830ff7712753b24a3ce959",
             "d": 182857
+          },
+          {
+            "id": "6BOgN046AFobs2sZV7YlRy",
+            "a": "Imagine Dragons",
+            "t": "Wake Up",
+            "al": "LOOM",
+            "img": "https://i.scdn.co/image/ab67616d00001e027eeb115b73e2e6abc3c66d59",
+            "d": 166706
+          },
+          {
+            "id": "1dNIEtp7AY3oDAKCGg2XkH",
+            "a": "The Chainsmokers",
+            "t": "Something Just Like This",
+            "al": "Something Just Like This",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f79b7f08426e2899a832d3e6",
+            "d": 247626
+          },
+          {
+            "id": "43Z3IWdOqHxmvyywSqxIQO",
+            "a": "phem",
+            "t": "silly putty",
+            "al": "silly putty",
+            "img": "https://i.scdn.co/image/ab67616d00001e027fe87c3fb2ab5beec964b168",
+            "d": 166378
+          },
+          {
+            "id": "45DaPjMvjatQMNJ6UAT3qg",
+            "a": "miki",
+            "t": "scorpion ascendant scorpion (상승궁 전갈자리)",
+            "al": "scorpion ascendant scorpion (상승궁 전갈자리)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0234ddfcca966c4963dd9e1e92",
+            "d": 131226
+          },
+          {
+            "id": "2DkKddV2e952EAteyuV0wP",
+            "a": "LOVELI LORI",
+            "t": "love for you",
+            "al": "love for you",
+            "img": "https://i.scdn.co/image/ab67616d00001e0274a94c8c0c6b1e9f38ff7cfe",
+            "d": 170233
+          },
+          {
+            "id": "1VMBapbhHidf6ALFszT7w1",
+            "a": "Imagine Dragons",
+            "t": "Lonely",
+            "al": "Mercury - Acts 1 & 2",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fc915b69600dce2991a61f13",
+            "d": 159851
+          },
+          {
+            "id": "7MXlTgQeo3IVlMpLnZuhxc",
+            "a": "Imagine Dragons",
+            "t": "It's Time",
+            "al": "Night Visions",
+            "img": "https://i.scdn.co/image/ab67616d00001e02407bd04707c463bbb3410737",
+            "d": 240306
+          },
+          {
+            "id": "0fsEFwLSJTSHSawhe864Cp",
+            "a": "Imagine Dragons",
+            "t": "Shots - Broiler Remix",
+            "al": "Smoke + Mirrors (Deluxe)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fc4fd5caca9f1dc4a3b0460a",
+            "d": 191000
+          },
+          {
+            "id": "6Nle9hKrkL1wQpwNfEkxjh",
+            "a": "Frank Ocean",
+            "t": "Chanel",
+            "al": "Chanel",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a0b780c23fc3c19bd412b234",
+            "d": 210285
           }
         ]
       },
@@ -46430,7 +46614,7 @@
         "id": "3XdKZCLCjluyhQO7UV8n80",
         "name": "戻ってきてジャロッド ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e020d936691a7d68f970c9e7a8bab67616d00001e02330f8747cb4cd3dfeba4eb68ab67616d00001e029a339eaaa6ba340ba4a78072ab67616d00001e02d14bd40090fa049c60cfde47",
-        "n": 13,
+        "n": 16,
         "tracks": [
           {
             "id": "2JkeLbjmFANt3dc8BkkdSU",
@@ -46535,6 +46719,30 @@
             "al": "Closer (Deep Slowed)",
             "img": "https://i.scdn.co/image/ab67616d00001e023fcb49bfefe8eed4b55b4c87",
             "d": 371728
+          },
+          {
+            "id": "0FMTq5huuetdkXrxtJOYW2",
+            "a": "sundots",
+            "t": "window",
+            "al": "room",
+            "img": "https://i.scdn.co/image/ab67616d00001e0240c7658d0d7ac61dd275d536",
+            "d": 107049
+          },
+          {
+            "id": "2jPSoatxeIX5UoaR22BNlE",
+            "a": "Kane Parsons",
+            "t": "Sealed Away",
+            "al": "Backrooms (Original Score), Vol. 1",
+            "img": "https://i.scdn.co/image/ab67616d00001e02298d8cd0746032895b46c887",
+            "d": 144639
+          },
+          {
+            "id": "3h5ku4XTdsAytU9m1Kypqh",
+            "a": "Bonjr",
+            "t": "and for a brief moment, we were—",
+            "al": "and for a brief moment, we were—",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f08a844a7caafdc2531ca602",
+            "d": 149760
           }
         ]
       },
@@ -46542,7 +46750,7 @@
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
         "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
-        "n": 16,
+        "n": 17,
         "tracks": [
           {
             "id": "19IXf8nLEi2soPnaDwlMcG",
@@ -46671,6 +46879,14 @@
             "al": "SOLANIN",
             "img": "https://i.scdn.co/image/ab67616d00001e0273dfdbd55e51569f27770384",
             "d": 220000
+          },
+          {
+            "id": "4Xg9YXVnDKzzIrsz5mOjID",
+            "a": "808NOCHE",
+            "t": "ALY",
+            "al": "ALY",
+            "img": "https://i.scdn.co/image/ab67616d00001e021bce924186c03117623f048e",
+            "d": 218880
           }
         ]
       }
