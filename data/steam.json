@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796518388,
+  "generated_at": 1796518735,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 126,
-    "total_min": 441,
+    "total": 128,
+    "total_min": 448,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796518722,
+        "a": "Luther",
+        "t": "alibi",
+        "al": "alibi",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+        "id": "6CWslpH2W2osBsPDza6Syk"
+      },
+      {
+        "ts": 1796518518,
+        "a": "Luther",
+        "t": "alibi",
+        "al": "alibi",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+        "id": "6CWslpH2W2osBsPDza6Syk"
+      },
       {
         "ts": 1796518314,
         "a": "Luther",
@@ -40691,35 +40707,19 @@
         "al": "feel right",
         "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
         "id": "1ZwOmkV3Onf3rN6EnwPeau"
-      },
-      {
-        "ts": 1796443125,
-        "a": "Abby Roberts",
-        "t": "lose myself in you",
-        "al": "lose myself in you",
-        "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
-        "id": "6xuOyswMC7oj12UcGXrGXx"
-      },
-      {
-        "ts": 1796442926,
-        "a": "dobi",
-        "t": "playwright",
-        "al": "playwright",
-        "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
-        "id": "7ovpSIOvtdqNc1kipdCCHE"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 126,
-      "min": 441,
-      "night": 76,
+      "n": 128,
+      "min": 448,
+      "night": 78,
       "day": 50,
       "days": 5,
       "u": 63,
       "hours": [
         2,
-        13,
+        15,
         22,
         21,
         14,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 18,
+          "n": 20,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 126,
+      "n": 128,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 18,
+          "n": 20,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 18,
+          "n": 20,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40966,6 +40966,13 @@
           "id": "49AlnlXbWDHlvk8MKp4P1v"
         },
         {
+          "a": "Luther",
+          "t": "alibi",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+          "id": "6CWslpH2W2osBsPDza6Syk"
+        },
+        {
           "a": "IDEKI",
           "t": "Break",
           "n": 3,
@@ -40992,13 +40999,6 @@
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
           "id": "7ovpSIOvtdqNc1kipdCCHE"
-        },
-        {
-          "a": "Abby Roberts",
-          "t": "lose myself in you",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
-          "id": "6xuOyswMC7oj12UcGXrGXx"
         }
       ],
       "artists_n": 51,
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 126,
-        "min": 441,
+        "n": 128,
+        "min": 448,
         "u": 63,
         "new": 51,
         "days": 5,
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 18,
+            "n": 20,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -42173,7 +42173,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -45461,7 +45461,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -48237,7 +48237,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
