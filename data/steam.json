@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796508165,
+  "generated_at": 1796516618,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,50 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 117,
-    "total_min": 410,
+    "total": 122,
+    "total_min": 427,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796516575,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "ts": 1796516413,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "ts": 1796516233,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "ts": 1796516002,
+        "a": "Laylow",
+        "t": "</3",
+        "al": "Intense",
+        "img": "https://i.scdn.co/image/ab67616d00001e02656ef27578fe0819ee2a599e",
+        "id": "0eOywZHVglqq0QtRScuDtS"
+      },
+      {
+        "ts": 1796505178,
+        "a": "savesomeone",
+        "t": "feel right",
+        "al": "feel right",
+        "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
+        "id": "1ZwOmkV3Onf3rN6EnwPeau"
+      },
       {
         "ts": 1796504487,
         "a": "Abby Roberts",
@@ -40667,59 +40707,19 @@
         "al": "haven",
         "img": "https://i.scdn.co/image/ab67616d00001e02529b0a2be4e55ed42ef2bcd7",
         "id": "1OHbWof0dTq3lQop7ofTXb"
-      },
-      {
-        "ts": 1796442055,
-        "a": "Worry Club",
-        "t": "Nothin",
-        "al": "All Frogs Go To Heaven",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e57bd4d4f03e164d6c4bb04e",
-        "id": "1JfqcAPVPJ2PYdylkxUIKZ"
-      },
-      {
-        "ts": 1796441887,
-        "a": "James Ivy",
-        "t": "Involved",
-        "al": "Involved",
-        "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
-        "id": "6XOE7ep2RZLh4C3LEtzvU6"
-      },
-      {
-        "ts": 1796427677,
-        "a": "Frakkur",
-        "t": "PP1",
-        "al": "2000 - 2004",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d8be443dbdf8791c48d5faeb",
-        "id": "1lZUpqag6NEbHJqOEVKsAz"
-      },
-      {
-        "ts": 1796427584,
-        "a": "IDEKI",
-        "t": "Break",
-        "al": "Break",
-        "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
-        "id": "1OvTKO0cg0w9hjrKTbiZyV"
-      },
-      {
-        "ts": 1796425170,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 117,
-      "min": 410,
-      "night": 68,
-      "day": 49,
-      "days": 4,
-      "u": 61,
+      "n": 122,
+      "min": 427,
+      "night": 72,
+      "day": 50,
+      "days": 5,
+      "u": 63,
       "hours": [
         2,
-        5,
+        9,
         22,
         21,
         14,
@@ -40740,7 +40740,7 @@
         1,
         0,
         2,
-        16,
+        17,
         7
       ],
       "artists": [
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 117,
+      "n": 122,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40924,9 +40924,9 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa"
         },
         {
-          "a": "Coldplay",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6"
+          "a": "Jäde",
+          "n": 3,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         }
       ],
       "tracks": [
@@ -40973,6 +40973,13 @@
           "id": "6XOE7ep2RZLh4C3LEtzvU6"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 3,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Coldplay",
           "t": "Adventure of a Lifetime",
           "n": 2,
@@ -40992,22 +40999,15 @@
           "n": 2,
           "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
           "id": "6xuOyswMC7oj12UcGXrGXx"
-        },
-        {
-          "a": "Yves Tumor",
-          "t": "Limerence",
-          "n": 1,
-          "img": "https://i.scdn.co/image/ab67616d00001e025eef4a5a0481a08f2cf993c3",
-          "id": "2wiV5iKq5F5A0KUee4OrlK"
         }
       ],
-      "artists_n": 49,
-      "tracks_n": 61
+      "artists_n": 51,
+      "tracks_n": 63
     },
     "streak": {
-      "now": 4,
-      "best": 4,
-      "to": "2026-12-05",
+      "now": 5,
+      "best": 5,
+      "to": "2026-12-06",
       "from": "2026-12-02"
     },
     "records": {
@@ -41024,11 +41024,11 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 117,
-        "min": 410,
-        "u": 61,
-        "new": 49,
-        "days": 4,
+        "n": 122,
+        "min": 427,
+        "u": 63,
+        "new": 51,
+        "days": 5,
         "ta": [
           {
             "a": "CHIEF DORO",
@@ -41073,6 +41073,24 @@
     ],
     "discoveries": [
       {
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "a": "Laylow",
+        "t": "</3",
+        "img": "https://i.scdn.co/image/ab67616d00001e02656ef27578fe0819ee2a599e",
+        "id": "0eOywZHVglqq0QtRScuDtS"
+      },
+      {
+        "a": "savesomeone",
+        "t": "feel right",
+        "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
+        "id": "1ZwOmkV3Onf3rN6EnwPeau"
+      },
+      {
         "a": "Abby Roberts",
         "t": "lose myself in you",
         "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
@@ -41101,24 +41119,6 @@
         "t": "DARK FANTASY",
         "img": "https://i.scdn.co/image/ab67616d00001e0291f7c8aa3957f0456b03a3f2",
         "id": "3RwEbmIBNxDpTnB9OyvztS"
-      },
-      {
-        "a": "JETSYKO",
-        "t": "SQUARE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e7a81f934b92d1273b06a1ae",
-        "id": "6J0TxRxe0aJMMsWWIXJIL6"
-      },
-      {
-        "a": "Sto",
-        "t": "Négocie pas",
-        "img": "https://i.scdn.co/image/ab67616d00001e020d0d56a4318bfbd5b53c6f33",
-        "id": "6iyb7qUtOfY9FU3XuTcQ64"
-      },
-      {
-        "a": "Jnr Slice",
-        "t": "HENNESSY",
-        "img": "https://i.scdn.co/image/ab67616d00001e0218238d9729b1ce64f33bea27",
-        "id": "0o6RHuMfMAQyM2607ZDSyT"
       }
     ],
     "playlists": [
@@ -41333,7 +41333,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 21,
         "tracks": [
           {
@@ -41510,7 +41510,7 @@
         "id": "5O2vXfir3Re20pKvSLG7kp",
         "name": "Vibing",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e021ceb35636eb66fb8115a3443ab67616d00001e0221f6a230468bfa62efe65ff0ab67616d00001e022d38f415aab015135c802947ab67616d00001e02935cb2dc7b7875fd015fd3c0",
-        "n": 41,
+        "n": 42,
         "tracks": [
           {
             "id": "09xhawlPUifhftf8zuie7w",
@@ -41839,13 +41839,21 @@
             "al": "HEARTBREAK LIFE",
             "img": "https://i.scdn.co/image/ab67616d00001e023f4d1f29870e439b9cef0302",
             "d": 208840
+          },
+          {
+            "id": "34OUEUW1n3eF0lYXpRA3Hv",
+            "a": "Jäde",
+            "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+            "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+            "d": 161551
           }
         ]
       },
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -48229,7 +48237,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
