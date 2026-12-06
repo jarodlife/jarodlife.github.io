@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796531440,
+  "generated_at": 1796531785,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 144,
-    "total_min": 504,
+    "total": 146,
+    "total_min": 511,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796531665,
+        "a": "Luther",
+        "t": "fongicide",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "5lurcVzJnnP6KbqDcczITL"
+      },
+      {
+        "ts": 1796531505,
+        "a": "Luther",
+        "t": "boredom anthem - hein ?",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0JgJFFORzJTwTdAURO6tEd"
+      },
       {
         "ts": 1796531310,
         "a": "Luther",
@@ -40691,39 +40707,23 @@
         "al": "HENNESSY",
         "img": "https://i.scdn.co/image/ab67616d00001e0218238d9729b1ce64f33bea27",
         "id": "0o6RHuMfMAQyM2607ZDSyT"
-      },
-      {
-        "ts": 1796482956,
-        "a": "winnterzuko",
-        "t": "SUZUKI",
-        "al": "WINNTERMANIA",
-        "img": "https://i.scdn.co/image/ab67616d00001e02644765f0867e5ba243ff9fb6",
-        "id": "59OgJOOlnJaT0PKIlD7Q8t"
-      },
-      {
-        "ts": 1796482795,
-        "a": "winnterzuko",
-        "t": "DIRTY (feat. Khali)",
-        "al": "WINNTERMANIA",
-        "img": "https://i.scdn.co/image/ab67616d00001e02644765f0867e5ba243ff9fb6",
-        "id": "6q0g9K0LfaWFLXGvYXdRCa"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 144,
-      "min": 504,
-      "night": 94,
+      "n": 146,
+      "min": 511,
+      "night": 96,
       "day": 50,
       "days": 5,
-      "u": 70,
+      "u": 72,
       "hours": [
         2,
         15,
         26,
         21,
         21,
-        9,
+        11,
         0,
         0,
         0,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 144,
+      "n": 146,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 25,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41002,7 +41002,7 @@
         }
       ],
       "artists_n": 55,
-      "tracks_n": 70
+      "tracks_n": 72
     },
     "streak": {
       "now": 5,
@@ -41024,9 +41024,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 144,
-        "min": 504,
-        "u": 70,
+        "n": 146,
+        "min": 511,
+        "u": 72,
         "new": 55,
         "days": 5,
         "ta": [
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 25,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41074,9 +41074,9 @@
     "discoveries": [
       {
         "a": "Luther",
-        "t": "rentier",
+        "t": "fongicide",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6rqSnCp6aG6YKekjp3vIlS"
+        "id": "5lurcVzJnnP6KbqDcczITL"
       },
       {
         "a": "Jäde",
