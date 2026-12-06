@@ -900,7 +900,14 @@ const sndOn=()=>{try{return localStorage.getItem("snd")!=="off"}catch(e){return 
 let fadeT=null;
 function fade(to,ms,done){clearInterval(fadeT);const from=au.volume,t0=performance.now();fadeT=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(fadeT);done&&done()}},40)}
 function sndUi(){$("#snd").setAttribute("aria-pressed",sndOn()&&!au.paused)}
-function music(dark){const std=dark?MUS.dark:MUS.light,src=sp()?(dark?MUSF.dark:MUSF.light):std;au.onerror=()=>{if(au.getAttribute("data-src")!==std){au.onerror=null;au.setAttribute("data-src",std);au.src=std;au.play().then(()=>{fade(VOL,1800);sndUi()}).catch(()=>{})}};
+const GAMB={light:["accueil-soleil.m4a",.8],dark:["accueil-lune.m4a",.8]};
+const inGate=()=>{try{const c=de.classList;return !c.contains("nogate")||(c.contains("pick")&&!gGo)}catch(e){return false}};
+function gateMusic(dark){au.loop=true;au.onerror=null;if(!sndOn()){sndUi();return}const G=dark?GAMB.dark:GAMB.light,GS=G[0],GV=()=>VOL*G[1];
+ const start=()=>{au.play().then(()=>{fade(GV(),3500);sndUi()}).catch(()=>{sndUi();const kick=()=>{if(sndOn()&&au.paused&&inGate())au.play().then(()=>{fade(GV(),3500);sndUi()}).catch(()=>{})};addEventListener("pointerdown",kick,{once:true});addEventListener("keydown",kick,{once:true})})};
+ if(au.getAttribute("data-src")===GS){if(au.paused)start();return}
+ const swap=()=>{au.setAttribute("data-src",GS);au.src=GS;au.currentTime=0;start()};
+ if(!au.paused&&au.volume>0)fade(0,500,()=>{au.pause();swap()});else swap()}
+function music(dark,force){if(!force&&inGate()){gateMusic(dark);return}const std=dark?MUS.dark:MUS.light,src=sp()?(dark?MUSF.dark:MUSF.light):std;au.onerror=()=>{if(au.getAttribute("data-src")!==std){au.onerror=null;au.setAttribute("data-src",std);au.src=std;au.play().then(()=>{fade(VOL,1800);sndUi()}).catch(()=>{})}};
  if(!sndOn()){sndUi();return}
  const start=()=>{au.play().then(()=>{fade(VOL,1800);sndUi()}).catch(()=>{sndUi();const kick=()=>{if(sndOn()&&au.paused)au.play().then(()=>{fade(VOL,1800);sndUi()}).catch(()=>{})};addEventListener("pointerdown",kick,{once:true});addEventListener("keydown",kick,{once:true})})};
  if(au.getAttribute("data-src")===src){if(au.paused)start();return}
@@ -1256,7 +1263,7 @@ function play(f){if(busy)return;busy=true;dark=de.dataset.mode==="dark";W=cvf.wi
  const loop=ts=>{const t=Math.min(1,(ts-T0)/D);render(t,ts/1000);if(t>=.55&&!sw){sw=true;setSpace(f,true);if(f)winit()}if(t<1)requestAnimationFrame(loop);else fin()};requestAnimationFrame(loop)}
 return{play,get busy(){return busy}}})();
 function setSpace(f,keep){de.dataset.space=f?"films":"games";try{sessionStorage.setItem("space",f?"films":"games")}catch(_){}
- if(!keep)de.classList.remove("pick");spUi();scrollTo(0,0);if(f&&!keep){winit();blackhole()}setBg(de.dataset.mode==="dark");music(de.dataset.mode==="dark")}
+ if(!keep)de.classList.remove("pick");spUi();scrollTo(0,0);if(f&&!keep){winit();blackhole()}setBg(de.dataset.mode==="dark");music(de.dataset.mode==="dark",true)}
 $("#pgames").onclick=()=>pickGo(false);$("#pfilms").onclick=()=>pickGo(true);
 if(de.classList.contains("pick")){try{GATE.resume(de.dataset.mode==="dark")}catch(e){gStart()}}
 let MF=null,MFREADY=false,musIn=false;
@@ -1285,7 +1292,7 @@ $("#pmusic").onclick=()=>{if(BR.busy)return;$("#gate2").classList.add("leaving")
 setInterval(()=>{de.classList.toggle("sbar",!de.classList.contains("pick")&&!de.classList.contains("ghide")&&(de.classList.contains("nogate")||$("#gate").classList.contains("out")))},350);
 spUi();
 setBg(de.dataset.mode==="dark",true);
-if(de.classList.contains("nogate"))music(de.dataset.mode==="dark");else sndUi();
+if(!de.classList.contains("nogate"))sndUi();else music(de.dataset.mode==="dark");
 /* ─── transitions entre les espaces : « games » = mosaïque de pixels, « films » = rideau de cinéma ─── */
 const TX=(()=>{const de=document.documentElement;let cv=null,x=null,seed=[];
  const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
