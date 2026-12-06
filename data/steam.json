@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796528508,
+  "generated_at": 1796528850,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 137,
-    "total_min": 480,
+    "total": 138,
+    "total_min": 483,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796528767,
+        "a": "xo sad",
+        "t": "Stay",
+        "al": "Stay",
+        "img": "https://i.scdn.co/image/ab67616d00001e024b68f90d38d92b3b9ef4db0d",
+        "id": "6OJN3xJsXb48SiLNnz7SaE"
+      },
       {
         "ts": 1796528484,
         "a": "still shadows",
@@ -40699,21 +40707,13 @@
         "al": "Survie",
         "img": "https://i.scdn.co/image/ab67616d00001e0262f07175768f95e22709892e",
         "id": "6cZOKdgKJfnKPGZ8AvRBEf"
-      },
-      {
-        "ts": 1796475540,
-        "a": "Jeune Lion",
-        "t": "ARGENT DIAMANT OR",
-        "al": "BEFORE BABYLONE BURNT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e5c0c6b5506c1c593e624b81",
-        "id": "1ZStQG7IfO8jhj4u0nDlzl"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 137,
-      "min": 480,
-      "night": 87,
+      "n": 138,
+      "min": 483,
+      "night": 88,
       "day": 50,
       "days": 5,
       "u": 67,
@@ -40722,7 +40722,7 @@
         15,
         26,
         21,
-        19,
+        20,
         4,
         0,
         0,
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 137,
+      "n": 138,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 137,
-        "min": 480,
+        "n": 138,
+        "min": 483,
         "u": 67,
         "new": 55,
         "days": 5,
@@ -41073,6 +41073,12 @@
     ],
     "discoveries": [
       {
+        "a": "xo sad",
+        "t": "Stay",
+        "img": "https://i.scdn.co/image/ab67616d00001e024b68f90d38d92b3b9ef4db0d",
+        "id": "6OJN3xJsXb48SiLNnz7SaE"
+      },
+      {
         "a": "still shadows",
         "t": "tread softly",
         "img": "https://i.scdn.co/image/ab67616d00001e02a4a72092db6ad5b32f370ac9",
@@ -41089,12 +41095,6 @@
         "t": "FEAR",
         "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
         "id": "3HfKlhohNNTLIv2t9uvmzz"
-      },
-      {
-        "a": "xo sad",
-        "t": "Stay",
-        "img": "https://i.scdn.co/image/ab67616d00001e024b68f90d38d92b3b9ef4db0d",
-        "id": "6OJN3xJsXb48SiLNnz7SaE"
       },
       {
         "a": "defsharp",
@@ -42173,7 +42173,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -47109,7 +47109,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
@@ -48237,7 +48237,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
