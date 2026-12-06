@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796516618,
+  "generated_at": 1796516966,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 122,
-    "total_min": 427,
+    "total": 123,
+    "total_min": 430,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796516737,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
       {
         "ts": 1796516575,
         "a": "Jäde",
@@ -40699,27 +40707,19 @@
         "al": "defile",
         "img": "https://i.scdn.co/image/ab67616d00001e02a29b56b0057fb60d655e06a4",
         "id": "2zc5uLpBqYBG7e6J0yPRl7"
-      },
-      {
-        "ts": 1796442200,
-        "a": "Bhertuy",
-        "t": "haven",
-        "al": "haven",
-        "img": "https://i.scdn.co/image/ab67616d00001e02529b0a2be4e55ed42ef2bcd7",
-        "id": "1OHbWof0dTq3lQop7ofTXb"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 122,
-      "min": 427,
-      "night": 72,
+      "n": 123,
+      "min": 430,
+      "night": 73,
       "day": 50,
       "days": 5,
       "u": 63,
       "hours": [
         2,
-        9,
+        10,
         22,
         21,
         14,
@@ -40800,17 +40800,17 @@
           "id": "49AlnlXbWDHlvk8MKp4P1v"
         },
         {
-          "a": "IDEKI",
-          "t": "Break",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
-          "id": "1OvTKO0cg0w9hjrKTbiZyV"
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 122,
+      "n": 123,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40868,11 +40868,11 @@
           "id": "49AlnlXbWDHlvk8MKp4P1v"
         },
         {
-          "a": "IDEKI",
-          "t": "Break",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
-          "id": "1OvTKO0cg0w9hjrKTbiZyV"
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
@@ -40904,6 +40904,11 @@
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
         },
         {
+          "a": "Jäde",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
+        },
+        {
           "a": "IDEKI",
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
@@ -40922,11 +40927,6 @@
           "a": "winnterzuko",
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa"
-        },
-        {
-          "a": "Jäde",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         }
       ],
       "tracks": [
@@ -40959,6 +40959,13 @@
           "id": "49AlnlXbWDHlvk8MKp4P1v"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "IDEKI",
           "t": "Break",
           "n": 3,
@@ -40971,13 +40978,6 @@
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
           "id": "6XOE7ep2RZLh4C3LEtzvU6"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
           "a": "Coldplay",
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 122,
-        "min": 427,
+        "n": 123,
+        "min": 430,
         "u": 63,
         "new": 51,
         "days": 5,
