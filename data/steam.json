@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796518735,
+  "generated_at": 1796519081,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 128,
-    "total_min": 448,
+    "total": 129,
+    "total_min": 452,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796518921,
+        "a": "Luther",
+        "t": "alibi",
+        "al": "alibi",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+        "id": "6CWslpH2W2osBsPDza6Syk"
+      },
       {
         "ts": 1796518722,
         "a": "Luther",
@@ -40699,28 +40707,20 @@
         "al": "suburban daredevil",
         "img": "https://i.scdn.co/image/ab67616d00001e020713102d7bb855a4796f7cdc",
         "id": "0hta2Lb2zKJ7kEnAEZEE3G"
-      },
-      {
-        "ts": 1796443216,
-        "a": "savesomeone",
-        "t": "feel right",
-        "al": "feel right",
-        "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
-        "id": "1ZwOmkV3Onf3rN6EnwPeau"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 128,
-      "min": 448,
-      "night": 78,
+      "n": 129,
+      "min": 452,
+      "night": 79,
       "day": 50,
       "days": 5,
       "u": 63,
       "hours": [
         2,
         15,
-        22,
+        23,
         21,
         14,
         4,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 20,
+          "n": 21,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 128,
+      "n": 129,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 20,
+          "n": 21,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 20,
+          "n": 21,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40968,7 +40968,7 @@
         {
           "a": "Luther",
           "t": "alibi",
-          "n": 4,
+          "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
           "id": "6CWslpH2W2osBsPDza6Syk"
         },
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 128,
-        "min": 448,
+        "n": 129,
+        "min": 452,
         "u": 63,
         "new": 51,
         "days": 5,
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 20,
+            "n": 21,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
