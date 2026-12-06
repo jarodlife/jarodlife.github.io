@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796519081,
+  "generated_at": 1796519427,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 129,
-    "total_min": 452,
+    "total": 131,
+    "total_min": 458,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796519318,
+        "a": "Luther",
+        "t": "alibi",
+        "al": "alibi",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+        "id": "6CWslpH2W2osBsPDza6Syk"
+      },
+      {
+        "ts": 1796519119,
+        "a": "Luther",
+        "t": "alibi",
+        "al": "alibi",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+        "id": "6CWslpH2W2osBsPDza6Syk"
+      },
       {
         "ts": 1796518921,
         "a": "Luther",
@@ -40691,36 +40707,20 @@
         "al": "0010",
         "img": "https://i.scdn.co/image/ab67616d00001e0274f7e9cd1b10220b706f74c3",
         "id": "2SoTMWxjbvz80sbCge0Mla"
-      },
-      {
-        "ts": 1796443675,
-        "a": "James Ivy",
-        "t": "Involved",
-        "al": "Involved",
-        "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
-        "id": "6XOE7ep2RZLh4C3LEtzvU6"
-      },
-      {
-        "ts": 1796443306,
-        "a": "wifiskeleton",
-        "t": "Nope your too late i already died",
-        "al": "suburban daredevil",
-        "img": "https://i.scdn.co/image/ab67616d00001e020713102d7bb855a4796f7cdc",
-        "id": "0hta2Lb2zKJ7kEnAEZEE3G"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 129,
-      "min": 452,
-      "night": 79,
+      "n": 131,
+      "min": 458,
+      "night": 81,
       "day": 50,
       "days": 5,
       "u": 63,
       "hours": [
         2,
         15,
-        23,
+        25,
         21,
         14,
         4,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 21,
+          "n": 23,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40793,24 +40793,24 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Luther",
+          "t": "alibi",
+          "n": 7,
+          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+          "id": "6CWslpH2W2osBsPDza6Syk"
+        },
+        {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
           "n": 6,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
-        },
-        {
-          "a": "érror",
-          "t": "Fine - Distorted + Best Part Looped",
-          "n": 5,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-          "id": "49AlnlXbWDHlvk8MKp4P1v"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 129,
+      "n": 131,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 21,
+          "n": 23,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40861,18 +40861,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Luther",
+          "t": "alibi",
+          "n": 7,
+          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+          "id": "6CWslpH2W2osBsPDza6Syk"
+        },
+        {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
           "n": 6,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
-        },
-        {
-          "a": "érror",
-          "t": "Fine - Distorted + Best Part Looped",
-          "n": 5,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-          "id": "49AlnlXbWDHlvk8MKp4P1v"
         }
       ]
     },
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 21,
+          "n": 23,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40952,6 +40952,13 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Luther",
+          "t": "alibi",
+          "n": 7,
+          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+          "id": "6CWslpH2W2osBsPDza6Syk"
+        },
+        {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
           "n": 6,
@@ -40964,13 +40971,6 @@
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
           "id": "49AlnlXbWDHlvk8MKp4P1v"
-        },
-        {
-          "a": "Luther",
-          "t": "alibi",
-          "n": 5,
-          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-          "id": "6CWslpH2W2osBsPDza6Syk"
         },
         {
           "a": "IDEKI",
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 129,
-        "min": 452,
+        "n": 131,
+        "min": 458,
         "u": 63,
         "new": 51,
         "days": 5,
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 21,
+            "n": 23,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
