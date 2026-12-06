@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796534184,
+  "generated_at": 1796542372,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40422,10 +40422,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 146,
-    "total_min": 511,
+    "total": 147,
+    "total_min": 514,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796535895,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
       {
         "ts": 1796531665,
         "a": "Luther",
@@ -40737,22 +40745,14 @@
         "al": "Time Out (Vol. 3)",
         "img": "https://i.scdn.co/image/ab67616d00001e020d0d56a4318bfbd5b53c6f33",
         "id": "6iyb7qUtOfY9FU3XuTcQ64"
-      },
-      {
-        "ts": 1796483104,
-        "a": "Jnr Slice",
-        "t": "HENNESSY",
-        "al": "HENNESSY",
-        "img": "https://i.scdn.co/image/ab67616d00001e0218238d9729b1ce64f33bea27",
-        "id": "0o6RHuMfMAQyM2607ZDSyT"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 146,
-      "min": 511,
+      "n": 147,
+      "min": 514,
       "night": 96,
-      "day": 50,
+      "day": 51,
       "days": 5,
       "u": 72,
       "hours": [
@@ -40762,7 +40762,7 @@
         21,
         21,
         11,
-        0,
+        1,
         0,
         0,
         0,
@@ -40793,14 +40793,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
+          "a": "Jäde",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
+        },
+        {
           "a": "Passion Pit",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
-        },
-        {
-          "a": "Jäde",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
           "a": "érror",
@@ -40824,18 +40824,18 @@
           "id": "5E2lhD5jMC6Ex8ijOgPNKv"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Passion Pit",
           "t": "Sleepyhead",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
           "id": "4prEPl61C8qZpeo3IkYSMl"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
           "a": "Luther",
@@ -40848,7 +40848,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 146,
+      "n": 147,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40861,14 +40861,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
+          "a": "Jäde",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
+        },
+        {
           "a": "Passion Pit",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
-        },
-        {
-          "a": "Jäde",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
           "a": "érror",
@@ -40892,18 +40892,18 @@
           "id": "5E2lhD5jMC6Ex8ijOgPNKv"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Passion Pit",
           "t": "Sleepyhead",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
           "id": "4prEPl61C8qZpeo3IkYSMl"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
           "a": "Luther",
@@ -40927,14 +40927,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
+          "a": "Jäde",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
+        },
+        {
           "a": "Passion Pit",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
-        },
-        {
-          "a": "Jäde",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
           "a": "érror",
@@ -40983,18 +40983,18 @@
           "id": "5E2lhD5jMC6Ex8ijOgPNKv"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Passion Pit",
           "t": "Sleepyhead",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
           "id": "4prEPl61C8qZpeo3IkYSMl"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
           "a": "Luther",
@@ -41062,8 +41062,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 146,
-        "min": 511,
+        "n": 147,
+        "min": 514,
         "u": 72,
         "new": 55,
         "days": 5,
@@ -41079,9 +41079,9 @@
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
-            "a": "Passion Pit",
-            "n": 8,
-            "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
+            "a": "Jäde",
+            "n": 9,
+            "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
           }
         ],
         "tt": [
@@ -41100,27 +41100,27 @@
             "id": "5E2lhD5jMC6Ex8ijOgPNKv"
           },
           {
-            "a": "Passion Pit",
-            "t": "Sleepyhead",
-            "n": 8,
-            "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
-            "id": "4prEPl61C8qZpeo3IkYSMl"
+            "a": "Jäde",
+            "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+            "n": 9,
+            "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+            "id": "34OUEUW1n3eF0lYXpRA3Hv"
           }
         ]
       }
     ],
     "discoveries": [
       {
-        "a": "Luther",
-        "t": "fongicide",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "5lurcVzJnnP6KbqDcczITL"
-      },
-      {
         "a": "Jäde",
         "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
         "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
         "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "a": "Luther",
+        "t": "fongicide",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "5lurcVzJnnP6KbqDcczITL"
       },
       {
         "a": "winnterzuko",
@@ -42339,7 +42339,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -45627,7 +45627,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -47275,7 +47275,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
@@ -47435,7 +47435,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 11,
         "tracks": [
           {
@@ -48403,7 +48403,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
