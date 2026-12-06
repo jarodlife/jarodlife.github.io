@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796569899,
+  "generated_at": 1796570246,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34125,8 +34125,8 @@
           "api_name": "ACHIEVEMENT_022",
           "display_name": "Secrets of the Shrew Shortage",
           "description": "Find key clues in the Shrew Shortage case",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796569951,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/0bc6e424906c0d382c2aa43fccfe6815d557a3b4.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/9a16bb78502d23c6eb415b6dd8aadcafae5bf771.jpg"
         },
@@ -34305,13 +34305,13 @@
           "api_name": "ACHIEVEMENT_011",
           "display_name": "Herr Flick of the Wrist",
           "description": "Clock a BMP agitator right in the snout.",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796570166,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/fe0ed917769a370bb33d0b0fc54901b9985b4029.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 11,
+      "achievements_unlocked": 13,
       "achievements_total": 34,
       "source": "steam",
       "last_played": "1796565989"
