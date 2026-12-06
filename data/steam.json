@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796528161,
+  "generated_at": 1796528508,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 136,
-    "total_min": 476,
+    "total": 137,
+    "total_min": 480,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796528484,
+        "a": "still shadows",
+        "t": "tread softly",
+        "al": "tread softly",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a4a72092db6ad5b32f370ac9",
+        "id": "2Rj3EZ54okcxxpdH4qSllN"
+      },
       {
         "ts": 1796528044,
         "a": "Max Fry",
@@ -40699,21 +40707,13 @@
         "al": "BEFORE BABYLONE BURNT",
         "img": "https://i.scdn.co/image/ab67616d00001e02e5c0c6b5506c1c593e624b81",
         "id": "1ZStQG7IfO8jhj4u0nDlzl"
-      },
-      {
-        "ts": 1796475377,
-        "a": "ACHIM",
-        "t": "vienjetediunsecret",
-        "al": "icare.",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f5430c838f7695c179381a0b",
-        "id": "6ekoxkssLcfctEfGycP2zT"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 136,
-      "min": 476,
-      "night": 86,
+      "n": 137,
+      "min": 480,
+      "night": 87,
       "day": 50,
       "days": 5,
       "u": 67,
@@ -40722,7 +40722,7 @@
         15,
         26,
         21,
-        18,
+        19,
         4,
         0,
         0,
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 136,
+      "n": 137,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 136,
-        "min": 476,
+        "n": 137,
+        "min": 480,
         "u": 67,
         "new": 55,
         "days": 5,
@@ -41073,6 +41073,12 @@
     ],
     "discoveries": [
       {
+        "a": "still shadows",
+        "t": "tread softly",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a4a72092db6ad5b32f370ac9",
+        "id": "2Rj3EZ54okcxxpdH4qSllN"
+      },
+      {
         "a": "Max Fry",
         "t": "zombie",
         "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
@@ -41113,12 +41119,6 @@
         "t": "</3",
         "img": "https://i.scdn.co/image/ab67616d00001e02656ef27578fe0819ee2a599e",
         "id": "0eOywZHVglqq0QtRScuDtS"
-      },
-      {
-        "a": "savesomeone",
-        "t": "feel right",
-        "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
-        "id": "1ZwOmkV3Onf3rN6EnwPeau"
       }
     ],
     "playlists": [
