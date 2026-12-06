@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796531785,
+  "generated_at": 1796532129,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -41333,7 +41333,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 21,
         "tracks": [
           {
@@ -41861,7 +41861,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42134,7 +42134,7 @@
         "id": "1M03C8tfPoVt134jbYSCz5",
         "name": "Luther like",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e0291f7c8aa3957f0456b03a3f2ab67616d00001e02b1d50dcc1a4a5be0e59e1b78ab67616d00001e02e1761695fe96a8698651ee75ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "n": 5,
+        "n": 20,
         "tracks": [
           {
             "id": "6CWslpH2W2osBsPDza6Syk",
@@ -42175,13 +42175,133 @@
             "al": "fantom",
             "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
             "d": 152567
+          },
+          {
+            "id": "0coUwqxFHVqj9MiWBoHgvf",
+            "a": "Luther",
+            "t": "dog",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 139000
+          },
+          {
+            "id": "6rqSnCp6aG6YKekjp3vIlS",
+            "a": "Luther",
+            "t": "rentier",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 231573
+          },
+          {
+            "id": "1fiNWXAzV5YynpEg4GZ57t",
+            "a": "Luther",
+            "t": "Foam",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 192186
+          },
+          {
+            "id": "0N494RhtX50bkv35Zrt2FH",
+            "a": "Luther",
+            "t": "creeper",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 160466
+          },
+          {
+            "id": "56jxtCnPPQDREbVfkG7I06",
+            "a": "Luther",
+            "t": "seed",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 68386
+          },
+          {
+            "id": "4jKRITNnJ4IscUsucglJ8B",
+            "a": "Luther",
+            "t": "Gogo Monster",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 143626
+          },
+          {
+            "id": "0JgJFFORzJTwTdAURO6tEd",
+            "a": "Luther",
+            "t": "boredom anthem - hein ?",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 171213
+          },
+          {
+            "id": "03Lqoez2DfWrPHlvPh8xuk",
+            "a": "Luther",
+            "t": "Sunday",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 82106
+          },
+          {
+            "id": "5lurcVzJnnP6KbqDcczITL",
+            "a": "Luther",
+            "t": "fongicide",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 151546
+          },
+          {
+            "id": "2j39i2r357AXsxLZXRRUu6",
+            "a": "Luther",
+            "t": "bracelet",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 152826
+          },
+          {
+            "id": "7l2YNDtOBi90baUeUo56sr",
+            "a": "Luther",
+            "t": "I hate my job",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 72173
+          },
+          {
+            "id": "7au0VKSs2EnOoUiquFy0Oq",
+            "a": "Luther",
+            "t": "Haemolacria",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 137733
+          },
+          {
+            "id": "6O9rGnNSbg7CnVU3oBIk99",
+            "a": "Luther",
+            "t": "0 - The Fool ?",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 189053
+          },
+          {
+            "id": "4AjG33yVOTUsrY9lPalPLD",
+            "a": "Luther",
+            "t": "bonté",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 122853
+          },
+          {
+            "id": "6tIewpwcBGLTZMRnDdxnFz",
+            "a": "Luther",
+            "t": "shelf",
+            "al": "shelf",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+            "d": 137213
           }
         ]
       },
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -45469,7 +45589,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -47117,7 +47237,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
@@ -47277,7 +47397,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 11,
         "tracks": [
           {
