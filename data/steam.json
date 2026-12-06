@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796564700,
+  "generated_at": 1796565716,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40422,10 +40422,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 147,
-    "total_min": 514,
-    "since": 1796177991,
+    "total": 148,
+    "total_min": 518,
+    "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796565617,
+        "a": "grayera",
+        "t": "DustyRoad",
+        "al": "WITHERED",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c45f06609e6da7a9971ba2cc",
+        "id": "76INB0muX53JLR1AEpdXls"
+      },
       {
         "ts": 1796535895,
         "a": "Jäde",
@@ -40433,6 +40441,14 @@
         "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
         "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
         "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "ts": 1796534283,
+        "a": "Luther",
+        "t": "boredom anthem - hein ?",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0JgJFFORzJTwTdAURO6tEd"
       },
       {
         "ts": 1796531665,
@@ -40729,40 +40745,24 @@
         "al": "OVERDISK",
         "img": "https://i.scdn.co/image/ab67616d00001e02e7a81f934b92d1273b06a1ae",
         "id": "6J0TxRxe0aJMMsWWIXJIL6"
-      },
-      {
-        "ts": 1796483437,
-        "a": "JETSYKO",
-        "t": "UN PEU DE MAL",
-        "al": "OVERDISK",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e7a81f934b92d1273b06a1ae",
-        "id": "77U0wFH8vfL982CZh7Gkfw"
-      },
-      {
-        "ts": 1796483255,
-        "a": "Sto",
-        "t": "Négocie pas",
-        "al": "Time Out (Vol. 3)",
-        "img": "https://i.scdn.co/image/ab67616d00001e020d0d56a4318bfbd5b53c6f33",
-        "id": "6iyb7qUtOfY9FU3XuTcQ64"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 147,
-      "min": 514,
-      "night": 96,
-      "day": 51,
+      "n": 148,
+      "min": 518,
+      "night": 95,
+      "day": 53,
       "days": 5,
-      "u": 72,
+      "u": 73,
       "hours": [
         2,
         15,
         26,
-        21,
+        20,
         21,
         11,
-        1,
+        2,
         0,
         0,
         0,
@@ -40771,7 +40771,7 @@
         1,
         6,
         3,
-        4,
+        5,
         5,
         0,
         4,
@@ -40783,14 +40783,14 @@
       ],
       "artists": [
         {
-          "a": "CHIEF DORO",
+          "a": "Luther",
           "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
-          "a": "Luther",
+          "a": "CHIEF DORO",
           "n": 27,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jäde",
@@ -40812,7 +40812,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40848,17 +40848,17 @@
     },
     "year": {
       "y": "2026",
-      "n": 147,
+      "n": 148,
       "artists": [
         {
-          "a": "CHIEF DORO",
+          "a": "Luther",
           "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
-          "a": "Luther",
+          "a": "CHIEF DORO",
           "n": 27,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jäde",
@@ -40880,7 +40880,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40917,14 +40917,14 @@
     "all": {
       "artists": [
         {
-          "a": "CHIEF DORO",
+          "a": "Luther",
           "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
-          "a": "Luther",
+          "a": "CHIEF DORO",
           "n": 27,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jäde",
@@ -40971,7 +40971,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41039,8 +41039,8 @@
           "id": "69uxyAqqPIsUyTO8txoP2M"
         }
       ],
-      "artists_n": 55,
-      "tracks_n": 72
+      "artists_n": 56,
+      "tracks_n": 73
     },
     "streak": {
       "now": 5,
@@ -41062,21 +41062,21 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 147,
-        "min": 514,
-        "u": 72,
-        "new": 55,
+        "n": 148,
+        "min": 518,
+        "u": 73,
+        "new": 56,
         "days": 5,
         "ta": [
           {
-            "a": "CHIEF DORO",
+            "a": "Luther",
             "n": 28,
-            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
-            "a": "Luther",
+            "a": "CHIEF DORO",
             "n": 27,
-            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
             "a": "Jäde",
@@ -41088,7 +41088,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41111,6 +41111,12 @@
     ],
     "discoveries": [
       {
+        "a": "grayera",
+        "t": "DustyRoad",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c45f06609e6da7a9971ba2cc",
+        "id": "76INB0muX53JLR1AEpdXls"
+      },
+      {
         "a": "Jäde",
         "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
         "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
@@ -41118,9 +41124,9 @@
       },
       {
         "a": "Luther",
-        "t": "fongicide",
+        "t": "boredom anthem - hein ?",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "5lurcVzJnnP6KbqDcczITL"
+        "id": "0JgJFFORzJTwTdAURO6tEd"
       },
       {
         "a": "winnterzuko",
@@ -41151,12 +41157,6 @@
         "t": "zombie",
         "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
         "id": "5h8mMDgymYYbKfdqhrdwZY"
-      },
-      {
-        "a": "defsharp",
-        "t": "to get older",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
-        "id": "60impkxd1hjNYkkkFm3LgA"
       }
     ],
     "playlists": [
@@ -41371,7 +41371,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 21,
         "tracks": [
           {
@@ -41899,7 +41899,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -45627,7 +45627,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
