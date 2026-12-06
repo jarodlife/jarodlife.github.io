@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796531096,
+  "generated_at": 1796531440,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 143,
-    "total_min": 500,
+    "total": 144,
+    "total_min": 504,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796531310,
+        "a": "Luther",
+        "t": "rentier",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
+      },
       {
         "ts": 1796531078,
         "a": "Luther",
@@ -40699,31 +40707,23 @@
         "al": "WINNTERMANIA",
         "img": "https://i.scdn.co/image/ab67616d00001e02644765f0867e5ba243ff9fb6",
         "id": "6q0g9K0LfaWFLXGvYXdRCa"
-      },
-      {
-        "ts": 1796482597,
-        "a": "winnterzuko",
-        "t": "Rollo",
-        "al": "2036",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa",
-        "id": "1IP9DGVLgLiJL2YeyOuWO6"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 143,
-      "min": 500,
-      "night": 93,
+      "n": 144,
+      "min": 504,
+      "night": 94,
       "day": 50,
       "days": 5,
-      "u": 69,
+      "u": 70,
       "hours": [
         2,
         15,
         26,
         21,
         21,
-        8,
+        9,
         0,
         0,
         0,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 143,
+      "n": 144,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 24,
+          "n": 25,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41002,7 +41002,7 @@
         }
       ],
       "artists_n": 55,
-      "tracks_n": 69
+      "tracks_n": 70
     },
     "streak": {
       "now": 5,
@@ -41024,9 +41024,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 143,
-        "min": 500,
-        "u": 69,
+        "n": 144,
+        "min": 504,
+        "u": 70,
         "new": 55,
         "days": 5,
         "ta": [
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 24,
+            "n": 25,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41074,9 +41074,9 @@
     "discoveries": [
       {
         "a": "Luther",
-        "t": "dog",
+        "t": "rentier",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0coUwqxFHVqj9MiWBoHgvf"
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
       },
       {
         "a": "Jäde",
