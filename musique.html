@@ -924,8 +924,12 @@ links.forEach(a=>a.onclick=()=>{const n=a.dataset.n;if(n==="musique")return;if(T
  A.wait(2000,ok=>{if(ok&&A.play({stopAtSwap:true,light:(function(){try{return sessionStorage.getItem("mode")==="light"}catch(e){return false}})(),swap:()=>{try{sessionStorage.setItem("tx",kd)}catch(e){}location.href="./"}}))return;TX.out(f?"films":"games",()=>{location.href="./"})})});
 if(!EMB){setTimeout(()=>FM.preload(),2500);setTimeout(()=>BF.preload(),5000)}
 /* ─── chargement ─── */
+const NPU="https://raw.githubusercontent.com/jarodmltrt/sites/main/data/nowplaying.json";
+async function npGet(){const one=async f=>{try{const j=await f();return j&&typeof j==="object"&&j.id?j:null}catch(e){return null}};
+ const r=await Promise.all([one(async()=>{const x=await fetch(NPU+"?cb="+Date.now(),{cache:"no-store"});if(!x.ok)throw 0;return x.json()}),one(()=>jget("data/nowplaying.json"))]);
+ const ok=r.filter(Boolean);if(!ok.length)return null;return ok.reduce((m,n)=>(n.at||0)>(m.at||0)?n:m)}
 async function jget(u){const r=await fetch(u+"?cb="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()}
-async function loadData(){try{const st=await jget("data/steam.json");M=st.music||null}catch(e){}try{NP=await jget("data/nowplaying.json")}catch(e){NP=null}}
+async function loadData(){try{const st=await jget("data/steam.json");M=st.music||null}catch(e){}try{NP=await npGet()}catch(e){NP=null}}
 function emptyPage(){$("#ttl").textContent="Bientôt de la musique";$("#art").textContent="Les écoutes arrivent dès que Spotify est connecté.";$("#kl").textContent="";$(".prog").style.display="none";$("#pfull").style.display="none";$("#pbtn").style.display="none";$("#vizBtn").style.display="none"}
 let started=false;
 function enter(){if($("#enter"))$("#enter").remove();started=true;openPlayer(cur,0,true,true)}
@@ -942,7 +946,14 @@ window.__musHide=()=>{window.__paused=true;window.__was=!!PLY.on;if(PLY.on){try{
  else{$("#enter").style.display="flex";$("#enter img").src=ALL[cur].img;$("#enter b").textContent="Ma musique";$("#enter small").textContent="Dernière écoute : "+ALL[cur].t+" — "+ALL[cur].a;$("#enter button").textContent="▶ Entrer";$("#enter button").onclick=enter}};
  if(EMB&&A.ctx&&A.ctx.resume){A.ctx.resume().then(dec,dec)}else dec()};
  if(EMB)window.__musBoot=boot;else boot();
- setInterval(async()=>{const sg=n=>n?n.id+":"+n.playing+":"+n.at:"",o=sg(NP);try{NP=await jget("data/nowplaying.json")}catch(e){}if(sg(NP)!==o&&M)setHero()},8000);
+ let npT=0;const npSg=n=>n?n.id+":"+n.playing+":"+n.at:"";
+ const npPoll=async()=>{clearTimeout(npT);const o=npSg(NP);try{NP=await npGet()}catch(e){}if(npSg(NP)!==o&&M)setHero();
+  let w=NP&&NP.playing?4000:10000;
+  if(LIVE&&NP&&NP.playing){const left=(LIVE.d||0)-livePos();if(left>0&&left<w+1500)w=Math.max(600,left+500);else if(left<=0&&left>-20000)w=1200}
+  if(document.hidden)w=Math.max(w,20000);
+  npT=setTimeout(npPoll,w)};
+ document.addEventListener("visibilitychange",()=>{if(!document.hidden)npPoll()});
+ npT=setTimeout(npPoll,4000);
  setInterval(async()=>{const o=M&&M.total;try{const st=await jget("data/steam.json");if(st.music&&st.music.total!==o){M=st.music;renderAll();renderMain();setHero();setTimeout(()=>PAGES.forEach(check),200)}}catch(e){}},120000);
 })();
 </script></body></html>
