@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796530064,
+  "generated_at": 1796530409,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 139,
-    "total_min": 486,
+    "total": 140,
+    "total_min": 490,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796530134,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
       {
         "ts": 1796529046,
         "a": "NF",
@@ -40699,21 +40707,13 @@
         "al": "KDO",
         "img": "https://i.scdn.co/image/ab67616d00001e027ae99f948dbd51a1d281ae3b",
         "id": "2Bbw9lPgRp6179xod3cvb7"
-      },
-      {
-        "ts": 1796476282,
-        "a": "JETSYKO",
-        "t": "Nos pleurs",
-        "al": "HIATUS",
-        "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2",
-        "id": "3y2lgwQJdBagj2EsUIOaQk"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 139,
-      "min": 486,
-      "night": 89,
+      "n": 140,
+      "min": 490,
+      "night": 90,
       "day": 50,
       "days": 5,
       "u": 67,
@@ -40723,7 +40723,7 @@
         26,
         21,
         21,
-        4,
+        5,
         0,
         0,
         0,
@@ -40761,7 +40761,7 @@
         },
         {
           "a": "Jäde",
-          "n": 6,
+          "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40802,7 +40802,7 @@
         {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 6,
+          "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 139,
+      "n": 140,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40829,7 +40829,7 @@
         },
         {
           "a": "Jäde",
-          "n": 6,
+          "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40870,7 +40870,7 @@
         {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 6,
+          "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
@@ -40895,7 +40895,7 @@
         },
         {
           "a": "Jäde",
-          "n": 6,
+          "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40961,7 +40961,7 @@
         {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 6,
+          "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 139,
-        "min": 486,
+        "n": 140,
+        "min": 490,
         "u": 67,
         "new": 55,
         "days": 5,
@@ -41073,6 +41073,12 @@
     ],
     "discoveries": [
       {
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
         "a": "NF",
         "t": "FEAR",
         "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
@@ -41107,12 +41113,6 @@
         "t": "alibi",
         "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
         "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
       },
       {
         "a": "Laylow",
