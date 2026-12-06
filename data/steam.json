@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796530752,
+  "generated_at": 1796531096,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 142,
-    "total_min": 497,
+    "total": 143,
+    "total_min": 500,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796531078,
+        "a": "Luther",
+        "t": "dog",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "ts": 1796530744,
         "a": "Jäde",
@@ -40699,31 +40707,23 @@
         "al": "2036",
         "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa",
         "id": "1IP9DGVLgLiJL2YeyOuWO6"
-      },
-      {
-        "ts": 1796482454,
-        "a": "Luther",
-        "t": "uSQUAD",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "1Jf70cWtoyZxOJnotryPod"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 142,
-      "min": 497,
-      "night": 92,
+      "n": 143,
+      "min": 500,
+      "night": 93,
       "day": 50,
       "days": 5,
-      "u": 68,
+      "u": 69,
       "hours": [
         2,
         15,
         26,
         21,
         21,
-        7,
+        8,
         0,
         0,
         0,
@@ -40751,7 +40751,7 @@
         },
         {
           "a": "Luther",
-          "n": 23,
+          "n": 24,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 142,
+      "n": 143,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40819,7 +40819,7 @@
         },
         {
           "a": "Luther",
-          "n": 23,
+          "n": 24,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40885,7 +40885,7 @@
         },
         {
           "a": "Luther",
-          "n": 23,
+          "n": 24,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41002,7 +41002,7 @@
         }
       ],
       "artists_n": 55,
-      "tracks_n": 68
+      "tracks_n": 69
     },
     "streak": {
       "now": 5,
@@ -41024,9 +41024,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 142,
-        "min": 497,
-        "u": 68,
+        "n": 143,
+        "min": 500,
+        "u": 69,
         "new": 55,
         "days": 5,
         "ta": [
@@ -41037,7 +41037,7 @@
           },
           {
             "a": "Luther",
-            "n": 23,
+            "n": 24,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41072,6 +41072,12 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "Luther",
+        "t": "dog",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "a": "Jäde",
         "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
@@ -41113,12 +41119,6 @@
         "t": "to get older",
         "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
         "id": "60impkxd1hjNYkkkFm3LgA"
-      },
-      {
-        "a": "Luther",
-        "t": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
       }
     ],
     "playlists": [
@@ -41510,7 +41510,7 @@
         "id": "5O2vXfir3Re20pKvSLG7kp",
         "name": "Vibing",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e021ceb35636eb66fb8115a3443ab67616d00001e0221f6a230468bfa62efe65ff0ab67616d00001e022d38f415aab015135c802947ab67616d00001e02935cb2dc7b7875fd015fd3c0",
-        "n": 42,
+        "n": 43,
         "tracks": [
           {
             "id": "09xhawlPUifhftf8zuie7w",
@@ -41847,13 +41847,21 @@
             "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
             "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
             "d": 161551
+          },
+          {
+            "id": "3jnYCrF7UpSYAwwy1URW8d",
+            "a": "A$AP Rocky",
+            "t": "I Smoked Away My Brain (I'm God x Demons Mashup) (feat. Imogen Heap & Clams Casino)",
+            "al": "Don't Be Dumb",
+            "img": "https://i.scdn.co/image/ab67616d00001e0227b7133c976e8ae6c3add683",
+            "d": 190724
           }
         ]
       },
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42173,7 +42181,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -47269,7 +47277,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 11,
         "tracks": [
           {
