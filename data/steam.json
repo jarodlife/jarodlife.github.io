@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796530409,
+  "generated_at": 1796530752,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 140,
-    "total_min": 490,
+    "total": 142,
+    "total_min": 497,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796530744,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "ts": 1796530453,
+        "a": "winnterzuko",
+        "t": "Off",
+        "al": "Off",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b91924c0ff8516d22fe70831",
+        "id": "2RcYNDrGfBMFEEISyUDP70"
+      },
       {
         "ts": 1796530134,
         "a": "Jäde",
@@ -40691,39 +40707,23 @@
         "al": "EXIT",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
         "id": "1Jf70cWtoyZxOJnotryPod"
-      },
-      {
-        "ts": 1796479478,
-        "a": "Swing",
-        "t": "S'en aller",
-        "al": "ALT F4",
-        "img": "https://i.scdn.co/image/ab67616d00001e021ffd66985f8e92a6225ffccf",
-        "id": "5Ea38RCmV570c6Sj4EUqIq"
-      },
-      {
-        "ts": 1796477937,
-        "a": "Pirate",
-        "t": "Thanos",
-        "al": "KDO",
-        "img": "https://i.scdn.co/image/ab67616d00001e027ae99f948dbd51a1d281ae3b",
-        "id": "2Bbw9lPgRp6179xod3cvb7"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 140,
-      "min": 490,
-      "night": 90,
+      "n": 142,
+      "min": 497,
+      "night": 92,
       "day": 50,
       "days": 5,
-      "u": 67,
+      "u": 68,
       "hours": [
         2,
         15,
         26,
         21,
         21,
-        5,
+        7,
         0,
         0,
         0,
@@ -40761,7 +40761,7 @@
         },
         {
           "a": "Jäde",
-          "n": 7,
+          "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40793,24 +40793,24 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 8,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Luther",
           "t": "alibi",
           "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
           "id": "6CWslpH2W2osBsPDza6Syk"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 7,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 140,
+      "n": 142,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40829,7 +40829,7 @@
         },
         {
           "a": "Jäde",
-          "n": 7,
+          "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40861,18 +40861,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 8,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Luther",
           "t": "alibi",
           "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
           "id": "6CWslpH2W2osBsPDza6Syk"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 7,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
@@ -40895,7 +40895,7 @@
         },
         {
           "a": "Jäde",
-          "n": 7,
+          "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40907,6 +40907,11 @@
           "a": "NBSPLV",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
+        },
+        {
+          "a": "winnterzuko",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa"
         },
         {
           "a": "IDEKI",
@@ -40922,11 +40927,6 @@
           "a": "JETSYKO",
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2"
-        },
-        {
-          "a": "winnterzuko",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa"
         }
       ],
       "tracks": [
@@ -40952,18 +40952,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 8,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Luther",
           "t": "alibi",
           "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
           "id": "6CWslpH2W2osBsPDza6Syk"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 7,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
           "a": "érror",
@@ -41002,7 +41002,7 @@
         }
       ],
       "artists_n": 55,
-      "tracks_n": 67
+      "tracks_n": 68
     },
     "streak": {
       "now": 5,
@@ -41024,9 +41024,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 140,
-        "min": 490,
-        "u": 67,
+        "n": 142,
+        "min": 497,
+        "u": 68,
         "new": 55,
         "days": 5,
         "ta": [
@@ -41079,6 +41079,12 @@
         "id": "34OUEUW1n3eF0lYXpRA3Hv"
       },
       {
+        "a": "winnterzuko",
+        "t": "Off",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b91924c0ff8516d22fe70831",
+        "id": "2RcYNDrGfBMFEEISyUDP70"
+      },
+      {
         "a": "NF",
         "t": "FEAR",
         "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
@@ -41113,12 +41119,6 @@
         "t": "alibi",
         "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
         "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "a": "Laylow",
-        "t": "</3",
-        "img": "https://i.scdn.co/image/ab67616d00001e02656ef27578fe0819ee2a599e",
-        "id": "0eOywZHVglqq0QtRScuDtS"
       }
     ],
     "playlists": [
