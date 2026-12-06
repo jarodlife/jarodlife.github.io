@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796517652,
+  "generated_at": 1796518042,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 123,
-    "total_min": 430,
+    "total": 125,
+    "total_min": 438,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796518037,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
+        "ts": 1796516839,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
       {
         "ts": 1796516737,
         "a": "Jäde",
@@ -40691,35 +40707,19 @@
         "al": "choke enough",
         "img": "https://i.scdn.co/image/ab67616d00001e0282cd01439c783e21898a9f84",
         "id": "2UDrBIctO85nZ3aFQmhUxx"
-      },
-      {
-        "ts": 1796442541,
-        "a": "4cf",
-        "t": "insides",
-        "al": "insides",
-        "img": "https://i.scdn.co/image/ab67616d00001e026311f59ba33f1171819ad12a",
-        "id": "52dEwKfcbFB1d0Qxnm1RGY"
-      },
-      {
-        "ts": 1796442372,
-        "a": "tosaku",
-        "t": "defile",
-        "al": "defile",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a29b56b0057fb60d655e06a4",
-        "id": "2zc5uLpBqYBG7e6J0yPRl7"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 123,
-      "min": 430,
-      "night": 73,
+      "n": 125,
+      "min": 438,
+      "night": 75,
       "day": 50,
       "days": 5,
       "u": 63,
       "hours": [
         2,
-        10,
+        12,
         22,
         21,
         14,
@@ -40760,14 +40760,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "Jäde",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
+        },
+        {
           "a": "érror",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
-        },
-        {
-          "a": "NBSPLV",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
         }
       ],
       "tracks": [
@@ -40793,24 +40793,24 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "érror",
           "t": "Fine - Distorted + Best Part Looped",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
           "id": "49AlnlXbWDHlvk8MKp4P1v"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 123,
+      "n": 125,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40828,14 +40828,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "Jäde",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
+        },
+        {
           "a": "érror",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
-        },
-        {
-          "a": "NBSPLV",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
         }
       ],
       "tracks": [
@@ -40861,18 +40861,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "érror",
           "t": "Fine - Distorted + Best Part Looped",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
           "id": "49AlnlXbWDHlvk8MKp4P1v"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
@@ -40894,6 +40894,11 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "Jäde",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
+        },
+        {
           "a": "érror",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
@@ -40902,11 +40907,6 @@
           "a": "NBSPLV",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
-        },
-        {
-          "a": "Jäde",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
           "a": "IDEKI",
@@ -40952,18 +40952,18 @@
           "id": "4prEPl61C8qZpeo3IkYSMl"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "érror",
           "t": "Fine - Distorted + Best Part Looped",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
           "id": "49AlnlXbWDHlvk8MKp4P1v"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
           "a": "IDEKI",
@@ -41024,8 +41024,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 123,
-        "min": 430,
+        "n": 125,
+        "min": 438,
         "u": 63,
         "new": 51,
         "days": 5,
