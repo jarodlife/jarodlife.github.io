@@ -613,7 +613,7 @@ function bgTo(v,sec){if(!A.bg)return;if(A.g){const n=A.ctx.currentTime;A.g.gain.
 const AMB={t:"Moog City (Ambient)",a:"Exhibit, Analoq.",img:"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%232b1d6e'/><stop offset='1' stop-color='%230b1030'/></linearGradient></defs><rect width='120' height='120' fill='url(%23g)'/><g fill='none' stroke='%239ad8ff' stroke-width='5' stroke-linecap='round'><path d='M46 82V38l34-8v44'/><circle cx='38' cy='84' r='9' fill='%239ad8ff'/><circle cx='72' cy='76' r='9' fill='%239ad8ff'/></g></svg>"};
 function dockAmb(){heroRestore();$("#dock").classList.remove("on");document.body.classList.add("has-play");try{ambUI()}catch(e){}$("#dkImg").src=AMB.img;$("#vzImg").src=AMB.img;$("#dkT").textContent=$("#vzT").textContent=AMB.t;$("#dkA").textContent=$("#vzA").textContent=AMB.a;
  const q=encodeURIComponent(AMB.t+" "+AMB.a);$("#dkL").innerHTML=`<a class="lk" target="_blank" rel="noopener" href="https://open.spotify.com/search/${q}">↗ Chercher sur Spotify</a><a class="lk" target="_blank" rel="noopener" href="https://music.youtube.com/search?q=${q}">↗ Chercher sur YouTube Music</a>`}
-const bgLevel=()=>A.vol*.75;
+const bgLevel=()=>A.vol*.35;
 function bgOn(sec,keepMode){if(!A.bg)return;try{A.ctx&&A.ctx.resume()}catch(e){}clearTimeout(A.pt);
  const p=A.bg.play();if(p&&p.catch)p.catch(()=>{needTap()});bgTo(bgLevel(),sec);if(!keepMode){PLY.m="bg";PLY.on=true;PLY.dur=A.bg.duration||149;$("#dkN").textContent="Musique d'ambiance du site";dockAmb();setPB()}}
 function bgOff(sec){bgTo(0,sec);clearTimeout(A.pt);A.pt=setTimeout(()=>{if(PLY.m!=="bg"&&!A.xf)try{A.bg.pause()}catch(e){}},sec*1000+120)}
@@ -810,7 +810,7 @@ window.__musHide=()=>{window.__paused=true;window.__was=!!PLY.on;if(PLY.on){try{
  else{$("#enter").style.display="flex";$("#enter img").src=ALL[cur].img;$("#enter b").textContent="Ma musique";$("#enter small").textContent="Dernière écoute : "+ALL[cur].t+" — "+ALL[cur].a;$("#enter button").textContent="▶ Entrer";$("#enter button").onclick=enter}};
  if(EMB&&A.ctx&&A.ctx.resume){A.ctx.resume().then(dec,dec)}else dec()};
  if(EMB)window.__musBoot=boot;else boot();
- setInterval(async()=>{const o=NP&&NP.id+":"+NP.playing;try{NP=await jget("data/nowplaying.json")}catch(e){}if(NP&&(NP.id+":"+NP.playing)!==o&&M)setHero()},8000);
+ setInterval(async()=>{const sg=n=>n?n.id+":"+n.playing+":"+n.at:"",o=sg(NP);try{NP=await jget("data/nowplaying.json")}catch(e){}if(sg(NP)!==o&&M)setHero()},8000);
  setInterval(async()=>{const o=M&&M.total;try{const st=await jget("data/steam.json");if(st.music&&st.music.total!==o){M=st.music;renderAll();renderMain();setHero();setTimeout(()=>PAGES.forEach(check),200)}}catch(e){}},120000);
 })();
 </script></body></html>
