@@ -925,8 +925,12 @@ links.forEach(a=>a.onclick=()=>{const n=a.dataset.n;if(n==="musique")return;if(T
 if(!EMB){setTimeout(()=>FM.preload(),2500);setTimeout(()=>BF.preload(),5000)}
 /* ─── chargement ─── */
 const NPU="https://raw.githubusercontent.com/jarodmltrt/sites/main/data/nowplaying.json";
+const RLY="https://musique-live.jarod-mltrt.workers.dev";
 async function npGet(){const one=async f=>{try{const j=await f();return j&&typeof j==="object"&&j.id?j:null}catch(e){return null}};
- const r=await Promise.all([one(async()=>{const x=await fetch(NPU+"?cb="+Date.now(),{cache:"no-store"});if(!x.ok)throw 0;return x.json()}),one(()=>jget("data/nowplaying.json"))]);
+ const rel=()=>fetch(RLY+"?cb="+Date.now(),{cache:"no-store"}).then(x=>{if(!x.ok)throw 0;return x.json()});
+ const raw=()=>fetch(NPU+"?cb="+Date.now(),{cache:"no-store"}).then(x=>{if(!x.ok)throw 0;return x.json()});
+ const r=await Promise.all([one(rel),one(()=>jget("data/nowplaying.json"))]);
+ if(!r[0])r.push(await one(raw));
  const ok=r.filter(Boolean);if(!ok.length)return null;return ok.reduce((m,n)=>(n.at||0)>(m.at||0)?n:m)}
 async function jget(u){const r=await fetch(u+"?cb="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()}
 async function loadData(){try{const st=await jget("data/steam.json");M=st.music||null}catch(e){}try{NP=await npGet()}catch(e){NP=null}}
@@ -948,7 +952,7 @@ window.__musHide=()=>{window.__paused=true;window.__was=!!PLY.on;if(PLY.on){try{
  if(EMB)window.__musBoot=boot;else boot();
  let npT=0;const npSg=n=>n?n.id+":"+n.playing+":"+n.at:"";
  const npPoll=async()=>{clearTimeout(npT);const o=npSg(NP);try{NP=await npGet()}catch(e){}if(npSg(NP)!==o&&M)setHero();
-  let w=NP&&NP.playing?4000:10000;
+  let w=NP&&NP.playing?2000:8000;
   if(LIVE&&NP&&NP.playing){const left=(LIVE.d||0)-livePos();if(left>0&&left<w+1500)w=Math.max(600,left+500);else if(left<=0&&left>-20000)w=1200}
   if(document.hidden)w=Math.max(w,20000);
   npT=setTimeout(npPoll,w)};
