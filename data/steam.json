@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796574056,
+  "generated_at": 1796574784,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34053,8 +34053,8 @@
           "api_name": "ACHIEVEMENT_010",
           "display_name": "Burdens of Blue Betty",
           "description": "Find key clues in the Blue Betty case.",
-          "unlocked": false,
-          "unlock_time": null,
+          "unlocked": true,
+          "unlock_time": 1796574794,
           "icon": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/b63444a38e76eb59c82dd136880bf650866b3f92.jpg",
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/75a88836655ce660b5e8feb9692d655ab285e9ab.jpg"
         },
@@ -34311,7 +34311,7 @@
           "icon_gray": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2416450/6f8f39149eec90285f3a1acc877749f105448ec5.jpg"
         }
       ],
-      "achievements_unlocked": 13,
+      "achievements_unlocked": 14,
       "achievements_total": 34,
       "source": "steam",
       "last_played": "1796565989"
