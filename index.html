@@ -1087,7 +1087,7 @@ const mix=(old,target,t0,t)=>{let o="";for(let n=0;n<target.length;n++){const c=
 const gateEl=gt$("#gate"),de0=document.documentElement;let running=false,going=false;
 [["#gsun",0],["#gmoon",1]].forEach(([id,s])=>{const b=gt$(id);b.addEventListener("pointerenter",()=>{if(!pick)hov=s});b.addEventListener("pointerleave",()=>{if(hov===s)hov=-1});b.addEventListener("focus",()=>{hov=s});b.addEventListener("blur",()=>{hov=-1});
  b.addEventListener("click",()=>{if(pick)return;pick={s,t0:(performance.now()-T0)/1000};hov=-1;gateEl.classList.add("pk",s?"md":"ml");const dk=!!s;try{sessionStorage.setItem("mode",dk?"dark":"light")}catch(_){}try{music(dk)}catch(_){}de0.dataset.mode=dk?"dark":"light";try{setBg(dk)}catch(_){}})});
-document.querySelectorAll(".gmc").forEach(b=>b.onclick=()=>{if(going)return;going=true;if(b.dataset.sp==="2"){try{window.__goMusic("games",true)}catch(e){location.href="musique.html"}setTimeout(()=>{going=false},4000);return}const f=b.dataset.sp==="1";
+document.querySelectorAll(".gmc").forEach(b=>b.onclick=()=>{if(going)return;going=true;if(b.dataset.sp==="2"){try{window.__musFromGate()}catch(e){location.href="musique.html"}setTimeout(()=>{going=false},4000);return}const f=b.dataset.sp==="1";
  de0.classList.add("pick");$("#gate2").classList.add("hg");try{gStart()}catch(e){}gateEl.classList.add("out");pickGo(f);
  setTimeout(()=>{de0.classList.add("nogate");gateEl.classList.remove("out");going=false},1700)});
 addEventListener("pointermove",e=>{pm.on=true;pm.x=e.clientX;pm.y=e.clientY});addEventListener("pointerleave",()=>pm.on=false);addEventListener("resize",()=>{if(running)build()});
@@ -1269,7 +1269,7 @@ window.__fromMusic=toFilms=>{if(!musIn||FM.busy||BF.busy||BR.busy||FL.busy)retur
  const sw=()=>{hideMus();setSpace(toFilms,true);winit()};if(still){sw();return}
  A.wait(1500,ok=>{if(ok&&A.play({light:de.dataset.mode==="light",swap:sw}))return;sw()})};
 setTimeout(mkMus,2500);
-window.__goMusic=goMusic;function goMusic(kind,alone){if(musIn)return;
+window.__goMusic=goMusic;window.__musFromGate=function(){if(BR.busy||musIn)return;mkMus();if(still||!MFREADY){goMusic("games",true);return}const swap=()=>{try{sessionStorage.setItem("space","games")}catch(e){}de.classList.remove("pick","ghide","gt");de.classList.add("nogate");const g2=$("#gate2");g2.classList.remove("leaving","hg","fade");gOn=false;gGo=null;try{setSpace(false,true)}catch(e){}try{spUi()}catch(e){}showMus()};BR.wait(1500,ok=>{if(ok&&BR.play({light:de.dataset.mode==="light",swap}))return;swap()})};function goMusic(kind,alone){if(musIn)return;
  if(!alone){mkMus();if(still&&MFREADY){showMus();return}
   if(!still){BR.wait(1500,ok=>{const o={light:de.dataset.mode==="light",swap:()=>{if(MFREADY)showMus();else{o.stopAtSwap=true;try{sessionStorage.setItem("tx","br")}catch(e){}location.href="musique.html"}}};if(ok&&BR.play(o))return;if(MFREADY)showMus();else location.href="musique.html"});return}}
  if(still){location.href="musique.html";return}BR.wait(1500,ok=>{if(ok&&BR.play({stopAtSwap:true,light:document.documentElement.dataset.mode==="light",swap:()=>{try{sessionStorage.setItem("tx","br")}catch(e){}location.href="musique.html"}}))return;TX.out(kind,()=>{location.href="musique.html"})})}
