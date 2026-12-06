@@ -250,13 +250,13 @@ body.viz #amlab{opacity:1!important;bottom:auto;top:22px}
 #ambc .cv{width:52px;height:52px;border-radius:10px;background:#1c1a4a;overflow:hidden}#ambc .cv img{width:100%;height:100%;object-fit:cover;display:block}
 #ambc .tt{min-width:0}#ambc .tt b{display:block;font-size:.92rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#ambc .tt small{display:block;color:rgba(255,255,255,.8);font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #ambc .tag{grid-column:1/-1;display:flex;justify-content:space-between;font-size:.68rem;letter-spacing:.06em;color:var(--mu);margin-top:2px}
-#ambc .bar{grid-column:1/-1;height:3px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden;cursor:pointer}#ambc .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a1),var(--a2))}
+#ambc .bar{grid-column:1/-1;height:3px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden;cursor:pointer}#ambc .bar i{animation:none;display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a1),var(--a2))}
 #ambc .ctl{grid-column:1/-1;display:flex;align-items:center;gap:4px}
 #ambc button{font:inherit;border:0;background:transparent;color:#fff;cursor:pointer;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;flex:none;padding:0}#ambc button:hover{background:rgba(255,255,255,.14)}
 #ambc .amp{background:#fff;color:#000;width:36px;height:36px}#ambc .amp:hover{background:#e6e6e6}
 #ambc .tm{font-size:.72rem;color:var(--mu);font-variant-numeric:tabular-nums;margin:0 6px 0 4px;white-space:nowrap}
 #ambc .vo{margin-left:auto;display:flex;align-items:center;gap:2px}#ambc .vo svg{width:18px;height:18px}#ambc input{width:70px;accent-color:#fff;cursor:pointer}
-#spw.show~#ambc{opacity:0;pointer-events:none}
+#spw.show~#ambc{opacity:0;pointer-events:none}#ambc{transition:opacity .4s,bottom .6s .5s var(--ease,ease)}body.viz #ambc{bottom:136px}
 @media(max-width:1380px){#dock{bottom:150px}}
 @media(prefers-reduced-motion:reduce){#ambc .aura i{animation:none}}
 /* panneau aperçu */
