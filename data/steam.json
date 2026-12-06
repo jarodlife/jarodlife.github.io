@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796519772,
+  "generated_at": 1796521211,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40384,10 +40384,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 131,
-    "total_min": 458,
+    "total": 132,
+    "total_min": 462,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796520335,
+        "a": "defsharp",
+        "t": "to get older",
+        "al": "to get older",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
+        "id": "60impkxd1hjNYkkkFm3LgA"
+      },
       {
         "ts": 1796519318,
         "a": "Luther",
@@ -40699,28 +40707,20 @@
         "al": "IDD",
         "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c",
         "id": "7tC7te6Lc8ZD0iS4ufVG1b"
-      },
-      {
-        "ts": 1796471901,
-        "a": "abel31",
-        "t": "le vide",
-        "al": "0010",
-        "img": "https://i.scdn.co/image/ab67616d00001e0274f7e9cd1b10220b706f74c3",
-        "id": "2SoTMWxjbvz80sbCge0Mla"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 131,
-      "min": 458,
-      "night": 81,
+      "n": 132,
+      "min": 462,
+      "night": 82,
       "day": 50,
       "days": 5,
-      "u": 63,
+      "u": 64,
       "hours": [
         2,
         15,
-        25,
+        26,
         21,
         14,
         4,
@@ -40810,7 +40810,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 131,
+      "n": 132,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -41001,8 +41001,8 @@
           "id": "7ovpSIOvtdqNc1kipdCCHE"
         }
       ],
-      "artists_n": 51,
-      "tracks_n": 63
+      "artists_n": 52,
+      "tracks_n": 64
     },
     "streak": {
       "now": 5,
@@ -41024,10 +41024,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 131,
-        "min": 458,
-        "u": 63,
-        "new": 51,
+        "n": 132,
+        "min": 462,
+        "u": 64,
+        "new": 52,
         "days": 5,
         "ta": [
           {
@@ -41073,6 +41073,12 @@
     ],
     "discoveries": [
       {
+        "a": "defsharp",
+        "t": "to get older",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
+        "id": "60impkxd1hjNYkkkFm3LgA"
+      },
+      {
         "a": "Luther",
         "t": "alibi",
         "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
@@ -41113,12 +41119,6 @@
         "t": "Involved",
         "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
         "id": "6XOE7ep2RZLh4C3LEtzvU6"
-      },
-      {
-        "a": "FEROE",
-        "t": "DARK FANTASY",
-        "img": "https://i.scdn.co/image/ab67616d00001e0291f7c8aa3957f0456b03a3f2",
-        "id": "3RwEbmIBNxDpTnB9OyvztS"
       }
     ],
     "playlists": [
@@ -41333,7 +41333,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 21,
         "tracks": [
           {
@@ -41853,7 +41853,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42173,7 +42173,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -45461,7 +45461,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -47109,7 +47109,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
@@ -47269,7 +47269,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 11,
         "tracks": [
           {
