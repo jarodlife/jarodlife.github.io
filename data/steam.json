@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796652869,
+  "generated_at": 1796653213,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 156,
-    "total_min": 546,
+    "total": 158,
+    "total_min": 553,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796653102,
+        "a": "Luther",
+        "t": "Foam",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "1fiNWXAzV5YynpEg4GZ57t"
+      },
+      {
+        "ts": 1796652909,
+        "a": "Luther",
+        "t": "rentier",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
+      },
       {
         "ts": 1796652677,
         "a": "Luther",
@@ -40740,32 +40756,16 @@
         "al": "Intense",
         "img": "https://i.scdn.co/image/ab67616d00001e02656ef27578fe0819ee2a599e",
         "id": "0eOywZHVglqq0QtRScuDtS"
-      },
-      {
-        "ts": 1796505178,
-        "a": "savesomeone",
-        "t": "feel right",
-        "al": "feel right",
-        "img": "https://i.scdn.co/image/ab67616d00001e026a82bf69f3a43492cb90a710",
-        "id": "1ZwOmkV3Onf3rN6EnwPeau"
-      },
-      {
-        "ts": 1796504487,
-        "a": "Abby Roberts",
-        "t": "lose myself in you",
-        "al": "lose myself in you",
-        "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
-        "id": "6xuOyswMC7oj12UcGXrGXx"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 156,
-      "min": 546,
+      "n": 158,
+      "min": 553,
       "night": 97,
-      "day": 59,
+      "day": 61,
       "days": 6,
-      "u": 77,
+      "u": 78,
       "hours": [
         2,
         15,
@@ -40782,7 +40782,7 @@
         3,
         7,
         3,
-        7,
+        9,
         5,
         0,
         4,
@@ -40795,7 +40795,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 29,
+          "n": 31,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40859,11 +40859,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 156,
+      "n": 158,
       "artists": [
         {
           "a": "Luther",
-          "n": 29,
+          "n": 31,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40929,7 +40929,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 29,
+          "n": 31,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41051,7 +41051,7 @@
         }
       ],
       "artists_n": 60,
-      "tracks_n": 77
+      "tracks_n": 78
     },
     "streak": {
       "now": 6,
@@ -41073,15 +41073,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 156,
-        "min": 546,
-        "u": 77,
+        "n": 158,
+        "min": 553,
+        "u": 78,
         "new": 60,
         "days": 6,
         "ta": [
           {
             "a": "Luther",
-            "n": 29,
+            "n": 31,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41123,9 +41123,9 @@
     "discoveries": [
       {
         "a": "Luther",
-        "t": "dog",
+        "t": "Foam",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0coUwqxFHVqj9MiWBoHgvf"
+        "id": "1fiNWXAzV5YynpEg4GZ57t"
       },
       {
         "a": "miki",
