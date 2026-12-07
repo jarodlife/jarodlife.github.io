@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796653902,
+  "generated_at": 1796654252,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 162,
-    "total_min": 567,
+    "total": 164,
+    "total_min": 574,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796654203,
+        "a": "Luther",
+        "t": "boredom anthem - hein ?",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0JgJFFORzJTwTdAURO6tEd"
+      },
+      {
+        "ts": 1796654032,
+        "a": "Luther",
+        "t": "Gogo Monster",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "4jKRITNnJ4IscUsucglJ8B"
+      },
       {
         "ts": 1796653887,
         "a": "Luther",
@@ -40740,32 +40756,16 @@
         "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
         "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
         "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
-        "ts": 1796516839,
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
-        "ts": 1796516737,
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 162,
-      "min": 567,
+      "n": 164,
+      "min": 574,
       "night": 97,
-      "day": 65,
+      "day": 67,
       "days": 6,
-      "u": 80,
+      "u": 81,
       "hours": [
         2,
         15,
@@ -40782,7 +40782,7 @@
         3,
         7,
         3,
-        13,
+        15,
         5,
         0,
         4,
@@ -40795,7 +40795,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 35,
+          "n": 37,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40859,11 +40859,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 162,
+      "n": 164,
       "artists": [
         {
           "a": "Luther",
-          "n": 35,
+          "n": 37,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40929,7 +40929,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 35,
+          "n": 37,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41051,7 +41051,7 @@
         }
       ],
       "artists_n": 60,
-      "tracks_n": 80
+      "tracks_n": 81
     },
     "streak": {
       "now": 6,
@@ -41073,15 +41073,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 162,
-        "min": 567,
-        "u": 80,
+        "n": 164,
+        "min": 574,
+        "u": 81,
         "new": 60,
         "days": 6,
         "ta": [
           {
             "a": "Luther",
-            "n": 35,
+            "n": 37,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41123,9 +41123,9 @@
     "discoveries": [
       {
         "a": "Luther",
-        "t": "seed",
+        "t": "boredom anthem - hein ?",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "56jxtCnPPQDREbVfkG7I06"
+        "id": "0JgJFFORzJTwTdAURO6tEd"
       },
       {
         "a": "miki",
