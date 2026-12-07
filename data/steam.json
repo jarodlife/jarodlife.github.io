@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796654252,
+  "generated_at": 1796654595,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 164,
-    "total_min": 574,
+    "total": 165,
+    "total_min": 578,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796654286,
+        "a": "Luther",
+        "t": "Sunday",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "03Lqoez2DfWrPHlvPh8xuk"
+      },
       {
         "ts": 1796654203,
         "a": "Luther",
@@ -40748,24 +40756,16 @@
         "al": "alibi",
         "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
         "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "ts": 1796518037,
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 164,
-      "min": 574,
+      "n": 165,
+      "min": 578,
       "night": 97,
-      "day": 67,
+      "day": 68,
       "days": 6,
-      "u": 81,
+      "u": 82,
       "hours": [
         2,
         15,
@@ -40782,7 +40782,7 @@
         3,
         7,
         3,
-        15,
+        16,
         5,
         0,
         4,
@@ -40795,7 +40795,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 37,
+          "n": 38,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40859,11 +40859,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 164,
+      "n": 165,
       "artists": [
         {
           "a": "Luther",
-          "n": 37,
+          "n": 38,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40929,7 +40929,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 37,
+          "n": 38,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41051,7 +41051,7 @@
         }
       ],
       "artists_n": 60,
-      "tracks_n": 81
+      "tracks_n": 82
     },
     "streak": {
       "now": 6,
@@ -41073,15 +41073,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 164,
-        "min": 574,
-        "u": 81,
+        "n": 165,
+        "min": 578,
+        "u": 82,
         "new": 60,
         "days": 6,
         "ta": [
           {
             "a": "Luther",
-            "n": 37,
+            "n": 38,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41123,9 +41123,9 @@
     "discoveries": [
       {
         "a": "Luther",
-        "t": "boredom anthem - hein ?",
+        "t": "Sunday",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0JgJFFORzJTwTdAURO6tEd"
+        "id": "03Lqoez2DfWrPHlvPh8xuk"
       },
       {
         "a": "miki",
