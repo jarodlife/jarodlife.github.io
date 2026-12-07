@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796687222,
+  "generated_at": 1796687567,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -33970,7 +33970,7 @@
     {
       "appid": "1091500",
       "name": "Cyberpunk 2077",
-      "playtime_minutes": 261,
+      "playtime_minutes": 270,
       "playtime_2weeks_minutes": 0,
       "img_icon_url": null,
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
@@ -33979,7 +33979,7 @@
       "achievements_unlocked": 0,
       "achievements_total": 0,
       "source": "steam",
-      "last_played": "1796686903"
+      "last_played": "1796687407"
     },
     {
       "appid": "228980",
@@ -40433,9 +40433,9 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 165,
-    "total_min": 578,
-    "since": 1796177991,
+    "total": 164,
+    "total_min": 574,
+    "since": 1796178110,
     "recent": [
       {
         "ts": 1796654286,
@@ -40760,9 +40760,9 @@
     ],
     "month": {
       "m": "2026-12",
-      "n": 165,
-      "min": 578,
-      "night": 97,
+      "n": 164,
+      "min": 574,
+      "night": 96,
       "day": 68,
       "days": 6,
       "u": 82,
@@ -40770,7 +40770,7 @@
         2,
         15,
         26,
-        21,
+        20,
         22,
         11,
         2,
@@ -40800,7 +40800,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40823,7 +40823,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40859,7 +40859,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 165,
+      "n": 164,
       "artists": [
         {
           "a": "Luther",
@@ -40868,7 +40868,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40891,7 +40891,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40934,7 +40934,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40982,7 +40982,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41073,8 +41073,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 165,
-        "min": 578,
+        "n": 164,
+        "min": 574,
         "u": 82,
         "new": 60,
         "days": 6,
@@ -41086,7 +41086,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41099,7 +41099,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
