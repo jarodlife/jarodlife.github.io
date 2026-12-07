@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796645386,
+  "generated_at": 1796646428,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34638,6 +34638,17 @@
   ],
   "non_steam_games": [
     {
+      "shortcut_id": "-883583754",
+      "name": "GTA VI",
+      "cover_url": "https://cdn2.steamgriddb.com/grid/1708d3d39aa496d7afcd8aa682b5342b.png",
+      "last_play_time": null,
+      "playtime_minutes": 0,
+      "completion_percent": 0,
+      "launcher": null,
+      "playtime_approx": true,
+      "source": "non_steam"
+    },
+    {
       "shortcut_id": "manual-fortnite",
       "name": "Fortnite",
       "cover_url": "https://cdn2.steamgriddb.com/grid/6c4d541fc68d426aa028bc05f38164d1.png",
@@ -41371,7 +41382,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 21,
         "tracks": [
           {
@@ -48403,7 +48414,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
