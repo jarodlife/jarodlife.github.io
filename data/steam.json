@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796646641,
+  "generated_at": 1796647539,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34640,7 +34640,7 @@
     {
       "shortcut_id": "-883583754",
       "name": "GTA VI",
-      "cover_url": "https://cdn2.steamgriddb.com/grid/1708d3d39aa496d7afcd8aa682b5342b.png",
+      "cover_url": "covers/gta-vi.png",
       "last_play_time": null,
       "playtime_minutes": 240,
       "completion_percent": 0,
@@ -40433,9 +40433,9 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 152,
-    "total_min": 532,
-    "since": 1796177991,
+    "total": 151,
+    "total_min": 528,
+    "since": 1796178110,
     "recent": [
       {
         "ts": 1796643489,
@@ -40760,9 +40760,9 @@
     ],
     "month": {
       "m": "2026-12",
-      "n": 152,
-      "min": 532,
-      "night": 96,
+      "n": 151,
+      "min": 528,
+      "night": 95,
       "day": 56,
       "days": 6,
       "u": 76,
@@ -40770,7 +40770,7 @@
         2,
         15,
         26,
-        21,
+        20,
         21,
         11,
         2,
@@ -40794,14 +40794,14 @@
       ],
       "artists": [
         {
-          "a": "CHIEF DORO",
-          "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-        },
-        {
           "a": "Luther",
           "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+        },
+        {
+          "a": "CHIEF DORO",
+          "n": 27,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jäde",
@@ -40823,7 +40823,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40859,17 +40859,17 @@
     },
     "year": {
       "y": "2026",
-      "n": 152,
+      "n": 151,
       "artists": [
-        {
-          "a": "CHIEF DORO",
-          "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-        },
         {
           "a": "Luther",
           "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+        },
+        {
+          "a": "CHIEF DORO",
+          "n": 27,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jäde",
@@ -40891,7 +40891,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40928,14 +40928,14 @@
     "all": {
       "artists": [
         {
-          "a": "CHIEF DORO",
-          "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-        },
-        {
           "a": "Luther",
           "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+        },
+        {
+          "a": "CHIEF DORO",
+          "n": 27,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jäde",
@@ -40982,7 +40982,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41073,21 +41073,21 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 152,
-        "min": 532,
+        "n": 151,
+        "min": 528,
         "u": 76,
         "new": 59,
         "days": 6,
         "ta": [
           {
-            "a": "CHIEF DORO",
-            "n": 28,
-            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-          },
-          {
             "a": "Luther",
             "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+          },
+          {
+            "a": "CHIEF DORO",
+            "n": 27,
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
             "a": "Jäde",
@@ -41099,7 +41099,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41382,7 +41382,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 21,
         "tracks": [
           {
@@ -42350,7 +42350,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -45638,7 +45638,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
