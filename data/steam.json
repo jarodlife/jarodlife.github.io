@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796653213,
+  "generated_at": 1796653556,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 158,
-    "total_min": 553,
+    "total": 159,
+    "total_min": 556,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796653465,
+        "a": "Luther",
+        "t": "rentier",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
+      },
       {
         "ts": 1796653102,
         "a": "Luther",
@@ -40748,22 +40756,14 @@
         "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
         "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
         "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
-        "ts": 1796516002,
-        "a": "Laylow",
-        "t": "</3",
-        "al": "Intense",
-        "img": "https://i.scdn.co/image/ab67616d00001e02656ef27578fe0819ee2a599e",
-        "id": "0eOywZHVglqq0QtRScuDtS"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 158,
-      "min": 553,
+      "n": 159,
+      "min": 556,
       "night": 97,
-      "day": 61,
+      "day": 62,
       "days": 6,
       "u": 78,
       "hours": [
@@ -40782,7 +40782,7 @@
         3,
         7,
         3,
-        9,
+        10,
         5,
         0,
         4,
@@ -40795,7 +40795,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 31,
+          "n": 32,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40859,11 +40859,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 158,
+      "n": 159,
       "artists": [
         {
           "a": "Luther",
-          "n": 31,
+          "n": 32,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40929,7 +40929,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 31,
+          "n": 32,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41043,11 +41043,11 @@
           "id": "6XOE7ep2RZLh4C3LEtzvU6"
         },
         {
-          "a": "Coldplay",
-          "t": "Adventure of a Lifetime",
-          "n": 2,
-          "img": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6",
-          "id": "69uxyAqqPIsUyTO8txoP2M"
+          "a": "Luther",
+          "t": "rentier",
+          "n": 3,
+          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+          "id": "6rqSnCp6aG6YKekjp3vIlS"
         }
       ],
       "artists_n": 60,
@@ -41073,15 +41073,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 158,
-        "min": 553,
+        "n": 159,
+        "min": 556,
         "u": 78,
         "new": 60,
         "days": 6,
         "ta": [
           {
             "a": "Luther",
-            "n": 31,
+            "n": 32,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41123,9 +41123,9 @@
     "discoveries": [
       {
         "a": "Luther",
-        "t": "Foam",
+        "t": "rentier",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "1fiNWXAzV5YynpEg4GZ57t"
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
       },
       {
         "a": "miki",
