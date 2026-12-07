@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796652526,
+  "generated_at": 1796652869,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 155,
-    "total_min": 542,
+    "total": 156,
+    "total_min": 546,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796652677,
+        "a": "Luther",
+        "t": "dog",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "ts": 1796652471,
         "a": "miki",
@@ -40748,22 +40756,14 @@
         "al": "lose myself in you",
         "img": "https://i.scdn.co/image/ab67616d00001e0253ea599198cc8712611e9c76",
         "id": "6xuOyswMC7oj12UcGXrGXx"
-      },
-      {
-        "ts": 1796504288,
-        "a": "dobi",
-        "t": "playwright",
-        "al": "playwright",
-        "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
-        "id": "7ovpSIOvtdqNc1kipdCCHE"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 155,
-      "min": 542,
+      "n": 156,
+      "min": 546,
       "night": 97,
-      "day": 58,
+      "day": 59,
       "days": 6,
       "u": 77,
       "hours": [
@@ -40782,7 +40782,7 @@
         3,
         7,
         3,
-        6,
+        7,
         5,
         0,
         4,
@@ -40794,14 +40794,14 @@
       ],
       "artists": [
         {
+          "a": "Luther",
+          "n": 29,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+        },
+        {
           "a": "CHIEF DORO",
           "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-        },
-        {
-          "a": "Luther",
-          "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "Jäde",
@@ -40859,17 +40859,17 @@
     },
     "year": {
       "y": "2026",
-      "n": 155,
+      "n": 156,
       "artists": [
+        {
+          "a": "Luther",
+          "n": 29,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+        },
         {
           "a": "CHIEF DORO",
           "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-        },
-        {
-          "a": "Luther",
-          "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "Jäde",
@@ -40928,14 +40928,14 @@
     "all": {
       "artists": [
         {
+          "a": "Luther",
+          "n": 29,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+        },
+        {
           "a": "CHIEF DORO",
           "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-        },
-        {
-          "a": "Luther",
-          "n": 28,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "Jäde",
@@ -41073,21 +41073,21 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 155,
-        "min": 542,
+        "n": 156,
+        "min": 546,
         "u": 77,
         "new": 60,
         "days": 6,
         "ta": [
           {
+            "a": "Luther",
+            "n": 29,
+            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+          },
+          {
             "a": "CHIEF DORO",
             "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
-          },
-          {
-            "a": "Luther",
-            "n": 28,
-            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
             "a": "Jäde",
@@ -41121,6 +41121,12 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "Luther",
+        "t": "dog",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "a": "miki",
         "t": "scorpion ascendant scorpion (상승궁 전갈자리)",
@@ -41162,12 +41168,6 @@
         "t": "DustyRoad",
         "img": "https://i.scdn.co/image/ab67616d00001e02c45f06609e6da7a9971ba2cc",
         "id": "76INB0muX53JLR1AEpdXls"
-      },
-      {
-        "a": "Luther",
-        "t": "boredom anthem - hein ?",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0JgJFFORzJTwTdAURO6tEd"
       }
     ],
     "playlists": [
@@ -41175,7 +41175,7 @@
         "id": "2yFYm9aL7VntaMhNlXaEkc",
         "name": "🤫",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e022bace4cf1388fa974fcdc14cab67616d00001e02779861c2d3ea29bd3d5b6161ab67616d00001e02a6f439c8957170652f9410e2ab67616d00001e02e962eb03beb3507c3c2b68f3",
-        "n": 4,
+        "n": 6,
         "tracks": [
           {
             "id": "1PEqh7awkpuepLBSq8ZwqD",
@@ -41208,6 +41208,22 @@
             "al": "The Moon and the Melodies",
             "img": "https://i.scdn.co/image/ab67616d00001e022bace4cf1388fa974fcdc14c",
             "d": 189040
+          },
+          {
+            "id": "34OUEUW1n3eF0lYXpRA3Hv",
+            "a": "Jäde",
+            "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+            "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+            "d": 161551
+          },
+          {
+            "id": "45DaPjMvjatQMNJ6UAT3qg",
+            "a": "miki",
+            "t": "scorpion ascendant scorpion (상승궁 전갈자리)",
+            "al": "scorpion ascendant scorpion (상승궁 전갈자리)",
+            "img": "https://i.scdn.co/image/ab67616d00001e0234ddfcca966c4963dd9e1e92",
+            "d": 131226
           }
         ]
       },
@@ -41382,7 +41398,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 21,
         "tracks": [
           {
@@ -45638,7 +45654,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -47446,7 +47462,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 11,
         "tracks": [
           {
@@ -48414,7 +48430,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
