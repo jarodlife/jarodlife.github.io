@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796652177,
+  "generated_at": 1796652526,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,7 +34642,7 @@
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
       "last_play_time": 1796651828,
-      "playtime_minutes": 282,
+      "playtime_minutes": 290,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -40433,10 +40433,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 152,
-    "total_min": 532,
+    "total": 155,
+    "total_min": 542,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796652471,
+        "a": "miki",
+        "t": "scorpion ascendant scorpion (상승궁 전갈자리)",
+        "al": "scorpion ascendant scorpion (상승궁 전갈자리)",
+        "img": "https://i.scdn.co/image/ab67616d00001e0234ddfcca966c4963dd9e1e92",
+        "id": "45DaPjMvjatQMNJ6UAT3qg"
+      },
+      {
+        "ts": 1796645759,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
       {
         "ts": 1796643489,
         "a": "Mikeysem",
@@ -40452,6 +40468,14 @@
         "al": "NITE",
         "img": "https://i.scdn.co/image/ab67616d00001e02577ca58a6c3bceac0d9e0a79",
         "id": "3H6Pj1imXApnJeOb9cIxId"
+      },
+      {
+        "ts": 1796615800,
+        "a": "NF",
+        "t": "FEAR",
+        "al": "FEAR",
+        "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
+        "id": "3HfKlhohNNTLIv2t9uvmzz"
       },
       {
         "ts": 1796582658,
@@ -40732,46 +40756,22 @@
         "al": "playwright",
         "img": "https://i.scdn.co/image/ab67616d00001e026d9a5a8c43d8108cb0226fc0",
         "id": "7ovpSIOvtdqNc1kipdCCHE"
-      },
-      {
-        "ts": 1796504037,
-        "a": "James Ivy",
-        "t": "Involved",
-        "al": "Involved",
-        "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d",
-        "id": "6XOE7ep2RZLh4C3LEtzvU6"
-      },
-      {
-        "ts": 1796493103,
-        "a": "Luther",
-        "t": "LE SANG",
-        "al": "GARÇON",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
-        "id": "6t7gRJZjDjRY81MLBihbmh"
-      },
-      {
-        "ts": 1796491830,
-        "a": "FEROE",
-        "t": "DARK FANTASY",
-        "al": "DARK FANTASY",
-        "img": "https://i.scdn.co/image/ab67616d00001e0291f7c8aa3957f0456b03a3f2",
-        "id": "3RwEbmIBNxDpTnB9OyvztS"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 152,
-      "min": 532,
-      "night": 96,
-      "day": 56,
+      "n": 155,
+      "min": 542,
+      "night": 97,
+      "day": 58,
       "days": 6,
-      "u": 76,
+      "u": 77,
       "hours": [
         2,
         15,
         26,
         21,
-        21,
+        22,
         11,
         2,
         0,
@@ -40780,9 +40780,9 @@
         0,
         0,
         3,
-        6,
+        7,
         3,
-        5,
+        6,
         5,
         0,
         4,
@@ -40805,7 +40805,7 @@
         },
         {
           "a": "Jäde",
-          "n": 9,
+          "n": 10,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40837,7 +40837,7 @@
         {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 9,
+          "n": 10,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
@@ -40859,7 +40859,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 152,
+      "n": 155,
       "artists": [
         {
           "a": "CHIEF DORO",
@@ -40873,7 +40873,7 @@
         },
         {
           "a": "Jäde",
-          "n": 9,
+          "n": 10,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40905,7 +40905,7 @@
         {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 9,
+          "n": 10,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
@@ -40939,7 +40939,7 @@
         },
         {
           "a": "Jäde",
-          "n": 9,
+          "n": 10,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -40963,6 +40963,11 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa"
         },
         {
+          "a": "NF",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050"
+        },
+        {
           "a": "IDEKI",
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522"
@@ -40971,11 +40976,6 @@
           "a": "James Ivy",
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e02441841cadd61cb9cd9cea70d"
-        },
-        {
-          "a": "JETSYKO",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e0274dcb80132bbd0366fa9b0f2"
         }
       ],
       "tracks": [
@@ -40996,7 +40996,7 @@
         {
           "a": "Jäde",
           "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 9,
+          "n": 10,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
@@ -41022,6 +41022,13 @@
           "id": "49AlnlXbWDHlvk8MKp4P1v"
         },
         {
+          "a": "NF",
+          "t": "FEAR",
+          "n": 4,
+          "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
+          "id": "3HfKlhohNNTLIv2t9uvmzz"
+        },
+        {
           "a": "IDEKI",
           "t": "Break",
           "n": 3,
@@ -41036,13 +41043,6 @@
           "id": "6XOE7ep2RZLh4C3LEtzvU6"
         },
         {
-          "a": "NF",
-          "t": "FEAR",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
-          "id": "3HfKlhohNNTLIv2t9uvmzz"
-        },
-        {
           "a": "Coldplay",
           "t": "Adventure of a Lifetime",
           "n": 2,
@@ -41050,8 +41050,8 @@
           "id": "69uxyAqqPIsUyTO8txoP2M"
         }
       ],
-      "artists_n": 59,
-      "tracks_n": 76
+      "artists_n": 60,
+      "tracks_n": 77
     },
     "streak": {
       "now": 6,
@@ -41073,10 +41073,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 152,
-        "min": 532,
-        "u": 76,
-        "new": 59,
+        "n": 155,
+        "min": 542,
+        "u": 77,
+        "new": 60,
         "days": 6,
         "ta": [
           {
@@ -41091,7 +41091,7 @@
           },
           {
             "a": "Jäde",
-            "n": 9,
+            "n": 10,
             "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
           }
         ],
@@ -41113,7 +41113,7 @@
           {
             "a": "Jäde",
             "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-            "n": 9,
+            "n": 10,
             "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
             "id": "34OUEUW1n3eF0lYXpRA3Hv"
           }
@@ -41121,6 +41121,18 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "miki",
+        "t": "scorpion ascendant scorpion (상승궁 전갈자리)",
+        "img": "https://i.scdn.co/image/ab67616d00001e0234ddfcca966c4963dd9e1e92",
+        "id": "45DaPjMvjatQMNJ6UAT3qg"
+      },
+      {
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
       {
         "a": "Mikeysem",
         "t": "Sport",
@@ -41132,6 +41144,12 @@
         "t": "NITE - SPED UP",
         "img": "https://i.scdn.co/image/ab67616d00001e02577ca58a6c3bceac0d9e0a79",
         "id": "3H6Pj1imXApnJeOb9cIxId"
+      },
+      {
+        "a": "NF",
+        "t": "FEAR",
+        "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
+        "id": "3HfKlhohNNTLIv2t9uvmzz"
       },
       {
         "a": "FutureVille",
@@ -41146,28 +41164,10 @@
         "id": "76INB0muX53JLR1AEpdXls"
       },
       {
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
         "a": "Luther",
         "t": "boredom anthem - hein ?",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0JgJFFORzJTwTdAURO6tEd"
-      },
-      {
-        "a": "winnterzuko",
-        "t": "Off",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b91924c0ff8516d22fe70831",
-        "id": "2RcYNDrGfBMFEEISyUDP70"
-      },
-      {
-        "a": "NF",
-        "t": "FEAR",
-        "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
-        "id": "3HfKlhohNNTLIv2t9uvmzz"
       }
     ],
     "playlists": [
