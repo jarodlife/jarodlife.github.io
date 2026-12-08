@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796773342,
+  "generated_at": 1796773686,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40451,10 +40451,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 248,
-    "total_min": 868,
+    "total": 249,
+    "total_min": 872,
     "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796773443,
+        "a": "CHIEF DORO",
+        "t": "can't get enough - Slowed",
+        "al": "can't get enough",
+        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+        "id": "44zIjccyMvtC0P456Sf2b1"
+      },
       {
         "ts": 1796773293,
         "a": "D4WN",
@@ -40766,26 +40774,18 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "5lurcVzJnnP6KbqDcczITL"
-      },
-      {
-        "ts": 1796744591,
-        "a": "Luther",
-        "t": "fongicide",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "5lurcVzJnnP6KbqDcczITL"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 248,
-      "min": 868,
-      "night": 129,
+      "n": 249,
+      "min": 872,
+      "night": 130,
       "day": 119,
       "days": 8,
       "u": 119,
       "hours": [
-        5,
+        6,
         23,
         36,
         20,
@@ -40818,7 +40818,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40841,7 +40841,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40877,7 +40877,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 248,
+      "n": 249,
       "artists": [
         {
           "a": "Luther",
@@ -40886,7 +40886,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40909,7 +40909,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40952,7 +40952,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41000,7 +41000,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41091,8 +41091,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 248,
-        "min": 868,
+        "n": 249,
+        "min": 872,
         "u": 119,
         "new": 81,
         "days": 8,
@@ -41104,7 +41104,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 27,
+            "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41117,7 +41117,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 27,
+            "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41139,6 +41139,12 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "CHIEF DORO",
+        "t": "can't get enough - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+        "id": "44zIjccyMvtC0P456Sf2b1"
+      },
       {
         "a": "D4WN",
         "t": "fell in love with a killer",
@@ -41180,12 +41186,6 @@
         "t": "JE T'AIME",
         "img": "https://i.scdn.co/image/ab67616d00001e02250c58212803ead4cdc1f0c6",
         "id": "4WH4Mu7Vls1S9XWlGTtEAS"
-      },
-      {
-        "a": "Gemroz",
-        "t": "95 - Souvenirs",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d8ae4aeeaa80d4b0bc318c58",
-        "id": "2GZfyDN4e4ixtD8RQd584t"
       }
     ],
     "playlists": [
@@ -41432,7 +41432,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -41633,7 +41633,7 @@
         "id": "5O2vXfir3Re20pKvSLG7kp",
         "name": "Vibing",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e021ceb35636eb66fb8115a3443ab67616d00001e0221f6a230468bfa62efe65ff0ab67616d00001e022d38f415aab015135c802947ab67616d00001e02935cb2dc7b7875fd015fd3c0",
-        "n": 43,
+        "n": 44,
         "tracks": [
           {
             "id": "09xhawlPUifhftf8zuie7w",
@@ -41978,6 +41978,14 @@
             "al": "Don't Be Dumb",
             "img": "https://i.scdn.co/image/ab67616d00001e0227b7133c976e8ae6c3add683",
             "d": 190724
+          },
+          {
+            "id": "6p0vBKpTeaxfqMJLgOUEZQ",
+            "a": "bbbogdan",
+            "t": "WHO DO U KNOW - Slowed",
+            "al": "DAYS AND NIGHTS",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
+            "d": 136807
           }
         ]
       },
@@ -47544,7 +47552,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 13,
         "tracks": [
           {
@@ -47657,7 +47665,7 @@
         "id": "3UBDT6PxLdnJENzKTVqTpN",
         "name": "🪬Jarod🪬 ",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e020cc53b9e31007099f8a672dbab67616d00001e02b852a616ae3a49a1f6b0f16eab67616d00001e02ccd70479c69ddc92fe39ce58ab67616d00001e02f95a3c5938d163ffb63a148b",
-        "n": 85,
+        "n": 86,
         "tracks": [
           {
             "id": "0x7vZzsUlG1vFPE9IOZ70Q",
@@ -48338,6 +48346,14 @@
             "al": "Don't Say",
             "img": "https://i.scdn.co/image/ab67616d00001e027b0ba7bc3ee8ffe4396c4523",
             "d": 182106
+          },
+          {
+            "id": "6p0vBKpTeaxfqMJLgOUEZQ",
+            "a": "bbbogdan",
+            "t": "WHO DO U KNOW - Slowed",
+            "al": "DAYS AND NIGHTS",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
+            "d": 136807
           }
         ]
       },
