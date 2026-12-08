@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796692596,
+  "generated_at": 1796692944,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 176,
-    "total_min": 616,
-    "since": 1796177991,
+    "total": 177,
+    "total_min": 620,
+    "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796692842,
+        "a": "UdieNnx",
+        "t": "HAZA - Tiktok Version",
+        "al": "HAZA",
+        "img": "https://i.scdn.co/image/ab67616d00001e026e8404916fce8eac43cd0ce2",
+        "id": "6IdWInD56LLoTYajq7x0Zl"
+      },
+      {
+        "ts": 1796692718,
+        "a": "heapper",
+        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
+        "al": "MONTAGEM VOZES INDICADOR",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
+        "id": "6E52XuV47Z18BSeKF43JxL"
+      },
       {
         "ts": 1796692346,
         "a": "NF",
@@ -40741,37 +40757,21 @@
         "al": "FEAR",
         "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
         "id": "3HfKlhohNNTLIv2t9uvmzz"
-      },
-      {
-        "ts": 1796528767,
-        "a": "xo sad",
-        "t": "Stay",
-        "al": "Stay",
-        "img": "https://i.scdn.co/image/ab67616d00001e024b68f90d38d92b3b9ef4db0d",
-        "id": "6OJN3xJsXb48SiLNnz7SaE"
-      },
-      {
-        "ts": 1796528484,
-        "a": "still shadows",
-        "t": "tread softly",
-        "al": "tread softly",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a4a72092db6ad5b32f370ac9",
-        "id": "2Rj3EZ54okcxxpdH4qSllN"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 176,
-      "min": 616,
-      "night": 108,
+      "n": 177,
+      "min": 620,
+      "night": 109,
       "day": 68,
       "days": 7,
-      "u": 90,
+      "u": 91,
       "hours": [
         2,
         23,
-        29,
-        21,
+        31,
+        20,
         22,
         11,
         2,
@@ -40801,7 +40801,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40824,7 +40824,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 176,
+      "n": 177,
       "artists": [
         {
           "a": "Luther",
@@ -40869,7 +40869,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40892,7 +40892,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40935,7 +40935,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40983,7 +40983,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41051,8 +41051,8 @@
           "id": "0coUwqxFHVqj9MiWBoHgvf"
         }
       ],
-      "artists_n": 66,
-      "tracks_n": 90
+      "artists_n": 67,
+      "tracks_n": 91
     },
     "streak": {
       "now": 7,
@@ -41074,10 +41074,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 176,
-        "min": 616,
-        "u": 90,
-        "new": 66,
+        "n": 177,
+        "min": 620,
+        "u": 91,
+        "new": 67,
         "days": 7,
         "ta": [
           {
@@ -41087,7 +41087,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41100,7 +41100,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41122,6 +41122,18 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "UdieNnx",
+        "t": "HAZA - Tiktok Version",
+        "img": "https://i.scdn.co/image/ab67616d00001e026e8404916fce8eac43cd0ce2",
+        "id": "6IdWInD56LLoTYajq7x0Zl"
+      },
+      {
+        "a": "heapper",
+        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
+        "id": "6E52XuV47Z18BSeKF43JxL"
+      },
       {
         "a": "NF",
         "t": "HOPE",
@@ -41157,18 +41169,6 @@
         "t": "starly - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02e85653c864641c9ce97fc8bc",
         "id": "2ao4kVf8DsGghi3mUGaVEr"
-      },
-      {
-        "a": "D4WN",
-        "t": "fell in love with a killer",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
-        "id": "3dsqnnoInRndla9uWLsXUl"
-      },
-      {
-        "a": "heapper",
-        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
-        "id": "6E52XuV47Z18BSeKF43JxL"
       }
     ],
     "playlists": [
