@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796772996,
+  "generated_at": 1796773342,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40451,10 +40451,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 246,
-    "total_min": 861,
+    "total": 248,
+    "total_min": 868,
     "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796773293,
+        "a": "D4WN",
+        "t": "fell in love with a killer",
+        "al": "fell in love with a killer",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
+        "id": "3dsqnnoInRndla9uWLsXUl"
+      },
+      {
+        "ts": 1796773108,
+        "a": "Rounhaa",
+        "t": "dead",
+        "al": "dead",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
+        "id": "2iCILmLFCZA4u1AxgGAJDP"
+      },
       {
         "ts": 1796772940,
         "a": "bbbogdan",
@@ -40758,34 +40774,18 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "5lurcVzJnnP6KbqDcczITL"
-      },
-      {
-        "ts": 1796743770,
-        "a": "Luther",
-        "t": "Sunday",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "03Lqoez2DfWrPHlvPh8xuk"
-      },
-      {
-        "ts": 1796743687,
-        "a": "Luther",
-        "t": "boredom anthem - hein ?",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0JgJFFORzJTwTdAURO6tEd"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 246,
-      "min": 861,
-      "night": 127,
+      "n": 248,
+      "min": 868,
+      "night": 129,
       "day": 119,
       "days": 8,
       "u": 119,
       "hours": [
-        3,
+        5,
         23,
         36,
         20,
@@ -40877,7 +40877,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 246,
+      "n": 248,
       "artists": [
         {
           "a": "Luther",
@@ -40976,6 +40976,11 @@
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
         },
         {
+          "a": "Rounhaa",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f"
+        },
+        {
           "a": "NBSPLV",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e020cc53b9e31007099f8a672db"
@@ -40984,11 +40989,6 @@
           "a": "winnterzuko",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e02d94d8257e952f96f74823cfa"
-        },
-        {
-          "a": "Rounhaa",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f"
         },
         {
           "a": "IDEKI",
@@ -41091,8 +41091,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 246,
-        "min": 861,
+        "n": 248,
+        "min": 868,
         "u": 119,
         "new": 81,
         "days": 8,
@@ -41140,6 +41140,18 @@
     ],
     "discoveries": [
       {
+        "a": "D4WN",
+        "t": "fell in love with a killer",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
+        "id": "3dsqnnoInRndla9uWLsXUl"
+      },
+      {
+        "a": "Rounhaa",
+        "t": "dead",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
+        "id": "2iCILmLFCZA4u1AxgGAJDP"
+      },
+      {
         "a": "bbbogdan",
         "t": "WHO DO U KNOW - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
@@ -41174,18 +41186,6 @@
         "t": "95 - Souvenirs",
         "img": "https://i.scdn.co/image/ab67616d00001e02d8ae4aeeaa80d4b0bc318c58",
         "id": "2GZfyDN4e4ixtD8RQd584t"
-      },
-      {
-        "a": "ver2gris",
-        "t": "RATURES",
-        "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
-        "id": "1C6q7wSnseRX1HsD9qrhWB"
-      },
-      {
-        "a": "Mairo",
-        "t": "SECOND SOUFFLE",
-        "img": "https://i.scdn.co/image/ab67616d00001e023d702f99dc819f7e4382b873",
-        "id": "3lLA8fRCavTGYZtbWqnxhq"
       }
     ],
     "playlists": [
