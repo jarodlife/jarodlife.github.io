@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796699389,
+  "generated_at": 1796699732,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 183,
-    "total_min": 640,
+    "total": 184,
+    "total_min": 644,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796699623,
+        "a": "Luther",
+        "t": "ALED",
+        "al": "EXIT",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+        "id": "41hl3QWKVaFZMZTNZhrARK"
+      },
       {
         "ts": 1796694063,
         "a": "krush",
@@ -40749,30 +40757,22 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0JgJFFORzJTwTdAURO6tEd"
-      },
-      {
-        "ts": 1796531310,
-        "a": "Luther",
-        "t": "rentier",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6rqSnCp6aG6YKekjp3vIlS"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 183,
-      "min": 640,
-      "night": 115,
+      "n": 184,
+      "min": 644,
+      "night": 116,
       "day": 68,
       "days": 7,
-      "u": 96,
+      "u": 97,
       "hours": [
         2,
         23,
         36,
         21,
-        22,
+        23,
         11,
         2,
         0,
@@ -40796,7 +40796,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 39,
+          "n": 40,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40860,11 +40860,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 183,
+      "n": 184,
       "artists": [
         {
           "a": "Luther",
-          "n": 39,
+          "n": 40,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40930,7 +40930,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 39,
+          "n": 40,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41052,7 +41052,7 @@
         }
       ],
       "artists_n": 71,
-      "tracks_n": 96
+      "tracks_n": 97
     },
     "streak": {
       "now": 7,
@@ -41074,15 +41074,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 183,
-        "min": 640,
-        "u": 96,
+        "n": 184,
+        "min": 644,
+        "u": 97,
         "new": 71,
         "days": 7,
         "ta": [
           {
             "a": "Luther",
-            "n": 39,
+            "n": 40,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41122,6 +41122,12 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "Luther",
+        "t": "ALED",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+        "id": "41hl3QWKVaFZMZTNZhrARK"
+      },
       {
         "a": "krush",
         "t": "Death Is No More - Slowed",
@@ -41163,12 +41169,6 @@
         "t": "HOPE",
         "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
         "id": "0EgLxY52mpGsXETyEsgVlP"
-      },
-      {
-        "a": "defsharp",
-        "t": "to get older",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
-        "id": "60impkxd1hjNYkkkFm3LgA"
       }
     ],
     "playlists": [
