@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796757186,
+  "generated_at": 1796757531,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 239,
-    "total_min": 836,
+    "total": 241,
+    "total_min": 844,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796757398,
+        "a": "ver2gris",
+        "t": "RATURES",
+        "al": "RATURES",
+        "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
+        "id": "1C6q7wSnseRX1HsD9qrhWB"
+      },
+      {
+        "ts": 1796757294,
+        "a": "Mairo",
+        "t": "SECOND SOUFFLE",
+        "al": "BLISS",
+        "img": "https://i.scdn.co/image/ab67616d00001e023d702f99dc819f7e4382b873",
+        "id": "3lLA8fRCavTGYZtbWqnxhq"
+      },
       {
         "ts": 1796757156,
         "a": "Luther",
@@ -40741,32 +40757,16 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0coUwqxFHVqj9MiWBoHgvf"
-      },
-      {
-        "ts": 1796742549,
-        "a": "Rounhaa",
-        "t": "fantom",
-        "al": "fantom",
-        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
-        "id": "6cwvYbtZhyEMhttWk4lSkZ"
-      },
-      {
-        "ts": 1796737916,
-        "a": "Max Fry",
-        "t": "zombie",
-        "al": "zombie",
-        "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
-        "id": "5h8mMDgymYYbKfdqhrdwZY"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 239,
-      "min": 836,
+      "n": 241,
+      "min": 844,
       "night": 127,
-      "day": 112,
+      "day": 114,
       "days": 7,
-      "u": 111,
+      "u": 113,
       "hours": [
         2,
         23,
@@ -40788,7 +40788,7 @@
         6,
         5,
         19,
-        5,
+        7,
         2,
         17,
         7
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 239,
+      "n": 241,
       "artists": [
         {
           "a": "Luther",
@@ -41051,8 +41051,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 73,
-      "tracks_n": 111
+      "artists_n": 75,
+      "tracks_n": 113
     },
     "streak": {
       "now": 7,
@@ -41063,21 +41063,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-08",
-        "min": 259,
-        "n": 74
+        "min": 266,
+        "n": 76
       },
       "day_n": {
         "d": "2026-12-08",
-        "n": 74
+        "n": 76
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 239,
-        "min": 836,
-        "u": 111,
-        "new": 73,
+        "n": 241,
+        "min": 844,
+        "u": 113,
+        "new": 75,
         "days": 7,
         "ta": [
           {
@@ -41123,6 +41123,18 @@
     ],
     "discoveries": [
       {
+        "a": "ver2gris",
+        "t": "RATURES",
+        "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
+        "id": "1C6q7wSnseRX1HsD9qrhWB"
+      },
+      {
+        "a": "Mairo",
+        "t": "SECOND SOUFFLE",
+        "img": "https://i.scdn.co/image/ab67616d00001e023d702f99dc819f7e4382b873",
+        "id": "3lLA8fRCavTGYZtbWqnxhq"
+      },
+      {
         "a": "Luther",
         "t": "JOURNAL DE QUÊTES",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
@@ -41157,18 +41169,6 @@
         "t": "Death Is No More - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02b0d413a42f5ea8fe01475b84",
         "id": "03bp74cph2GA4c3Se3hXt6"
-      },
-      {
-        "a": "S4nri0",
-        "t": "MAZKO - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e0252ee7cdba039596030ee8ab2",
-        "id": "6I184loW1MvmI9IPDUpL8j"
-      },
-      {
-        "a": "DudePlaya",
-        "t": "DEAD END - slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
-        "id": "0Mhf469z0m7WeulF41zda1"
       }
     ],
     "playlists": [
