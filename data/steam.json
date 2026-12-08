@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796753406,
+  "generated_at": 1796754089,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 216,
-    "total_min": 756,
+    "total": 218,
+    "total_min": 763,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796753980,
+        "a": "Luther",
+        "t": "alibi",
+        "al": "alibi",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+        "id": "6CWslpH2W2osBsPDza6Syk"
+      },
       {
         "ts": 1796749433,
         "a": "Rounhaa",
@@ -40573,6 +40581,14 @@
         "al": "fantom",
         "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
         "id": "6cwvYbtZhyEMhttWk4lSkZ"
+      },
+      {
+        "ts": 1796737916,
+        "a": "Max Fry",
+        "t": "zombie",
+        "al": "zombie",
+        "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
+        "id": "5h8mMDgymYYbKfdqhrdwZY"
       },
       {
         "ts": 1796737405,
@@ -40741,30 +40757,14 @@
         "al": "SARAVIA FUNK",
         "img": "https://i.scdn.co/image/ab67616d00001e02a628bb3e185c34ce13cb0e27",
         "id": "5qsvH8iQTcwOQvRO60EpFW"
-      },
-      {
-        "ts": 1796692842,
-        "a": "UdieNnx",
-        "t": "HAZA - Tiktok Version",
-        "al": "HAZA",
-        "img": "https://i.scdn.co/image/ab67616d00001e026e8404916fce8eac43cd0ce2",
-        "id": "6IdWInD56LLoTYajq7x0Zl"
-      },
-      {
-        "ts": 1796692718,
-        "a": "heapper",
-        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
-        "al": "MONTAGEM VOZES INDICADOR",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
-        "id": "6E52XuV47Z18BSeKF43JxL"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 216,
-      "min": 756,
+      "n": 218,
+      "min": 763,
       "night": 127,
-      "day": 89,
+      "day": 91,
       "days": 7,
       "u": 110,
       "hours": [
@@ -40782,12 +40782,12 @@
         0,
         3,
         7,
-        7,
+        8,
         16,
         15,
         6,
         5,
-        2,
+        3,
         0,
         2,
         17,
@@ -40796,7 +40796,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 67,
+          "n": 68,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40843,28 +40843,28 @@
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
+          "a": "Luther",
+          "t": "alibi",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+          "id": "6CWslpH2W2osBsPDza6Syk"
+        },
+        {
           "a": "Passion Pit",
           "t": "Sleepyhead",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
           "id": "4prEPl61C8qZpeo3IkYSMl"
-        },
-        {
-          "a": "Luther",
-          "t": "alibi",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-          "id": "6CWslpH2W2osBsPDza6Syk"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 216,
+      "n": 218,
       "artists": [
         {
           "a": "Luther",
-          "n": 67,
+          "n": 68,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40911,18 +40911,18 @@
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
+          "a": "Luther",
+          "t": "alibi",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+          "id": "6CWslpH2W2osBsPDza6Syk"
+        },
+        {
           "a": "Passion Pit",
           "t": "Sleepyhead",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
           "id": "4prEPl61C8qZpeo3IkYSMl"
-        },
-        {
-          "a": "Luther",
-          "t": "alibi",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-          "id": "6CWslpH2W2osBsPDza6Syk"
         }
       ]
     },
@@ -40930,7 +40930,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 67,
+          "n": 68,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41002,18 +41002,18 @@
           "id": "34OUEUW1n3eF0lYXpRA3Hv"
         },
         {
+          "a": "Luther",
+          "t": "alibi",
+          "n": 9,
+          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+          "id": "6CWslpH2W2osBsPDza6Syk"
+        },
+        {
           "a": "Passion Pit",
           "t": "Sleepyhead",
           "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
           "id": "4prEPl61C8qZpeo3IkYSMl"
-        },
-        {
-          "a": "Luther",
-          "t": "alibi",
-          "n": 8,
-          "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-          "id": "6CWslpH2W2osBsPDza6Syk"
         },
         {
           "a": "Luther",
@@ -41074,15 +41074,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 216,
-        "min": 756,
+        "n": 218,
+        "min": 763,
         "u": 110,
         "new": 73,
         "days": 7,
         "ta": [
           {
             "a": "Luther",
-            "n": 67,
+            "n": 68,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41123,16 +41123,16 @@
     ],
     "discoveries": [
       {
+        "a": "Luther",
+        "t": "alibi",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
+        "id": "6CWslpH2W2osBsPDza6Syk"
+      },
+      {
         "a": "Rounhaa",
         "t": "dead",
         "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
         "id": "2iCILmLFCZA4u1AxgGAJDP"
-      },
-      {
-        "a": "Luther",
-        "t": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6tIewpwcBGLTZMRnDdxnFz"
       },
       {
         "a": "Max Fry",
@@ -42431,7 +42431,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -47367,7 +47367,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
@@ -47527,7 +47527,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 13,
         "tracks": [
           {
@@ -48511,7 +48511,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
