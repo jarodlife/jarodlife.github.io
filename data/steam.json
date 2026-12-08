@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796758225,
+  "generated_at": 1796758568,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 245,
-    "total_min": 858,
+    "total": 246,
+    "total_min": 861,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796758261,
+        "a": "BU$HI",
+        "t": "Peur de la mort - Veridis Project Remix",
+        "al": "Peur de la mort (Veridis Project Remix)",
+        "img": "https://i.scdn.co/image/ab67616d00001e0211b4dc1a0cff04414eb63e05",
+        "id": "0tlpV1zgFg5iFrj1cIwQhn"
+      },
       {
         "ts": 1796758075,
         "a": "Sely",
@@ -40749,24 +40757,16 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "4jKRITNnJ4IscUsucglJ8B"
-      },
-      {
-        "ts": 1796743371,
-        "a": "Luther",
-        "t": "seed",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "56jxtCnPPQDREbVfkG7I06"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 245,
-      "min": 858,
+      "n": 246,
+      "min": 861,
       "night": 127,
-      "day": 118,
+      "day": 119,
       "days": 7,
-      "u": 117,
+      "u": 118,
       "hours": [
         2,
         23,
@@ -40788,7 +40788,7 @@
         6,
         5,
         19,
-        11,
+        12,
         2,
         17,
         7
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 245,
+      "n": 246,
       "artists": [
         {
           "a": "Luther",
@@ -41051,8 +41051,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 79,
-      "tracks_n": 117
+      "artists_n": 80,
+      "tracks_n": 118
     },
     "streak": {
       "now": 7,
@@ -41063,21 +41063,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-08",
-        "min": 280,
-        "n": 80
+        "min": 284,
+        "n": 81
       },
       "day_n": {
         "d": "2026-12-08",
-        "n": 80
+        "n": 81
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 245,
-        "min": 858,
-        "u": 117,
-        "new": 79,
+        "n": 246,
+        "min": 861,
+        "u": 118,
+        "new": 80,
         "days": 7,
         "ta": [
           {
@@ -41123,6 +41123,12 @@
     ],
     "discoveries": [
       {
+        "a": "BU$HI",
+        "t": "Peur de la mort - Veridis Project Remix",
+        "img": "https://i.scdn.co/image/ab67616d00001e0211b4dc1a0cff04414eb63e05",
+        "id": "0tlpV1zgFg5iFrj1cIwQhn"
+      },
+      {
         "a": "Sely",
         "t": "g.lassée",
         "img": "https://i.scdn.co/image/ab67616d00001e0259d7a81d3d402bfdeef57f19",
@@ -41163,12 +41169,6 @@
         "t": "JOURNAL DE QUÊTES",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
         "id": "4OloGXT3NSK1zaLX8FHYkK"
-      },
-      {
-        "a": "Rounhaa",
-        "t": "dead",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
-        "id": "2iCILmLFCZA4u1AxgGAJDP"
       }
     ],
     "playlists": [
