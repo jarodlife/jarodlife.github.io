@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796689629,
+  "generated_at": 1796689973,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 168,
-    "total_min": 588,
+    "total": 170,
+    "total_min": 595,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796689838,
+        "a": "Sace",
+        "t": "cold air - slowed",
+        "al": "cold air",
+        "img": "https://i.scdn.co/image/ab67616d00001e02859296f7683cc6b1ef76211a",
+        "id": "4PpNugTykU594dega7OHOi"
+      },
+      {
+        "ts": 1796689739,
+        "a": "LONOWN",
+        "t": "starly - Slowed",
+        "al": "starly",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e85653c864641c9ce97fc8bc",
+        "id": "2ao4kVf8DsGghi3mUGaVEr"
+      },
       {
         "ts": 1796689566,
         "a": "D4WN",
@@ -40740,35 +40756,19 @@
         "al": "alibi",
         "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
         "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "ts": 1796519119,
-        "a": "Luther",
-        "t": "alibi",
-        "al": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "ts": 1796518921,
-        "a": "Luther",
-        "t": "alibi",
-        "al": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 168,
-      "min": 588,
-      "night": 100,
+      "n": 170,
+      "min": 595,
+      "night": 102,
       "day": 68,
       "days": 7,
-      "u": 84,
+      "u": 86,
       "hours": [
         2,
-        18,
+        20,
         26,
         21,
         22,
@@ -40859,7 +40859,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 168,
+      "n": 170,
       "artists": [
         {
           "a": "Luther",
@@ -41050,8 +41050,8 @@
           "id": "0coUwqxFHVqj9MiWBoHgvf"
         }
       ],
-      "artists_n": 62,
-      "tracks_n": 84
+      "artists_n": 64,
+      "tracks_n": 86
     },
     "streak": {
       "now": 7,
@@ -41073,10 +41073,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 168,
-        "min": 588,
-        "u": 84,
-        "new": 62,
+        "n": 170,
+        "min": 595,
+        "u": 86,
+        "new": 64,
         "days": 7,
         "ta": [
           {
@@ -41122,6 +41122,18 @@
     ],
     "discoveries": [
       {
+        "a": "Sace",
+        "t": "cold air - slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02859296f7683cc6b1ef76211a",
+        "id": "4PpNugTykU594dega7OHOi"
+      },
+      {
+        "a": "LONOWN",
+        "t": "starly - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e85653c864641c9ce97fc8bc",
+        "id": "2ao4kVf8DsGghi3mUGaVEr"
+      },
+      {
         "a": "D4WN",
         "t": "fell in love with a killer",
         "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
@@ -41156,18 +41168,6 @@
         "t": "Sport",
         "img": "https://i.scdn.co/image/ab67616d00001e02b9157fcf70f9c29f1cbf123e",
         "id": "4WhC725Xas40LVGIl03wDs"
-      },
-      {
-        "a": "ELVEN DIOR",
-        "t": "NITE - SPED UP",
-        "img": "https://i.scdn.co/image/ab67616d00001e02577ca58a6c3bceac0d9e0a79",
-        "id": "3H6Pj1imXApnJeOb9cIxId"
-      },
-      {
-        "a": "NF",
-        "t": "FEAR",
-        "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
-        "id": "3HfKlhohNNTLIv2t9uvmzz"
       }
     ],
     "playlists": [
