@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796692251,
+  "generated_at": 1796692596,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 175,
-    "total_min": 612,
+    "total": 176,
+    "total_min": 616,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796692346,
+        "a": "NF",
+        "t": "HOPE",
+        "al": "HOPE",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
+        "id": "0EgLxY52mpGsXETyEsgVlP"
+      },
       {
         "ts": 1796692078,
         "a": "NF",
@@ -40749,28 +40757,20 @@
         "al": "tread softly",
         "img": "https://i.scdn.co/image/ab67616d00001e02a4a72092db6ad5b32f370ac9",
         "id": "2Rj3EZ54okcxxpdH4qSllN"
-      },
-      {
-        "ts": 1796528044,
-        "a": "Max Fry",
-        "t": "zombie",
-        "al": "zombie",
-        "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
-        "id": "5h8mMDgymYYbKfdqhrdwZY"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 175,
-      "min": 612,
-      "night": 107,
+      "n": 176,
+      "min": 616,
+      "night": 108,
       "day": 68,
       "days": 7,
-      "u": 89,
+      "u": 90,
       "hours": [
         2,
         23,
-        28,
+        29,
         21,
         22,
         11,
@@ -40815,9 +40815,9 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
-          "a": "érror",
-          "n": 5,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
+          "a": "NF",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050"
         }
       ],
       "tracks": [
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 175,
+      "n": 176,
       "artists": [
         {
           "a": "Luther",
@@ -40883,9 +40883,9 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
-          "a": "érror",
-          "n": 5,
-          "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
+          "a": "NF",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050"
         }
       ],
       "tracks": [
@@ -40949,14 +40949,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04"
         },
         {
+          "a": "NF",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050"
+        },
+        {
           "a": "érror",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba"
-        },
-        {
-          "a": "NF",
-          "n": 5,
-          "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050"
         },
         {
           "a": "NBSPLV",
@@ -41052,7 +41052,7 @@
         }
       ],
       "artists_n": 66,
-      "tracks_n": 89
+      "tracks_n": 90
     },
     "streak": {
       "now": 7,
@@ -41074,9 +41074,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 175,
-        "min": 612,
-        "u": 89,
+        "n": 176,
+        "min": 616,
+        "u": 90,
         "new": 66,
         "days": 7,
         "ta": [
@@ -41124,9 +41124,9 @@
     "discoveries": [
       {
         "a": "NF",
-        "t": "GONE",
+        "t": "HOPE",
         "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
-        "id": "2LCGFBu1ej6zt4r1VGPjny"
+        "id": "0EgLxY52mpGsXETyEsgVlP"
       },
       {
         "a": "defsharp",
@@ -41415,7 +41415,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -42407,7 +42407,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -45695,7 +45695,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -47343,7 +47343,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
@@ -47504,7 +47504,7 @@
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
         "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
-        "n": 11,
+        "n": 13,
         "tracks": [
           {
             "id": "4Rgb4JMqW2WyTkseioLXi7",
@@ -47593,6 +47593,22 @@
             "al": "zombie",
             "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
             "d": 131433
+          },
+          {
+            "id": "2LCGFBu1ej6zt4r1VGPjny",
+            "a": "NF",
+            "t": "GONE",
+            "al": "HOPE",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
+            "d": 246118
+          },
+          {
+            "id": "1mvI5pGoh84IiFSbWxEkGH",
+            "a": "NF",
+            "t": "CLOUDS",
+            "al": "CLOUDS (THE MIXTAPE)",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e0783b9378aa3857b8a9d24d",
+            "d": 243760
           }
         ]
       },
