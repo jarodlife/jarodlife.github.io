@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796689973,
+  "generated_at": 1796690317,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 170,
-    "total_min": 595,
+    "total": 171,
+    "total_min": 598,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796690014,
+        "a": "akiaura",
+        "t": "If You Care",
+        "al": "Destruction Age",
+        "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
+        "id": "7xCNNGCjueh2oU9k31Cesu"
+      },
       {
         "ts": 1796689838,
         "a": "Sace",
@@ -40748,27 +40756,19 @@
         "al": "to get older",
         "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
         "id": "60impkxd1hjNYkkkFm3LgA"
-      },
-      {
-        "ts": 1796519318,
-        "a": "Luther",
-        "t": "alibi",
-        "al": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 170,
-      "min": 595,
-      "night": 102,
+      "n": 171,
+      "min": 598,
+      "night": 103,
       "day": 68,
       "days": 7,
-      "u": 86,
+      "u": 87,
       "hours": [
         2,
-        20,
+        21,
         26,
         21,
         22,
@@ -40859,7 +40859,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 170,
+      "n": 171,
       "artists": [
         {
           "a": "Luther",
@@ -41050,8 +41050,8 @@
           "id": "0coUwqxFHVqj9MiWBoHgvf"
         }
       ],
-      "artists_n": 64,
-      "tracks_n": 86
+      "artists_n": 65,
+      "tracks_n": 87
     },
     "streak": {
       "now": 7,
@@ -41073,10 +41073,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 170,
-        "min": 595,
-        "u": 86,
-        "new": 64,
+        "n": 171,
+        "min": 598,
+        "u": 87,
+        "new": 65,
         "days": 7,
         "ta": [
           {
@@ -41122,6 +41122,12 @@
     ],
     "discoveries": [
       {
+        "a": "akiaura",
+        "t": "If You Care",
+        "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
+        "id": "7xCNNGCjueh2oU9k31Cesu"
+      },
+      {
         "a": "Sace",
         "t": "cold air - slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02859296f7683cc6b1ef76211a",
@@ -41162,12 +41168,6 @@
         "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
         "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
         "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
-        "a": "Mikeysem",
-        "t": "Sport",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b9157fcf70f9c29f1cbf123e",
-        "id": "4WhC725Xas40LVGIl03wDs"
       }
     ],
     "playlists": [
@@ -41263,7 +41263,7 @@
         "id": "2HK9ailwTBEfHHdXnH8ilo",
         "name": "Pixy.exe",
         "img": "https://i.scdn.co/image/ab67616d00001e0245b423aa287b0483e9468666",
-        "n": 1,
+        "n": 2,
         "tracks": [
           {
             "id": "4piafr7YSZHYgPvH4n4NeE",
@@ -41272,6 +41272,14 @@
             "al": "ecstacy (super slowed)",
             "img": "https://i.scdn.co/image/ab67616d00001e0245b423aa287b0483e9468666",
             "d": 136348
+          },
+          {
+            "id": "2jwpT2tPlP8HYVpFXfZMqM",
+            "a": "PIXY",
+            "t": "LEGACY",
+            "al": "LEGACY",
+            "img": "https://i.scdn.co/image/ab67616d00001e02af3d4569bc400bda8a4dad0e",
+            "d": 134117
           }
         ]
       },
@@ -41279,7 +41287,7 @@
         "id": "3kbzm9g3pUzCR3c8sxM6zL",
         "name": "carefree",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e0237589a024ac5d8a4d4403c7eab67616d00001e024948d3e945b1be5ff9547c6eab67616d00001e025e2ae76d1043b29297b012abab67616d00001e02f98ea390bcaca869a807e7ba",
-        "n": 7,
+        "n": 8,
         "tracks": [
           {
             "id": "6mLmGeq3SQqoVErnCDIzzj",
@@ -41336,6 +41344,14 @@
             "al": "SPIT IN MY FACE!",
             "img": "https://i.scdn.co/image/ab67616d00001e028871ccba23d6c8f3e4763a8a",
             "d": 147874
+          },
+          {
+            "id": "3dsqnnoInRndla9uWLsXUl",
+            "a": "D4WN",
+            "t": "fell in love with a killer",
+            "al": "fell in love with a killer",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
+            "d": 165160
           }
         ]
       },
@@ -41398,8 +41414,8 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
-        "n": 21,
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "n": 22,
         "tracks": [
           {
             "id": "5kXIyjUqRZFAKtvqNI9zJR",
@@ -41568,6 +41584,14 @@
             "al": "A MILLION WAYS TO MURDER",
             "img": "https://i.scdn.co/image/ab67616d00001e02490cc9e1da51740ebb549b4b",
             "d": 144795
+          },
+          {
+            "id": "3dsqnnoInRndla9uWLsXUl",
+            "a": "D4WN",
+            "t": "fell in love with a killer",
+            "al": "fell in love with a killer",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
+            "d": 165160
           }
         ]
       },
@@ -41926,7 +41950,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42366,7 +42390,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -47302,7 +47326,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
