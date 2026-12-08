@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796754434,
+  "generated_at": 1796754777,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 220,
-    "total_min": 770,
+    "total": 222,
+    "total_min": 777,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796754670,
+        "a": "Luther",
+        "t": "rentier",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
+      },
+      {
+        "ts": 1796754438,
+        "a": "Luther",
+        "t": "dog",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "ts": 1796754299,
         "a": "Rounhaa",
@@ -40741,30 +40757,14 @@
         "al": "Death Is No More",
         "img": "https://i.scdn.co/image/ab67616d00001e02b0d413a42f5ea8fe01475b84",
         "id": "03bp74cph2GA4c3Se3hXt6"
-      },
-      {
-        "ts": 1796693296,
-        "a": "S4nri0",
-        "t": "MAZKO - Slowed",
-        "al": "MAZKO",
-        "img": "https://i.scdn.co/image/ab67616d00001e0252ee7cdba039596030ee8ab2",
-        "id": "6I184loW1MvmI9IPDUpL8j"
-      },
-      {
-        "ts": 1796693210,
-        "a": "DudePlaya",
-        "t": "DEAD END - slowed",
-        "al": "DEAD END",
-        "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
-        "id": "0Mhf469z0m7WeulF41zda1"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 220,
-      "min": 770,
+      "n": 222,
+      "min": 777,
       "night": 127,
-      "day": 93,
+      "day": 95,
       "days": 7,
       "u": 110,
       "hours": [
@@ -40787,7 +40787,7 @@
         15,
         6,
         5,
-        5,
+        7,
         0,
         2,
         17,
@@ -40796,7 +40796,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 69,
+          "n": 71,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40860,11 +40860,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 220,
+      "n": 222,
       "artists": [
         {
           "a": "Luther",
-          "n": 69,
+          "n": 71,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40930,7 +40930,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 69,
+          "n": 71,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41017,6 +41017,13 @@
         },
         {
           "a": "Luther",
+          "t": "dog",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+          "id": "0coUwqxFHVqj9MiWBoHgvf"
+        },
+        {
+          "a": "Luther",
           "t": "fongicide",
           "n": 6,
           "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
@@ -41031,10 +41038,10 @@
         },
         {
           "a": "Luther",
-          "t": "dog",
+          "t": "rentier",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-          "id": "0coUwqxFHVqj9MiWBoHgvf"
+          "id": "6rqSnCp6aG6YKekjp3vIlS"
         },
         {
           "a": "NF",
@@ -41042,13 +41049,6 @@
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
           "id": "3HfKlhohNNTLIv2t9uvmzz"
-        },
-        {
-          "a": "Luther",
-          "t": "rentier",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-          "id": "6rqSnCp6aG6YKekjp3vIlS"
         }
       ],
       "artists_n": 73,
@@ -41063,26 +41063,26 @@
     "records": {
       "day_min": {
         "d": "2026-12-08",
-        "min": 192,
-        "n": 55
+        "min": 200,
+        "n": 57
       },
       "day_n": {
         "d": "2026-12-08",
-        "n": 55
+        "n": 57
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 220,
-        "min": 770,
+        "n": 222,
+        "min": 777,
         "u": 110,
         "new": 73,
         "days": 7,
         "ta": [
           {
             "a": "Luther",
-            "n": 69,
+            "n": 71,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41123,16 +41123,16 @@
     ],
     "discoveries": [
       {
+        "a": "Luther",
+        "t": "rentier",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
+      },
+      {
         "a": "Rounhaa",
         "t": "fantom",
         "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
         "id": "6cwvYbtZhyEMhttWk4lSkZ"
-      },
-      {
-        "a": "Luther",
-        "t": "T3",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5OysBDhR9Da8Aw1WvzAzUc"
       },
       {
         "a": "Max Fry",
