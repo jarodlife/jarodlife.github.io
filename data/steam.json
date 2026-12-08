@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796739037,
+  "generated_at": 1796748931,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,138 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 199,
-    "total_min": 696,
-    "since": 1796177991,
+    "total": 214,
+    "total_min": 749,
+    "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796748471,
+        "a": "Luther",
+        "t": "shelf",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6tIewpwcBGLTZMRnDdxnFz"
+      },
+      {
+        "ts": 1796748333,
+        "a": "Luther",
+        "t": "bonté",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "4AjG33yVOTUsrY9lPalPLD"
+      },
+      {
+        "ts": 1796748209,
+        "a": "Luther",
+        "t": "0 - The Fool ?",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6O9rGnNSbg7CnVU3oBIk99"
+      },
+      {
+        "ts": 1796748020,
+        "a": "Luther",
+        "t": "Haemolacria",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "7au0VKSs2EnOoUiquFy0Oq"
+      },
+      {
+        "ts": 1796747878,
+        "a": "Luther",
+        "t": "bracelet",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "2j39i2r357AXsxLZXRRUu6"
+      },
+      {
+        "ts": 1796747689,
+        "a": "Luther",
+        "t": "fongicide",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "5lurcVzJnnP6KbqDcczITL"
+      },
+      {
+        "ts": 1796744591,
+        "a": "Luther",
+        "t": "fongicide",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "5lurcVzJnnP6KbqDcczITL"
+      },
+      {
+        "ts": 1796743770,
+        "a": "Luther",
+        "t": "Sunday",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "03Lqoez2DfWrPHlvPh8xuk"
+      },
+      {
+        "ts": 1796743687,
+        "a": "Luther",
+        "t": "boredom anthem - hein ?",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0JgJFFORzJTwTdAURO6tEd"
+      },
+      {
+        "ts": 1796743515,
+        "a": "Luther",
+        "t": "Gogo Monster",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "4jKRITNnJ4IscUsucglJ8B"
+      },
+      {
+        "ts": 1796743371,
+        "a": "Luther",
+        "t": "seed",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "56jxtCnPPQDREbVfkG7I06"
+      },
+      {
+        "ts": 1796743302,
+        "a": "Luther",
+        "t": "creeper",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0N494RhtX50bkv35Zrt2FH"
+      },
+      {
+        "ts": 1796743141,
+        "a": "Luther",
+        "t": "Foam",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "1fiNWXAzV5YynpEg4GZ57t"
+      },
+      {
+        "ts": 1796742949,
+        "a": "Luther",
+        "t": "rentier",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6rqSnCp6aG6YKekjp3vIlS"
+      },
+      {
+        "ts": 1796742688,
+        "a": "Luther",
+        "t": "dog",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
+      {
+        "ts": 1796742549,
+        "a": "Rounhaa",
+        "t": "fantom",
+        "al": "fantom",
+        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
+        "id": "6cwvYbtZhyEMhttWk4lSkZ"
+      },
       {
         "ts": 1796737405,
         "a": "Max Fry",
@@ -40629,149 +40757,21 @@
         "al": "HOPE",
         "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
         "id": "0EgLxY52mpGsXETyEsgVlP"
-      },
-      {
-        "ts": 1796692078,
-        "a": "NF",
-        "t": "GONE",
-        "al": "HOPE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
-        "id": "2LCGFBu1ej6zt4r1VGPjny"
-      },
-      {
-        "ts": 1796691820,
-        "a": "defsharp",
-        "t": "to get older",
-        "al": "to get older",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
-        "id": "60impkxd1hjNYkkkFm3LgA"
-      },
-      {
-        "ts": 1796691083,
-        "a": "akiaura",
-        "t": "If You Care",
-        "al": "Destruction Age",
-        "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
-        "id": "7xCNNGCjueh2oU9k31Cesu"
-      },
-      {
-        "ts": 1796690490,
-        "a": "PIXY",
-        "t": "SHINIGAMI",
-        "al": "SHINIGAMI",
-        "img": "https://i.scdn.co/image/ab67616d00001e025843af3c6ee4717e20d7f7fc",
-        "id": "4BpDKjq7lgHJs1PC69kpWh"
-      },
-      {
-        "ts": 1796690014,
-        "a": "akiaura",
-        "t": "If You Care",
-        "al": "Destruction Age",
-        "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
-        "id": "7xCNNGCjueh2oU9k31Cesu"
-      },
-      {
-        "ts": 1796689838,
-        "a": "Sace",
-        "t": "cold air - slowed",
-        "al": "cold air",
-        "img": "https://i.scdn.co/image/ab67616d00001e02859296f7683cc6b1ef76211a",
-        "id": "4PpNugTykU594dega7OHOi"
-      },
-      {
-        "ts": 1796689739,
-        "a": "LONOWN",
-        "t": "starly - Slowed",
-        "al": "starly",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e85653c864641c9ce97fc8bc",
-        "id": "2ao4kVf8DsGghi3mUGaVEr"
-      },
-      {
-        "ts": 1796689566,
-        "a": "D4WN",
-        "t": "fell in love with a killer",
-        "al": "fell in love with a killer",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
-        "id": "3dsqnnoInRndla9uWLsXUl"
-      },
-      {
-        "ts": 1796689219,
-        "a": "heapper",
-        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
-        "al": "MONTAGEM VOZES INDICADOR",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
-        "id": "6E52XuV47Z18BSeKF43JxL"
-      },
-      {
-        "ts": 1796689080,
-        "a": "Luther",
-        "t": "dog",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0coUwqxFHVqj9MiWBoHgvf"
-      },
-      {
-        "ts": 1796654286,
-        "a": "Luther",
-        "t": "Sunday",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "03Lqoez2DfWrPHlvPh8xuk"
-      },
-      {
-        "ts": 1796654203,
-        "a": "Luther",
-        "t": "boredom anthem - hein ?",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0JgJFFORzJTwTdAURO6tEd"
-      },
-      {
-        "ts": 1796654032,
-        "a": "Luther",
-        "t": "Gogo Monster",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "4jKRITNnJ4IscUsucglJ8B"
-      },
-      {
-        "ts": 1796653887,
-        "a": "Luther",
-        "t": "seed",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "56jxtCnPPQDREbVfkG7I06"
-      },
-      {
-        "ts": 1796653819,
-        "a": "Luther",
-        "t": "creeper",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0N494RhtX50bkv35Zrt2FH"
-      },
-      {
-        "ts": 1796653658,
-        "a": "Luther",
-        "t": "Foam",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "1fiNWXAzV5YynpEg4GZ57t"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 199,
-      "min": 696,
-      "night": 127,
-      "day": 72,
+      "n": 214,
+      "min": 749,
+      "night": 126,
+      "day": 88,
       "days": 7,
-      "u": 104,
+      "u": 109,
       "hours": [
         2,
         23,
         36,
-        21,
+        20,
         34,
         11,
         2,
@@ -40784,8 +40784,8 @@
         7,
         7,
         16,
-        5,
-        0,
+        15,
+        6,
         4,
         2,
         0,
@@ -40796,12 +40796,12 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 52,
+          "n": 67,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40824,7 +40824,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40860,16 +40860,16 @@
     },
     "year": {
       "y": "2026",
-      "n": 199,
+      "n": 214,
       "artists": [
         {
           "a": "Luther",
-          "n": 52,
+          "n": 67,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40892,7 +40892,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40930,12 +40930,12 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 52,
+          "n": 67,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40983,7 +40983,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41016,11 +41016,25 @@
           "id": "6CWslpH2W2osBsPDza6Syk"
         },
         {
+          "a": "Luther",
+          "t": "fongicide",
+          "n": 6,
+          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+          "id": "5lurcVzJnnP6KbqDcczITL"
+        },
+        {
           "a": "érror",
           "t": "Fine - Distorted + Best Part Looped",
           "n": 5,
           "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
           "id": "49AlnlXbWDHlvk8MKp4P1v"
+        },
+        {
+          "a": "Luther",
+          "t": "dog",
+          "n": 5,
+          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+          "id": "0coUwqxFHVqj9MiWBoHgvf"
         },
         {
           "a": "NF",
@@ -41031,28 +41045,14 @@
         },
         {
           "a": "Luther",
-          "t": "dog",
+          "t": "rentier",
           "n": 4,
           "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-          "id": "0coUwqxFHVqj9MiWBoHgvf"
-        },
-        {
-          "a": "Luther",
-          "t": "fongicide",
-          "n": 4,
-          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-          "id": "5lurcVzJnnP6KbqDcczITL"
-        },
-        {
-          "a": "IDEKI",
-          "t": "Break",
-          "n": 3,
-          "img": "https://i.scdn.co/image/ab67616d00001e026f142f97658dba3ad7f19522",
-          "id": "1OvTKO0cg0w9hjrKTbiZyV"
+          "id": "6rqSnCp6aG6YKekjp3vIlS"
         }
       ],
-      "artists_n": 72,
-      "tracks_n": 104
+      "artists_n": 73,
+      "tracks_n": 109
     },
     "streak": {
       "now": 7,
@@ -41074,20 +41074,20 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 199,
-        "min": 696,
-        "u": 104,
-        "new": 72,
+        "n": 214,
+        "min": 749,
+        "u": 109,
+        "new": 73,
         "days": 7,
         "ta": [
           {
             "a": "Luther",
-            "n": 52,
+            "n": 67,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41100,7 +41100,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41123,16 +41123,22 @@
     ],
     "discoveries": [
       {
+        "a": "Luther",
+        "t": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "6tIewpwcBGLTZMRnDdxnFz"
+      },
+      {
+        "a": "Rounhaa",
+        "t": "fantom",
+        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
+        "id": "6cwvYbtZhyEMhttWk4lSkZ"
+      },
+      {
         "a": "Max Fry",
         "t": "zombie",
         "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
         "id": "5h8mMDgymYYbKfdqhrdwZY"
-      },
-      {
-        "a": "Luther",
-        "t": "I hate my job",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "7l2YNDtOBi90baUeUo56sr"
       },
       {
         "a": "K Suave",
@@ -41163,12 +41169,6 @@
         "t": "DEAD END - slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
         "id": "0Mhf469z0m7WeulF41zda1"
-      },
-      {
-        "a": "UdieNnx",
-        "t": "ACIDO - Super Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e0223940e6c2a660abff3fd6415",
-        "id": "2jSwvgoZ5AVAh7ihwpUK8E"
       }
     ],
     "playlists": [
@@ -41415,7 +41415,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -41967,7 +41967,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42431,7 +42431,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -47527,7 +47527,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 13,
         "tracks": [
           {
