@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796772651,
+  "generated_at": 1796772996,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40453,8 +40453,16 @@
     "user": "Jabode",
     "total": 246,
     "total_min": 861,
-    "since": 1796177991,
+    "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796772940,
+        "a": "bbbogdan",
+        "t": "WHO DO U KNOW - Slowed",
+        "al": "DAYS AND NIGHTS",
+        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
+        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
+      },
       {
         "ts": 1796758261,
         "a": "BU$HI",
@@ -40766,14 +40774,6 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0JgJFFORzJTwTdAURO6tEd"
-      },
-      {
-        "ts": 1796743515,
-        "a": "Luther",
-        "t": "Gogo Monster",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "4jKRITNnJ4IscUsucglJ8B"
       }
     ],
     "month": {
@@ -40782,13 +40782,13 @@
       "min": 861,
       "night": 127,
       "day": 119,
-      "days": 7,
-      "u": 118,
+      "days": 8,
+      "u": 119,
       "hours": [
-        2,
+        3,
         23,
         36,
-        21,
+        20,
         34,
         11,
         2,
@@ -40818,7 +40818,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40841,7 +40841,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40886,7 +40886,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40909,7 +40909,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40952,7 +40952,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41000,7 +41000,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 27,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41068,13 +41068,13 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 80,
-      "tracks_n": 118
+      "artists_n": 81,
+      "tracks_n": 119
     },
     "streak": {
-      "now": 7,
-      "best": 7,
-      "to": "2026-12-08",
+      "now": 8,
+      "best": 8,
+      "to": "2026-12-09",
       "from": "2026-12-02"
     },
     "records": {
@@ -41093,9 +41093,9 @@
         "m": "2026-12",
         "n": 246,
         "min": 861,
-        "u": 118,
-        "new": 80,
-        "days": 7,
+        "u": 119,
+        "new": 81,
+        "days": 8,
         "ta": [
           {
             "a": "Luther",
@@ -41104,7 +41104,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41117,7 +41117,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 27,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41139,6 +41139,12 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "bbbogdan",
+        "t": "WHO DO U KNOW - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
+        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
+      },
       {
         "a": "BU$HI",
         "t": "Peur de la mort - Veridis Project Remix",
@@ -41180,12 +41186,6 @@
         "t": "SECOND SOUFFLE",
         "img": "https://i.scdn.co/image/ab67616d00001e023d702f99dc819f7e4382b873",
         "id": "3lLA8fRCavTGYZtbWqnxhq"
-      },
-      {
-        "a": "Luther",
-        "t": "JOURNAL DE QUÊTES",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "4OloGXT3NSK1zaLX8FHYkK"
       }
     ],
     "playlists": [
