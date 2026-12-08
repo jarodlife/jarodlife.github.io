@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796690317,
+  "generated_at": 1796690668,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 171,
-    "total_min": 598,
+    "total": 172,
+    "total_min": 602,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796690490,
+        "a": "PIXY",
+        "t": "SHINIGAMI",
+        "al": "SHINIGAMI",
+        "img": "https://i.scdn.co/image/ab67616d00001e025843af3c6ee4717e20d7f7fc",
+        "id": "4BpDKjq7lgHJs1PC69kpWh"
+      },
       {
         "ts": 1796690014,
         "a": "akiaura",
@@ -40748,27 +40756,19 @@
         "al": "Stay",
         "img": "https://i.scdn.co/image/ab67616d00001e024b68f90d38d92b3b9ef4db0d",
         "id": "6OJN3xJsXb48SiLNnz7SaE"
-      },
-      {
-        "ts": 1796520335,
-        "a": "defsharp",
-        "t": "to get older",
-        "al": "to get older",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
-        "id": "60impkxd1hjNYkkkFm3LgA"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 171,
-      "min": 598,
-      "night": 103,
+      "n": 172,
+      "min": 602,
+      "night": 104,
       "day": 68,
       "days": 7,
-      "u": 87,
+      "u": 88,
       "hours": [
         2,
-        21,
+        22,
         26,
         21,
         22,
@@ -40859,7 +40859,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 171,
+      "n": 172,
       "artists": [
         {
           "a": "Luther",
@@ -41050,8 +41050,8 @@
           "id": "0coUwqxFHVqj9MiWBoHgvf"
         }
       ],
-      "artists_n": 65,
-      "tracks_n": 87
+      "artists_n": 66,
+      "tracks_n": 88
     },
     "streak": {
       "now": 7,
@@ -41073,10 +41073,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 171,
-        "min": 598,
-        "u": 87,
-        "new": 65,
+        "n": 172,
+        "min": 602,
+        "u": 88,
+        "new": 66,
         "days": 7,
         "ta": [
           {
@@ -41122,6 +41122,12 @@
     ],
     "discoveries": [
       {
+        "a": "PIXY",
+        "t": "SHINIGAMI",
+        "img": "https://i.scdn.co/image/ab67616d00001e025843af3c6ee4717e20d7f7fc",
+        "id": "4BpDKjq7lgHJs1PC69kpWh"
+      },
+      {
         "a": "akiaura",
         "t": "If You Care",
         "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
@@ -41162,12 +41168,6 @@
         "t": "scorpion ascendant scorpion (상승궁 전갈자리)",
         "img": "https://i.scdn.co/image/ab67616d00001e0234ddfcca966c4963dd9e1e92",
         "id": "45DaPjMvjatQMNJ6UAT3qg"
-      },
-      {
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
       }
     ],
     "playlists": [
