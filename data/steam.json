@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796757531,
+  "generated_at": 1796757881,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,34 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 241,
-    "total_min": 844,
+    "total": 244,
+    "total_min": 854,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796757876,
+        "a": "ELIESG",
+        "t": "echo flower",
+        "al": "</333*",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f19cdd363e1388569d96aa4f",
+        "id": "2jkwsvXjBN5rGJDaidE7Rq"
+      },
+      {
+        "ts": 1796757714,
+        "a": "Gemen",
+        "t": "JE T'AIME",
+        "al": "SAVOIR (S')AIMER C'EST TOUT",
+        "img": "https://i.scdn.co/image/ab67616d00001e02250c58212803ead4cdc1f0c6",
+        "id": "4WH4Mu7Vls1S9XWlGTtEAS"
+      },
+      {
+        "ts": 1796757544,
+        "a": "Gemroz",
+        "t": "95 - Souvenirs",
+        "al": "CANAL FANTOME",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d8ae4aeeaa80d4b0bc318c58",
+        "id": "2GZfyDN4e4ixtD8RQd584t"
+      },
       {
         "ts": 1796757398,
         "a": "ver2gris",
@@ -40733,40 +40757,16 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0N494RhtX50bkv35Zrt2FH"
-      },
-      {
-        "ts": 1796743141,
-        "a": "Luther",
-        "t": "Foam",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "1fiNWXAzV5YynpEg4GZ57t"
-      },
-      {
-        "ts": 1796742949,
-        "a": "Luther",
-        "t": "rentier",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6rqSnCp6aG6YKekjp3vIlS"
-      },
-      {
-        "ts": 1796742688,
-        "a": "Luther",
-        "t": "dog",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0coUwqxFHVqj9MiWBoHgvf"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 241,
-      "min": 844,
+      "n": 244,
+      "min": 854,
       "night": 127,
-      "day": 114,
+      "day": 117,
       "days": 7,
-      "u": 113,
+      "u": 116,
       "hours": [
         2,
         23,
@@ -40788,7 +40788,7 @@
         6,
         5,
         19,
-        7,
+        10,
         2,
         17,
         7
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 241,
+      "n": 244,
       "artists": [
         {
           "a": "Luther",
@@ -41051,8 +41051,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 75,
-      "tracks_n": 113
+      "artists_n": 78,
+      "tracks_n": 116
     },
     "streak": {
       "now": 7,
@@ -41063,21 +41063,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-08",
-        "min": 266,
-        "n": 76
+        "min": 276,
+        "n": 79
       },
       "day_n": {
         "d": "2026-12-08",
-        "n": 76
+        "n": 79
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 241,
-        "min": 844,
-        "u": 113,
-        "new": 75,
+        "n": 244,
+        "min": 854,
+        "u": 116,
+        "new": 78,
         "days": 7,
         "ta": [
           {
@@ -41123,6 +41123,24 @@
     ],
     "discoveries": [
       {
+        "a": "ELIESG",
+        "t": "echo flower",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f19cdd363e1388569d96aa4f",
+        "id": "2jkwsvXjBN5rGJDaidE7Rq"
+      },
+      {
+        "a": "Gemen",
+        "t": "JE T'AIME",
+        "img": "https://i.scdn.co/image/ab67616d00001e02250c58212803ead4cdc1f0c6",
+        "id": "4WH4Mu7Vls1S9XWlGTtEAS"
+      },
+      {
+        "a": "Gemroz",
+        "t": "95 - Souvenirs",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d8ae4aeeaa80d4b0bc318c58",
+        "id": "2GZfyDN4e4ixtD8RQd584t"
+      },
+      {
         "a": "ver2gris",
         "t": "RATURES",
         "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
@@ -41151,24 +41169,6 @@
         "t": "zombie",
         "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
         "id": "5h8mMDgymYYbKfdqhrdwZY"
-      },
-      {
-        "a": "K Suave",
-        "t": "2:32 am",
-        "img": "https://i.scdn.co/image/ab67616d00001e025d4030696a63d9ee050ebb5b",
-        "id": "5RqFxqgj8HsvU98ZNW0Z16"
-      },
-      {
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
-        "a": "krush",
-        "t": "Death Is No More - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b0d413a42f5ea8fe01475b84",
-        "id": "03bp74cph2GA4c3Se3hXt6"
       }
     ],
     "playlists": [
