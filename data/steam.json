@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796754777,
+  "generated_at": 1796755120,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,34 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 222,
-    "total_min": 777,
+    "total": 225,
+    "total_min": 788,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796755093,
+        "a": "Luther",
+        "t": "seed",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "56jxtCnPPQDREbVfkG7I06"
+      },
+      {
+        "ts": 1796755024,
+        "a": "Luther",
+        "t": "creeper",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0N494RhtX50bkv35Zrt2FH"
+      },
+      {
+        "ts": 1796754863,
+        "a": "Luther",
+        "t": "Foam",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "1fiNWXAzV5YynpEg4GZ57t"
+      },
       {
         "ts": 1796754670,
         "a": "Luther",
@@ -40733,38 +40757,14 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0N494RhtX50bkv35Zrt2FH"
-      },
-      {
-        "ts": 1796699810,
-        "a": "Luther",
-        "t": "ALAKAZAM",
-        "al": "GARÇON",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
-        "id": "3bvAmJOfhcfoAsUYFcqe2c"
-      },
-      {
-        "ts": 1796699623,
-        "a": "Luther",
-        "t": "ALED",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "41hl3QWKVaFZMZTNZhrARK"
-      },
-      {
-        "ts": 1796694063,
-        "a": "krush",
-        "t": "Death Is No More - Slowed",
-        "al": "Death Is No More",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b0d413a42f5ea8fe01475b84",
-        "id": "03bp74cph2GA4c3Se3hXt6"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 222,
-      "min": 777,
+      "n": 225,
+      "min": 788,
       "night": 127,
-      "day": 95,
+      "day": 98,
       "days": 7,
       "u": 110,
       "hours": [
@@ -40787,7 +40787,7 @@
         15,
         6,
         5,
-        7,
+        10,
         0,
         2,
         17,
@@ -40796,7 +40796,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 71,
+          "n": 74,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40860,11 +40860,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 222,
+      "n": 225,
       "artists": [
         {
           "a": "Luther",
-          "n": 71,
+          "n": 74,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40930,7 +40930,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 71,
+          "n": 74,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41063,26 +41063,26 @@
     "records": {
       "day_min": {
         "d": "2026-12-08",
-        "min": 200,
-        "n": 57
+        "min": 210,
+        "n": 60
       },
       "day_n": {
         "d": "2026-12-08",
-        "n": 57
+        "n": 60
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 222,
-        "min": 777,
+        "n": 225,
+        "min": 788,
         "u": 110,
         "new": 73,
         "days": 7,
         "ta": [
           {
             "a": "Luther",
-            "n": 71,
+            "n": 74,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41124,9 +41124,9 @@
     "discoveries": [
       {
         "a": "Luther",
-        "t": "rentier",
+        "t": "seed",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6rqSnCp6aG6YKekjp3vIlS"
+        "id": "56jxtCnPPQDREbVfkG7I06"
       },
       {
         "a": "Rounhaa",
@@ -41415,7 +41415,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -41967,7 +41967,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42431,7 +42431,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -45719,7 +45719,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
