@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796692944,
+  "generated_at": 1796693291,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,42 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 177,
-    "total_min": 620,
-    "since": 1796178110,
+    "total": 182,
+    "total_min": 637,
+    "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796693296,
+        "a": "S4nri0",
+        "t": "MAZKO - Slowed",
+        "al": "MAZKO",
+        "img": "https://i.scdn.co/image/ab67616d00001e0252ee7cdba039596030ee8ab2",
+        "id": "6I184loW1MvmI9IPDUpL8j"
+      },
+      {
+        "ts": 1796693210,
+        "a": "DudePlaya",
+        "t": "DEAD END - slowed",
+        "al": "DEAD END",
+        "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
+        "id": "0Mhf469z0m7WeulF41zda1"
+      },
+      {
+        "ts": 1796693086,
+        "a": "UdieNnx",
+        "t": "ACIDO - Super Slowed",
+        "al": "ACIDO",
+        "img": "https://i.scdn.co/image/ab67616d00001e0223940e6c2a660abff3fd6415",
+        "id": "2jSwvgoZ5AVAh7ihwpUK8E"
+      },
+      {
+        "ts": 1796692987,
+        "a": "RD12",
+        "t": "SARAVIA FUNK - Ultra Slowed",
+        "al": "SARAVIA FUNK",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a628bb3e185c34ce13cb0e27",
+        "id": "5qsvH8iQTcwOQvRO60EpFW"
+      },
       {
         "ts": 1796692842,
         "a": "UdieNnx",
@@ -40725,53 +40757,21 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0coUwqxFHVqj9MiWBoHgvf"
-      },
-      {
-        "ts": 1796530744,
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
-        "ts": 1796530453,
-        "a": "winnterzuko",
-        "t": "Off",
-        "al": "Off",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b91924c0ff8516d22fe70831",
-        "id": "2RcYNDrGfBMFEEISyUDP70"
-      },
-      {
-        "ts": 1796530134,
-        "a": "Jäde",
-        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-        "id": "34OUEUW1n3eF0lYXpRA3Hv"
-      },
-      {
-        "ts": 1796529046,
-        "a": "NF",
-        "t": "FEAR",
-        "al": "FEAR",
-        "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
-        "id": "3HfKlhohNNTLIv2t9uvmzz"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 177,
-      "min": 620,
-      "night": 109,
+      "n": 182,
+      "min": 637,
+      "night": 114,
       "day": 68,
       "days": 7,
-      "u": 91,
+      "u": 95,
       "hours": [
         2,
         23,
-        31,
-        20,
+        35,
+        21,
         22,
         11,
         2,
@@ -40801,7 +40801,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40824,7 +40824,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 177,
+      "n": 182,
       "artists": [
         {
           "a": "Luther",
@@ -40869,7 +40869,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40892,7 +40892,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40935,7 +40935,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40983,7 +40983,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 27,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41051,8 +41051,8 @@
           "id": "0coUwqxFHVqj9MiWBoHgvf"
         }
       ],
-      "artists_n": 67,
-      "tracks_n": 91
+      "artists_n": 70,
+      "tracks_n": 95
     },
     "streak": {
       "now": 7,
@@ -41074,10 +41074,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 177,
-        "min": 620,
-        "u": 91,
-        "new": 67,
+        "n": 182,
+        "min": 637,
+        "u": 95,
+        "new": 70,
         "days": 7,
         "ta": [
           {
@@ -41087,7 +41087,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 27,
+            "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41100,7 +41100,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 27,
+            "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41123,10 +41123,28 @@
     ],
     "discoveries": [
       {
+        "a": "S4nri0",
+        "t": "MAZKO - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e0252ee7cdba039596030ee8ab2",
+        "id": "6I184loW1MvmI9IPDUpL8j"
+      },
+      {
+        "a": "DudePlaya",
+        "t": "DEAD END - slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
+        "id": "0Mhf469z0m7WeulF41zda1"
+      },
+      {
         "a": "UdieNnx",
-        "t": "HAZA - Tiktok Version",
-        "img": "https://i.scdn.co/image/ab67616d00001e026e8404916fce8eac43cd0ce2",
-        "id": "6IdWInD56LLoTYajq7x0Zl"
+        "t": "ACIDO - Super Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e0223940e6c2a660abff3fd6415",
+        "id": "2jSwvgoZ5AVAh7ihwpUK8E"
+      },
+      {
+        "a": "RD12",
+        "t": "SARAVIA FUNK - Ultra Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a628bb3e185c34ce13cb0e27",
+        "id": "5qsvH8iQTcwOQvRO60EpFW"
       },
       {
         "a": "heapper",
@@ -41151,24 +41169,6 @@
         "t": "If You Care",
         "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
         "id": "7xCNNGCjueh2oU9k31Cesu"
-      },
-      {
-        "a": "PIXY",
-        "t": "SHINIGAMI",
-        "img": "https://i.scdn.co/image/ab67616d00001e025843af3c6ee4717e20d7f7fc",
-        "id": "4BpDKjq7lgHJs1PC69kpWh"
-      },
-      {
-        "a": "Sace",
-        "t": "cold air - slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02859296f7683cc6b1ef76211a",
-        "id": "4PpNugTykU594dega7OHOi"
-      },
-      {
-        "a": "LONOWN",
-        "t": "starly - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e85653c864641c9ce97fc8bc",
-        "id": "2ao4kVf8DsGghi3mUGaVEr"
       }
     ],
     "playlists": [
