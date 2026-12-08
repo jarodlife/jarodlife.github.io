@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796754089,
+  "generated_at": 1796754434,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 218,
-    "total_min": 763,
+    "total": 220,
+    "total_min": 770,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796754299,
+        "a": "Rounhaa",
+        "t": "fantom",
+        "al": "fantom",
+        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
+        "id": "6cwvYbtZhyEMhttWk4lSkZ"
+      },
+      {
+        "ts": 1796754136,
+        "a": "Luther",
+        "t": "T3",
+        "al": "EXIT",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+        "id": "5OysBDhR9Da8Aw1WvzAzUc"
+      },
       {
         "ts": 1796753980,
         "a": "Luther",
@@ -40741,30 +40757,14 @@
         "al": "DEAD END",
         "img": "https://i.scdn.co/image/ab67616d00001e02aa345d7a7e28f68f189e20fc",
         "id": "0Mhf469z0m7WeulF41zda1"
-      },
-      {
-        "ts": 1796693086,
-        "a": "UdieNnx",
-        "t": "ACIDO - Super Slowed",
-        "al": "ACIDO",
-        "img": "https://i.scdn.co/image/ab67616d00001e0223940e6c2a660abff3fd6415",
-        "id": "2jSwvgoZ5AVAh7ihwpUK8E"
-      },
-      {
-        "ts": 1796692987,
-        "a": "RD12",
-        "t": "SARAVIA FUNK - Ultra Slowed",
-        "al": "SARAVIA FUNK",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a628bb3e185c34ce13cb0e27",
-        "id": "5qsvH8iQTcwOQvRO60EpFW"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 218,
-      "min": 763,
+      "n": 220,
+      "min": 770,
       "night": 127,
-      "day": 91,
+      "day": 93,
       "days": 7,
       "u": 110,
       "hours": [
@@ -40787,7 +40787,7 @@
         15,
         6,
         5,
-        3,
+        5,
         0,
         2,
         17,
@@ -40796,7 +40796,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 68,
+          "n": 69,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40860,11 +40860,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 218,
+      "n": 220,
       "artists": [
         {
           "a": "Luther",
-          "n": 68,
+          "n": 69,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40930,7 +40930,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 68,
+          "n": 69,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41062,27 +41062,27 @@
     },
     "records": {
       "day_min": {
-        "d": "2026-12-04",
-        "min": 186,
-        "n": 53
+        "d": "2026-12-08",
+        "min": 192,
+        "n": 55
       },
       "day_n": {
-        "d": "2026-12-04",
-        "n": 53
+        "d": "2026-12-08",
+        "n": 55
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 218,
-        "min": 763,
+        "n": 220,
+        "min": 770,
         "u": 110,
         "new": 73,
         "days": 7,
         "ta": [
           {
             "a": "Luther",
-            "n": 68,
+            "n": 69,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41123,16 +41123,16 @@
     ],
     "discoveries": [
       {
-        "a": "Luther",
-        "t": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
+        "a": "Rounhaa",
+        "t": "fantom",
+        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
+        "id": "6cwvYbtZhyEMhttWk4lSkZ"
       },
       {
-        "a": "Rounhaa",
-        "t": "dead",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
-        "id": "2iCILmLFCZA4u1AxgGAJDP"
+        "a": "Luther",
+        "t": "T3",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+        "id": "5OysBDhR9Da8Aw1WvzAzUc"
       },
       {
         "a": "Max Fry",
