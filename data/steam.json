@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796688945,
+  "generated_at": 1796689288,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40433,10 +40433,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 165,
-    "total_min": 578,
+    "total": 167,
+    "total_min": 584,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796689219,
+        "a": "heapper",
+        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
+        "al": "MONTAGEM VOZES INDICADOR",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
+        "id": "6E52XuV47Z18BSeKF43JxL"
+      },
+      {
+        "ts": 1796689080,
+        "a": "Luther",
+        "t": "dog",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "ts": 1796654286,
         "a": "Luther",
@@ -40740,35 +40756,19 @@
         "al": "alibi",
         "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
         "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "ts": 1796518518,
-        "a": "Luther",
-        "t": "alibi",
-        "al": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "ts": 1796518314,
-        "a": "Luther",
-        "t": "alibi",
-        "al": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 165,
-      "min": 578,
-      "night": 97,
+      "n": 167,
+      "min": 584,
+      "night": 99,
       "day": 68,
-      "days": 6,
-      "u": 82,
+      "days": 7,
+      "u": 83,
       "hours": [
         2,
-        15,
+        17,
         26,
         21,
         22,
@@ -40795,7 +40795,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 38,
+          "n": 39,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40859,11 +40859,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 165,
+      "n": 167,
       "artists": [
         {
           "a": "Luther",
-          "n": 38,
+          "n": 39,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40929,7 +40929,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 38,
+          "n": 39,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41044,19 +41044,19 @@
         },
         {
           "a": "Luther",
-          "t": "rentier",
+          "t": "dog",
           "n": 3,
           "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-          "id": "6rqSnCp6aG6YKekjp3vIlS"
+          "id": "0coUwqxFHVqj9MiWBoHgvf"
         }
       ],
-      "artists_n": 60,
-      "tracks_n": 82
+      "artists_n": 61,
+      "tracks_n": 83
     },
     "streak": {
-      "now": 6,
-      "best": 6,
-      "to": "2026-12-07",
+      "now": 7,
+      "best": 7,
+      "to": "2026-12-08",
       "from": "2026-12-02"
     },
     "records": {
@@ -41073,15 +41073,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 165,
-        "min": 578,
-        "u": 82,
-        "new": 60,
-        "days": 6,
+        "n": 167,
+        "min": 584,
+        "u": 83,
+        "new": 61,
+        "days": 7,
         "ta": [
           {
             "a": "Luther",
-            "n": 38,
+            "n": 39,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41122,10 +41122,16 @@
     ],
     "discoveries": [
       {
+        "a": "heapper",
+        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
+        "id": "6E52XuV47Z18BSeKF43JxL"
+      },
+      {
         "a": "Luther",
-        "t": "Sunday",
+        "t": "dog",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "03Lqoez2DfWrPHlvPh8xuk"
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
       },
       {
         "a": "miki",
@@ -41162,12 +41168,6 @@
         "t": "that old playground",
         "img": "https://i.scdn.co/image/ab67616d00001e02d481e60cfbf4a03ec5e179b1",
         "id": "3wg4ee2sIEKNkCWzkj9Jgt"
-      },
-      {
-        "a": "grayera",
-        "t": "DustyRoad",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c45f06609e6da7a9971ba2cc",
-        "id": "76INB0muX53JLR1AEpdXls"
       }
     ],
     "playlists": [
@@ -41926,7 +41926,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -48430,7 +48430,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
