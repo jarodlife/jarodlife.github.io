@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796737314,
+  "generated_at": 1796737656,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 198,
-    "total_min": 693,
+    "total": 199,
+    "total_min": 696,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796737405,
+        "a": "Max Fry",
+        "t": "zombie",
+        "al": "zombie",
+        "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
+        "id": "5h8mMDgymYYbKfdqhrdwZY"
+      },
       {
         "ts": 1796737234,
         "a": "Luther",
@@ -40749,22 +40757,14 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "1fiNWXAzV5YynpEg4GZ57t"
-      },
-      {
-        "ts": 1796653465,
-        "a": "Luther",
-        "t": "rentier",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6rqSnCp6aG6YKekjp3vIlS"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 198,
-      "min": 693,
+      "n": 199,
+      "min": 696,
       "night": 127,
-      "day": 71,
+      "day": 72,
       "days": 7,
       "u": 104,
       "hours": [
@@ -40782,7 +40782,7 @@
         0,
         3,
         7,
-        6,
+        7,
         16,
         5,
         0,
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 198,
+      "n": 199,
       "artists": [
         {
           "a": "Luther",
@@ -41074,8 +41074,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 198,
-        "min": 693,
+        "n": 199,
+        "min": 696,
         "u": 104,
         "new": 72,
         "days": 7,
@@ -41123,6 +41123,12 @@
     ],
     "discoveries": [
       {
+        "a": "Max Fry",
+        "t": "zombie",
+        "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
+        "id": "5h8mMDgymYYbKfdqhrdwZY"
+      },
+      {
         "a": "Luther",
         "t": "I hate my job",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
@@ -41163,12 +41169,6 @@
         "t": "ACIDO - Super Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e0223940e6c2a660abff3fd6415",
         "id": "2jSwvgoZ5AVAh7ihwpUK8E"
-      },
-      {
-        "a": "RD12",
-        "t": "SARAVIA FUNK - Ultra Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a628bb3e185c34ce13cb0e27",
-        "id": "5qsvH8iQTcwOQvRO60EpFW"
       }
     ],
     "playlists": [
