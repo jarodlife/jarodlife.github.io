@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796757881,
+  "generated_at": 1796758225,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 244,
-    "total_min": 854,
+    "total": 245,
+    "total_min": 858,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796758075,
+        "a": "Sely",
+        "t": "g.lassée",
+        "al": "Connecté 2",
+        "img": "https://i.scdn.co/image/ab67616d00001e0259d7a81d3d402bfdeef57f19",
+        "id": "6BIr5I7dq3KSsJj1huarlP"
+      },
       {
         "ts": 1796757876,
         "a": "ELIESG",
@@ -40749,24 +40757,16 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "56jxtCnPPQDREbVfkG7I06"
-      },
-      {
-        "ts": 1796743302,
-        "a": "Luther",
-        "t": "creeper",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0N494RhtX50bkv35Zrt2FH"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 244,
-      "min": 854,
+      "n": 245,
+      "min": 858,
       "night": 127,
-      "day": 117,
+      "day": 118,
       "days": 7,
-      "u": 116,
+      "u": 117,
       "hours": [
         2,
         23,
@@ -40788,7 +40788,7 @@
         6,
         5,
         19,
-        10,
+        11,
         2,
         17,
         7
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 244,
+      "n": 245,
       "artists": [
         {
           "a": "Luther",
@@ -41051,8 +41051,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 78,
-      "tracks_n": 116
+      "artists_n": 79,
+      "tracks_n": 117
     },
     "streak": {
       "now": 7,
@@ -41063,21 +41063,21 @@
     "records": {
       "day_min": {
         "d": "2026-12-08",
-        "min": 276,
-        "n": 79
+        "min": 280,
+        "n": 80
       },
       "day_n": {
         "d": "2026-12-08",
-        "n": 79
+        "n": 80
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 244,
-        "min": 854,
-        "u": 116,
-        "new": 78,
+        "n": 245,
+        "min": 858,
+        "u": 117,
+        "new": 79,
         "days": 7,
         "ta": [
           {
@@ -41123,6 +41123,12 @@
     ],
     "discoveries": [
       {
+        "a": "Sely",
+        "t": "g.lassée",
+        "img": "https://i.scdn.co/image/ab67616d00001e0259d7a81d3d402bfdeef57f19",
+        "id": "6BIr5I7dq3KSsJj1huarlP"
+      },
+      {
         "a": "ELIESG",
         "t": "echo flower",
         "img": "https://i.scdn.co/image/ab67616d00001e02f19cdd363e1388569d96aa4f",
@@ -41163,12 +41169,6 @@
         "t": "dead",
         "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
         "id": "2iCILmLFCZA4u1AxgGAJDP"
-      },
-      {
-        "a": "Max Fry",
-        "t": "zombie",
-        "img": "https://i.scdn.co/image/ab67616d00001e02317b8e4b1a3b72425f090af3",
-        "id": "5h8mMDgymYYbKfdqhrdwZY"
       }
     ],
     "playlists": [
@@ -45719,7 +45719,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
