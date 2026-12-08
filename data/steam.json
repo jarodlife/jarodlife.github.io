@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796691214,
+  "generated_at": 1796691556,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -33970,7 +33970,7 @@
     {
       "appid": "1091500",
       "name": "Cyberpunk 2077",
-      "playtime_minutes": 270,
+      "playtime_minutes": 531,
       "playtime_2weeks_minutes": 0,
       "img_icon_url": null,
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
@@ -33979,7 +33979,8 @@
       "achievements_unlocked": 0,
       "achievements_total": 0,
       "source": "steam",
-      "last_played": "1795996183"
+      "last_played": "1795996183",
+      "playtime_banked_minutes": 270
     },
     {
       "appid": "228980",
@@ -41415,7 +41416,7 @@
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
         "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
-        "n": 22,
+        "n": 24,
         "tracks": [
           {
             "id": "5kXIyjUqRZFAKtvqNI9zJR",
@@ -41592,6 +41593,22 @@
             "al": "fell in love with a killer",
             "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
             "d": 165160
+          },
+          {
+            "id": "0TW5DBffnb1OK6sDN2JLWo",
+            "a": "miren",
+            "t": "Type London - Super Slowed",
+            "al": "Type London",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
+            "d": 147965
+          },
+          {
+            "id": "7xCNNGCjueh2oU9k31Cesu",
+            "a": "akiaura",
+            "t": "If You Care",
+            "al": "Destruction Age",
+            "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
+            "d": 175267
           }
         ]
       },
@@ -41950,7 +41967,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -47326,7 +47343,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
