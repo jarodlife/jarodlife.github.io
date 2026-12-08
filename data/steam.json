@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796691556,
+  "generated_at": 1796691906,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 173,
-    "total_min": 606,
+    "total": 174,
+    "total_min": 609,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796691820,
+        "a": "defsharp",
+        "t": "to get older",
+        "al": "to get older",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
+        "id": "60impkxd1hjNYkkkFm3LgA"
+      },
       {
         "ts": 1796691083,
         "a": "akiaura",
@@ -40749,28 +40757,20 @@
         "al": "FEAR",
         "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
         "id": "3HfKlhohNNTLIv2t9uvmzz"
-      },
-      {
-        "ts": 1796527534,
-        "a": "NF",
-        "t": "FEAR",
-        "al": "FEAR",
-        "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050",
-        "id": "3HfKlhohNNTLIv2t9uvmzz"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 173,
-      "min": 606,
-      "night": 105,
+      "n": 174,
+      "min": 609,
+      "night": 106,
       "day": 68,
       "days": 7,
       "u": 88,
       "hours": [
         2,
         23,
-        26,
+        27,
         21,
         22,
         11,
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 173,
+      "n": 174,
       "artists": [
         {
           "a": "Luther",
@@ -41074,8 +41074,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 173,
-        "min": 606,
+        "n": 174,
+        "min": 609,
         "u": 88,
         "new": 66,
         "days": 7,
@@ -41123,6 +41123,12 @@
     ],
     "discoveries": [
       {
+        "a": "defsharp",
+        "t": "to get older",
+        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
+        "id": "60impkxd1hjNYkkkFm3LgA"
+      },
+      {
         "a": "akiaura",
         "t": "If You Care",
         "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
@@ -41163,12 +41169,6 @@
         "t": "dog",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0coUwqxFHVqj9MiWBoHgvf"
-      },
-      {
-        "a": "miki",
-        "t": "scorpion ascendant scorpion (상승궁 전갈자리)",
-        "img": "https://i.scdn.co/image/ab67616d00001e0234ddfcca966c4963dd9e1e92",
-        "id": "45DaPjMvjatQMNJ6UAT3qg"
       }
     ],
     "playlists": [
