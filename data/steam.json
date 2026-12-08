@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796749963,
+  "generated_at": 1796750650,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40434,10 +40434,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 215,
-    "total_min": 752,
+    "total": 216,
+    "total_min": 756,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796749433,
+        "a": "Rounhaa",
+        "t": "dead",
+        "al": "dead",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
+        "id": "2iCILmLFCZA4u1AxgGAJDP"
+      },
       {
         "ts": 1796748471,
         "a": "Luther",
@@ -40749,24 +40757,16 @@
         "al": "MONTAGEM VOZES INDICADOR",
         "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
         "id": "6E52XuV47Z18BSeKF43JxL"
-      },
-      {
-        "ts": 1796692346,
-        "a": "NF",
-        "t": "HOPE",
-        "al": "HOPE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
-        "id": "0EgLxY52mpGsXETyEsgVlP"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 215,
-      "min": 752,
+      "n": 216,
+      "min": 756,
       "night": 127,
-      "day": 88,
+      "day": 89,
       "days": 7,
-      "u": 109,
+      "u": 110,
       "hours": [
         2,
         23,
@@ -40786,7 +40786,7 @@
         16,
         15,
         6,
-        4,
+        5,
         2,
         0,
         2,
@@ -40860,7 +40860,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 215,
+      "n": 216,
       "artists": [
         {
           "a": "Luther",
@@ -41052,7 +41052,7 @@
         }
       ],
       "artists_n": 73,
-      "tracks_n": 109
+      "tracks_n": 110
     },
     "streak": {
       "now": 7,
@@ -41074,9 +41074,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 215,
-        "min": 752,
-        "u": 109,
+        "n": 216,
+        "min": 756,
+        "u": 110,
         "new": 73,
         "days": 7,
         "ta": [
@@ -41123,16 +41123,16 @@
     ],
     "discoveries": [
       {
+        "a": "Rounhaa",
+        "t": "dead",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
+        "id": "2iCILmLFCZA4u1AxgGAJDP"
+      },
+      {
         "a": "Luther",
         "t": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "6tIewpwcBGLTZMRnDdxnFz"
-      },
-      {
-        "a": "Rounhaa",
-        "t": "fantom",
-        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
-        "id": "6cwvYbtZhyEMhttWk4lSkZ"
       },
       {
         "a": "Max Fry",
