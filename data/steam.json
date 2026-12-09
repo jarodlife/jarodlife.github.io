@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796774719,
+  "generated_at": 1796775064,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40451,10 +40451,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 252,
-    "total_min": 882,
+    "total": 253,
+    "total_min": 886,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796774895,
+        "a": "Le Règlement",
+        "t": "Destiny",
+        "al": "Règlement Freestyle: Saison 5",
+        "img": "https://i.scdn.co/image/ab67616d00001e0204135f43bae197d8132a87e8",
+        "id": "1VsnqfYiAnCxq8AmAyZMgC"
+      },
       {
         "ts": 1796774715,
         "a": "Sokuu",
@@ -40766,27 +40774,19 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "6O9rGnNSbg7CnVU3oBIk99"
-      },
-      {
-        "ts": 1796748020,
-        "a": "Luther",
-        "t": "Haemolacria",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "7au0VKSs2EnOoUiquFy0Oq"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 252,
-      "min": 882,
-      "night": 133,
+      "n": 253,
+      "min": 886,
+      "night": 134,
       "day": 119,
       "days": 8,
-      "u": 121,
+      "u": 122,
       "hours": [
         6,
-        25,
+        26,
         36,
         21,
         34,
@@ -40877,7 +40877,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 252,
+      "n": 253,
       "artists": [
         {
           "a": "Luther",
@@ -41068,8 +41068,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 82,
-      "tracks_n": 121
+      "artists_n": 83,
+      "tracks_n": 122
     },
     "streak": {
       "now": 8,
@@ -41091,10 +41091,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 252,
-        "min": 882,
-        "u": 121,
-        "new": 82,
+        "n": 253,
+        "min": 886,
+        "u": 122,
+        "new": 83,
         "days": 8,
         "ta": [
           {
@@ -41140,6 +41140,12 @@
     ],
     "discoveries": [
       {
+        "a": "Le Règlement",
+        "t": "Destiny",
+        "img": "https://i.scdn.co/image/ab67616d00001e0204135f43bae197d8132a87e8",
+        "id": "1VsnqfYiAnCxq8AmAyZMgC"
+      },
+      {
         "a": "Sokuu",
         "t": "SUR MON COEUR Y'A BOBO",
         "img": "https://i.scdn.co/image/ab67616d00001e0273dfdbd55e51569f27770384",
@@ -41180,12 +41186,6 @@
         "t": "Peur de la mort - Veridis Project Remix",
         "img": "https://i.scdn.co/image/ab67616d00001e0211b4dc1a0cff04414eb63e05",
         "id": "0tlpV1zgFg5iFrj1cIwQhn"
-      },
-      {
-        "a": "Sely",
-        "t": "g.lassée",
-        "img": "https://i.scdn.co/image/ab67616d00001e0259d7a81d3d402bfdeef57f19",
-        "id": "6BIr5I7dq3KSsJj1huarlP"
       }
     ],
     "playlists": [
