@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796784996,
+  "generated_at": 1796814359,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,7 +34642,7 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1796737933,
+      "last_play_time": 1796789202,
       "playtime_minutes": 368,
       "completion_percent": 0,
       "launcher": null,
@@ -40470,10 +40470,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 261,
-    "total_min": 914,
+    "total": 262,
+    "total_min": 917,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796777627,
+        "a": "Dexa.",
+        "t": "Dormy",
+        "al": "Edderkop",
+        "img": "https://i.scdn.co/image/ab67616d00001e023c5e9225a91ea1c12ecc2def",
+        "id": "4aGx49UFVgIqOL7yW5wKM1"
+      },
       {
         "ts": 1796776141,
         "a": "Gemen",
@@ -40785,27 +40793,19 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "1fiNWXAzV5YynpEg4GZ57t"
-      },
-      {
-        "ts": 1796754670,
-        "a": "Luther",
-        "t": "rentier",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6rqSnCp6aG6YKekjp3vIlS"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 261,
-      "min": 914,
-      "night": 141,
+      "n": 262,
+      "min": 917,
+      "night": 142,
       "day": 120,
       "days": 8,
-      "u": 129,
+      "u": 130,
       "hours": [
         6,
-        33,
+        34,
         36,
         21,
         34,
@@ -40896,7 +40896,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 261,
+      "n": 262,
       "artists": [
         {
           "a": "Luther",
@@ -41087,8 +41087,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 87,
-      "tracks_n": 129
+      "artists_n": 88,
+      "tracks_n": 130
     },
     "streak": {
       "now": 8,
@@ -41110,10 +41110,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 261,
-        "min": 914,
-        "u": 129,
-        "new": 87,
+        "n": 262,
+        "min": 917,
+        "u": 130,
+        "new": 88,
         "days": 8,
         "ta": [
           {
@@ -41159,6 +41159,12 @@
     ],
     "discoveries": [
       {
+        "a": "Dexa.",
+        "t": "Dormy",
+        "img": "https://i.scdn.co/image/ab67616d00001e023c5e9225a91ea1c12ecc2def",
+        "id": "4aGx49UFVgIqOL7yW5wKM1"
+      },
+      {
         "a": "Gemen",
         "t": "I THINK I'M LOST",
         "img": "https://i.scdn.co/image/ab67616d00001e02edc598e4c9198f4c81290a44",
@@ -41199,12 +41205,6 @@
         "t": "ALY",
         "img": "https://i.scdn.co/image/ab67616d00001e021bce924186c03117623f048e",
         "id": "4Xg9YXVnDKzzIrsz5mOjID"
-      },
-      {
-        "a": "Le Règlement",
-        "t": "Destiny",
-        "img": "https://i.scdn.co/image/ab67616d00001e0204135f43bae197d8132a87e8",
-        "id": "1VsnqfYiAnCxq8AmAyZMgC"
       }
     ],
     "playlists": [
@@ -42011,7 +42011,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42475,7 +42475,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -47571,7 +47571,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 13,
         "tracks": [
           {
