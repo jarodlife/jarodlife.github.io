@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796775410,
+  "generated_at": 1796775757,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40451,10 +40451,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 254,
-    "total_min": 889,
+    "total": 256,
+    "total_min": 896,
     "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796775659,
+        "a": "dj gummy bear",
+        "t": "how u make me feel",
+        "al": "how u make me feel",
+        "img": "https://i.scdn.co/image/ab67616d00001e024981f2f238c2c1161a7f6ecd",
+        "id": "55X5SpXs7kX0pOD8y8lnL7"
+      },
+      {
+        "ts": 1796775474,
+        "a": "postcard nowhere",
+        "t": "parasite",
+        "al": "parasite",
+        "img": "https://i.scdn.co/image/ab67616d00001e0274685a4fc1422ac3ed68eb7d",
+        "id": "4HaUo85YnV2xXhLWyq92Nv"
+      },
       {
         "ts": 1796775323,
         "a": "fairies in our house",
@@ -40758,35 +40774,19 @@
         "al": "alibi",
         "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
         "id": "6CWslpH2W2osBsPDza6Syk"
-      },
-      {
-        "ts": 1796749433,
-        "a": "Rounhaa",
-        "t": "dead",
-        "al": "dead",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
-        "id": "2iCILmLFCZA4u1AxgGAJDP"
-      },
-      {
-        "ts": 1796748471,
-        "a": "Luther",
-        "t": "shelf",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6tIewpwcBGLTZMRnDdxnFz"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 254,
-      "min": 889,
-      "night": 135,
+      "n": 256,
+      "min": 896,
+      "night": 137,
       "day": 119,
       "days": 8,
-      "u": 124,
+      "u": 126,
       "hours": [
         6,
-        28,
+        30,
         36,
         20,
         34,
@@ -40877,7 +40877,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 254,
+      "n": 256,
       "artists": [
         {
           "a": "Luther",
@@ -41068,8 +41068,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 84,
-      "tracks_n": 124
+      "artists_n": 86,
+      "tracks_n": 126
     },
     "streak": {
       "now": 8,
@@ -41091,10 +41091,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 254,
-        "min": 889,
-        "u": 124,
-        "new": 84,
+        "n": 256,
+        "min": 896,
+        "u": 126,
+        "new": 86,
         "days": 8,
         "ta": [
           {
@@ -41140,6 +41140,18 @@
     ],
     "discoveries": [
       {
+        "a": "dj gummy bear",
+        "t": "how u make me feel",
+        "img": "https://i.scdn.co/image/ab67616d00001e024981f2f238c2c1161a7f6ecd",
+        "id": "55X5SpXs7kX0pOD8y8lnL7"
+      },
+      {
+        "a": "postcard nowhere",
+        "t": "parasite",
+        "img": "https://i.scdn.co/image/ab67616d00001e0274685a4fc1422ac3ed68eb7d",
+        "id": "4HaUo85YnV2xXhLWyq92Nv"
+      },
+      {
         "a": "fairies in our house",
         "t": "why am i so fucking weird",
         "img": "https://i.scdn.co/image/ab67616d00001e025a28eebff443272383630382",
@@ -41174,18 +41186,6 @@
         "t": "can't get enough - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "a": "D4WN",
-        "t": "fell in love with a killer",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
-        "id": "3dsqnnoInRndla9uWLsXUl"
-      },
-      {
-        "a": "Rounhaa",
-        "t": "dead",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
-        "id": "2iCILmLFCZA4u1AxgGAJDP"
       }
     ],
     "playlists": [
@@ -41432,7 +41432,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -41992,7 +41992,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -48545,7 +48545,7 @@
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad ",
         "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
-        "n": 24,
+        "n": 23,
         "tracks": [
           {
             "id": "19IXf8nLEi2soPnaDwlMcG",
@@ -48690,14 +48690,6 @@
             "al": "White Girls in the Back of the Bus",
             "img": "https://i.scdn.co/image/ab67616d00001e02922b856cb9e8d19a960eb834",
             "d": 196000
-          },
-          {
-            "id": "2JLjYy6uTz6osFJTZ1y40V",
-            "a": "Lurch",
-            "t": "Mary Jane Kelly",
-            "al": "Mary Jane Kelly",
-            "img": "https://i.scdn.co/image/ab67616d00001e0280fe16091716a55599e2f3ef",
-            "d": 164869
           },
           {
             "id": "4xPgfGrQG903WogMxtbLJ0",
