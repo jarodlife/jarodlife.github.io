@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796776103,
+  "generated_at": 1796776447,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40451,10 +40451,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 259,
-    "total_min": 906,
+    "total": 260,
+    "total_min": 910,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796776141,
+        "a": "Gemen",
+        "t": "I THINK I'M LOST",
+        "al": "STELE (3ème Partie)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02edc598e4c9198f4c81290a44",
+        "id": "12hVgL3Lk0kx2YCXmSqUmX"
+      },
       {
         "ts": 1796775964,
         "a": "Luther",
@@ -40766,27 +40774,19 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0coUwqxFHVqj9MiWBoHgvf"
-      },
-      {
-        "ts": 1796754299,
-        "a": "Rounhaa",
-        "t": "fantom",
-        "al": "fantom",
-        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
-        "id": "6cwvYbtZhyEMhttWk4lSkZ"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 259,
-      "min": 906,
-      "night": 140,
+      "n": 260,
+      "min": 910,
+      "night": 141,
       "day": 119,
       "days": 8,
-      "u": 128,
+      "u": 129,
       "hours": [
         6,
-        32,
+        33,
         36,
         21,
         34,
@@ -40877,7 +40877,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 259,
+      "n": 260,
       "artists": [
         {
           "a": "Luther",
@@ -41069,7 +41069,7 @@
         }
       ],
       "artists_n": 87,
-      "tracks_n": 128
+      "tracks_n": 129
     },
     "streak": {
       "now": 8,
@@ -41091,9 +41091,9 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 259,
-        "min": 906,
-        "u": 128,
+        "n": 260,
+        "min": 910,
+        "u": 129,
         "new": 87,
         "days": 8,
         "ta": [
@@ -41140,6 +41140,12 @@
     ],
     "discoveries": [
       {
+        "a": "Gemen",
+        "t": "I THINK I'M LOST",
+        "img": "https://i.scdn.co/image/ab67616d00001e02edc598e4c9198f4c81290a44",
+        "id": "12hVgL3Lk0kx2YCXmSqUmX"
+      },
+      {
         "a": "Luther",
         "t": "inaudible",
         "img": "https://i.scdn.co/image/ab67616d00001e02e3bd7cbf827ea3aafbc00e07",
@@ -41180,12 +41186,6 @@
         "t": "Destiny",
         "img": "https://i.scdn.co/image/ab67616d00001e0204135f43bae197d8132a87e8",
         "id": "1VsnqfYiAnCxq8AmAyZMgC"
-      },
-      {
-        "a": "Sokuu",
-        "t": "SUR MON COEUR Y'A BOBO",
-        "img": "https://i.scdn.co/image/ab67616d00001e0273dfdbd55e51569f27770384",
-        "id": "2gjuK7i5ui6CdhxwZnWoPb"
       }
     ],
     "playlists": [
