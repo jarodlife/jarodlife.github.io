@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796777814,
+  "generated_at": 1796778165,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36294,6 +36294,25 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "show-169009",
+        "type": "show",
+        "title": "Peacemaker",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/zS3B0E62iVX9cmiEkToD2JMrne0.jpg",
+        "overview": "Laissé pour mort après sa confrontation avec Bloodsport lors de leurs mission sur l'île de Corto Maltese avec la Task Force X, Christopher Smith, alias le Peacemaker, a en réalité survécu. Il est retrouvé par l'équipe d'Amanda Waller afin de lui confier de nouvelles missions.",
+        "genres": [
+          "Action & Adventure",
+          "Science-Fiction & Fantastique",
+          "Comédie"
+        ],
+        "runtime": null,
+        "plays": 16,
+        "last_watched": 1796777880,
+        "rating": null,
+        "episodes_watched": 16,
+        "episodes_total": 16
+      },
+      {
         "id": "movie-304278",
         "type": "movie",
         "title": "John Wick : Parabellum",
@@ -36703,6 +36722,24 @@
         "episodes_total": 8
       },
       {
+        "id": "show-166099",
+        "type": "show",
+        "title": "Resident Evil",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/tQprVBqg9ANfZZ0KNN6WQ5QP6X4.jpg",
+        "overview": "Des années après une apocalypse mondiale causée par un virus mortel, Jade Wesker jure de faire tomber les responsables, tout en s'efforçant d'échapper aux infectés.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 8,
+        "last_watched": 1796243580,
+        "rating": null,
+        "episodes_watched": 8,
+        "episodes_total": 8
+      },
+      {
         "id": "show-148570",
         "type": "show",
         "title": "Ragnarök",
@@ -36720,24 +36757,6 @@
         "rating": null,
         "episodes_watched": 18,
         "episodes_total": 18
-      },
-      {
-        "id": "show-166099",
-        "type": "show",
-        "title": "Resident Evil",
-        "year": 2022,
-        "poster": "https://image.tmdb.org/t/p/w342/tQprVBqg9ANfZZ0KNN6WQ5QP6X4.jpg",
-        "overview": "Des années après une apocalypse mondiale causée par un virus mortel, Jade Wesker jure de faire tomber les responsables, tout en s'efforçant d'échapper aux infectés.",
-        "genres": [
-          "Drame",
-          "Science-Fiction & Fantastique"
-        ],
-        "runtime": null,
-        "plays": 8,
-        "last_watched": 1796243580,
-        "rating": null,
-        "episodes_watched": 8,
-        "episodes_total": 8
       },
       {
         "id": "show-182138",
@@ -36834,24 +36853,6 @@
         "episodes_total": 16
       },
       {
-        "id": "show-173337",
-        "type": "show",
-        "title": "1883",
-        "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/3VSB4OPwPBs6TJPwx0nZqlaEdsz.jpg",
-        "overview": "Suivez la famille Dutton dans son voyage vers l'ouest, à travers les grandes plaines, vers le dernier bastion de l'Amérique sauvage. Un récit brutal de l'expansion de l'Ouest, et une étude intense d'une famille fuyant la pauvreté pour chercher un avenir meilleur dans la terre promise de l'Amérique : le Montana.",
-        "genres": [
-          "Drame",
-          "Western"
-        ],
-        "runtime": null,
-        "plays": 10,
-        "last_watched": 1796243220,
-        "rating": null,
-        "episodes_watched": 10,
-        "episodes_total": 10
-      },
-      {
         "id": "show-233619",
         "type": "show",
         "title": "The Amazing Digital Circus",
@@ -36871,22 +36872,22 @@
         "episodes_total": 9
       },
       {
-        "id": "show-162098",
+        "id": "show-173337",
         "type": "show",
-        "title": "Sweet Tooth",
+        "title": "1883",
         "year": 2021,
-        "poster": "https://image.tmdb.org/t/p/w342/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
-        "overview": "Dans un monde post-apocalyptique, une adorable créature mi-cerf, mi-garçon part à l'aventure en quête d'une famille et d'un foyer, aux côtés d'un protecteur bourru.",
+        "poster": "https://image.tmdb.org/t/p/w342/3VSB4OPwPBs6TJPwx0nZqlaEdsz.jpg",
+        "overview": "Suivez la famille Dutton dans son voyage vers l'ouest, à travers les grandes plaines, vers le dernier bastion de l'Amérique sauvage. Un récit brutal de l'expansion de l'Ouest, et une étude intense d'une famille fuyant la pauvreté pour chercher un avenir meilleur dans la terre promise de l'Amérique : le Montana.",
         "genres": [
           "Drame",
-          "Science-Fiction & Fantastique"
+          "Western"
         ],
         "runtime": null,
-        "plays": 24,
-        "last_watched": 1796243160,
+        "plays": 10,
+        "last_watched": 1796243220,
         "rating": null,
-        "episodes_watched": 24,
-        "episodes_total": 24
+        "episodes_watched": 10,
+        "episodes_total": 10
       },
       {
         "id": "show-62958",
@@ -36908,22 +36909,23 @@
         "episodes_total": 78
       },
       {
-        "id": "show-230892",
+        "id": "show-128262",
         "type": "show",
-        "title": "Adolescence",
-        "year": 2025,
-        "poster": "https://image.tmdb.org/t/p/w342/v2Hb2UhkN73OEUd3fsmQOtiZqqs.jpg",
-        "overview": "Lorsqu'un ado de 13 ans est accusé de meurtre, sa famille, une psychologue clinicienne et l'inspecteur chargé de l'affaire se demandent ce qui s'est vraiment passé.",
+        "title": "Perdus dans l'espace",
+        "year": 2018,
+        "poster": "https://image.tmdb.org/t/p/w342/kGsvgzshpCu5vRVQBNV4OWmdj79.jpg",
+        "overview": "Après s'être écrasée sur une planète inconnue, la famille Robinson lutte avec détermination pour survivre et fuir. Mais de mystérieux dangers l'entourent.",
         "genres": [
-          "Drame",
-          "Crime"
+          "Science-Fiction & Fantastique",
+          "Action & Adventure",
+          "Drame"
         ],
-        "runtime": null,
-        "plays": 4,
+        "runtime": 56,
+        "plays": 28,
         "last_watched": 1796243160,
         "rating": null,
-        "episodes_watched": 4,
-        "episodes_total": 4
+        "episodes_watched": 28,
+        "episodes_total": 28
       },
       {
         "id": "show-195458",
@@ -36943,23 +36945,40 @@
         "episodes_total": 15
       },
       {
-        "id": "show-128262",
+        "id": "show-230892",
         "type": "show",
-        "title": "Perdus dans l'espace",
-        "year": 2018,
-        "poster": "https://image.tmdb.org/t/p/w342/kGsvgzshpCu5vRVQBNV4OWmdj79.jpg",
-        "overview": "Après s'être écrasée sur une planète inconnue, la famille Robinson lutte avec détermination pour survivre et fuir. Mais de mystérieux dangers l'entourent.",
+        "title": "Adolescence",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/v2Hb2UhkN73OEUd3fsmQOtiZqqs.jpg",
+        "overview": "Lorsqu'un ado de 13 ans est accusé de meurtre, sa famille, une psychologue clinicienne et l'inspecteur chargé de l'affaire se demandent ce qui s'est vraiment passé.",
         "genres": [
-          "Science-Fiction & Fantastique",
-          "Action & Adventure",
-          "Drame"
+          "Drame",
+          "Crime"
         ],
-        "runtime": 56,
-        "plays": 28,
+        "runtime": null,
+        "plays": 4,
         "last_watched": 1796243160,
         "rating": null,
-        "episodes_watched": 28,
-        "episodes_total": 28
+        "episodes_watched": 4,
+        "episodes_total": 4
+      },
+      {
+        "id": "show-162098",
+        "type": "show",
+        "title": "Sweet Tooth",
+        "year": 2021,
+        "poster": "https://image.tmdb.org/t/p/w342/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
+        "overview": "Dans un monde post-apocalyptique, une adorable créature mi-cerf, mi-garçon part à l'aventure en quête d'une famille et d'un foyer, aux côtés d'un protecteur bourru.",
+        "genres": [
+          "Drame",
+          "Science-Fiction & Fantastique"
+        ],
+        "runtime": null,
+        "plays": 24,
+        "last_watched": 1796243160,
+        "rating": null,
+        "episodes_watched": 24,
+        "episodes_total": 24
       },
       {
         "id": "show-134526",
@@ -36999,16 +37018,33 @@
         "episodes_total": 50
       },
       {
-        "id": "show-169972",
+        "id": "show-118193",
         "type": "show",
-        "title": "Le Problème à 3 corps",
-        "year": 2024,
-        "poster": "https://image.tmdb.org/t/p/w342/vnSDwnLpi8bxbkjOHMFdbRUySZ8.jpg",
-        "overview": "Dans la Chine des années 60, une jeune femme prend une décision dont les répercussions à travers le temps et l'espace vont affecter le monde d'aujourd'hui. Lorsque les lois de la nature se délitent inexplicablement sous les yeux d'un groupe soudé de brillants scientifiques, ils unissent leurs forces à celles d'un inspecteur peu orthodoxe pour affronter la plus grande menace de l'histoire de l'humanité.",
+        "title": "The Sinner",
+        "year": 2017,
+        "poster": "https://image.tmdb.org/t/p/w342/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
+        "overview": "Série d'anthologie qui explore les raisons pour lesquelles des personnes ordinaires peuvent commettre l'irréparable.\n\nL'inspecteur Harry Ambrose enquête sur Cora Tannetti, une jeune mère qui commet soudainement un acte de grande violence en public, sans pouvoir expliquer pourquoi.",
         "genres": [
-          "Science-Fiction & Fantastique",
-          "Mystère",
+          "Crime",
           "Drame"
+        ],
+        "runtime": null,
+        "plays": 32,
+        "last_watched": 1796242980,
+        "rating": null,
+        "episodes_watched": 32,
+        "episodes_total": 32
+      },
+      {
+        "id": "show-297898",
+        "type": "show",
+        "title": "Monstre : L'Histoire de Lizzie Borden",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/ruw68QldiWzOjUdKX9hUFT1pjv.jpg",
+        "overview": "Prisonnière d'une cruelle famille victorienne, Lizzie Borden massacre ses parents à la hache dans un crime sanglant qui choque toute une nation.",
+        "genres": [
+          "Drame",
+          "Crime"
         ],
         "runtime": null,
         "plays": 8,
@@ -37036,15 +37072,16 @@
         "episodes_total": 16
       },
       {
-        "id": "show-297898",
+        "id": "show-169972",
         "type": "show",
-        "title": "Monstre : L'Histoire de Lizzie Borden",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/ruw68QldiWzOjUdKX9hUFT1pjv.jpg",
-        "overview": "Prisonnière d'une cruelle famille victorienne, Lizzie Borden massacre ses parents à la hache dans un crime sanglant qui choque toute une nation.",
+        "title": "Le Problème à 3 corps",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/vnSDwnLpi8bxbkjOHMFdbRUySZ8.jpg",
+        "overview": "Dans la Chine des années 60, une jeune femme prend une décision dont les répercussions à travers le temps et l'espace vont affecter le monde d'aujourd'hui. Lorsque les lois de la nature se délitent inexplicablement sous les yeux d'un groupe soudé de brillants scientifiques, ils unissent leurs forces à celles d'un inspecteur peu orthodoxe pour affronter la plus grande menace de l'histoire de l'humanité.",
         "genres": [
-          "Drame",
-          "Crime"
+          "Science-Fiction & Fantastique",
+          "Mystère",
+          "Drame"
         ],
         "runtime": null,
         "plays": 8,
@@ -37052,24 +37089,6 @@
         "rating": null,
         "episodes_watched": 8,
         "episodes_total": 8
-      },
-      {
-        "id": "show-118193",
-        "type": "show",
-        "title": "The Sinner",
-        "year": 2017,
-        "poster": "https://image.tmdb.org/t/p/w342/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
-        "overview": "Série d'anthologie qui explore les raisons pour lesquelles des personnes ordinaires peuvent commettre l'irréparable.\n\nL'inspecteur Harry Ambrose enquête sur Cora Tannetti, une jeune mère qui commet soudainement un acte de grande violence en public, sans pouvoir expliquer pourquoi.",
-        "genres": [
-          "Crime",
-          "Drame"
-        ],
-        "runtime": null,
-        "plays": 32,
-        "last_watched": 1796242980,
-        "rating": null,
-        "episodes_watched": 32,
-        "episodes_total": 32
       },
       {
         "id": "show-137198",
@@ -40451,8 +40470,8 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 260,
-    "total_min": 910,
+    "total": 261,
+    "total_min": 914,
     "since": 1796177991,
     "recent": [
       {
@@ -40566,6 +40585,14 @@
         "al": "DAYS AND NIGHTS",
         "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
         "id": "6p0vBKpTeaxfqMJLgOUEZQ"
+      },
+      {
+        "ts": 1796760745,
+        "a": "Luther",
+        "t": "dog",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
       },
       {
         "ts": 1796758261,
@@ -40766,22 +40793,14 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "6rqSnCp6aG6YKekjp3vIlS"
-      },
-      {
-        "ts": 1796754438,
-        "a": "Luther",
-        "t": "dog",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0coUwqxFHVqj9MiWBoHgvf"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 260,
-      "min": 910,
+      "n": 261,
+      "min": 914,
       "night": 141,
-      "day": 119,
+      "day": 120,
       "days": 8,
       "u": 129,
       "hours": [
@@ -40806,14 +40825,14 @@
         5,
         19,
         12,
-        2,
+        3,
         17,
         7
       ],
       "artists": [
         {
           "a": "Luther",
-          "n": 88,
+          "n": 89,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40877,11 +40896,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 260,
+      "n": 261,
       "artists": [
         {
           "a": "Luther",
-          "n": 88,
+          "n": 89,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -40947,7 +40966,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 88,
+          "n": 89,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41034,17 +41053,17 @@
         },
         {
           "a": "Luther",
+          "t": "dog",
+          "n": 7,
+          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+          "id": "0coUwqxFHVqj9MiWBoHgvf"
+        },
+        {
+          "a": "Luther",
           "t": "fongicide",
           "n": 7,
           "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
           "id": "5lurcVzJnnP6KbqDcczITL"
-        },
-        {
-          "a": "Luther",
-          "t": "dog",
-          "n": 6,
-          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-          "id": "0coUwqxFHVqj9MiWBoHgvf"
         },
         {
           "a": "érror",
@@ -41080,26 +41099,26 @@
     "records": {
       "day_min": {
         "d": "2026-12-08",
-        "min": 284,
-        "n": 81
+        "min": 287,
+        "n": 82
       },
       "day_n": {
         "d": "2026-12-08",
-        "n": 81
+        "n": 82
       }
     },
     "months": [
       {
         "m": "2026-12",
-        "n": 260,
-        "min": 910,
+        "n": 261,
+        "min": 914,
         "u": 129,
         "new": 87,
         "days": 8,
         "ta": [
           {
             "a": "Luther",
-            "n": 88,
+            "n": 89,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
