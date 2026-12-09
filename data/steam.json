@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796775757,
+  "generated_at": 1796776103,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40451,10 +40451,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 256,
-    "total_min": 896,
-    "since": 1796178110,
+    "total": 259,
+    "total_min": 906,
+    "since": 1796177991,
     "recent": [
+      {
+        "ts": 1796775964,
+        "a": "Luther",
+        "t": "inaudible",
+        "al": "GARÇON + AMI",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e3bd7cbf827ea3aafbc00e07",
+        "id": "7q71CqKlzCBQRNj7Vho1xD"
+      },
+      {
+        "ts": 1796775793,
+        "a": "LEDOUBLE",
+        "t": "OCARINA THEME",
+        "al": "FCK LABEL MACHINE",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f3983be267a1cfadeebc827c",
+        "id": "7ucCoJ5EptaTusXbhvWPcU"
+      },
       {
         "ts": 1796775659,
         "a": "dj gummy bear",
@@ -40758,37 +40774,21 @@
         "al": "fantom",
         "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
         "id": "6cwvYbtZhyEMhttWk4lSkZ"
-      },
-      {
-        "ts": 1796754136,
-        "a": "Luther",
-        "t": "T3",
-        "al": "EXIT",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
-        "id": "5OysBDhR9Da8Aw1WvzAzUc"
-      },
-      {
-        "ts": 1796753980,
-        "a": "Luther",
-        "t": "alibi",
-        "al": "alibi",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
-        "id": "6CWslpH2W2osBsPDza6Syk"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 256,
-      "min": 896,
-      "night": 137,
+      "n": 259,
+      "min": 906,
+      "night": 140,
       "day": 119,
       "days": 8,
-      "u": 126,
+      "u": 128,
       "hours": [
         6,
-        30,
+        32,
         36,
-        20,
+        21,
         34,
         11,
         2,
@@ -40813,12 +40813,12 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 87,
+          "n": 88,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40841,7 +40841,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40877,16 +40877,16 @@
     },
     "year": {
       "y": "2026",
-      "n": 256,
+      "n": 259,
       "artists": [
         {
           "a": "Luther",
-          "n": 87,
+          "n": 88,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40909,7 +40909,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40947,12 +40947,12 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 87,
+          "n": 88,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41000,7 +41000,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41068,8 +41068,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 86,
-      "tracks_n": 126
+      "artists_n": 87,
+      "tracks_n": 128
     },
     "streak": {
       "now": 8,
@@ -41091,20 +41091,20 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 256,
-        "min": 896,
-        "u": 126,
-        "new": 86,
+        "n": 259,
+        "min": 906,
+        "u": 128,
+        "new": 87,
         "days": 8,
         "ta": [
           {
             "a": "Luther",
-            "n": 87,
+            "n": 88,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 29,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41117,7 +41117,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 29,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41139,6 +41139,18 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "Luther",
+        "t": "inaudible",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e3bd7cbf827ea3aafbc00e07",
+        "id": "7q71CqKlzCBQRNj7Vho1xD"
+      },
+      {
+        "a": "LEDOUBLE",
+        "t": "OCARINA THEME",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f3983be267a1cfadeebc827c",
+        "id": "7ucCoJ5EptaTusXbhvWPcU"
+      },
       {
         "a": "dj gummy bear",
         "t": "how u make me feel",
@@ -41174,18 +41186,6 @@
         "t": "SUR MON COEUR Y'A BOBO",
         "img": "https://i.scdn.co/image/ab67616d00001e0273dfdbd55e51569f27770384",
         "id": "2gjuK7i5ui6CdhxwZnWoPb"
-      },
-      {
-        "a": "Gemroz",
-        "t": "Plus Tard",
-        "img": "https://i.scdn.co/image/ab67616d00001e021f08912d133fa4a23ad2c10d",
-        "id": "7iCQKQWsbpnuoFLmjk8tpc"
-      },
-      {
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "playlists": [
