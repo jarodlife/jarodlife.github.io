@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796775064,
+  "generated_at": 1796775410,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40451,10 +40451,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 253,
-    "total_min": 886,
-    "since": 1796177991,
+    "total": 254,
+    "total_min": 889,
+    "since": 1796178110,
     "recent": [
+      {
+        "ts": 1796775323,
+        "a": "fairies in our house",
+        "t": "why am i so fucking weird",
+        "al": "that one scene where howl swallowed a dying star",
+        "img": "https://i.scdn.co/image/ab67616d00001e025a28eebff443272383630382",
+        "id": "3yfkrKBV2qJyap0I5cF36b"
+      },
+      {
+        "ts": 1796775135,
+        "a": "808NOCHE",
+        "t": "ALY",
+        "al": "ALY",
+        "img": "https://i.scdn.co/image/ab67616d00001e021bce924186c03117623f048e",
+        "id": "4Xg9YXVnDKzzIrsz5mOjID"
+      },
       {
         "ts": 1796774895,
         "a": "Le Règlement",
@@ -40758,37 +40774,21 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "6tIewpwcBGLTZMRnDdxnFz"
-      },
-      {
-        "ts": 1796748333,
-        "a": "Luther",
-        "t": "bonté",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "4AjG33yVOTUsrY9lPalPLD"
-      },
-      {
-        "ts": 1796748209,
-        "a": "Luther",
-        "t": "0 - The Fool ?",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "6O9rGnNSbg7CnVU3oBIk99"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 253,
-      "min": 886,
-      "night": 134,
+      "n": 254,
+      "min": 889,
+      "night": 135,
       "day": 119,
       "days": 8,
-      "u": 122,
+      "u": 124,
       "hours": [
         6,
-        26,
+        28,
         36,
-        21,
+        20,
         34,
         11,
         2,
@@ -40818,7 +40818,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 29,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40841,7 +40841,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 29,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40877,7 +40877,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 253,
+      "n": 254,
       "artists": [
         {
           "a": "Luther",
@@ -40886,7 +40886,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 29,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40909,7 +40909,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 29,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40952,7 +40952,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 29,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41000,7 +41000,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 29,
+          "n": 28,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41068,8 +41068,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 83,
-      "tracks_n": 122
+      "artists_n": 84,
+      "tracks_n": 124
     },
     "streak": {
       "now": 8,
@@ -41091,10 +41091,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 253,
-        "min": 886,
-        "u": 122,
-        "new": 83,
+        "n": 254,
+        "min": 889,
+        "u": 124,
+        "new": 84,
         "days": 8,
         "ta": [
           {
@@ -41104,7 +41104,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 29,
+            "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41117,7 +41117,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 29,
+            "n": 28,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
@@ -41139,6 +41139,18 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "fairies in our house",
+        "t": "why am i so fucking weird",
+        "img": "https://i.scdn.co/image/ab67616d00001e025a28eebff443272383630382",
+        "id": "3yfkrKBV2qJyap0I5cF36b"
+      },
+      {
+        "a": "808NOCHE",
+        "t": "ALY",
+        "img": "https://i.scdn.co/image/ab67616d00001e021bce924186c03117623f048e",
+        "id": "4Xg9YXVnDKzzIrsz5mOjID"
+      },
       {
         "a": "Le Règlement",
         "t": "Destiny",
@@ -41174,18 +41186,6 @@
         "t": "dead",
         "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
         "id": "2iCILmLFCZA4u1AxgGAJDP"
-      },
-      {
-        "a": "bbbogdan",
-        "t": "WHO DO U KNOW - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
-        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
-      },
-      {
-        "a": "BU$HI",
-        "t": "Peur de la mort - Veridis Project Remix",
-        "img": "https://i.scdn.co/image/ab67616d00001e0211b4dc1a0cff04414eb63e05",
-        "id": "0tlpV1zgFg5iFrj1cIwQhn"
       }
     ],
     "playlists": [
