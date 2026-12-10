@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796919926,
+  "generated_at": 1796920275,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36294,6 +36294,25 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "movie-996851",
+        "type": "movie",
+        "title": "Pinocchio : Déchaîné",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/oru4SubtHlaGXEv9xtMPELYkGZf.jpg",
+        "overview": "Geppetto présente à son petit-fils, James, une mystérieuse marionnette dotée d'une âme nommée Pinocchio. Ignorant la nature naïve et imprévisible de celle-ci, James fait découvrir le monde extérieur à son nouvel ami. Sous la guidance de Cricket, Pinocchio se lance alors dans une quête sanglante pour éradiquer tout ce qu'il considère comme mauvais et devenir un véritable petit garçon.",
+        "genres": [
+          "Horreur",
+          "Fantastique",
+          "Mystère"
+        ],
+        "runtime": 82,
+        "plays": 1,
+        "last_watched": 1796920080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-168349",
         "type": "movie",
         "title": "It Follows",
@@ -40468,9 +40487,9 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 261,
-    "total_min": 914,
-    "since": 1796178110,
+    "total": 262,
+    "total_min": 917,
+    "since": 1796177991,
     "recent": [
       {
         "ts": 1796777627,
@@ -40795,9 +40814,9 @@
     ],
     "month": {
       "m": "2026-12",
-      "n": 261,
-      "min": 914,
-      "night": 141,
+      "n": 262,
+      "min": 917,
+      "night": 142,
       "day": 120,
       "days": 8,
       "u": 130,
@@ -40805,7 +40824,7 @@
         6,
         34,
         36,
-        20,
+        21,
         34,
         11,
         2,
@@ -40835,7 +40854,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40858,7 +40877,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40894,7 +40913,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 261,
+      "n": 262,
       "artists": [
         {
           "a": "Luther",
@@ -40903,7 +40922,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -40926,7 +40945,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -40969,7 +40988,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41017,7 +41036,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41108,8 +41127,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 261,
-        "min": 914,
+        "n": 262,
+        "min": 917,
         "u": 130,
         "new": 88,
         "days": 8,
@@ -41121,7 +41140,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 29,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41134,7 +41153,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 29,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
