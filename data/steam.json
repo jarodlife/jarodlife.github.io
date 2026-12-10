@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796910611,
+  "generated_at": 1796910962,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40447,24 +40447,6 @@
       }
     ],
     "playing": [
-      {
-        "id": "play-movie-168349",
-        "type": "movie",
-        "title": "It Follows",
-        "year": 2015,
-        "poster": "https://image.tmdb.org/t/p/w342/jh8bol1N8COAGSj4ksrcUNo8xxc.jpg",
-        "overview": "Une jeune femme est poursuivie par une force surnaturelle inconnue, après une relation sexuelle.",
-        "genres": [
-          "Horreur",
-          "Mystère"
-        ],
-        "runtime": 100,
-        "playing": true,
-        "progress": 24,
-        "episode_label": null,
-        "last_watched": 1796910464,
-        "episodes_total": null
-      },
       {
         "id": "play-movie-996851",
         "type": "movie",
