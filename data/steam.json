@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796910962,
+  "generated_at": 1796911324,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40448,6 +40448,24 @@
     ],
     "playing": [
       {
+        "id": "play-movie-168349",
+        "type": "movie",
+        "title": "It Follows",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/jh8bol1N8COAGSj4ksrcUNo8xxc.jpg",
+        "overview": "Une jeune femme est poursuivie par une force surnaturelle inconnue, après une relation sexuelle.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 100,
+        "playing": true,
+        "progress": 33,
+        "episode_label": null,
+        "last_watched": 1796911275,
+        "episodes_total": null
+      },
+      {
         "id": "play-movie-996851",
         "type": "movie",
         "title": "Pinocchio : Déchaîné",
@@ -42011,7 +42029,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -42475,7 +42493,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
