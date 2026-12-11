@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797014411,
+  "generated_at": 1797014756,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40739,10 +40739,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 270,
-    "total_min": 945,
+    "total": 271,
+    "total_min": 948,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1797014526,
+        "a": "Wailtoad",
+        "t": "MELENCHON MA BADDIE",
+        "al": "MELENCHON MA BADDIE",
+        "img": "https://i.scdn.co/image/ab67616d00001e02cd0debd2ade4a268cbf6c8ac",
+        "id": "2ndAy5lss4xPq3mhwrhLRs"
+      },
       {
         "ts": 1796951262,
         "a": "defsharp",
@@ -41054,24 +41062,16 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "7au0VKSs2EnOoUiquFy0Oq"
-      },
-      {
-        "ts": 1796755869,
-        "a": "Luther",
-        "t": "I hate my job",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "7l2YNDtOBi90baUeUo56sr"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 270,
-      "min": 945,
+      "n": 271,
+      "min": 948,
       "night": 148,
-      "day": 122,
+      "day": 123,
       "days": 10,
-      "u": 132,
+      "u": 133,
       "hours": [
         6,
         39,
@@ -41092,7 +41092,7 @@
         15,
         6,
         5,
-        19,
+        20,
         13,
         3,
         18,
@@ -41165,7 +41165,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 270,
+      "n": 271,
       "artists": [
         {
           "a": "Luther",
@@ -41356,8 +41356,8 @@
           "id": "0JgJFFORzJTwTdAURO6tEd"
         }
       ],
-      "artists_n": 89,
-      "tracks_n": 132
+      "artists_n": 90,
+      "tracks_n": 133
     },
     "streak": {
       "now": 10,
@@ -41379,10 +41379,10 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 270,
-        "min": 945,
-        "u": 132,
-        "new": 89,
+        "n": 271,
+        "min": 948,
+        "u": 133,
+        "new": 90,
         "days": 10,
         "ta": [
           {
@@ -41428,6 +41428,12 @@
     ],
     "discoveries": [
       {
+        "a": "Wailtoad",
+        "t": "MELENCHON MA BADDIE",
+        "img": "https://i.scdn.co/image/ab67616d00001e02cd0debd2ade4a268cbf6c8ac",
+        "id": "2ndAy5lss4xPq3mhwrhLRs"
+      },
+      {
         "a": "defsharp",
         "t": "offense mechanism",
         "img": "https://i.scdn.co/image/ab67616d00001e027eab97b24d60651a83ef0aef",
@@ -41468,12 +41474,6 @@
         "t": "Dormy",
         "img": "https://i.scdn.co/image/ab67616d00001e023c5e9225a91ea1c12ecc2def",
         "id": "4aGx49UFVgIqOL7yW5wKM1"
-      },
-      {
-        "a": "Gemen",
-        "t": "I THINK I'M LOST",
-        "img": "https://i.scdn.co/image/ab67616d00001e02edc598e4c9198f4c81290a44",
-        "id": "12hVgL3Lk0kx2YCXmSqUmX"
       }
     ],
     "playlists": [
