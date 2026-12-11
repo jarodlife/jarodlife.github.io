@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796992072,
+  "generated_at": 1796992417,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36294,6 +36294,79 @@
     "username": "jarod-maltrait-ea813c",
     "items": [
       {
+        "id": "movie-4586",
+        "type": "movie",
+        "title": "Destination finale 3",
+        "year": 2006,
+        "poster": "https://image.tmdb.org/t/p/w342/kJaVoTcv9cxDpmwQbHVD5iks2RJ.jpg",
+        "overview": "Pour fêter la fin de l'année scolaire, Wendy et ses amis ont décidé de se retrouver dans un parc d'attractions. La soirée s'annonce comme la plus fun de l'année. Pourtant, au moment d'embarquer dans un immense roller coaster, Wendy a un terrible pressentiment. Alors que tous les autres se moquent d'elle, elle quitte l'attraction avec Kevin.Quelques instants plus tard, horrifiée, la jeune fille voit les wagons lancés à toute allure sortir des rails à une hauteur vertigineuse, tuant ses amis. Elle et quelques autres viennent de manquer le rendez-vous que leur avait fixé la mort. Ils vont découvrir que ce n'est pas forcément une chance.Peu de temps après, le destin rattrape brutalement l'un des survivants. Wendy comprend que, sur les photos qu'elle a prises lors de cette tragique soirée, certains indices semblent désigner les prochaines victimes et ce qui les attend...",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 93,
+        "plays": 1,
+        "last_watched": 1796992140,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-929147",
+        "type": "movie",
+        "title": "La Mort d'une licorne",
+        "year": 2025,
+        "poster": "https://image.tmdb.org/t/p/w342/9unIGgBrHsIuvaYhsB88oVZhVBh.jpg",
+        "overview": "Un père et sa fille percutent et tuent accidentellement une licorne, alors qu'ils sont en route pour rejoindre le patron milliardaire de ce dernier, qui cherche à exploiter les incroyables propriétés médicinales de la créature.",
+        "genres": [
+          "Horreur",
+          "Fantastique",
+          "Comédie"
+        ],
+        "runtime": 107,
+        "plays": 1,
+        "last_watched": 1796992080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-596179",
+        "type": "movie",
+        "title": "Black Phone",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/1rVNiPMAHOyxjkdwyTtqUQs0i61.jpg",
+        "overview": "Finney Shaw, un adolescent de 13 ans, timide mais intelligent, est enlevé par un tueur sadique qui l’enferme dans un sous-sol insonorisé où s’époumoner n’est pas d’une grande utilité. Quand un téléphone accroché au mur, pourtant hors d’usage, se met à sonner, Finney va découvrir qu’il est en contact avec les voix des précédentes victimes de son ravisseur. Ils sont aussi morts que bien résolus à ce que leur triste sort ne devienne pas celui de Finney.",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 103,
+        "plays": 1,
+        "last_watched": 1796992080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-916302",
+        "type": "movie",
+        "title": "Heretic",
+        "year": 2024,
+        "poster": "https://image.tmdb.org/t/p/w342/qcRQkVjP6Zdr4EkHevfqjVEk9KQ.jpg",
+        "overview": "Deux jeunes missionnaires mormones se rendent chez M. Reed, un homme excentrique, pour prêcher et tenter de le convertir. Ce dernier va cependant s'avérer bien plus dangereux qu'elles n'auraient pu l'imaginer.",
+        "genres": [
+          "Thriller",
+          "Horreur"
+        ],
+        "runtime": 110,
+        "plays": 1,
+        "last_watched": 1796992080,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
         "id": "movie-763144",
         "type": "movie",
         "title": "Pearl",
@@ -40648,9 +40721,9 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 269,
-    "total_min": 942,
-    "since": 1796178110,
+    "total": 270,
+    "total_min": 945,
+    "since": 1796177991,
     "recent": [
       {
         "ts": 1796951262,
@@ -40975,9 +41048,9 @@
     ],
     "month": {
       "m": "2026-12",
-      "n": 269,
-      "min": 942,
-      "night": 147,
+      "n": 270,
+      "min": 945,
+      "night": 148,
       "day": 122,
       "days": 10,
       "u": 132,
@@ -40985,7 +41058,7 @@
         6,
         39,
         37,
-        20,
+        21,
         34,
         11,
         2,
@@ -41015,7 +41088,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41038,7 +41111,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41074,7 +41147,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 269,
+      "n": 270,
       "artists": [
         {
           "a": "Luther",
@@ -41083,7 +41156,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41106,7 +41179,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41149,7 +41222,7 @@
         },
         {
           "a": "CHIEF DORO",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
@@ -41197,7 +41270,7 @@
         {
           "a": "CHIEF DORO",
           "t": "can't get enough - Slowed",
-          "n": 28,
+          "n": 29,
           "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
           "id": "44zIjccyMvtC0P456Sf2b1"
         },
@@ -41288,8 +41361,8 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 269,
-        "min": 942,
+        "n": 270,
+        "min": 945,
         "u": 132,
         "new": 89,
         "days": 10,
@@ -41301,7 +41374,7 @@
           },
           {
             "a": "CHIEF DORO",
-            "n": 28,
+            "n": 29,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
@@ -41314,7 +41387,7 @@
           {
             "a": "CHIEF DORO",
             "t": "can't get enough - Slowed",
-            "n": 28,
+            "n": 29,
             "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
             "id": "44zIjccyMvtC0P456Sf2b1"
           },
