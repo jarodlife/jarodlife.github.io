@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797020266,
+  "generated_at": 1797020951,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40717,25 +40717,7 @@
         "episodes_total": 39
       }
     ],
-    "playing": [
-      {
-        "id": "play-movie-1117331",
-        "type": "movie",
-        "title": "Passenger",
-        "year": 2026,
-        "poster": "https://image.tmdb.org/t/p/w342/8MNddEYoreFL2S3n257uwsYiKf6.jpg",
-        "overview": "Après s’être arrêté sur la scène d’un terrible accident sur une autoroute isolée, un jeune couple se rend compte qu’ils ne sont pas seuls. Une présence démoniaque connue sous le nom de Passager s’est jointe au voyage, transformant leur virée en van en cauchemar dont ils ne peuvent pas fuir.",
-        "genres": [
-          "Horreur"
-        ],
-        "runtime": 94,
-        "playing": true,
-        "progress": 56,
-        "episode_label": null,
-        "last_watched": 1797019977,
-        "episodes_total": null
-      }
-    ]
+    "playing": []
   },
   "music": {
     "user": "Jabode",
