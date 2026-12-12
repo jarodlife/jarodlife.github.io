@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797081340,
+  "generated_at": 1797081697,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40738,10 +40738,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48884,
-    "total_min": 122371,
+    "total": 48885,
+    "total_min": 122374,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797044106,
+        "a": "JENNIE",
+        "t": "Power Trip",
+        "al": "Grand Theft Auto VI: The Album",
+        "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
+        "id": "66owIEhGwAjAi2yPmwa2dU"
+      },
       {
         "ts": 1797044034,
         "a": "Luther",
@@ -41053,29 +41061,21 @@
         "al": "EXIT",
         "img": "",
         "id": "4OloGXT3NSK1zaLX8FHYkK"
-      },
-      {
-        "ts": 1796756828,
-        "a": "Luther",
-        "t": "LESSGUI",
-        "al": "GARÇON",
-        "img": "",
-        "id": "2as3ywrcdGXSHtsyttwYGP"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 459,
-      "min": 1228,
-      "night": 280,
+      "n": 460,
+      "min": 1232,
+      "night": 281,
       "day": 179,
       "days": 12,
-      "u": 209,
+      "u": 210,
       "hours": [
         10,
         51,
         79,
-        52,
+        53,
         66,
         22,
         2,
@@ -41164,7 +41164,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6193,
+      "n": 6194,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -41260,7 +41260,7 @@
         {
           "a": "HOUDI",
           "n": 704,
-          "img": "https://i.scdn.co/image/ab67616d00001e02c0716293d2dfe98b9caa7c90"
+          "img": "https://i.scdn.co/image/ab67616d00001e02a961ccb7809154261e1b7751"
         },
         {
           "a": "La Fève",
@@ -41355,8 +41355,8 @@
           "id": "76jvDw4SkNvBFJCXfsqSV6"
         }
       ],
-      "artists_n": 2469,
-      "tracks_n": 6934
+      "artists_n": 2470,
+      "tracks_n": 6935
     },
     "streak": {
       "now": 20,
@@ -41796,7 +41796,7 @@
             "a": "Eden FM",
             "t": "Stay",
             "n": 12,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ec3e180f36ffbe9c6b43de81",
             "id": "4KeQOo90g0sndMhBFVAoXp"
           },
           {
@@ -41829,7 +41829,7 @@
           {
             "a": "phonk.me",
             "n": 16,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e027915403db01c8f788e131b2f"
           }
         ],
         "tt": [
@@ -42379,7 +42379,7 @@
             "a": "Kane Parsons",
             "t": "Sealed Away",
             "n": 19,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02298d8cd0746032895b46c887",
             "id": "2jPSoatxeIX5UoaR22BNlE"
           }
         ]
@@ -42405,7 +42405,7 @@
           {
             "a": "ELVEN DIOR",
             "n": 36,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02b0f66d9530c95c52af63d101"
           }
         ],
         "tt": [
@@ -42420,7 +42420,7 @@
             "a": "ELVEN DIOR",
             "t": "NITE",
             "n": 25,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b0f66d9530c95c52af63d101",
             "id": "3qkeYh3Con4SDWIFw3DiFW"
           },
           {
@@ -42475,7 +42475,7 @@
             "a": "PinkPantheress",
             "t": "Pain",
             "n": 14,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e0228976d0c0940104dbb85ce09",
             "id": "7CIERzyqIwLVKGp00YbHRO"
           }
         ]
@@ -42907,7 +42907,7 @@
             "a": "Dance Fruits Music",
             "t": "Toosie Slide",
             "n": 16,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02f01ad0ef24295e3de45ba878",
             "id": "3sSNxjsQKlbONKBsTiBaNC"
           }
         ]
@@ -42981,7 +42981,7 @@
           {
             "a": "HOUDI",
             "n": 32,
-            "img": "https://i.scdn.co/image/ab67616d00001e029fd9c8100b1ada9984550ae1"
+            "img": "https://i.scdn.co/image/ab67616d00001e02a961ccb7809154261e1b7751"
           }
         ],
         "tt": [
@@ -43019,12 +43019,12 @@
           {
             "a": "HOUDI",
             "n": 42,
-            "img": "https://i.scdn.co/image/ab67616d00001e029fd9c8100b1ada9984550ae1"
+            "img": "https://i.scdn.co/image/ab67616d00001e02a961ccb7809154261e1b7751"
           },
           {
             "a": "Luther",
             "n": 38,
-            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
+            "img": "https://i.scdn.co/image/ab67616d00001e025cc6cd7c38c27e05789ac3c7"
           },
           {
             "a": "heapper",
@@ -43067,7 +43067,7 @@
           {
             "a": "Luther",
             "n": 73,
-            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+            "img": "https://i.scdn.co/image/ab67616d00001e025cc6cd7c38c27e05789ac3c7"
           },
           {
             "a": "HOUDI",
@@ -43133,7 +43133,7 @@
             "a": "Jonas Blue",
             "t": "Fast Car",
             "n": 9,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6",
             "id": "1SN1vSPsr4V4tIUTR3s8YW"
           },
           {
@@ -43211,12 +43211,12 @@
           {
             "a": "winnterzuko",
             "n": 3,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0278465ec4a9721403ee783ad3"
           },
           {
             "a": "Le Règlement",
             "n": 3,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0204135f43bae197d8132a87e8"
           },
           {
             "a": "Nekfeu",
@@ -43243,7 +43243,7 @@
             "a": "Black Eyed Peas",
             "t": "I Gotta Feeling",
             "n": 3,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e020bd44f5ff9ecc99f7770acc5",
             "id": "4kLLWz7srcuLKA7Et40PQR"
           }
         ]
@@ -43428,7 +43428,7 @@
             "a": "Luv Resval",
             "t": "Boosk'Anakin",
             "n": 14,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02aa1914d97e403f46aad1138c",
             "id": "5ZegRD2qterNC6zJLxI7sP"
           },
           {
@@ -43451,12 +43451,12 @@
           {
             "a": "Bello&Dallas",
             "n": 245,
-            "img": "https://i.scdn.co/image/ab67616d00001e02ac496ec72329a774430963ce"
+            "img": "https://i.scdn.co/image/ab67616d00001e022672b74e11efc9c3ab151069"
           },
           {
             "a": "HOUDI",
             "n": 141,
-            "img": "https://i.scdn.co/image/ab67616d00001e029fd9c8100b1ada9984550ae1"
+            "img": "https://i.scdn.co/image/ab67616d00001e02a961ccb7809154261e1b7751"
           },
           {
             "a": "Zola",
@@ -43483,7 +43483,7 @@
             "a": "Bello&Dallas",
             "t": "Le P'tit",
             "n": 14,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e022672b74e11efc9c3ab151069",
             "id": "2LwX4RESg60WS043x1ohD3"
           }
         ]
@@ -43634,10 +43634,10 @@
       },
       {
         "m": "2026-12",
-        "n": 459,
-        "min": 1228,
-        "u": 209,
-        "new": 15,
+        "n": 460,
+        "min": 1232,
+        "u": 210,
+        "new": 16,
         "days": 12,
         "ta": [
           {
@@ -43683,6 +43683,12 @@
     ],
     "discoveries": [
       {
+        "a": "JENNIE",
+        "t": "Power Trip",
+        "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
+        "id": "66owIEhGwAjAi2yPmwa2dU"
+      },
+      {
         "a": "Wailtoad",
         "t": "MELENCHON MA BADDIE",
         "img": "https://i.scdn.co/image/ab67616d00001e02cd0debd2ade4a268cbf6c8ac",
@@ -43723,12 +43729,6 @@
         "t": "elder",
         "img": "",
         "id": "0QHzsrEIvSuzzkS9fGtxxV"
-      },
-      {
-        "a": "ver2gris",
-        "t": "RATURES",
-        "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
-        "id": "1C6q7wSnseRX1HsD9qrhWB"
       }
     ],
     "playlists": [
