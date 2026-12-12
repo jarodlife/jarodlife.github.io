@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797081697,
+  "generated_at": 1797082053,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40738,10 +40738,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48885,
-    "total_min": 122374,
+    "total": 48887,
+    "total_min": 122381,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797081895,
+        "a": "Ear Pwr",
+        "t": "Jack & Jill",
+        "al": "Tre Faux",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
+        "id": "1To8uqcZBirBqo2QziHU4u"
+      },
+      {
+        "ts": 1797081716,
+        "a": "earfzilla",
+        "t": "vintage vuitton",
+        "al": "vintage vuitton",
+        "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
+        "id": "6Rvi7T8vQkkIYQcp1DWm3u"
+      },
       {
         "ts": 1797044106,
         "a": "JENNIE",
@@ -41045,32 +41061,16 @@
         "al": "RATURES",
         "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
         "id": "1C6q7wSnseRX1HsD9qrhWB"
-      },
-      {
-        "ts": 1796757157,
-        "a": "Mairo",
-        "t": "SECOND SOUFFLE",
-        "al": "BLISS",
-        "img": "",
-        "id": "3lLA8fRCavTGYZtbWqnxhq"
-      },
-      {
-        "ts": 1796756985,
-        "a": "Luther",
-        "t": "JOURNAL DE QUÊTES",
-        "al": "EXIT",
-        "img": "",
-        "id": "4OloGXT3NSK1zaLX8FHYkK"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 460,
-      "min": 1232,
+      "n": 462,
+      "min": 1239,
       "night": 281,
-      "day": 179,
+      "day": 181,
       "days": 12,
-      "u": 210,
+      "u": 212,
       "hours": [
         10,
         51,
@@ -41086,7 +41086,7 @@
         0,
         6,
         19,
-        34,
+        36,
         28,
         14,
         6,
@@ -41164,7 +41164,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6194,
+      "n": 6196,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -41179,7 +41179,7 @@
         {
           "a": "Zola",
           "n": 275,
-          "img": "https://i.scdn.co/image/ab67616d00001e0262f07175768f95e22709892e"
+          "img": "https://i.scdn.co/image/ab67616d00001e0291a2a8d2268e2bafd7ed7a4d"
         },
         {
           "a": "HOUDI",
@@ -41260,7 +41260,7 @@
         {
           "a": "HOUDI",
           "n": 704,
-          "img": "https://i.scdn.co/image/ab67616d00001e02a961ccb7809154261e1b7751"
+          "img": "https://i.scdn.co/image/ab67616d00001e0254a01689b24d27a1bff4139a"
         },
         {
           "a": "La Fève",
@@ -41355,8 +41355,8 @@
           "id": "76jvDw4SkNvBFJCXfsqSV6"
         }
       ],
-      "artists_n": 2470,
-      "tracks_n": 6935
+      "artists_n": 2472,
+      "tracks_n": 6937
     },
     "streak": {
       "now": 20,
@@ -41771,7 +41771,7 @@
           {
             "a": "Lofi Fruits Music",
             "n": 316,
-            "img": "https://i.scdn.co/image/ab67616d00001e0238047a088c96e2aecfe25fa4"
+            "img": "https://i.scdn.co/image/ab67616d00001e025aa3c16351f56761c3fef2c0"
           },
           {
             "a": "öössel",
@@ -41920,7 +41920,7 @@
           {
             "a": "HOUDI",
             "n": 63,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0254a01689b24d27a1bff4139a"
           },
           {
             "a": "Øneheart",
@@ -43019,7 +43019,7 @@
           {
             "a": "HOUDI",
             "n": 42,
-            "img": "https://i.scdn.co/image/ab67616d00001e02a961ccb7809154261e1b7751"
+            "img": "https://i.scdn.co/image/ab67616d00001e0254a01689b24d27a1bff4139a"
           },
           {
             "a": "Luther",
@@ -43140,7 +43140,7 @@
             "a": "Calvin Harris",
             "t": "My Way",
             "n": 9,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e028f29547ed75f352eb4e6a7cb",
             "id": "1vvNmPOiUuyCbgWmtc6yfm"
           },
           {
@@ -43168,7 +43168,7 @@
           {
             "a": "Kainbeats",
             "n": 18,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e026d72b409fe3acb196348fe2a"
           },
           {
             "a": "Tarng",
@@ -43195,7 +43195,7 @@
             "a": "Kainbeats",
             "t": "Lilac",
             "n": 9,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e026d72b409fe3acb196348fe2a",
             "id": "7gKU7p0ZLUGqPLBXGMJQl3"
           }
         ]
@@ -43229,7 +43229,7 @@
             "a": "LOVELI LORI",
             "t": "Love For You",
             "n": 3,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e0274a94c8c0c6b1e9f38ff7cfe",
             "id": "2DkKddV2e952EAteyuV0wP"
           },
           {
@@ -43451,7 +43451,7 @@
           {
             "a": "Bello&Dallas",
             "n": 245,
-            "img": "https://i.scdn.co/image/ab67616d00001e022672b74e11efc9c3ab151069"
+            "img": "https://i.scdn.co/image/ab67616d00001e02577ff687d117b89a03f1e9c2"
           },
           {
             "a": "HOUDI",
@@ -43634,10 +43634,10 @@
       },
       {
         "m": "2026-12",
-        "n": 460,
-        "min": 1232,
-        "u": 210,
-        "new": 16,
+        "n": 462,
+        "min": 1239,
+        "u": 212,
+        "new": 18,
         "days": 12,
         "ta": [
           {
@@ -43683,6 +43683,18 @@
     ],
     "discoveries": [
       {
+        "a": "Ear Pwr",
+        "t": "Jack & Jill",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
+        "id": "1To8uqcZBirBqo2QziHU4u"
+      },
+      {
+        "a": "earfzilla",
+        "t": "vintage vuitton",
+        "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
+        "id": "6Rvi7T8vQkkIYQcp1DWm3u"
+      },
+      {
         "a": "JENNIE",
         "t": "Power Trip",
         "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
@@ -43717,18 +43729,6 @@
         "t": "can't get enough - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "a": "D4WN",
-        "t": "fell in love with a killer",
-        "img": "",
-        "id": "3dsqnnoInRndla9uWLsXUl"
-      },
-      {
-        "a": "johnny5",
-        "t": "elder",
-        "img": "",
-        "id": "0QHzsrEIvSuzzkS9fGtxxV"
       }
     ],
     "playlists": [
@@ -43975,7 +43975,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -44543,7 +44543,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -45007,7 +45007,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -48295,7 +48295,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -50103,7 +50103,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 13,
         "tracks": [
           {
