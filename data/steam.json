@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797030546,
+  "generated_at": 1797061086,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40738,10 +40738,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 271,
-    "total_min": 948,
+    "total": 272,
+    "total_min": 952,
     "since": 1796177991,
     "recent": [
+      {
+        "ts": 1797044034,
+        "a": "Luther",
+        "t": "dog",
+        "al": "shelf",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "ts": 1797014526,
         "a": "Wailtoad",
@@ -41053,29 +41061,21 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "6O9rGnNSbg7CnVU3oBIk99"
-      },
-      {
-        "ts": 1796756008,
-        "a": "Luther",
-        "t": "Haemolacria",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "7au0VKSs2EnOoUiquFy0Oq"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 271,
-      "min": 948,
-      "night": 148,
+      "n": 272,
+      "min": 952,
+      "night": 149,
       "day": 123,
-      "days": 10,
+      "days": 11,
       "u": 133,
       "hours": [
         6,
         39,
         37,
-        21,
+        22,
         34,
         11,
         2,
@@ -41100,7 +41100,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 89,
+          "n": 90,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41164,11 +41164,11 @@
     },
     "year": {
       "y": "2026",
-      "n": 271,
+      "n": 272,
       "artists": [
         {
           "a": "Luther",
-          "n": 89,
+          "n": 90,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41234,7 +41234,7 @@
       "artists": [
         {
           "a": "Luther",
-          "n": 89,
+          "n": 90,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41322,7 +41322,7 @@
         {
           "a": "Luther",
           "t": "dog",
-          "n": 7,
+          "n": 8,
           "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
           "id": "0coUwqxFHVqj9MiWBoHgvf"
         },
@@ -41359,9 +41359,9 @@
       "tracks_n": 133
     },
     "streak": {
-      "now": 10,
-      "best": 10,
-      "to": "2026-12-11",
+      "now": 11,
+      "best": 11,
+      "to": "2026-12-12",
       "from": "2026-12-02"
     },
     "records": {
@@ -41378,15 +41378,15 @@
     "months": [
       {
         "m": "2026-12",
-        "n": 271,
-        "min": 948,
+        "n": 272,
+        "min": 952,
         "u": 133,
         "new": 90,
-        "days": 10,
+        "days": 11,
         "ta": [
           {
             "a": "Luther",
-            "n": 89,
+            "n": 90,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -41426,6 +41426,12 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "Luther",
+        "t": "dog",
+        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+        "id": "0coUwqxFHVqj9MiWBoHgvf"
+      },
       {
         "a": "Wailtoad",
         "t": "MELENCHON MA BADDIE",
@@ -41467,12 +41473,6 @@
         "t": "WHO DO U KNOW - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
         "id": "6p0vBKpTeaxfqMJLgOUEZQ"
-      },
-      {
-        "a": "Dexa.",
-        "t": "Dormy",
-        "img": "https://i.scdn.co/image/ab67616d00001e023c5e9225a91ea1c12ecc2def",
-        "id": "4aGx49UFVgIqOL7yW5wKM1"
       }
     ],
     "playlists": [
@@ -41920,7 +41920,7 @@
         "id": "5O2vXfir3Re20pKvSLG7kp",
         "name": "Vibing",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e021ceb35636eb66fb8115a3443ab67616d00001e0221f6a230468bfa62efe65ff0ab67616d00001e022d38f415aab015135c802947ab67616d00001e02935cb2dc7b7875fd015fd3c0",
-        "n": 44,
+        "n": 45,
         "tracks": [
           {
             "id": "09xhawlPUifhftf8zuie7w",
@@ -42273,6 +42273,14 @@
             "al": "DAYS AND NIGHTS",
             "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
             "d": 136807
+          },
+          {
+            "id": "66owIEhGwAjAi2yPmwa2dU",
+            "a": "JENNIE",
+            "t": "Power Trip",
+            "al": "Grand Theft Auto VI: The Album",
+            "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
+            "d": 196739
           }
         ]
       },
@@ -47679,7 +47687,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
