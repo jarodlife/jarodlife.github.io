@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797082053,
+  "generated_at": 1797082408,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40738,10 +40738,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48887,
-    "total_min": 122381,
+    "total": 48889,
+    "total_min": 122388,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797082390,
+        "a": "CHIEF DORO",
+        "t": "can't get enough - Slowed",
+        "al": "can't get enough",
+        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+        "id": "44zIjccyMvtC0P456Sf2b1"
+      },
+      {
+        "ts": 1797082202,
+        "a": "miren",
+        "t": "Type London - Super Slowed",
+        "al": "Type London",
+        "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
+        "id": "0TW5DBffnb1OK6sDN2JLWo"
+      },
       {
         "ts": 1797081895,
         "a": "Ear Pwr",
@@ -41045,30 +41061,14 @@
         "al": "SAVOIR (S')AIMER C'EST TOUT",
         "img": "",
         "id": "4WH4Mu7Vls1S9XWlGTtEAS"
-      },
-      {
-        "ts": 1796757399,
-        "a": "Gemroz",
-        "t": "95 - Souvenirs",
-        "al": "CANAL FANTOME",
-        "img": "",
-        "id": "2GZfyDN4e4ixtD8RQd584t"
-      },
-      {
-        "ts": 1796757398,
-        "a": "ver2gris",
-        "t": "RATURES",
-        "al": "RATURES",
-        "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
-        "id": "1C6q7wSnseRX1HsD9qrhWB"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 462,
-      "min": 1239,
+      "n": 464,
+      "min": 1246,
       "night": 281,
-      "day": 181,
+      "day": 183,
       "days": 12,
       "u": 212,
       "hours": [
@@ -41086,7 +41086,7 @@
         0,
         6,
         19,
-        36,
+        38,
         28,
         14,
         6,
@@ -41104,14 +41104,14 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
+          "a": "CHIEF DORO",
+          "n": 53,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+        },
+        {
           "a": "Jakob Ahlbom",
           "n": 52,
           "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408"
-        },
-        {
-          "a": "CHIEF DORO",
-          "n": 52,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jäde",
@@ -41126,18 +41126,18 @@
       ],
       "tracks": [
         {
+          "a": "CHIEF DORO",
+          "t": "can't get enough - Slowed",
+          "n": 53,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+          "id": "44zIjccyMvtC0P456Sf2b1"
+        },
+        {
           "a": "Jakob Ahlbom",
           "t": "Ether",
           "n": 52,
           "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408",
           "id": "2MlOFHc3MfkTIRVGGCM4HL"
-        },
-        {
-          "a": "CHIEF DORO",
-          "t": "can't get enough - Slowed",
-          "n": 52,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-          "id": "44zIjccyMvtC0P456Sf2b1"
         },
         {
           "a": "Luther",
@@ -41164,7 +41164,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6196,
+      "n": 6198,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -41201,18 +41201,18 @@
           "id": "2jwpT2tPlP8HYVpFXfZMqM"
         },
         {
+          "a": "CHIEF DORO",
+          "t": "can't get enough - Slowed",
+          "n": 53,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+          "id": "44zIjccyMvtC0P456Sf2b1"
+        },
+        {
           "a": "Jakob Ahlbom",
           "t": "Ether",
           "n": 52,
           "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408",
           "id": "2MlOFHc3MfkTIRVGGCM4HL"
-        },
-        {
-          "a": "CHIEF DORO",
-          "t": "can't get enough - Slowed",
-          "n": 52,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-          "id": "44zIjccyMvtC0P456Sf2b1"
         },
         {
           "a": "Luther",
@@ -41467,7 +41467,7 @@
             "a": "Nicolas Mondor",
             "t": "On my own slowed",
             "n": 21,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c7baf4554c663c9b4e3475d7",
             "id": "5Zl629oSINGRcUQlByVDEg"
           }
         ]
@@ -42372,7 +42372,7 @@
             "a": "Austin.",
             "t": "Apesanteur",
             "n": 21,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c917b3d7c6cd96b6b1b18662",
             "id": "78PZHOcBj71QfEWYt8nDlU"
           },
           {
@@ -43476,7 +43476,7 @@
             "a": "Bello&Dallas",
             "t": "Météo",
             "n": 14,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ac496ec72329a774430963ce",
             "id": "3bt5BRftwyv5Y8wisexVdz"
           },
           {
@@ -43634,8 +43634,8 @@
       },
       {
         "m": "2026-12",
-        "n": 462,
-        "min": 1239,
+        "n": 464,
+        "min": 1246,
         "u": 212,
         "new": 18,
         "days": 12,
@@ -43646,30 +43646,30 @@
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
+            "a": "CHIEF DORO",
+            "n": 53,
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+          },
+          {
             "a": "Jakob Ahlbom",
             "n": 52,
             "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408"
-          },
-          {
-            "a": "CHIEF DORO",
-            "n": 52,
-            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           }
         ],
         "tt": [
+          {
+            "a": "CHIEF DORO",
+            "t": "can't get enough - Slowed",
+            "n": 53,
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+            "id": "44zIjccyMvtC0P456Sf2b1"
+          },
           {
             "a": "Jakob Ahlbom",
             "t": "Ether",
             "n": 52,
             "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408",
             "id": "2MlOFHc3MfkTIRVGGCM4HL"
-          },
-          {
-            "a": "CHIEF DORO",
-            "t": "can't get enough - Slowed",
-            "n": 52,
-            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-            "id": "44zIjccyMvtC0P456Sf2b1"
           },
           {
             "a": "Luther",
@@ -43682,6 +43682,18 @@
       }
     ],
     "discoveries": [
+      {
+        "a": "CHIEF DORO",
+        "t": "can't get enough - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+        "id": "44zIjccyMvtC0P456Sf2b1"
+      },
+      {
+        "a": "miren",
+        "t": "Type London - Super Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
+        "id": "0TW5DBffnb1OK6sDN2JLWo"
+      },
       {
         "a": "Ear Pwr",
         "t": "Jack & Jill",
@@ -43707,12 +43719,6 @@
         "id": "2ndAy5lss4xPq3mhwrhLRs"
       },
       {
-        "a": "miren",
-        "t": "Type London - Super Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
-        "id": "0TW5DBffnb1OK6sDN2JLWo"
-      },
-      {
         "a": "bbbogdan",
         "t": "WHO DO U KNOW - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
@@ -43723,12 +43729,6 @@
         "t": "Break",
         "img": "",
         "id": "1OvTKO0cg0w9hjrKTbiZyV"
-      },
-      {
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "playlists": [
