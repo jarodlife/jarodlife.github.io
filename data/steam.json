@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797079333,
+  "generated_at": 1797079682,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40738,8 +40738,8 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49026,
-    "total_min": 122868,
+    "total": 48884,
+    "total_min": 122371,
     "since": 1599430158,
     "recent": [
       {
@@ -40951,14 +40951,6 @@
         "id": "44zIjccyMvtC0P456Sf2b1"
       },
       {
-        "ts": 1796773293,
-        "a": "D4WN",
-        "t": "fell in love with a killer",
-        "al": "fell in love with a killer",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
-        "id": "3dsqnnoInRndla9uWLsXUl"
-      },
-      {
         "ts": 1796773128,
         "a": "D4WN",
         "t": "fell in love with a killer",
@@ -40967,28 +40959,12 @@
         "id": "3dsqnnoInRndla9uWLsXUl"
       },
       {
-        "ts": 1796773108,
-        "a": "Rounhaa",
-        "t": "dead",
-        "al": "dead",
-        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
-        "id": "2iCILmLFCZA4u1AxgGAJDP"
-      },
-      {
         "ts": 1796772941,
         "a": "Rounhaa",
         "t": "dead",
         "al": "dead",
         "img": "",
         "id": "2iCILmLFCZA4u1AxgGAJDP"
-      },
-      {
-        "ts": 1796772940,
-        "a": "bbbogdan",
-        "t": "WHO DO U KNOW - Slowed",
-        "al": "DAYS AND NIGHTS",
-        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
-        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
       },
       {
         "ts": 1796772804,
@@ -41015,28 +40991,12 @@
         "id": "0QHzsrEIvSuzzkS9fGtxxV"
       },
       {
-        "ts": 1796758261,
-        "a": "BU$HI",
-        "t": "Peur de la mort - Veridis Project Remix",
-        "al": "Peur de la mort (Veridis Project Remix)",
-        "img": "https://i.scdn.co/image/ab67616d00001e0211b4dc1a0cff04414eb63e05",
-        "id": "0tlpV1zgFg5iFrj1cIwQhn"
-      },
-      {
         "ts": 1796758076,
         "a": "BU$HI",
         "t": "Peur de la mort - Veridis Project Remix",
         "al": "Peur de la mort",
         "img": "",
         "id": "0tlpV1zgFg5iFrj1cIwQhn"
-      },
-      {
-        "ts": 1796758075,
-        "a": "Sely",
-        "t": "g.lassée",
-        "al": "Connecté 2",
-        "img": "https://i.scdn.co/image/ab67616d00001e0259d7a81d3d402bfdeef57f19",
-        "id": "6BIr5I7dq3KSsJj1huarlP"
       },
       {
         "ts": 1796757877,
@@ -41047,66 +41007,101 @@
         "id": "6BIr5I7dq3KSsJj1huarlP"
       },
       {
-        "ts": 1796757876,
-        "a": "ELIESG",
-        "t": "echo flower",
-        "al": "</333*",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f19cdd363e1388569d96aa4f",
-        "id": "2jkwsvXjBN5rGJDaidE7Rq"
-      },
-      {
         "ts": 1796757714,
         "a": "ELIESG",
         "t": "echo flower",
         "al": "</333*",
         "img": "",
         "id": "2jkwsvXjBN5rGJDaidE7Rq"
+      },
+      {
+        "ts": 1796757545,
+        "a": "Gemen",
+        "t": "JE T'AIME",
+        "al": "SAVOIR (S')AIMER C'EST TOUT",
+        "img": "",
+        "id": "4WH4Mu7Vls1S9XWlGTtEAS"
+      },
+      {
+        "ts": 1796757399,
+        "a": "Gemroz",
+        "t": "95 - Souvenirs",
+        "al": "CANAL FANTOME",
+        "img": "",
+        "id": "2GZfyDN4e4ixtD8RQd584t"
+      },
+      {
+        "ts": 1796757398,
+        "a": "ver2gris",
+        "t": "RATURES",
+        "al": "RATURES",
+        "img": "https://i.scdn.co/image/ab67616d00001e0299f06a0fefe4f46cbc6f8678",
+        "id": "1C6q7wSnseRX1HsD9qrhWB"
+      },
+      {
+        "ts": 1796757157,
+        "a": "Mairo",
+        "t": "SECOND SOUFFLE",
+        "al": "BLISS",
+        "img": "",
+        "id": "3lLA8fRCavTGYZtbWqnxhq"
+      },
+      {
+        "ts": 1796756985,
+        "a": "Luther",
+        "t": "JOURNAL DE QUÊTES",
+        "al": "EXIT",
+        "img": "",
+        "id": "4OloGXT3NSK1zaLX8FHYkK"
+      },
+      {
+        "ts": 1796756828,
+        "a": "Luther",
+        "t": "LESSGUI",
+        "al": "GARÇON",
+        "img": "",
+        "id": "2as3ywrcdGXSHtsyttwYGP"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 601,
-      "min": 1725,
-      "night": 338,
-      "day": 263,
+      "n": 459,
+      "min": 1228,
+      "night": 280,
+      "day": 179,
       "days": 12,
       "u": 209,
       "hours": [
+        10,
+        51,
+        79,
+        52,
+        66,
+        22,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        19,
+        34,
+        28,
+        14,
+        6,
+        5,
+        22,
         13,
-        62,
-        91,
-        53,
-        89,
-        30,
-        3,
-        0,
-        0,
-        0,
-        0,
-        0,
-        8,
-        23,
-        37,
-        40,
-        25,
-        12,
-        8,
-        36,
-        24,
-        7,
-        31,
-        9
+        5,
+        18,
+        7
       ],
       "artists": [
         {
           "a": "Luther",
-          "n": 155,
+          "n": 96,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
-        },
-        {
-          "a": "CHIEF DORO",
-          "n": 54,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
         },
         {
           "a": "Jakob Ahlbom",
@@ -41114,24 +41109,22 @@
           "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408"
         },
         {
+          "a": "CHIEF DORO",
+          "n": 52,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
+        },
+        {
           "a": "Jäde",
-          "n": 16,
+          "n": 11,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
           "a": "NF",
-          "n": 13,
+          "n": 10,
           "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050"
         }
       ],
       "tracks": [
-        {
-          "a": "CHIEF DORO",
-          "t": "can't get enough - Slowed",
-          "n": 54,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-          "id": "44zIjccyMvtC0P456Sf2b1"
-        },
         {
           "a": "Jakob Ahlbom",
           "t": "Ether",
@@ -41140,46 +41133,53 @@
           "id": "2MlOFHc3MfkTIRVGGCM4HL"
         },
         {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 16,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+          "a": "CHIEF DORO",
+          "t": "can't get enough - Slowed",
+          "n": 52,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+          "id": "44zIjccyMvtC0P456Sf2b1"
+        },
+        {
+          "a": "Luther",
+          "t": "PABO",
+          "n": 12,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+          "id": "5E2lhD5jMC6Ex8ijOgPNKv"
         },
         {
           "a": "Luther",
           "t": "alibi",
-          "n": 15,
+          "n": 11,
           "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
           "id": "6CWslpH2W2osBsPDza6Syk"
         },
         {
-          "a": "Luther",
-          "t": "dog",
-          "n": 14,
-          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-          "id": "0coUwqxFHVqj9MiWBoHgvf"
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 11,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 6335,
+      "n": 6193,
       "artists": [
-        {
-          "a": "Luther",
-          "n": 547,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
-        },
         {
           "a": "Bello&Dallas",
           "n": 499,
           "img": ""
         },
         {
+          "a": "Luther",
+          "n": 488,
+          "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
+        },
+        {
           "a": "Zola",
-          "n": 276,
-          "img": "https://i.scdn.co/image/ab67616d00001e0262f07175768f95e22709892e"
+          "n": 275,
+          "img": ""
         },
         {
           "a": "HOUDI",
@@ -41189,7 +41189,7 @@
         {
           "a": "La Fève",
           "n": 207,
-          "img": ""
+          "img": "https://i.scdn.co/image/ab67616d00001e023370da5263930474c0915cc5"
         }
       ],
       "tracks": [
@@ -41201,13 +41201,6 @@
           "id": "2jwpT2tPlP8HYVpFXfZMqM"
         },
         {
-          "a": "CHIEF DORO",
-          "t": "can't get enough - Slowed",
-          "n": 54,
-          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-          "id": "44zIjccyMvtC0P456Sf2b1"
-        },
-        {
           "a": "Jakob Ahlbom",
           "t": "Ether",
           "n": 52,
@@ -41215,10 +41208,17 @@
           "id": "2MlOFHc3MfkTIRVGGCM4HL"
         },
         {
+          "a": "CHIEF DORO",
+          "t": "can't get enough - Slowed",
+          "n": 52,
+          "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+          "id": "44zIjccyMvtC0P456Sf2b1"
+        },
+        {
           "a": "Luther",
           "t": "rentier",
-          "n": 38,
-          "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
+          "n": 33,
+          "img": "",
           "id": "6rqSnCp6aG6YKekjp3vIlS"
         },
         {
@@ -41254,8 +41254,8 @@
         },
         {
           "a": "Luther",
-          "n": 1304,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
+          "n": 1245,
+          "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
         },
         {
           "a": "HOUDI",
@@ -41265,7 +41265,7 @@
         {
           "a": "La Fève",
           "n": 703,
-          "img": ""
+          "img": "https://i.scdn.co/image/ab67616d00001e02ece7e0cb6a8803fde0d4a6ca"
         },
         {
           "a": "C418",
@@ -41279,7 +41279,7 @@
         },
         {
           "a": "winnterzuko",
-          "n": 553,
+          "n": 549,
           "img": "https://i.scdn.co/image/ab67616d00001e0278465ec4a9721403ee783ad3"
         }
       ],
@@ -41493,7 +41493,7 @@
           {
             "a": "Phonkha",
             "n": 68,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02504e8fd4c0bcd2603b0c7603"
           }
         ],
         "tt": [
@@ -41501,7 +41501,7 @@
             "a": "Kordhell",
             "t": "LAND OF FIRE",
             "n": 42,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02c2c8cfd3f522e17789b17686",
             "id": "4aYamw19Hloc6hQlJwWM1y"
           },
           {
@@ -41515,7 +41515,7 @@
             "a": "INTERWORLD",
             "t": "METAMORPHOSIS - Sped Up",
             "n": 32,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b9f5964653f8f3ad1198940e",
             "id": "6MlIIJwO4FxnOlrpOrS4hU"
           }
         ]
@@ -41541,7 +41541,7 @@
           {
             "a": "a\\wshhine",
             "n": 103,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02d293b0a3294a6333b905020b"
           }
         ],
         "tt": [
@@ -41733,7 +41733,7 @@
           {
             "a": "АДЛИН",
             "n": 82,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0210e693feaeda6b1e787d7e32"
           }
         ],
         "tt": [
@@ -41824,7 +41824,7 @@
           {
             "a": "АДЛИН",
             "n": 22,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0210e693feaeda6b1e787d7e32"
           },
           {
             "a": "phonk.me",
@@ -41877,7 +41877,7 @@
           {
             "a": "Mo Beats",
             "n": 40,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02a2fcc0e3c3a094f5b37b3321"
           }
         ],
         "tt": [
@@ -41885,7 +41885,7 @@
             "a": "Mo Beats",
             "t": "Righteous",
             "n": 40,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a2fcc0e3c3a094f5b37b3321",
             "id": "2zG8L9QM7FnlKkLQYirIxh"
           },
           {
@@ -41963,7 +41963,7 @@
           {
             "a": "Luther",
             "n": 127,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "winnterzuko",
@@ -42011,7 +42011,7 @@
           {
             "a": "Luther",
             "n": 44,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "Kerchak",
@@ -42036,7 +42036,7 @@
             "a": "Luther",
             "t": "BLAKE & MORTIMER",
             "n": 15,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
             "id": "2ockgk7zENjkCbrNlZ5H4K"
           },
           {
@@ -42160,12 +42160,12 @@
           {
             "a": "mikeeysmind",
             "n": 78,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e023052f829fbf911fadeb9e785"
           },
           {
             "a": "Kordhell",
             "n": 48,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02c2c8cfd3f522e17789b17686"
           }
         ],
         "tt": [
@@ -42180,7 +42180,7 @@
             "a": "mikeeysmind",
             "t": "Molly - Slowed + Reverb",
             "n": 71,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e023052f829fbf911fadeb9e785",
             "id": "5Sz28eZicqSUkbw3zqw7SU"
           },
           {
@@ -42331,7 +42331,7 @@
             "a": "INTERWORLD",
             "t": "METAMORPHOSIS",
             "n": 17,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02b852a616ae3a49a1f6b0f16e",
             "id": "2ksyzVfU0WJoBpu8otr4pz"
           }
         ]
@@ -42491,17 +42491,17 @@
           {
             "a": "La Fève",
             "n": 72,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02ece7e0cb6a8803fde0d4a6ca"
           },
           {
             "a": "АДЛИН",
             "n": 59,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0210e693feaeda6b1e787d7e32"
           },
           {
             "a": "ACHIM",
             "n": 57,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e713ba5ded23559bd19de9e9"
           }
         ],
         "tt": [
@@ -42516,7 +42516,7 @@
             "a": "ACHIM",
             "t": "SPRING",
             "n": 20,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e713ba5ded23559bd19de9e9",
             "id": "7DZAHYiKd6nVo6hIBmI0bX"
           },
           {
@@ -42539,7 +42539,7 @@
           {
             "a": "La Fève",
             "n": 134,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02ece7e0cb6a8803fde0d4a6ca"
           },
           {
             "a": "Headband Andy",
@@ -42549,7 +42549,7 @@
           {
             "a": "ACHIM",
             "n": 57,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e713ba5ded23559bd19de9e9"
           }
         ],
         "tt": [
@@ -42557,7 +42557,7 @@
             "a": "ACHIM",
             "t": "SPRING",
             "n": 25,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e713ba5ded23559bd19de9e9",
             "id": "7DZAHYiKd6nVo6hIBmI0bX"
           },
           {
@@ -42571,7 +42571,7 @@
             "a": "Rounhaa",
             "t": "fantom",
             "n": 22,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
             "id": "6cwvYbtZhyEMhttWk4lSkZ"
           }
         ]
@@ -42592,7 +42592,7 @@
           {
             "a": "adore",
             "n": 48,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02d65903910b7f78d62d7c215f"
           },
           {
             "a": "bbno$",
@@ -42605,7 +42605,7 @@
             "a": "adore",
             "t": "did i tell u that i miss u",
             "n": 48,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d65903910b7f78d62d7c215f",
             "id": "20pHAF3KUkAys9uaFJDUIv"
           },
           {
@@ -42645,7 +42645,7 @@
           {
             "a": "adore",
             "n": 21,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02d65903910b7f78d62d7c215f"
           }
         ],
         "tt": [
@@ -42653,7 +42653,7 @@
             "a": "adore",
             "t": "did i tell u that i miss u",
             "n": 21,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02d65903910b7f78d62d7c215f",
             "id": "20pHAF3KUkAys9uaFJDUIv"
           },
           {
@@ -42693,7 +42693,7 @@
           {
             "a": "RD12",
             "n": 27,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02cb5be5844780928dfbbe07d6"
           }
         ],
         "tt": [
@@ -42708,7 +42708,7 @@
             "a": "RD12",
             "t": "SARAVIA FUNK - Ultra Slowed",
             "n": 27,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cb5be5844780928dfbbe07d6",
             "id": "1XzGRimMhfS0mNppq862w9"
           },
           {
@@ -42731,12 +42731,12 @@
           {
             "a": "Luther",
             "n": 105,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "Rounhaa",
             "n": 101,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f"
           },
           {
             "a": "Lil Tecca",
@@ -42789,7 +42789,7 @@
           {
             "a": "RD12",
             "n": 18,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02cb5be5844780928dfbbe07d6"
           }
         ],
         "tt": [
@@ -42797,7 +42797,7 @@
             "a": "RD12",
             "t": "SARAVIA FUNK - Ultra Slowed",
             "n": 18,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02cb5be5844780928dfbbe07d6",
             "id": "1XzGRimMhfS0mNppq862w9"
           },
           {
@@ -42880,7 +42880,7 @@
           {
             "a": "Luther",
             "n": 23,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "HOUDI",
@@ -42923,7 +42923,7 @@
           {
             "a": "Luther",
             "n": 75,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "SHX4",
@@ -42933,7 +42933,7 @@
           {
             "a": "Teddybears",
             "n": 50,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e029e1466e4e4b559227cc5b689"
           }
         ],
         "tt": [
@@ -42941,7 +42941,7 @@
             "a": "Teddybears",
             "t": "Punkrocker (feat. Iggy Pop) - As featured in Superman",
             "n": 50,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e1466e4e4b559227cc5b689",
             "id": "7yHRmaBkHKXKJmS1xMzicZ"
           },
           {
@@ -42976,7 +42976,7 @@
           {
             "a": "Luther",
             "n": 44,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "HOUDI",
@@ -42996,7 +42996,7 @@
             "a": "heapper",
             "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
             "n": 29,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
             "id": "6E52XuV47Z18BSeKF43JxL"
           },
           {
@@ -43024,12 +43024,12 @@
           {
             "a": "Luther",
             "n": 38,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "heapper",
             "n": 19,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935"
           }
         ],
         "tt": [
@@ -43037,7 +43037,7 @@
             "a": "heapper",
             "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
             "n": 19,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
             "id": "6E52XuV47Z18BSeKF43JxL"
           },
           {
@@ -43067,7 +43067,7 @@
           {
             "a": "Luther",
             "n": 73,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "HOUDI",
@@ -43077,7 +43077,7 @@
           {
             "a": "Yvnnis",
             "n": 41,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e0293fe46104974a7b11b8a7dbf"
           }
         ],
         "tt": [
@@ -43092,14 +43092,14 @@
             "a": "heapper",
             "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
             "n": 28,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
             "id": "6E52XuV47Z18BSeKF43JxL"
           },
           {
             "a": "Teddybears",
             "t": "Punkrocker (feat. Iggy Pop) - As featured in Superman",
             "n": 22,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e029e1466e4e4b559227cc5b689",
             "id": "7yHRmaBkHKXKJmS1xMzicZ"
           }
         ]
@@ -43115,7 +43115,7 @@
           {
             "a": "Luther",
             "n": 23,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
           },
           {
             "a": "Calvin Harris",
@@ -43413,7 +43413,7 @@
           {
             "a": "La Fève",
             "n": 128,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e023370da5263930474c0915cc5"
           }
         ],
         "tt": [
@@ -43634,36 +43634,29 @@
       },
       {
         "m": "2026-12",
-        "n": 601,
-        "min": 1725,
+        "n": 459,
+        "min": 1228,
         "u": 209,
         "new": 15,
         "days": 12,
         "ta": [
           {
             "a": "Luther",
-            "n": 155,
+            "n": 96,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
-          },
-          {
-            "a": "CHIEF DORO",
-            "n": 54,
-            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           },
           {
             "a": "Jakob Ahlbom",
             "n": 52,
             "img": "https://i.scdn.co/image/ab67616d00001e02f27be737c5ff66e674b07408"
+          },
+          {
+            "a": "CHIEF DORO",
+            "n": 52,
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae"
           }
         ],
         "tt": [
-          {
-            "a": "CHIEF DORO",
-            "t": "can't get enough - Slowed",
-            "n": 54,
-            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-            "id": "44zIjccyMvtC0P456Sf2b1"
-          },
           {
             "a": "Jakob Ahlbom",
             "t": "Ether",
@@ -43672,11 +43665,18 @@
             "id": "2MlOFHc3MfkTIRVGGCM4HL"
           },
           {
-            "a": "Jäde",
-            "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-            "n": 16,
-            "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-            "id": "34OUEUW1n3eF0lYXpRA3Hv"
+            "a": "CHIEF DORO",
+            "t": "can't get enough - Slowed",
+            "n": 52,
+            "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
+            "id": "44zIjccyMvtC0P456Sf2b1"
+          },
+          {
+            "a": "Luther",
+            "t": "PABO",
+            "n": 12,
+            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+            "id": "5E2lhD5jMC6Ex8ijOgPNKv"
           }
         ]
       }
@@ -43715,7 +43715,7 @@
       {
         "a": "D4WN",
         "t": "fell in love with a killer",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
+        "img": "",
         "id": "3dsqnnoInRndla9uWLsXUl"
       },
       {
