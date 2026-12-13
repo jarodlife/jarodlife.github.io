@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797082408,
+  "generated_at": 1797151101,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797079237,
-      "playtime_minutes": 2219,
+      "last_play_time": 1797113149,
+      "playtime_minutes": 2242,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -36293,6 +36293,81 @@
   "watch": {
     "username": "jarod-maltrait-ea813c",
     "items": [
+      {
+        "id": "movie-765029",
+        "type": "movie",
+        "title": "Saw X",
+        "year": 2023,
+        "poster": "https://image.tmdb.org/t/p/w342/yMUhmrRYlNvE2ALpWvC8lNAM3Sa.jpg",
+        "overview": "Dans l'espoir d'une guérison miraculeuse, John Kramer se rend au Mexique pour une procédure médicale risquée et expérimentale, pour découvrir que toute l'opération est une arnaque visant à escroquer les plus vulnérables. Armé d'un nouvel objectif, le tristement célèbre tueur en série utilise des pièges dérangés et ingénieux pour renverser la situation contre les escrocs.",
+        "genres": [
+          "Horreur",
+          "Mystère",
+          "Thriller"
+        ],
+        "runtime": 118,
+        "plays": 1,
+        "last_watched": 1797108180,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-177585",
+        "type": "movie",
+        "title": "Insidious : Chapitre 3",
+        "year": 2015,
+        "poster": "https://image.tmdb.org/t/p/w342/rkanPmOWSTztjXY2JTvPSuNuB5o.jpg",
+        "overview": "Parce qu'elle a l'impression que sa mère défunte cherche à entrer en contact avec elle, la jeune Quinn Brenner se tourne vers Elise, un médium qui possède un véritable don mais refuse de l'utiliser depuis la tragédie qu'elle a vécue autrefois. Lorsque Quinn est attaquée par une entité malveillante, Sean, le père de la jeune fille, supplie Elise de les aider. Secondée par deux parapsychologues, Tucker et Specs, Elise accepte alors de tenter d'entrer en contact avec les morts. Forcée de s'aventurer dans les tréfonds de l'au-delà pour protéger Quinn, Elise va affronter le pire ennemi qu'elle ait jamais rencontré : un démon dévoreur d'âmes…",
+        "genres": [
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 97,
+        "plays": 1,
+        "last_watched": 1797108120,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-61710",
+        "type": "movie",
+        "title": "Sinister",
+        "year": 2012,
+        "poster": "https://image.tmdb.org/t/p/w342/qKXxPnsnVbtxFSwhxvKGZTUd5mm.jpg",
+        "overview": "Ellison est un auteur de romans policiers inspirés de faits réels. Dans l’espoir d’écrire un nouveau livre à succès, il emménage avec sa famille dans une maison où les anciens propriétaires ont été retrouvés inexplicablement pendus. Ellison y découvre dans le grenier des bobines 8mm contenant les images de meurtres d’autres familles. Qui a filmé ces tueries et pour quelle raison ? Ellison va tenter de répondre à ces questions tandis que le tueur présumé, une entité surnaturelle présente sur les films, menace de plus en plus sa famille.",
+        "genres": [
+          "Horreur",
+          "Thriller",
+          "Mystère"
+        ],
+        "runtime": 109,
+        "plays": 1,
+        "last_watched": 1797107640,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-601018",
+        "type": "movie",
+        "title": "Nope",
+        "year": 2022,
+        "poster": "https://image.tmdb.org/t/p/w342/b1z84OMbtzmFWsiQWyonoPqWY2Z.jpg",
+        "overview": "Dans une ferme reculée en Californie, Otis « O.J. » Haywood et sa sœur travaillent ensemble dans leur écurie pour un réalisateur respecté. Mais, après la mort soudaine et étrange de leur père, tué par un objet tombé du ciel, le duo est aidé par Angel, employé dans une société de caméras de surveillance, où ils vont découvrir la présence d’une force mystérieuse et meurtrière présente dans le ciel.",
+        "genres": [
+          "Horreur",
+          "Science-Fiction",
+          "Thriller"
+        ],
+        "runtime": 130,
+        "plays": 1,
+        "last_watched": 1797106740,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
       {
         "id": "movie-1117331",
         "type": "movie",
@@ -40734,14 +40809,41 @@
         "episodes_total": 39
       }
     ],
-    "playing": []
+    "playing": [
+      {
+        "id": "play-movie-1798",
+        "type": "movie",
+        "title": "Le Projet Blair Witch",
+        "year": 1999,
+        "poster": "https://image.tmdb.org/t/p/w342/uSx9GZIdrYv8MQtDq6eaT0kYfTY.jpg",
+        "overview": "Heather, Michael et Joshua, trois jeunes cinéastes, ont disparu le 21 octobre 1994, alors qu'ils faisaient leurs premières armes en réalisant un documentaire sur la sorcellerie dans les Black Hills du Maryland. Un an plus tard, alors que les investigations sont au point mort, on retrouve leur film...",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 81,
+        "playing": true,
+        "progress": 43,
+        "episode_label": null,
+        "last_watched": 1797111847,
+        "episodes_total": null
+      }
+    ]
   },
   "music": {
     "user": "Jabode",
-    "total": 48889,
-    "total_min": 122388,
+    "total": 48890,
+    "total_min": 122392,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797085526,
+        "a": "sanperseus",
+        "t": "ARCOM",
+        "al": "safe",
+        "img": "https://i.scdn.co/image/ab67616d00001e02422ef945cd1d477079f7f651",
+        "id": "09MSrE3tcOmDFLeotJM9OW"
+      },
       {
         "ts": 1797082390,
         "a": "CHIEF DORO",
@@ -41053,24 +41155,16 @@
         "al": "</333*",
         "img": "",
         "id": "2jkwsvXjBN5rGJDaidE7Rq"
-      },
-      {
-        "ts": 1796757545,
-        "a": "Gemen",
-        "t": "JE T'AIME",
-        "al": "SAVOIR (S')AIMER C'EST TOUT",
-        "img": "",
-        "id": "4WH4Mu7Vls1S9XWlGTtEAS"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 464,
-      "min": 1246,
+      "n": 465,
+      "min": 1249,
       "night": 281,
-      "day": 183,
+      "day": 184,
       "days": 12,
-      "u": 212,
+      "u": 213,
       "hours": [
         10,
         51,
@@ -41087,7 +41181,7 @@
         6,
         19,
         38,
-        28,
+        29,
         14,
         6,
         5,
@@ -41164,7 +41258,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6198,
+      "n": 6199,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -43634,9 +43728,9 @@
       },
       {
         "m": "2026-12",
-        "n": 464,
-        "min": 1246,
-        "u": 212,
+        "n": 465,
+        "min": 1249,
+        "u": 213,
         "new": 18,
         "days": 12,
         "ta": [
