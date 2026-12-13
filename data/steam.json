@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797151101,
+  "generated_at": 1797165852,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -41278,7 +41278,7 @@
         {
           "a": "HOUDI",
           "n": 257,
-          "img": "https://i.scdn.co/image/ab67616d00001e02c0716293d2dfe98b9caa7c90"
+          "img": "https://i.scdn.co/image/ab67616d00001e0210c54809b13f68747b5a8d94"
         },
         {
           "a": "La Fève",
@@ -41329,7 +41329,7 @@
         {
           "a": "Lofi Fruits Music",
           "n": 2623,
-          "img": "https://i.scdn.co/image/ab67616d00001e0238047a088c96e2aecfe25fa4"
+          "img": "https://i.scdn.co/image/ab67616d00001e02bf3e2ef81c5e50ee2bd668a8"
         },
         {
           "a": "JazzyCal",
@@ -41354,7 +41354,7 @@
         {
           "a": "HOUDI",
           "n": 704,
-          "img": "https://i.scdn.co/image/ab67616d00001e0254a01689b24d27a1bff4139a"
+          "img": "https://i.scdn.co/image/ab67616d00001e02dfff138d66f6a86b0b82b303"
         },
         {
           "a": "La Fève",
@@ -41481,7 +41481,7 @@
           {
             "a": "Lofi Fruits Music",
             "n": 195,
-            "img": "https://i.scdn.co/image/ab67616d00001e0238047a088c96e2aecfe25fa4"
+            "img": "https://i.scdn.co/image/ab67616d00001e02bf3e2ef81c5e50ee2bd668a8"
           },
           {
             "a": "C418",
@@ -41577,7 +41577,7 @@
           {
             "a": "Lofi Fruits Music",
             "n": 377,
-            "img": "https://i.scdn.co/image/ab67616d00001e0238047a088c96e2aecfe25fa4"
+            "img": "https://i.scdn.co/image/ab67616d00001e025aa3c16351f56761c3fef2c0"
           },
           {
             "a": "Øneheart",
@@ -41897,7 +41897,7 @@
             "a": "Ezekiel",
             "t": "going quietly",
             "n": 10,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02dabe257394e423763adac73e",
             "id": "7Dfy5ldWfkX8XTbpxYEuob"
           }
         ]
@@ -42014,7 +42014,7 @@
           {
             "a": "HOUDI",
             "n": 63,
-            "img": "https://i.scdn.co/image/ab67616d00001e0254a01689b24d27a1bff4139a"
+            "img": "https://i.scdn.co/image/ab67616d00001e02dfff138d66f6a86b0b82b303"
           },
           {
             "a": "Øneheart",
@@ -42211,7 +42211,7 @@
           {
             "a": "menace Santana",
             "n": 35,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e02e23383628b7425414e0da3df"
           }
         ],
         "tt": [
@@ -42226,7 +42226,7 @@
             "a": "masthon",
             "t": "O'gang",
             "n": 19,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02ab78da09e6eb01e4eb8fe858",
             "id": "7mNKm9MZrdjX8xHz7tKHfa"
           },
           {
@@ -43219,7 +43219,7 @@
           {
             "a": "HOUDI",
             "n": 16,
-            "img": "https://i.scdn.co/image/ab67616d00001e02c0716293d2dfe98b9caa7c90"
+            "img": "https://i.scdn.co/image/ab67616d00001e0210c54809b13f68747b5a8d94"
           }
         ],
         "tt": [
@@ -43267,7 +43267,7 @@
           {
             "a": "Tarng",
             "n": 18,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e021c9c3875cd4ecbf0e802261a"
           }
         ],
         "tt": [
@@ -43275,7 +43275,7 @@
             "a": "Tarng",
             "t": "City Sleeps",
             "n": 10,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e021c9c3875cd4ecbf0e802261a",
             "id": "4EFMShHol6tUMPRGV4Wrva"
           },
           {
@@ -43353,7 +43353,7 @@
           {
             "a": "Home",
             "n": 2,
-            "img": ""
+            "img": "https://i.scdn.co/image/ab67616d00001e024a45582a4833bc9cb17ed257"
           },
           {
             "a": "13 Miles",
@@ -43918,7 +43918,7 @@
         "id": "2HK9ailwTBEfHHdXnH8ilo",
         "name": "Pixy.exe",
         "img": "https://i.scdn.co/image/ab67616d00001e0245b423aa287b0483e9468666",
-        "n": 2,
+        "n": 3,
         "tracks": [
           {
             "id": "4piafr7YSZHYgPvH4n4NeE",
@@ -43935,6 +43935,14 @@
             "al": "LEGACY",
             "img": "https://i.scdn.co/image/ab67616d00001e02af3d4569bc400bda8a4dad0e",
             "d": 134117
+          },
+          {
+            "id": "63gCFNMR5KhGvPzohI0dqy",
+            "a": "PIXY",
+            "t": "DILATING",
+            "al": "XY",
+            "img": "https://i.scdn.co/image/ab67616d00001e0212f4f765d70903b86d28665d",
+            "d": 128727
           }
         ]
       },
@@ -44069,7 +44077,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -44637,7 +44645,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -45101,7 +45109,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
