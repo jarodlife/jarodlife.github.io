@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797168355,
+  "generated_at": 1797224602,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -15750,7 +15750,7 @@
       "appid": "499340",
       "name": "Turner",
       "playtime_minutes": 8,
-      "playtime_2weeks_minutes": 8,
+      "playtime_2weeks_minutes": 0,
       "img_icon_url": "https://media.steampowered.com/steamcommunity/public/images/apps/499340/f70c96dbba65e1b9fc5c19012bd176e98d5aae24.jpg",
       "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/499340/header.jpg",
       "library_hero": "https://cdn.akamai.steamstatic.com/steam/apps/499340/library_hero.jpg",
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797113149,
-      "playtime_minutes": 2242,
+      "last_play_time": 1797224098,
+      "playtime_minutes": 3402,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -41453,7 +41453,7 @@
       "tracks_n": 6937
     },
     "streak": {
-      "now": 20,
+      "now": 0,
       "best": 70,
       "to": "2023-02-15",
       "from": "2022-12-08"
