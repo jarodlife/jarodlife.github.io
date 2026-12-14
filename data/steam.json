@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797224602,
+  "generated_at": 1797261408,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40832,10 +40832,34 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48890,
-    "total_min": 122392,
+    "total": 48893,
+    "total_min": 122402,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797227217,
+        "a": "RD12",
+        "t": "SARAVIA FUNK - Ultra Slowed",
+        "al": "SARAVIA FUNK",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a628bb3e185c34ce13cb0e27",
+        "id": "5qsvH8iQTcwOQvRO60EpFW"
+      },
+      {
+        "ts": 1797225780,
+        "a": "bbbogdan",
+        "t": "WHO DO U KNOW - Slowed",
+        "al": "DAYS AND NIGHTS",
+        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
+        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
+      },
+      {
+        "ts": 1797225586,
+        "a": "earfzilla",
+        "t": "vintage vuitton",
+        "al": "vintage vuitton",
+        "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
+        "id": "6Rvi7T8vQkkIYQcp1DWm3u"
+      },
       {
         "ts": 1797085526,
         "a": "sanperseus",
@@ -41131,39 +41155,15 @@
         "al": "5",
         "img": "",
         "id": "0QHzsrEIvSuzzkS9fGtxxV"
-      },
-      {
-        "ts": 1796758076,
-        "a": "BU$HI",
-        "t": "Peur de la mort - Veridis Project Remix",
-        "al": "Peur de la mort",
-        "img": "",
-        "id": "0tlpV1zgFg5iFrj1cIwQhn"
-      },
-      {
-        "ts": 1796757877,
-        "a": "Sely",
-        "t": "g.lassée",
-        "al": "Connecté 2",
-        "img": "https://i.scdn.co/image/ab67616d00001e0259d7a81d3d402bfdeef57f19",
-        "id": "6BIr5I7dq3KSsJj1huarlP"
-      },
-      {
-        "ts": 1796757714,
-        "a": "ELIESG",
-        "t": "echo flower",
-        "al": "</333*",
-        "img": "",
-        "id": "2jkwsvXjBN5rGJDaidE7Rq"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 465,
-      "min": 1249,
+      "n": 468,
+      "min": 1260,
       "night": 281,
-      "day": 184,
-      "days": 12,
+      "day": 187,
+      "days": 13,
       "u": 213,
       "hours": [
         10,
@@ -41172,7 +41172,7 @@
         53,
         66,
         22,
-        2,
+        5,
         0,
         0,
         0,
@@ -41258,7 +41258,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6199,
+      "n": 6202,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -41453,7 +41453,7 @@
       "tracks_n": 6937
     },
     "streak": {
-      "now": 0,
+      "now": 1,
       "best": 70,
       "to": "2023-02-15",
       "from": "2022-12-08"
@@ -43113,7 +43113,7 @@
           {
             "a": "HOUDI",
             "n": 42,
-            "img": "https://i.scdn.co/image/ab67616d00001e023257a85486e61f772a17b225"
+            "img": "https://i.scdn.co/image/ab67616d00001e0210c54809b13f68747b5a8d94"
           },
           {
             "a": "Luther",
@@ -43330,7 +43330,7 @@
             "a": "VIRGØ",
             "t": "11 MOIS SUR 12",
             "n": 3,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02bb974c3eb05c43b6cdcab4cf",
             "id": "2LDBJrKlWks3puPZyx72QE"
           },
           {
@@ -43625,7 +43625,7 @@
             "a": "Bilouki",
             "t": "À la mode (feat. Konieur)",
             "n": 8,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02e9854b1f81768645a1f447ac",
             "id": "0sF0n0BkRpBW8H6jbGNKpl"
           }
         ]
@@ -43728,11 +43728,11 @@
       },
       {
         "m": "2026-12",
-        "n": 465,
-        "min": 1249,
+        "n": 468,
+        "min": 1260,
         "u": 213,
         "new": 18,
-        "days": 12,
+        "days": 13,
         "ta": [
           {
             "a": "Luther",
@@ -43777,6 +43777,18 @@
     ],
     "discoveries": [
       {
+        "a": "bbbogdan",
+        "t": "WHO DO U KNOW - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
+        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
+      },
+      {
+        "a": "earfzilla",
+        "t": "vintage vuitton",
+        "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
+        "id": "6Rvi7T8vQkkIYQcp1DWm3u"
+      },
+      {
         "a": "CHIEF DORO",
         "t": "can't get enough - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
@@ -43795,12 +43807,6 @@
         "id": "1To8uqcZBirBqo2QziHU4u"
       },
       {
-        "a": "earfzilla",
-        "t": "vintage vuitton",
-        "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
-        "id": "6Rvi7T8vQkkIYQcp1DWm3u"
-      },
-      {
         "a": "JENNIE",
         "t": "Power Trip",
         "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
@@ -43811,12 +43817,6 @@
         "t": "MELENCHON MA BADDIE",
         "img": "https://i.scdn.co/image/ab67616d00001e02cd0debd2ade4a268cbf6c8ac",
         "id": "2ndAy5lss4xPq3mhwrhLRs"
-      },
-      {
-        "a": "bbbogdan",
-        "t": "WHO DO U KNOW - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
-        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
       },
       {
         "a": "IDEKI",
@@ -44077,7 +44077,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 24,
         "tracks": [
           {
@@ -44645,7 +44645,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -45109,7 +45109,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -48397,7 +48397,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -50045,7 +50045,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
