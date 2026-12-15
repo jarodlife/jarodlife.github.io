@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797302299,
+  "generated_at": 1797355861,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797302288,
-      "playtime_minutes": 4054,
+      "last_play_time": 1797302377,
+      "playtime_minutes": 4055,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -40832,10 +40832,82 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48893,
-    "total_min": 122402,
+    "total": 48902,
+    "total_min": 122434,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797355545,
+        "a": "D4WN",
+        "t": "fell in love with a killer",
+        "al": "fell in love with a killer",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
+        "id": "3dsqnnoInRndla9uWLsXUl"
+      },
+      {
+        "ts": 1797355380,
+        "a": "PIXY",
+        "t": "LEGACY",
+        "al": "LEGACY",
+        "img": "https://i.scdn.co/image/ab67616d00001e02af3d4569bc400bda8a4dad0e",
+        "id": "2jwpT2tPlP8HYVpFXfZMqM"
+      },
+      {
+        "ts": 1797350367,
+        "a": "NF",
+        "t": "CLOUDS",
+        "al": "CLOUDS (THE MIXTAPE)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02e0783b9378aa3857b8a9d24d",
+        "id": "1mvI5pGoh84IiFSbWxEkGH"
+      },
+      {
+        "ts": 1797349741,
+        "a": "Rounhaa",
+        "t": "dead",
+        "al": "dead",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c972c8e49e15d99be88d2ca1",
+        "id": "2iCILmLFCZA4u1AxgGAJDP"
+      },
+      {
+        "ts": 1797349573,
+        "a": "bbbogdan",
+        "t": "WHO DO U KNOW - Slowed",
+        "al": "DAYS AND NIGHTS",
+        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
+        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
+      },
+      {
+        "ts": 1797349436,
+        "a": "LEDOUBLE",
+        "t": "OCARINA THEME",
+        "al": "FCK LABEL MACHINE",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f3983be267a1cfadeebc827c",
+        "id": "7ucCoJ5EptaTusXbhvWPcU"
+      },
+      {
+        "ts": 1797349302,
+        "a": "Ear Pwr",
+        "t": "Jack & Jill",
+        "al": "Tre Faux",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
+        "id": "1To8uqcZBirBqo2QziHU4u"
+      },
+      {
+        "ts": 1797349120,
+        "a": "earfzilla",
+        "t": "vintage vuitton",
+        "al": "vintage vuitton",
+        "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
+        "id": "6Rvi7T8vQkkIYQcp1DWm3u"
+      },
+      {
+        "ts": 1797349033,
+        "a": "earfzilla",
+        "t": "vintage vuitton",
+        "al": "vintage vuitton",
+        "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
+        "id": "6Rvi7T8vQkkIYQcp1DWm3u"
+      },
       {
         "ts": 1797227217,
         "a": "RD12",
@@ -41083,87 +41155,15 @@
         "al": "Manners",
         "img": "",
         "id": "4prEPl61C8qZpeo3IkYSMl"
-      },
-      {
-        "ts": 1796773621,
-        "a": "érror",
-        "t": "Fine - Distorted + Best Part Looped",
-        "al": "Fine",
-        "img": "https://i.scdn.co/image/ab67616d00001e028265ab1088d492b5915befba",
-        "id": "49AlnlXbWDHlvk8MKp4P1v"
-      },
-      {
-        "ts": 1796773552,
-        "a": "Karang Ampel Music",
-        "t": "Last Goodbye",
-        "al": "Last Goodbye",
-        "img": "",
-        "id": "4Peh4AiVpuDfDEeQy57BPZ"
-      },
-      {
-        "ts": 1796773444,
-        "a": "IDEKI",
-        "t": "Break",
-        "al": "Break",
-        "img": "",
-        "id": "1OvTKO0cg0w9hjrKTbiZyV"
-      },
-      {
-        "ts": 1796773443,
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "al": "can't get enough",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "ts": 1796773128,
-        "a": "D4WN",
-        "t": "fell in love with a killer",
-        "al": "fell in love with a killer",
-        "img": "",
-        "id": "3dsqnnoInRndla9uWLsXUl"
-      },
-      {
-        "ts": 1796772941,
-        "a": "Rounhaa",
-        "t": "dead",
-        "al": "dead",
-        "img": "",
-        "id": "2iCILmLFCZA4u1AxgGAJDP"
-      },
-      {
-        "ts": 1796772804,
-        "a": "bbbogdan",
-        "t": "WHO DO U KNOW - Slowed",
-        "al": "DAYS AND NIGHTS",
-        "img": "",
-        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
-      },
-      {
-        "ts": 1796760745,
-        "a": "Luther",
-        "t": "dog",
-        "al": "shelf",
-        "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
-        "id": "0coUwqxFHVqj9MiWBoHgvf"
-      },
-      {
-        "ts": 1796758407,
-        "a": "johnny5",
-        "t": "elder",
-        "al": "5",
-        "img": "",
-        "id": "0QHzsrEIvSuzzkS9fGtxxV"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 468,
-      "min": 1260,
+      "n": 477,
+      "min": 1291,
       "night": 281,
-      "day": 187,
-      "days": 13,
+      "day": 196,
+      "days": 14,
       "u": 213,
       "hours": [
         10,
@@ -41182,9 +41182,9 @@
         19,
         38,
         29,
-        14,
+        21,
         6,
-        5,
+        7,
         22,
         13,
         5,
@@ -41214,7 +41214,7 @@
         },
         {
           "a": "NF",
-          "n": 10,
+          "n": 11,
           "img": "https://i.scdn.co/image/ab67616d00001e0292640546d2877fe762c0f050"
         }
       ],
@@ -41258,7 +41258,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6202,
+      "n": 6211,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -41290,7 +41290,7 @@
         {
           "a": "PIXY",
           "t": "LEGACY",
-          "n": 67,
+          "n": 68,
           "img": "https://i.scdn.co/image/ab67616d00001e02af3d4569bc400bda8a4dad0e",
           "id": "2jwpT2tPlP8HYVpFXfZMqM"
         },
@@ -41453,7 +41453,7 @@
       "tracks_n": 6937
     },
     "streak": {
-      "now": 1,
+      "now": 2,
       "best": 70,
       "to": "2023-02-15",
       "from": "2022-12-08"
@@ -42398,7 +42398,7 @@
           {
             "a": "Lurch",
             "n": 29,
-            "img": "https://i.scdn.co/image/ab67616d00001e021624e5e50cfcde8fc29885fb"
+            "img": "https://i.scdn.co/image/ab67616d00001e02c21ffd6752983e5d5eaec920"
           },
           {
             "a": "Ariis",
@@ -43385,7 +43385,7 @@
             "a": "azrxel",
             "t": "lilacs - slowed",
             "n": 1,
-            "img": "",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fa2d6890d16898c1723b5a9e",
             "id": "0ccbLXnIFSRzHcALyvPtde"
           }
         ]
@@ -43728,11 +43728,11 @@
       },
       {
         "m": "2026-12",
-        "n": 468,
-        "min": 1260,
+        "n": 477,
+        "min": 1291,
         "u": 213,
         "new": 18,
-        "days": 13,
+        "days": 14,
         "ta": [
           {
             "a": "Luther",
@@ -43777,10 +43777,22 @@
     ],
     "discoveries": [
       {
+        "a": "D4WN",
+        "t": "fell in love with a killer",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
+        "id": "3dsqnnoInRndla9uWLsXUl"
+      },
+      {
         "a": "bbbogdan",
         "t": "WHO DO U KNOW - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
         "id": "6p0vBKpTeaxfqMJLgOUEZQ"
+      },
+      {
+        "a": "Ear Pwr",
+        "t": "Jack & Jill",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
+        "id": "1To8uqcZBirBqo2QziHU4u"
       },
       {
         "a": "earfzilla",
@@ -43801,12 +43813,6 @@
         "id": "0TW5DBffnb1OK6sDN2JLWo"
       },
       {
-        "a": "Ear Pwr",
-        "t": "Jack & Jill",
-        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
-        "id": "1To8uqcZBirBqo2QziHU4u"
-      },
-      {
         "a": "JENNIE",
         "t": "Power Trip",
         "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
@@ -43817,12 +43823,6 @@
         "t": "MELENCHON MA BADDIE",
         "img": "https://i.scdn.co/image/ab67616d00001e02cd0debd2ade4a268cbf6c8ac",
         "id": "2ndAy5lss4xPq3mhwrhLRs"
-      },
-      {
-        "a": "IDEKI",
-        "t": "Break",
-        "img": "",
-        "id": "1OvTKO0cg0w9hjrKTbiZyV"
       }
     ],
     "playlists": [
@@ -51197,7 +51197,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
