@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797358005,
+  "generated_at": 1797358707,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36293,6 +36293,23 @@
   "watch": {
     "username": "jarod-maltrait-ea813c",
     "items": [
+      {
+        "id": "movie-607",
+        "type": "movie",
+        "title": "Evil Dead",
+        "year": 1983,
+        "poster": "https://image.tmdb.org/t/p/w342/4t8RzPZTo9QXeqenYL0JsLrz7aR.jpg",
+        "overview": "Cinq jeunes vacanciers s’installent dans une baraque au cœur d’une sinistre forêt. En descendant dans une cave lugubre, les deux garçons de la bande découvrent un vieux magnétophone qui une fois remis en marche, émet une incantation magique. Laquelle réveille les forces du mal, déclenchant ainsi une horreur sans nom…",
+        "genres": [
+          "Horreur"
+        ],
+        "runtime": 85,
+        "plays": 1,
+        "last_watched": 1797358380,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
       {
         "id": "movie-765029",
         "type": "movie",
