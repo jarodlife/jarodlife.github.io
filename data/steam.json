@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797366724,
+  "generated_at": 1797367421,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40828,24 +40828,6 @@
     ],
     "playing": [
       {
-        "id": "play-movie-446",
-        "type": "movie",
-        "title": "Le Cercle : The Ring",
-        "year": 2002,
-        "poster": "https://image.tmdb.org/t/p/w342/pUOsQIEdQYjZruGvIoQTuQK63as.jpg",
-        "overview": "Lorsque sa nièce trouve la mort foudroyée par la peur une semaine après avoir visionné une mystérieuse cassette vidéo, Rachel Keller, une journaliste de Seattle, décide d'enquêter sur ce fameux enregistrement. Aidée de son ex-mari Noah, elle découvre que cette cassette est porteuse d'une étrange malédiction : quiconque la visionne est condamné à périr dans de terribles circonstances. Rachel prend tout de même le risque de regarder l'enregistrement. Le téléphone sonne alors, le décompte mortel s'enclenche : la jeune femme ne dispose plus que de sept jours pour sauver sa vie et celle de son fils. Sept jours pour tenter de déjouer le sortilège du Cercle…",
-        "genres": [
-          "Horreur",
-          "Mystère"
-        ],
-        "runtime": 115,
-        "playing": true,
-        "progress": 79,
-        "episode_label": null,
-        "last_watched": 1797366220,
-        "episodes_total": null
-      },
-      {
         "id": "play-movie-1798",
         "type": "movie",
         "title": "Le Projet Blair Witch",
@@ -40867,10 +40849,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48902,
-    "total_min": 122434,
+    "total": 48903,
+    "total_min": 122437,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797356612,
+        "a": "ZMAJOR, -Prey, Lurk",
+        "t": "ULTRASONICO - SUPER SLOWED",
+        "al": "ULTRASONICO",
+        "img": "",
+        "id": "1LXBiAfinfILYbPNkP86Es"
+      },
       {
         "ts": 1797355545,
         "a": "D4WN",
@@ -41182,24 +41172,16 @@
         "al": "Plus Tard",
         "img": "https://i.scdn.co/image/ab67616d00001e021f08912d133fa4a23ad2c10d",
         "id": "7iCQKQWsbpnuoFLmjk8tpc"
-      },
-      {
-        "ts": 1796773713,
-        "a": "Passion Pit",
-        "t": "Sleepyhead",
-        "al": "Manners",
-        "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
-        "id": "4prEPl61C8qZpeo3IkYSMl"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 477,
-      "min": 1291,
+      "n": 478,
+      "min": 1295,
       "night": 281,
-      "day": 196,
+      "day": 197,
       "days": 14,
-      "u": 213,
+      "u": 214,
       "hours": [
         10,
         51,
@@ -41219,7 +41201,7 @@
         29,
         21,
         6,
-        7,
+        8,
         22,
         13,
         5,
@@ -41293,7 +41275,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6211,
+      "n": 6212,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -41484,8 +41466,8 @@
           "id": "76jvDw4SkNvBFJCXfsqSV6"
         }
       ],
-      "artists_n": 2472,
-      "tracks_n": 6937
+      "artists_n": 2473,
+      "tracks_n": 6938
     },
     "streak": {
       "now": 2,
@@ -43763,10 +43745,10 @@
       },
       {
         "m": "2026-12",
-        "n": 477,
-        "min": 1291,
-        "u": 213,
-        "new": 18,
+        "n": 478,
+        "min": 1295,
+        "u": 214,
+        "new": 19,
         "days": 14,
         "ta": [
           {
@@ -43812,6 +43794,12 @@
     ],
     "discoveries": [
       {
+        "a": "ZMAJOR, -Prey, Lurk",
+        "t": "ULTRASONICO - SUPER SLOWED",
+        "img": "",
+        "id": "1LXBiAfinfILYbPNkP86Es"
+      },
+      {
         "a": "D4WN",
         "t": "fell in love with a killer",
         "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
@@ -43852,12 +43840,6 @@
         "t": "Power Trip",
         "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
         "id": "66owIEhGwAjAi2yPmwa2dU"
-      },
-      {
-        "a": "Wailtoad",
-        "t": "MELENCHON MA BADDIE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02cd0debd2ade4a268cbf6c8ac",
-        "id": "2ndAy5lss4xPq3mhwrhLRs"
       }
     ],
     "playlists": [
