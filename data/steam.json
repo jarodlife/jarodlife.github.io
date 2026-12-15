@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797363983,
+  "generated_at": 1797366380,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40827,6 +40827,24 @@
       }
     ],
     "playing": [
+      {
+        "id": "play-movie-446",
+        "type": "movie",
+        "title": "Le Cercle : The Ring",
+        "year": 2002,
+        "poster": "https://image.tmdb.org/t/p/w342/pUOsQIEdQYjZruGvIoQTuQK63as.jpg",
+        "overview": "Lorsque sa nièce trouve la mort foudroyée par la peur une semaine après avoir visionné une mystérieuse cassette vidéo, Rachel Keller, une journaliste de Seattle, décide d'enquêter sur ce fameux enregistrement. Aidée de son ex-mari Noah, elle découvre que cette cassette est porteuse d'une étrange malédiction : quiconque la visionne est condamné à périr dans de terribles circonstances. Rachel prend tout de même le risque de regarder l'enregistrement. Le téléphone sonne alors, le décompte mortel s'enclenche : la jeune femme ne dispose plus que de sept jours pour sauver sa vie et celle de son fils. Sept jours pour tenter de déjouer le sortilège du Cercle…",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 115,
+        "playing": true,
+        "progress": 75,
+        "episode_label": null,
+        "last_watched": 1797366220,
+        "episodes_total": null
+      },
       {
         "id": "play-movie-1798",
         "type": "movie",
