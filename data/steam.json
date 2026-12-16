@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797456102,
+  "generated_at": 1797458836,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40867,10 +40867,130 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48908,
-    "total_min": 122455,
+    "total": 48923,
+    "total_min": 122507,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797458339,
+        "a": "Mairo",
+        "t": "PARC DES SOURDS",
+        "al": "BLISS",
+        "img": "https://coverartarchive.org/release/8293c196-9418-41af-bdb4-c9c59534335b/45535332475-250.jpg",
+        "id": "1RW1t8qUNdbcJQdbwIqZ8M"
+      },
+      {
+        "ts": 1797458221,
+        "a": "johnny5",
+        "t": "elder",
+        "al": "5",
+        "img": "",
+        "id": "0QHzsrEIvSuzzkS9fGtxxV"
+      },
+      {
+        "ts": 1797458077,
+        "a": "Beendo Z",
+        "t": "Mauvais Mélange",
+        "al": "De la fontaine",
+        "img": "https://i.scdn.co/image/ab67616d00001e0251b7175f318028dcd4e09691",
+        "id": "75q2OKkKxxELl8C1VJgRk0"
+      },
+      {
+        "ts": 1797457930,
+        "a": "Selug",
+        "t": "Moi contre eux",
+        "al": "Éternel retour",
+        "img": "",
+        "id": "2HE1ZLp2o0wg9MoNlUUd7o"
+      },
+      {
+        "ts": 1797457802,
+        "a": "Laylow",
+        "t": "4EVER",
+        "al": "Intense",
+        "img": "",
+        "id": "05LYaatG59VIW7HVCU6t8e"
+      },
+      {
+        "ts": 1797457575,
+        "a": "Le Règlement",
+        "t": "Destiny",
+        "al": "Règlement Freestyle: Saison 5",
+        "img": "https://coverartarchive.org/release/b555a3a4-ab60-4ba9-8bd4-9721db89acc6/45764035638-250.jpg",
+        "id": "1VsnqfYiAnCxq8AmAyZMgC"
+      },
+      {
+        "ts": 1797457395,
+        "a": "Huntrill",
+        "t": "J'RECOMPTE",
+        "al": "Nouvelle Trap 2",
+        "img": "https://coverartarchive.org/release/95f54b26-ccff-4311-addb-d2e4b7860efe/41065598138-250.jpg",
+        "id": "7dR9FZQfh1z0w5tS7TYapj"
+      },
+      {
+        "ts": 1797457264,
+        "a": "Luther",
+        "t": "LESSGUI",
+        "al": "GARÇON",
+        "img": "https://coverartarchive.org/release/e08fa6ba-bb7f-40db-939c-0480a6a32554/32706879574-250.jpg",
+        "id": "2as3ywrcdGXSHtsyttwYGP"
+      },
+      {
+        "ts": 1797457108,
+        "a": "Djvck",
+        "t": "Lions",
+        "al": "Lions",
+        "img": "",
+        "id": "5d9A4nzxFawHY9zbuJfbms"
+      },
+      {
+        "ts": 1797456943,
+        "a": "Mairo",
+        "t": "SECOND SOUFFLE",
+        "al": "BLISS",
+        "img": "https://coverartarchive.org/release/8293c196-9418-41af-bdb4-c9c59534335b/45535332475-250.jpg",
+        "id": "3lLA8fRCavTGYZtbWqnxhq"
+      },
+      {
+        "ts": 1797456806,
+        "a": "Beendo Z",
+        "t": "ᚷ. INSPIRÉ DE FAITS RÉELS #6",
+        "al": "De la fontaine",
+        "img": "https://i.scdn.co/image/ab67616d00001e0251b7175f318028dcd4e09691",
+        "id": "4XyNf5UI7KfNQAc7vY7n5y"
+      },
+      {
+        "ts": 1797456560,
+        "a": "Luther",
+        "t": "PABO",
+        "al": "EXIT",
+        "img": "https://coverartarchive.org/release/adb3f712-0dd1-4245-b6c0-89554ce3c280/38223994956-250.jpg",
+        "id": "5E2lhD5jMC6Ex8ijOgPNKv"
+      },
+      {
+        "ts": 1797456463,
+        "a": "NeS",
+        "t": "MAIS T KI",
+        "al": "Des pieds et des mains",
+        "img": "",
+        "id": "2rwwnE0y8rhyTdpUrDLAIb"
+      },
+      {
+        "ts": 1797456259,
+        "a": "63OG",
+        "t": "papier",
+        "al": "papier",
+        "img": "https://i.scdn.co/image/ab67616d00001e02ad15045fe1aaa54728e2119e",
+        "id": "5LNyDHlIjDsrYrxII3MfEg"
+      },
+      {
+        "ts": 1797456105,
+        "a": "ELIESG",
+        "t": "echo flower",
+        "al": "</333*",
+        "img": "",
+        "id": "2jkwsvXjBN5rGJDaidE7Rq"
+      },
       {
         "ts": 1797455943,
         "a": "Jäde",
@@ -41070,136 +41190,16 @@
         "al": "shelf",
         "img": "https://i.scdn.co/image/ab67616d00001e02d675e259c34075326c668470",
         "id": "0coUwqxFHVqj9MiWBoHgvf"
-      },
-      {
-        "ts": 1797014526,
-        "a": "Wailtoad",
-        "t": "MELENCHON MA BADDIE",
-        "al": "MELENCHON MA BADDIE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02cd0debd2ade4a268cbf6c8ac",
-        "id": "2ndAy5lss4xPq3mhwrhLRs"
-      },
-      {
-        "ts": 1796951262,
-        "a": "defsharp",
-        "t": "offense mechanism",
-        "al": "offense mechanism",
-        "img": "https://i.scdn.co/image/ab67616d00001e027eab97b24d60651a83ef0aef",
-        "id": "4Rgb4JMqW2WyTkseioLXi7"
-      },
-      {
-        "ts": 1796950382,
-        "a": "NF",
-        "t": "GONE",
-        "al": "HOPE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
-        "id": "2LCGFBu1ej6zt4r1VGPjny"
-      },
-      {
-        "ts": 1796950113,
-        "a": "defsharp",
-        "t": "to get older",
-        "al": "to get older",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
-        "id": "60impkxd1hjNYkkkFm3LgA"
-      },
-      {
-        "ts": 1796949836,
-        "a": "akiaura",
-        "t": "If You Care",
-        "al": "Destruction Age",
-        "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
-        "id": "7xCNNGCjueh2oU9k31Cesu"
-      },
-      {
-        "ts": 1796949521,
-        "a": "heapper",
-        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
-        "al": "MONTAGEM VOZES INDICADOR",
-        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
-        "id": "6E52XuV47Z18BSeKF43JxL"
-      },
-      {
-        "ts": 1796949392,
-        "a": "miren",
-        "t": "Type London - Super Slowed",
-        "al": "Type London",
-        "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
-        "id": "0TW5DBffnb1OK6sDN2JLWo"
-      },
-      {
-        "ts": 1796936428,
-        "a": "miren",
-        "t": "Type London - Super Slowed",
-        "al": "Type London",
-        "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
-        "id": "0TW5DBffnb1OK6sDN2JLWo"
-      },
-      {
-        "ts": 1796931099,
-        "a": "bbbogdan",
-        "t": "WHO DO U KNOW - Slowed",
-        "al": "DAYS AND NIGHTS",
-        "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
-        "id": "6p0vBKpTeaxfqMJLgOUEZQ"
-      },
-      {
-        "ts": 1796777627,
-        "a": "Dexa.",
-        "t": "Dormy",
-        "al": "Edderkop",
-        "img": "https://i.scdn.co/image/ab67616d00001e023c5e9225a91ea1c12ecc2def",
-        "id": "4aGx49UFVgIqOL7yW5wKM1"
-      },
-      {
-        "ts": 1796776141,
-        "a": "Gemen",
-        "t": "I THINK I'M LOST",
-        "al": "STELE (3ème Partie)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02edc598e4c9198f4c81290a44",
-        "id": "12hVgL3Lk0kx2YCXmSqUmX"
-      },
-      {
-        "ts": 1796775964,
-        "a": "Luther",
-        "t": "inaudible",
-        "al": "GARÇON + AMI",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e3bd7cbf827ea3aafbc00e07",
-        "id": "7q71CqKlzCBQRNj7Vho1xD"
-      },
-      {
-        "ts": 1796775793,
-        "a": "LEDOUBLE",
-        "t": "OCARINA THEME",
-        "al": "FCK LABEL MACHINE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f3983be267a1cfadeebc827c",
-        "id": "7ucCoJ5EptaTusXbhvWPcU"
-      },
-      {
-        "ts": 1796775659,
-        "a": "dj gummy bear",
-        "t": "how u make me feel",
-        "al": "how u make me feel",
-        "img": "https://i.scdn.co/image/ab67616d00001e024981f2f238c2c1161a7f6ecd",
-        "id": "55X5SpXs7kX0pOD8y8lnL7"
-      },
-      {
-        "ts": 1796775474,
-        "a": "postcard nowhere",
-        "t": "parasite",
-        "al": "parasite",
-        "img": "https://i.scdn.co/image/ab67616d00001e0274685a4fc1422ac3ed68eb7d",
-        "id": "4HaUo85YnV2xXhLWyq92Nv"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 483,
-      "min": 1312,
+      "n": 498,
+      "min": 1365,
       "night": 282,
-      "day": 201,
+      "day": 216,
       "days": 15,
-      "u": 214,
+      "u": 221,
       "hours": [
         10,
         51,
@@ -41223,13 +41223,13 @@
         22,
         13,
         5,
-        19,
+        34,
         8
       ],
       "artists": [
         {
           "a": "Luther",
-          "n": 96,
+          "n": 98,
           "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
         },
         {
@@ -41271,8 +41271,8 @@
         {
           "a": "Luther",
           "t": "PABO",
-          "n": 12,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+          "n": 13,
+          "img": "https://coverartarchive.org/release/adb3f712-0dd1-4245-b6c0-89554ce3c280/38223994956-250.jpg",
           "id": "5E2lhD5jMC6Ex8ijOgPNKv"
         },
         {
@@ -41293,7 +41293,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6217,
+      "n": 6232,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -41302,7 +41302,7 @@
         },
         {
           "a": "Luther",
-          "n": 488,
+          "n": 490,
           "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75"
         },
         {
@@ -41383,7 +41383,7 @@
         },
         {
           "a": "Luther",
-          "n": 1245,
+          "n": 1247,
           "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c"
         },
         {
@@ -41484,8 +41484,8 @@
           "id": "76jvDw4SkNvBFJCXfsqSV6"
         }
       ],
-      "artists_n": 2473,
-      "tracks_n": 6938
+      "artists_n": 2474,
+      "tracks_n": 6940
     },
     "streak": {
       "now": 3,
@@ -43763,15 +43763,15 @@
       },
       {
         "m": "2026-12",
-        "n": 483,
-        "min": 1312,
-        "u": 214,
-        "new": 19,
+        "n": 498,
+        "min": 1365,
+        "u": 221,
+        "new": 20,
         "days": 15,
         "ta": [
           {
             "a": "Luther",
-            "n": 96,
+            "n": 98,
             "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128"
           },
           {
@@ -43803,14 +43803,26 @@
           {
             "a": "Luther",
             "t": "PABO",
-            "n": 12,
-            "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
+            "n": 13,
+            "img": "https://coverartarchive.org/release/adb3f712-0dd1-4245-b6c0-89554ce3c280/38223994956-250.jpg",
             "id": "5E2lhD5jMC6Ex8ijOgPNKv"
           }
         ]
       }
     ],
     "discoveries": [
+      {
+        "a": "johnny5",
+        "t": "elder",
+        "img": "",
+        "id": "0QHzsrEIvSuzzkS9fGtxxV"
+      },
+      {
+        "a": "Huntrill",
+        "t": "J'RECOMPTE",
+        "img": "https://coverartarchive.org/release/95f54b26-ccff-4311-addb-d2e4b7860efe/41065598138-250.jpg",
+        "id": "7dR9FZQfh1z0w5tS7TYapj"
+      },
       {
         "a": "Jäde",
         "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
@@ -43846,18 +43858,6 @@
         "t": "WHO DO U KNOW - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02bc8b3274237bd1e3e50078dd",
         "id": "6p0vBKpTeaxfqMJLgOUEZQ"
-      },
-      {
-        "a": "JENNIE",
-        "t": "Power Trip",
-        "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
-        "id": "66owIEhGwAjAi2yPmwa2dU"
-      },
-      {
-        "a": "CHIEF DORO",
-        "t": "can't get enough - Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
-        "id": "44zIjccyMvtC0P456Sf2b1"
       }
     ],
     "playlists": [
