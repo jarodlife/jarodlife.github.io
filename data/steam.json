@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797448913,
+  "generated_at": 1797456102,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40867,10 +40867,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48907,
-    "total_min": 122451,
+    "total": 48908,
+    "total_min": 122455,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797455943,
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "al": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
       {
         "ts": 1797425324,
         "a": "Ear Pwr",
@@ -41182,22 +41190,14 @@
         "al": "parasite",
         "img": "https://i.scdn.co/image/ab67616d00001e0274685a4fc1422ac3ed68eb7d",
         "id": "4HaUo85YnV2xXhLWyq92Nv"
-      },
-      {
-        "ts": 1796775323,
-        "a": "fairies in our house",
-        "t": "why am i so fucking weird",
-        "al": "that one scene where howl swallowed a dying star",
-        "img": "https://i.scdn.co/image/ab67616d00001e025a28eebff443272383630382",
-        "id": "3yfkrKBV2qJyap0I5cF36b"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 482,
-      "min": 1309,
+      "n": 483,
+      "min": 1312,
       "night": 282,
-      "day": 200,
+      "day": 201,
       "days": 15,
       "u": 214,
       "hours": [
@@ -41223,7 +41223,7 @@
         22,
         13,
         5,
-        18,
+        19,
         8
       ],
       "artists": [
@@ -41244,7 +41244,7 @@
         },
         {
           "a": "Jäde",
-          "n": 11,
+          "n": 12,
           "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac"
         },
         {
@@ -41276,24 +41276,24 @@
           "id": "5E2lhD5jMC6Ex8ijOgPNKv"
         },
         {
+          "a": "Jäde",
+          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+          "n": 12,
+          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+          "id": "34OUEUW1n3eF0lYXpRA3Hv"
+        },
+        {
           "a": "Luther",
           "t": "alibi",
           "n": 11,
           "img": "https://i.scdn.co/image/ab67616d00001e02b1d50dcc1a4a5be0e59e1b78",
           "id": "6CWslpH2W2osBsPDza6Syk"
-        },
-        {
-          "a": "Jäde",
-          "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
-          "n": 11,
-          "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
-          "id": "34OUEUW1n3eF0lYXpRA3Hv"
         }
       ]
     },
     "year": {
       "y": "2026",
-      "n": 6216,
+      "n": 6217,
       "artists": [
         {
           "a": "Bello&Dallas",
@@ -43763,8 +43763,8 @@
       },
       {
         "m": "2026-12",
-        "n": 482,
-        "min": 1309,
+        "n": 483,
+        "min": 1312,
         "u": 214,
         "new": 19,
         "days": 15,
@@ -43812,6 +43812,12 @@
     ],
     "discoveries": [
       {
+        "a": "Jäde",
+        "t": "SEULE DANS MA CHAMBRE (Feat. Yoa)",
+        "img": "https://i.scdn.co/image/ab67616d00001e02f689ca4d6f17a49b0165e2ac",
+        "id": "34OUEUW1n3eF0lYXpRA3Hv"
+      },
+      {
         "a": "Ear Pwr",
         "t": "Jack & Jill",
         "img": "",
@@ -43852,12 +43858,6 @@
         "t": "can't get enough - Slowed",
         "img": "https://i.scdn.co/image/ab67616d00001e02493d23d24a7aefe095e8cfae",
         "id": "44zIjccyMvtC0P456Sf2b1"
-      },
-      {
-        "a": "miren",
-        "t": "Type London - Super Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
-        "id": "0TW5DBffnb1OK6sDN2JLWo"
       }
     ],
     "playlists": [
