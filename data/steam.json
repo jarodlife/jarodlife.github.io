@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797527974,
+  "generated_at": 1797529010,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40966,25 +40966,6 @@
     ],
     "playing": [
       {
-        "id": "play-movie-5522",
-        "type": "movie",
-        "title": "Le Cercle : The Ring 2",
-        "year": 2005,
-        "poster": "https://image.tmdb.org/t/p/w342/vMjWcLi57wcrvSlNrGOPw1cNCq.jpg",
-        "overview": "Six mois après les évènements de Le Cercle, Rachel et son fils ont fui Seattle et se sont réfugiés dans la paisible bourgade d'Astoria. Alors qu'ils pensaient en avoir fini avec les horreurs de Samara, la cassette vidéo tueuse réapparait.",
-        "genres": [
-          "Drame",
-          "Horreur",
-          "Thriller"
-        ],
-        "runtime": 110,
-        "playing": true,
-        "progress": 9,
-        "episode_label": null,
-        "last_watched": 1797527993,
-        "episodes_total": null
-      },
-      {
         "id": "play-movie-1798",
         "type": "movie",
         "title": "Le Projet Blair Witch",
@@ -41006,10 +40987,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48995,
-    "total_min": 122759,
+    "total": 48997,
+    "total_min": 122766,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797528498,
+        "a": "808NOCHE",
+        "t": "Stella",
+        "al": "STELLA",
+        "img": "https://i.scdn.co/image/ab67616d00001e0289aab7902fcdc163da00e621",
+        "id": "6ITAPTyMajzhyDqrpcFLBo"
+      },
+      {
+        "ts": 1797526381,
+        "a": "winnterzuko",
+        "t": "Deadstar",
+        "al": "VON",
+        "img": "https://i.scdn.co/image/ab67616d00001e020424fd392dd8116a2866fd00",
+        "id": "5JXfsh4gpgMVZlxabGsEzN"
+      },
       {
         "ts": 1797483563,
         "a": "Sleeping At Last",
@@ -41313,32 +41310,16 @@
         "al": "Règlement Freestyle: Saison 5",
         "img": "https://i.scdn.co/image/ab67616d00001e0204135f43bae197d8132a87e8",
         "id": "1VsnqfYiAnCxq8AmAyZMgC"
-      },
-      {
-        "ts": 1797468542,
-        "a": "Sokuu",
-        "t": "SUR MON COEUR Y'A BOBO",
-        "al": "SOLANIN",
-        "img": "https://i.scdn.co/image/ab67616d00001e0273dfdbd55e51569f27770384",
-        "id": "2gjuK7i5ui6CdhxwZnWoPb"
-      },
-      {
-        "ts": 1797468390,
-        "a": "Gemroz",
-        "t": "Plus Tard",
-        "al": "Plus Tard",
-        "img": "https://i.scdn.co/image/ab67616d00001e021f08912d133fa4a23ad2c10d",
-        "id": "7iCQKQWsbpnuoFLmjk8tpc"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 570,
-      "min": 1617,
+      "n": 572,
+      "min": 1624,
       "night": 354,
-      "day": 216,
+      "day": 218,
       "days": 16,
-      "u": 235,
+      "u": 237,
       "hours": [
         28,
         70,
@@ -41357,8 +41338,8 @@
         38,
         29,
         21,
-        6,
-        8,
+        7,
+        9,
         22,
         13,
         5,
@@ -41432,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6304,
+      "n": 6306,
       "artists": [
         {
           "a": "Luther",
@@ -41547,7 +41528,7 @@
         },
         {
           "a": "winnterzuko",
-          "n": 549,
+          "n": 550,
           "img": "https://i.scdn.co/image/ab67616d00001e0278465ec4a9721403ee783ad3"
         }
       ],
@@ -41624,7 +41605,7 @@
         }
       ],
       "artists_n": 2478,
-      "tracks_n": 6949
+      "tracks_n": 6950
     },
     "streak": {
       "now": 4,
@@ -43902,9 +43883,9 @@
       },
       {
         "m": "2026-12",
-        "n": 570,
-        "min": 1617,
-        "u": 235,
+        "n": 572,
+        "min": 1624,
+        "u": 237,
         "new": 24,
         "days": 16,
         "ta": [
@@ -44252,7 +44233,7 @@
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
         "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
-        "n": 24,
+        "n": 26,
         "tracks": [
           {
             "id": "5kXIyjUqRZFAKtvqNI9zJR",
@@ -44445,6 +44426,22 @@
             "al": "Destruction Age",
             "img": "https://i.scdn.co/image/ab67616d00001e0293d23efa4ca5f6305367234f",
             "d": 175267
+          },
+          {
+            "id": "4UJX7so2d2L2XttE5Pfwm7",
+            "a": "Escape the Fate",
+            "t": "My Apocalypse",
+            "al": "Dying Is Your Latest Fashion",
+            "img": "https://i.scdn.co/image/ab67616d00001e022541614ba5551322c8a1a478",
+            "d": 283360
+          },
+          {
+            "id": "4GssB27iJeqmfGxS94Tfij",
+            "a": "Falling In Reverse",
+            "t": "Popular Monster",
+            "al": "Popular Monster",
+            "img": "https://i.scdn.co/image/ab67616d00001e025f4c9262d32be3019e1dda3e",
+            "d": 220537
           }
         ]
       },
@@ -44452,7 +44449,7 @@
         "id": "5O2vXfir3Re20pKvSLG7kp",
         "name": "Vibing",
         "img": "https://mosaic.scdn.co/640/ab67616d00001e021ceb35636eb66fb8115a3443ab67616d00001e0221f6a230468bfa62efe65ff0ab67616d00001e022d38f415aab015135c802947ab67616d00001e02935cb2dc7b7875fd015fd3c0",
-        "n": 45,
+        "n": 47,
         "tracks": [
           {
             "id": "09xhawlPUifhftf8zuie7w",
@@ -44813,13 +44810,29 @@
             "al": "Grand Theft Auto VI: The Album",
             "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
             "d": 196739
+          },
+          {
+            "id": "3JiNRVqy1JuP8Eh4LrXmJj",
+            "a": "La Belle Vie",
+            "t": "Autotune (Damso)",
+            "al": "Autotune (Damso)",
+            "img": "https://i.scdn.co/image/ab67616d00001e025febbdb5e5148baf0066b918",
+            "d": 244267
+          },
+          {
+            "id": "2h8lx20jX8V80ZjRD3rt5G",
+            "a": "Lewis OfMan",
+            "t": "Je pense à toi",
+            "al": "Je pense à toi",
+            "img": "https://i.scdn.co/image/ab67616d00001e0226b589361412461ed43af96b",
+            "d": 260443
           }
         ]
       },
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -48571,7 +48584,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -50379,7 +50392,7 @@
       {
         "id": "2olZ0lSzhT1TqZCIhl0xxx",
         "name": "Beat me",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434868576d3f328a8291e4ca0",
         "n": 13,
         "tracks": [
           {
@@ -51371,7 +51384,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
