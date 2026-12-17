@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797527280,
+  "generated_at": 1797527974,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40965,6 +40965,25 @@
       }
     ],
     "playing": [
+      {
+        "id": "play-movie-5522",
+        "type": "movie",
+        "title": "Le Cercle : The Ring 2",
+        "year": 2005,
+        "poster": "https://image.tmdb.org/t/p/w342/vMjWcLi57wcrvSlNrGOPw1cNCq.jpg",
+        "overview": "Six mois après les évènements de Le Cercle, Rachel et son fils ont fui Seattle et se sont réfugiés dans la paisible bourgade d'Astoria. Alors qu'ils pensaient en avoir fini avec les horreurs de Samara, la cassette vidéo tueuse réapparait.",
+        "genres": [
+          "Drame",
+          "Horreur",
+          "Thriller"
+        ],
+        "runtime": 110,
+        "playing": true,
+        "progress": 9,
+        "episode_label": null,
+        "last_watched": 1797527993,
+        "episodes_total": null
+      },
       {
         "id": "play-movie-1798",
         "type": "movie",
