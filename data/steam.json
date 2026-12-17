@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797526932,
+  "generated_at": 1797527280,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -36304,6 +36304,43 @@
   "watch": {
     "username": "jarod-maltrait-ea813c",
     "items": [
+      {
+        "id": "movie-1338",
+        "type": "movie",
+        "title": "The Grudge",
+        "year": 2004,
+        "poster": "https://image.tmdb.org/t/p/w342/a5Bj0Zjd8jnc8v3opq4kx7mdRgL.jpg",
+        "overview": "Dans ce qui paraît être une paisible maison de Tokyo se cache l'un des fléaux les plus épouvantables qui soient. Quiconque franchit le seuil de la demeure est aussitôt frappé par une malédiction qui ne tardera pas à le tuer dans un sentiment d'indicible rage.Alors que le nombre de victimes augmente, une jeune Américaine, Karen, se trouve brutalement confrontée à l'horreur de cette réalité. Pour elle, il n'est désormais plus temps d'ignorer ou de fuir, il faut comprendre pour avoir une chance de survivre...",
+        "genres": [
+          "Horreur",
+          "Mystère",
+          "Thriller"
+        ],
+        "runtime": 91,
+        "plays": 1,
+        "last_watched": 1797526980,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
+      {
+        "id": "movie-1213506",
+        "type": "movie",
+        "title": "Undertone",
+        "year": 2026,
+        "poster": "https://image.tmdb.org/t/p/w342/yEuZLk7pJF2H17YawE2ILOg9HB3.jpg",
+        "overview": "Animatrice d’un podcast consacré aux phénomènes paranormaux, Evy retourne dans la maison de son enfance pour veiller sa mère mourante. Un jour, elle reçoit d’étranges enregistrements. En les diffusant dans son émission, Evy réalise que les événements décrits semblent déteindre sur la réalité. Les sons deviennent de plus en plus troublants, comme si quelque chose cherchait à lui parler. Et plus elle écoute, plus la menace se rapproche.",
+        "genres": [
+          "Horreur",
+          "Mystère"
+        ],
+        "runtime": 93,
+        "plays": 1,
+        "last_watched": 1797526980,
+        "rating": null,
+        "episodes_watched": null,
+        "episodes_total": null
+      },
       {
         "id": "movie-457922",
         "type": "movie",
