@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797539376,
+  "generated_at": 1797539725,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48998,
-    "total_min": 122770,
+    "total": 48999,
+    "total_min": 122773,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797535858,
+        "a": "Shiny",
+        "t": "AFFECTUEUX",
+        "al": "DISTINCT",
+        "img": "https://i.scdn.co/image/ab67616d00001e024c3ac8fdd41f7c4759087a70",
+        "id": "4hNSfkzwEAsj5y86J3CYEd"
+      },
       {
         "ts": 1797529600,
         "a": "Shiny",
@@ -41302,22 +41310,14 @@
         "al": "White Girls in the Back of the Bus",
         "img": "https://i.scdn.co/image/ab67616d00001e0294387c0189a208d3ea4dc70c",
         "id": "0uWdTkw7vPDQPYWdkkD4qK"
-      },
-      {
-        "ts": 1797468944,
-        "a": "808NOCHE",
-        "t": "ALY",
-        "al": "ALY",
-        "img": "https://i.scdn.co/image/ab67616d00001e021bce924186c03117623f048e",
-        "id": "4Xg9YXVnDKzzIrsz5mOjID"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 573,
-      "min": 1627,
+      "n": 574,
+      "min": 1631,
       "night": 354,
-      "day": 219,
+      "day": 220,
       "days": 16,
       "u": 238,
       "hours": [
@@ -41341,7 +41341,7 @@
         7,
         10,
         22,
-        13,
+        14,
         5,
         34,
         8
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6307,
+      "n": 6308,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 573,
-        "min": 1627,
+        "n": 574,
+        "min": 1631,
         "u": 238,
         "new": 24,
         "days": 16,
