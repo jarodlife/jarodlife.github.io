@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797551125,
+  "generated_at": 1797551474,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797551109,
-      "playtime_minutes": 4456,
+      "last_play_time": 1797551469,
+      "playtime_minutes": 4460,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48999,
-    "total_min": 122773,
+    "total": 49001,
+    "total_min": 122780,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797551415,
+        "a": "JENNIE",
+        "t": "Power Trip",
+        "al": "Grand Theft Auto VI: The Album",
+        "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
+        "id": "66owIEhGwAjAi2yPmwa2dU"
+      },
       {
         "ts": 1797535858,
         "a": "Shiny",
@@ -41041,6 +41049,14 @@
       },
       {
         "ts": 1797480896,
+        "a": "Petit Biscuit",
+        "t": "Alone",
+        "al": "Alone",
+        "img": "https://i.scdn.co/image/ab67616d00001e02c707141cbbae2c00bbc1a4dd",
+        "id": "4p1NHiFP4PfV7eW1183Ej9"
+      },
+      {
+        "ts": 1797480819,
         "a": "Petit Biscuit",
         "t": "Alone",
         "al": "Alone",
@@ -41294,39 +41310,23 @@
         "al": "EXIT",
         "img": "https://i.scdn.co/image/ab67616d00001e02f612c3e18ac2f5af57a52128",
         "id": "41hl3QWKVaFZMZTNZhrARK"
-      },
-      {
-        "ts": 1797469388,
-        "a": "Swing",
-        "t": "N.",
-        "al": "ALT F4",
-        "img": "https://i.scdn.co/image/ab67616d00001e021ffd66985f8e92a6225ffccf",
-        "id": "4xPgfGrQG903WogMxtbLJ0"
-      },
-      {
-        "ts": 1797469158,
-        "a": "Burgos",
-        "t": "White Girls in the Back of the Bus",
-        "al": "White Girls in the Back of the Bus",
-        "img": "https://i.scdn.co/image/ab67616d00001e0294387c0189a208d3ea4dc70c",
-        "id": "0uWdTkw7vPDQPYWdkkD4qK"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 574,
-      "min": 1631,
-      "night": 354,
+      "n": 576,
+      "min": 1638,
+      "night": 356,
       "day": 220,
-      "days": 16,
+      "days": 17,
       "u": 238,
       "hours": [
-        28,
+        29,
         70,
         91,
         68,
         71,
-        26,
+        27,
         5,
         0,
         0,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6308,
+      "n": 6310,
       "artists": [
         {
           "a": "Luther",
@@ -41608,7 +41608,7 @@
       "tracks_n": 6950
     },
     "streak": {
-      "now": 4,
+      "now": 5,
       "best": 70,
       "to": "2023-02-15",
       "from": "2022-12-08"
@@ -43883,11 +43883,11 @@
       },
       {
         "m": "2026-12",
-        "n": 574,
-        "min": 1631,
+        "n": 576,
+        "min": 1638,
         "u": 238,
         "new": 24,
-        "days": 16,
+        "days": 17,
         "ta": [
           {
             "a": "Luther",
@@ -43932,6 +43932,12 @@
     ],
     "discoveries": [
       {
+        "a": "JENNIE",
+        "t": "Power Trip",
+        "img": "https://i.scdn.co/image/ab67616d00001e026c5ca989e992f812b88c964d",
+        "id": "66owIEhGwAjAi2yPmwa2dU"
+      },
+      {
         "a": "Sawé bi",
         "t": "RESPIRE",
         "img": "",
@@ -43972,12 +43978,6 @@
         "t": "fell in love with a killer",
         "img": "https://i.scdn.co/image/ab67616d00001e02ef8a78450b5b417552989a29",
         "id": "3dsqnnoInRndla9uWLsXUl"
-      },
-      {
-        "a": "miren",
-        "t": "Type London - Super Slowed",
-        "img": "https://i.scdn.co/image/ab67616d00001e02cc272dc652a363e40224250d",
-        "id": "0TW5DBffnb1OK6sDN2JLWo"
       }
     ],
     "playlists": [
