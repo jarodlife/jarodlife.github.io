@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797508445,
+  "generated_at": 1797509830,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34644,6 +34644,17 @@
       "cover_url": "covers/gta-vi.png",
       "last_play_time": 1797435541,
       "playtime_minutes": 4447,
+      "completion_percent": 0,
+      "launcher": null,
+      "playtime_approx": true,
+      "source": "non_steam"
+    },
+    {
+      "shortcut_id": "-708353816",
+      "name": "Compatibility Launcher (larp)",
+      "cover_url": null,
+      "last_play_time": null,
+      "playtime_minutes": 0,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
