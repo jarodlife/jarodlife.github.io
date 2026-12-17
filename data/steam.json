@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797529010,
+  "generated_at": 1797529703,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 48997,
-    "total_min": 122766,
+    "total": 48998,
+    "total_min": 122770,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797529600,
+        "a": "Shiny",
+        "t": "AFFECTUEUX",
+        "al": "DISTINCT",
+        "img": "https://i.scdn.co/image/ab67616d00001e024c3ac8fdd41f7c4759087a70",
+        "id": "4hNSfkzwEAsj5y86J3CYEd"
+      },
       {
         "ts": 1797528498,
         "a": "808NOCHE",
@@ -41302,24 +41310,16 @@
         "al": "ALY",
         "img": "https://i.scdn.co/image/ab67616d00001e021bce924186c03117623f048e",
         "id": "4Xg9YXVnDKzzIrsz5mOjID"
-      },
-      {
-        "ts": 1797468721,
-        "a": "Le Règlement",
-        "t": "Destiny",
-        "al": "Règlement Freestyle: Saison 5",
-        "img": "https://i.scdn.co/image/ab67616d00001e0204135f43bae197d8132a87e8",
-        "id": "1VsnqfYiAnCxq8AmAyZMgC"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 572,
-      "min": 1624,
+      "n": 573,
+      "min": 1627,
       "night": 354,
-      "day": 218,
+      "day": 219,
       "days": 16,
-      "u": 237,
+      "u": 238,
       "hours": [
         28,
         70,
@@ -41339,7 +41339,7 @@
         29,
         21,
         7,
-        9,
+        10,
         22,
         13,
         5,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6306,
+      "n": 6307,
       "artists": [
         {
           "a": "Luther",
@@ -43883,9 +43883,9 @@
       },
       {
         "m": "2026-12",
-        "n": 572,
-        "min": 1624,
-        "u": 237,
+        "n": 573,
+        "min": 1627,
+        "u": 238,
         "new": 24,
         "days": 16,
         "ta": [
