@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797565494,
+  "generated_at": 1797604916,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49002,
-    "total_min": 122784,
+    "total": 49003,
+    "total_min": 122787,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797567265,
+        "a": "Ear Pwr",
+        "t": "Jack & Jill",
+        "al": "Tre Faux",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
+        "id": "1To8uqcZBirBqo2QziHU4u"
+      },
       {
         "ts": 1797551502,
         "a": "earfzilla",
@@ -41302,21 +41310,13 @@
         "al": "Sandmann",
         "img": "https://i.scdn.co/image/ab67616d00001e02866627f78f166af6ea04f45d",
         "id": "6q47TiUIJXJN4uGOIfBRtc"
-      },
-      {
-        "ts": 1797469726,
-        "a": "ver2gris",
-        "t": "animaux",
-        "al": "animaux",
-        "img": "https://i.scdn.co/image/ab67616d00001e022342d26cfe8df4475a70f7b9",
-        "id": "0MtrLwOPWORLz8J31cDe19"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 577,
-      "min": 1641,
-      "night": 357,
+      "n": 578,
+      "min": 1645,
+      "night": 358,
       "day": 220,
       "days": 17,
       "u": 238,
@@ -41326,7 +41326,7 @@
         91,
         68,
         71,
-        27,
+        28,
         5,
         0,
         0,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6311,
+      "n": 6312,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 577,
-        "min": 1641,
+        "n": 578,
+        "min": 1645,
         "u": 238,
         "new": 24,
         "days": 17,
@@ -43932,6 +43932,12 @@
     ],
     "discoveries": [
       {
+        "a": "Ear Pwr",
+        "t": "Jack & Jill",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
+        "id": "1To8uqcZBirBqo2QziHU4u"
+      },
+      {
         "a": "earfzilla",
         "t": "vintage vuitton",
         "img": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
@@ -43972,12 +43978,6 @@
         "t": "animaux",
         "img": "https://i.scdn.co/image/ab67616d00001e022342d26cfe8df4475a70f7b9",
         "id": "0MtrLwOPWORLz8J31cDe19"
-      },
-      {
-        "a": "ZMAJOR",
-        "t": "ULTRASONICO - SUPER SLOWED",
-        "img": "https://i.scdn.co/image/ab67616d00001e0270d854aaf9683b76416554ee",
-        "id": "1LXBiAfinfILYbPNkP86Es"
       }
     ],
     "playlists": [
@@ -44232,7 +44232,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 26,
         "tracks": [
           {
@@ -51384,7 +51384,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
