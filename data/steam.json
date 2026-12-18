@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797611718,
+  "generated_at": 1797623343,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,34 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49003,
-    "total_min": 122787,
+    "total": 49006,
+    "total_min": 122798,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797620764,
+        "a": "heapper",
+        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
+        "al": "MONTAGEM VOZES INDICADOR",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
+        "id": "6E52XuV47Z18BSeKF43JxL"
+      },
+      {
+        "ts": 1797619903,
+        "a": "heapper",
+        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
+        "al": "MONTAGEM VOZES INDICADOR",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
+        "id": "6E52XuV47Z18BSeKF43JxL"
+      },
+      {
+        "ts": 1797619354,
+        "a": "heapper",
+        "t": "MONTAGEM VOZES INDICADOR - Ultra Slowed",
+        "al": "MONTAGEM VOZES INDICADOR",
+        "img": "https://i.scdn.co/image/ab67616d00001e02a77e2bcdefde718c6a187935",
+        "id": "6E52XuV47Z18BSeKF43JxL"
+      },
       {
         "ts": 1797567265,
         "a": "Ear Pwr",
@@ -41286,38 +41310,14 @@
         "al": "GARÇON",
         "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
         "id": "7wZnwgGkwpJ8EYJ6VEJD2A"
-      },
-      {
-        "ts": 1797470189,
-        "a": "Ajna",
-        "t": "AJCENSION",
-        "al": "SHERPA",
-        "img": "https://i.scdn.co/image/ab67616d00001e02f88e9c6acb4b1306eea6beaf",
-        "id": "5cpcdydvtRAnBvIWChQCDq"
-      },
-      {
-        "ts": 1797470173,
-        "a": "Luther",
-        "t": "Yuto & Yugi",
-        "al": "IDD",
-        "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c",
-        "id": "7tC7te6Lc8ZD0iS4ufVG1b"
-      },
-      {
-        "ts": 1797470024,
-        "a": "808NOCHE",
-        "t": "Les étoiles tombent",
-        "al": "Sandmann",
-        "img": "https://i.scdn.co/image/ab67616d00001e02866627f78f166af6ea04f45d",
-        "id": "6q47TiUIJXJN4uGOIfBRtc"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 578,
-      "min": 1645,
+      "n": 581,
+      "min": 1655,
       "night": 358,
-      "day": 220,
+      "day": 223,
       "days": 17,
       "u": 238,
       "hours": [
@@ -41340,8 +41340,8 @@
         21,
         7,
         10,
-        22,
-        14,
+        24,
+        15,
         5,
         34,
         8
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6312,
+      "n": 6315,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 578,
-        "min": 1645,
+        "n": 581,
+        "min": 1655,
         "u": 238,
         "new": 24,
         "days": 17,
