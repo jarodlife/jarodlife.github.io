@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797635023,
+  "generated_at": 1797635368,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797635007,
-      "playtime_minutes": 5209,
+      "last_play_time": 1797635367,
+      "playtime_minutes": 5215,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -40987,8 +40987,8 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49006,
-    "total_min": 122798,
+    "total": 49007,
+    "total_min": 122801,
     "since": 1599430158,
     "recent": [
       {
@@ -41017,6 +41017,14 @@
       },
       {
         "ts": 1797567265,
+        "a": "Ear Pwr",
+        "t": "Jack & Jill",
+        "al": "Tre Faux",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
+        "id": "1To8uqcZBirBqo2QziHU4u"
+      },
+      {
+        "ts": 1797551514,
         "a": "Ear Pwr",
         "t": "Jack & Jill",
         "al": "Tre Faux",
@@ -41302,26 +41310,18 @@
         "al": "IDD",
         "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c",
         "id": "7tC7te6Lc8ZD0iS4ufVG1b"
-      },
-      {
-        "ts": 1797470453,
-        "a": "Luther",
-        "t": "GARÇON",
-        "al": "GARÇON",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e1761695fe96a8698651ee75",
-        "id": "7wZnwgGkwpJ8EYJ6VEJD2A"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 581,
-      "min": 1655,
-      "night": 358,
+      "n": 582,
+      "min": 1659,
+      "night": 359,
       "day": 223,
       "days": 17,
       "u": 238,
       "hours": [
-        30,
+        31,
         70,
         91,
         68,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6315,
+      "n": 6316,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 581,
-        "min": 1655,
+        "n": 582,
+        "min": 1659,
         "u": 238,
         "new": 24,
         "days": 17,
@@ -45296,7 +45296,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -51384,7 +51384,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
