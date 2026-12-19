@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797688815,
+  "generated_at": 1797689168,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49016,
-    "total_min": 122833,
+    "total": 49018,
+    "total_min": 122840,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797689016,
+        "a": "PinkPantheress",
+        "t": "Pain",
+        "al": "Pain",
+        "img": "https://i.scdn.co/image/ab67616d00001e0228976d0c0940104dbb85ce09",
+        "id": "7CIERzyqIwLVKGp00YbHRO"
+      },
+      {
+        "ts": 1797688916,
+        "a": "Kalash Criminel",
+        "t": "ENCORE LES PROBLÈMES",
+        "al": "ENCORE LES PROBLÈMES",
+        "img": "https://i.scdn.co/image/ab67616d00001e02cf7384c9930d4cf706207b26",
+        "id": "4l2mk2vwThnlnOdJEzQclY"
+      },
       {
         "ts": 1797688676,
         "a": "Imagine Dragons",
@@ -41294,32 +41310,16 @@
         "al": "shelf",
         "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
         "id": "7l2YNDtOBi90baUeUo56sr"
-      },
-      {
-        "ts": 1797475108,
-        "a": "Luther",
-        "t": "bracelet",
-        "al": "shelf",
-        "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
-        "id": "2j39i2r357AXsxLZXRRUu6"
-      },
-      {
-        "ts": 1797474954,
-        "a": "Luther",
-        "t": "fongicide",
-        "al": "shelf",
-        "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
-        "id": "5lurcVzJnnP6KbqDcczITL"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 591,
-      "min": 1690,
+      "n": 593,
+      "min": 1697,
       "night": 360,
-      "day": 231,
+      "day": 233,
       "days": 18,
-      "u": 242,
+      "u": 244,
       "hours": [
         31,
         70,
@@ -41336,7 +41336,7 @@
         6,
         21,
         46,
-        29,
+        31,
         21,
         7,
         10,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6325,
+      "n": 6327,
       "artists": [
         {
           "a": "Luther",
@@ -43883,9 +43883,9 @@
       },
       {
         "m": "2026-12",
-        "n": 591,
-        "min": 1690,
-        "u": 242,
+        "n": 593,
+        "min": 1697,
+        "u": 244,
         "new": 25,
         "days": 18,
         "ta": [
