@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797685647,
+  "generated_at": 1797686700,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49008,
-    "total_min": 122805,
+    "total": 49009,
+    "total_min": 122808,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797686618,
+        "a": "Monkid",
+        "t": "multiverse of madness",
+        "al": "multiverse of madness",
+        "img": "https://i.scdn.co/image/ab67616d00001e02fdf00663fb770c9956a95bcc",
+        "id": "2agCDl1XA39b4ScQRGzUmD"
+      },
       {
         "ts": 1797642908,
         "a": "Monkid",
@@ -41302,22 +41310,14 @@
         "al": "18 Months",
         "img": "https://i.scdn.co/image/ab67616d00001e02dcef905cb144d4867119850b",
         "id": "1gihuPhrLraKYrJMAEONyc"
-      },
-      {
-        "ts": 1797471130,
-        "a": "Olly Alexander (Years & Years)",
-        "t": "King",
-        "al": "Communion (Deluxe)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b84e077bb3f2e36adbdeb6d4",
-        "id": "3AeicLnm55RqcXGBKYQolM"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 583,
-      "min": 1662,
+      "n": 584,
+      "min": 1666,
       "night": 360,
-      "day": 223,
+      "day": 224,
       "days": 18,
       "u": 239,
       "hours": [
@@ -41335,7 +41335,7 @@
         0,
         6,
         21,
-        38,
+        39,
         29,
         21,
         7,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6317,
+      "n": 6318,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 583,
-        "min": 1662,
+        "n": 584,
+        "min": 1666,
         "u": 239,
         "new": 24,
         "days": 18,
@@ -45304,7 +45304,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
