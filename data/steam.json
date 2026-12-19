@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797687050,
+  "generated_at": 1797687402,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49010,
-    "total_min": 122812,
+    "total": 49012,
+    "total_min": 122819,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797687299,
+        "a": "Passion Pit",
+        "t": "Sleepyhead",
+        "al": "Manners",
+        "img": "https://i.scdn.co/image/ab67616d00001e023437e8bbed340ca556c42c04",
+        "id": "4prEPl61C8qZpeo3IkYSMl"
+      },
+      {
+        "ts": 1797687124,
+        "a": "forworn",
+        "t": "effycore (slowed)",
+        "al": "effycore (remixes)",
+        "img": "https://i.scdn.co/image/ab67616d00001e027430f53ee2350c516ca26c73",
+        "id": "0BXxmb3Pr8haWgsY2kDP7b"
+      },
       {
         "ts": 1797686740,
         "a": "ASTXR",
@@ -41294,30 +41310,14 @@
         "al": "zombie",
         "img": "https://coverartarchive.org/release/410498a4-e01b-4f32-8557-38f2e200f3e1/45363463395-250.jpg",
         "id": "5h8mMDgymYYbKfdqhrdwZY"
-      },
-      {
-        "ts": 1797472441,
-        "a": "NF",
-        "t": "CLOUDS",
-        "al": "CLOUDS (THE MIXTAPE)",
-        "img": "https://i.scdn.co/image/ab67616d00001e02e0783b9378aa3857b8a9d24d",
-        "id": "1mvI5pGoh84IiFSbWxEkGH"
-      },
-      {
-        "ts": 1797472196,
-        "a": "defsharp",
-        "t": "to get older",
-        "al": "to get older",
-        "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
-        "id": "60impkxd1hjNYkkkFm3LgA"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 585,
-      "min": 1669,
+      "n": 587,
+      "min": 1676,
       "night": 360,
-      "day": 225,
+      "day": 227,
       "days": 18,
       "u": 240,
       "hours": [
@@ -41335,7 +41335,7 @@
         0,
         6,
         21,
-        40,
+        42,
         29,
         21,
         7,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6319,
+      "n": 6321,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 585,
-        "min": 1669,
+        "n": 587,
+        "min": 1676,
         "u": 240,
         "new": 25,
         "days": 18,
