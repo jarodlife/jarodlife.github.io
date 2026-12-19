@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797642765,
+  "generated_at": 1797643115,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797642749,
-      "playtime_minutes": 5337,
+      "last_play_time": 1797643109,
+      "playtime_minutes": 5343,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49007,
-    "total_min": 122801,
+    "total": 49008,
+    "total_min": 122805,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797642908,
+        "a": "Monkid",
+        "t": "multiverse of madness",
+        "al": "multiverse of madness",
+        "img": "https://i.scdn.co/image/ab67616d00001e02fdf00663fb770c9956a95bcc",
+        "id": "2agCDl1XA39b4ScQRGzUmD"
+      },
       {
         "ts": 1797620764,
         "a": "heapper",
@@ -41302,28 +41310,20 @@
         "al": "Communion (Deluxe)",
         "img": "https://i.scdn.co/image/ab67616d00001e02b84e077bb3f2e36adbdeb6d4",
         "id": "3AeicLnm55RqcXGBKYQolM"
-      },
-      {
-        "ts": 1797470525,
-        "a": "Luther",
-        "t": "Yuto & Yugi",
-        "al": "IDD",
-        "img": "https://i.scdn.co/image/ab67616d00001e025905b9e438b2dadf345cad1c",
-        "id": "7tC7te6Lc8ZD0iS4ufVG1b"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 582,
-      "min": 1659,
-      "night": 359,
+      "n": 583,
+      "min": 1662,
+      "night": 360,
       "day": 223,
-      "days": 17,
-      "u": 238,
+      "days": 18,
+      "u": 239,
       "hours": [
         31,
         70,
-        91,
+        92,
         68,
         71,
         28,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6316,
+      "n": 6317,
       "artists": [
         {
           "a": "Luther",
@@ -41605,10 +41605,10 @@
         }
       ],
       "artists_n": 2478,
-      "tracks_n": 6950
+      "tracks_n": 6951
     },
     "streak": {
-      "now": 5,
+      "now": 6,
       "best": 70,
       "to": "2023-02-15",
       "from": "2022-12-08"
@@ -43883,11 +43883,11 @@
       },
       {
         "m": "2026-12",
-        "n": 582,
-        "min": 1659,
-        "u": 238,
+        "n": 583,
+        "min": 1662,
+        "u": 239,
         "new": 24,
-        "days": 17,
+        "days": 18,
         "ta": [
           {
             "a": "Luther",
