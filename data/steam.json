@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797643471,
+  "generated_at": 1797643821,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797643469,
-      "playtime_minutes": 5349,
+      "last_play_time": 1797643809,
+      "playtime_minutes": 5354,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -44072,8 +44072,8 @@
       {
         "id": "2HK9ailwTBEfHHdXnH8ilo",
         "name": "Pixy.exe",
-        "img": "https://i.scdn.co/image/ab67616d00001e0245b423aa287b0483e9468666",
-        "n": 3,
+        "img": "https://mosaic.scdn.co/640/ab67616d00001e0212f4f765d70903b86d28665dab67616d00001e0245b423aa287b0483e9468666ab67616d00001e02af3d4569bc400bda8a4dad0eab67616d00001e02fdf00663fb770c9956a95bcc",
+        "n": 4,
         "tracks": [
           {
             "id": "4piafr7YSZHYgPvH4n4NeE",
@@ -44098,6 +44098,14 @@
             "al": "XY",
             "img": "https://i.scdn.co/image/ab67616d00001e0212f4f765d70903b86d28665d",
             "d": 128727
+          },
+          {
+            "id": "2agCDl1XA39b4ScQRGzUmD",
+            "a": "Monkid",
+            "t": "multiverse of madness",
+            "al": "multiverse of madness",
+            "img": "https://i.scdn.co/image/ab67616d00001e02fdf00663fb770c9956a95bcc",
+            "d": 131532
           }
         ]
       },
@@ -44232,7 +44240,7 @@
       {
         "id": "0G6DxtXHxTzeumTZxHPV2p",
         "name": "👁️‍🗨️",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84af94e35a9cf29554e4703c55",
         "n": 26,
         "tracks": [
           {
@@ -48584,7 +48592,7 @@
       {
         "id": "4l7pooser5LHsEDI8yMWob",
         "name": "ALL RAP FR",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e59d0c88a09ca3828b02fee7",
         "n": 205,
         "tracks": [
           {
@@ -51384,7 +51392,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
