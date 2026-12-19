@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797687757,
+  "generated_at": 1797688462,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49014,
-    "total_min": 122826,
+    "total": 49015,
+    "total_min": 122829,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797688385,
+        "a": "Rounhaa",
+        "t": "fantom",
+        "al": "fantom",
+        "img": "https://i.scdn.co/image/ab67616d00001e0280061208f0bc3bcf840ebe8f",
+        "id": "6cwvYbtZhyEMhttWk4lSkZ"
+      },
       {
         "ts": 1797687683,
         "a": "Lil Skies",
@@ -41302,22 +41310,14 @@
         "al": "shelf",
         "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
         "id": "0JgJFFORzJTwTdAURO6tEd"
-      },
-      {
-        "ts": 1797474366,
-        "a": "still shadows",
-        "t": "tread softly",
-        "al": "tread softly",
-        "img": "https://coverartarchive.org/release/de1073ef-cadc-433b-9e9c-7b4295b81fe8/46289871773-250.jpg",
-        "id": "2Rj3EZ54okcxxpdH4qSllN"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 589,
-      "min": 1683,
+      "n": 590,
+      "min": 1687,
       "night": 360,
-      "day": 229,
+      "day": 230,
       "days": 18,
       "u": 242,
       "hours": [
@@ -41335,7 +41335,7 @@
         0,
         6,
         21,
-        44,
+        45,
         29,
         21,
         7,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6323,
+      "n": 6324,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 589,
-        "min": 1683,
+        "n": 590,
+        "min": 1687,
         "u": 242,
         "new": 25,
         "days": 18,
