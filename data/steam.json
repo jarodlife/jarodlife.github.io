@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797686700,
+  "generated_at": 1797687050,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49009,
-    "total_min": 122808,
+    "total": 49010,
+    "total_min": 122812,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797686740,
+        "a": "ASTXR",
+        "t": "TURAN TEKK - Slowed",
+        "al": "TURAN TEKK",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8e5f281bfd0f59de840bda",
+        "id": "0jlmGeUpZpYpozGDrRc8Dw"
+      },
       {
         "ts": 1797686618,
         "a": "Monkid",
@@ -41302,24 +41310,16 @@
         "al": "to get older",
         "img": "https://i.scdn.co/image/ab67616d00001e02b40a69ddb4b91f9756af055c",
         "id": "60impkxd1hjNYkkkFm3LgA"
-      },
-      {
-        "ts": 1797471438,
-        "a": "Calvin Harris",
-        "t": "Feel So Close - Radio Edit",
-        "al": "18 Months",
-        "img": "https://i.scdn.co/image/ab67616d00001e02dcef905cb144d4867119850b",
-        "id": "1gihuPhrLraKYrJMAEONyc"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 584,
-      "min": 1666,
+      "n": 585,
+      "min": 1669,
       "night": 360,
-      "day": 224,
+      "day": 225,
       "days": 18,
-      "u": 239,
+      "u": 240,
       "hours": [
         31,
         70,
@@ -41335,7 +41335,7 @@
         0,
         6,
         21,
-        39,
+        40,
         29,
         21,
         7,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6318,
+      "n": 6319,
       "artists": [
         {
           "a": "Luther",
@@ -41604,8 +41604,8 @@
           "id": "76jvDw4SkNvBFJCXfsqSV6"
         }
       ],
-      "artists_n": 2478,
-      "tracks_n": 6951
+      "artists_n": 2479,
+      "tracks_n": 6952
     },
     "streak": {
       "now": 6,
@@ -43883,10 +43883,10 @@
       },
       {
         "m": "2026-12",
-        "n": 584,
-        "min": 1666,
-        "u": 239,
-        "new": 24,
+        "n": 585,
+        "min": 1669,
+        "u": 240,
+        "new": 25,
         "days": 18,
         "ta": [
           {
@@ -43932,6 +43932,12 @@
     ],
     "discoveries": [
       {
+        "a": "ASTXR",
+        "t": "TURAN TEKK - Slowed",
+        "img": "https://i.scdn.co/image/ab67616d00001e025b8e5f281bfd0f59de840bda",
+        "id": "0jlmGeUpZpYpozGDrRc8Dw"
+      },
+      {
         "a": "Ear Pwr",
         "t": "Jack & Jill",
         "img": "https://i.scdn.co/image/ab67616d00001e025b8a3098b6379b9c013168cc",
@@ -43972,12 +43978,6 @@
         "t": "After 'L'",
         "img": "https://coverartarchive.org/release/1f368af3-1625-4a68-a1f4-bbdaf7dd926c/20197615493-250.jpg",
         "id": "0KfIxvpTyquVzPgmEggQiO"
-      },
-      {
-        "a": "ver2gris",
-        "t": "animaux",
-        "img": "https://i.scdn.co/image/ab67616d00001e022342d26cfe8df4475a70f7b9",
-        "id": "0MtrLwOPWORLz8J31cDe19"
       }
     ],
     "playlists": [
