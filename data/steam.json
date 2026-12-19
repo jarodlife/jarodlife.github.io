@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797688462,
+  "generated_at": 1797688815,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49015,
-    "total_min": 122829,
+    "total": 49016,
+    "total_min": 122833,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797688676,
+        "a": "Imagine Dragons",
+        "t": "Lonely",
+        "al": "Mercury - Acts 1 & 2",
+        "img": "https://i.scdn.co/image/ab67616d00001e02fc915b69600dce2991a61f13",
+        "id": "1VMBapbhHidf6ALFszT7w1"
+      },
       {
         "ts": 1797688385,
         "a": "Rounhaa",
@@ -41302,22 +41310,14 @@
         "al": "shelf",
         "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
         "id": "5lurcVzJnnP6KbqDcczITL"
-      },
-      {
-        "ts": 1797474725,
-        "a": "Luther",
-        "t": "boredom anthem - hein ?",
-        "al": "shelf",
-        "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
-        "id": "0JgJFFORzJTwTdAURO6tEd"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 590,
-      "min": 1687,
+      "n": 591,
+      "min": 1690,
       "night": 360,
-      "day": 230,
+      "day": 231,
       "days": 18,
       "u": 242,
       "hours": [
@@ -41335,7 +41335,7 @@
         0,
         6,
         21,
-        45,
+        46,
         29,
         21,
         7,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6324,
+      "n": 6325,
       "artists": [
         {
           "a": "Luther",
@@ -43883,8 +43883,8 @@
       },
       {
         "m": "2026-12",
-        "n": 590,
-        "min": 1687,
+        "n": 591,
+        "min": 1690,
         "u": 242,
         "new": 25,
         "days": 18,
@@ -44840,7 +44840,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -50240,7 +50240,7 @@
       {
         "id": "6FqA9LkKBRk6YFwsl8TzGy",
         "name": "💎",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d7af0e0f3c32b63e7c213b2c",
         "n": 19,
         "tracks": [
           {
