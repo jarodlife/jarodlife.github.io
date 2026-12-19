@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797687402,
+  "generated_at": 1797687757,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,26 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49012,
-    "total_min": 122819,
+    "total": 49014,
+    "total_min": 122826,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797687683,
+        "a": "Lil Skies",
+        "t": "Lust",
+        "al": "Lust",
+        "img": "https://i.scdn.co/image/ab67616d00001e02bb11e28004e40399c56be202",
+        "id": "3zmySiBrjkMtbbtKSff2Pd"
+      },
+      {
+        "ts": 1797687527,
+        "a": "Damso",
+        "t": "Π. VANTABLACK",
+        "al": "QALF infinity",
+        "img": "https://i.scdn.co/image/ab67616d00001e024c4d5a0b8658bb86bec0773a",
+        "id": "1Fcxx27y4SNTYerCKhvWlq"
+      },
       {
         "ts": 1797687299,
         "a": "Passion Pit",
@@ -41294,32 +41310,16 @@
         "al": "tread softly",
         "img": "https://coverartarchive.org/release/de1073ef-cadc-433b-9e9c-7b4295b81fe8/46289871773-250.jpg",
         "id": "2Rj3EZ54okcxxpdH4qSllN"
-      },
-      {
-        "ts": 1797474162,
-        "a": "NF",
-        "t": "GONE",
-        "al": "HOPE",
-        "img": "https://i.scdn.co/image/ab67616d00001e02ff8a4276b3be31c839557439",
-        "id": "2LCGFBu1ej6zt4r1VGPjny"
-      },
-      {
-        "ts": 1797473916,
-        "a": "Max Fry",
-        "t": "zombie",
-        "al": "zombie",
-        "img": "https://coverartarchive.org/release/410498a4-e01b-4f32-8557-38f2e200f3e1/45363463395-250.jpg",
-        "id": "5h8mMDgymYYbKfdqhrdwZY"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 587,
-      "min": 1676,
+      "n": 589,
+      "min": 1683,
       "night": 360,
-      "day": 227,
+      "day": 229,
       "days": 18,
-      "u": 240,
+      "u": 242,
       "hours": [
         31,
         70,
@@ -41335,7 +41335,7 @@
         0,
         6,
         21,
-        42,
+        44,
         29,
         21,
         7,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6321,
+      "n": 6323,
       "artists": [
         {
           "a": "Luther",
@@ -43883,9 +43883,9 @@
       },
       {
         "m": "2026-12",
-        "n": 587,
-        "min": 1676,
-        "u": 240,
+        "n": 589,
+        "min": 1683,
+        "u": 242,
         "new": 25,
         "days": 18,
         "ta": [
@@ -44840,7 +44840,7 @@
       {
         "id": "2MkmxJE1b72zWOiBTVIqlh",
         "name": "Best era",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a67c40314877dfcb45a44180",
         "n": 9,
         "tracks": [
           {
@@ -45304,7 +45304,7 @@
       {
         "id": "54POZZimYchGDnZSqGLMSP",
         "name": "chill music ",
-        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
+        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dc15012e06be61d4f704fa7d",
         "n": 60,
         "tracks": [
           {
@@ -51392,7 +51392,7 @@
       {
         "id": "34AGV64JnurwVhPeHWxBKU",
         "name": "Sad ",
-        "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
+        "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84dff0cf5c159bd617161f934a",
         "n": 23,
         "tracks": [
           {
