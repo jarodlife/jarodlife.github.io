@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797689168,
+  "generated_at": 1797689520,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -40987,10 +40987,34 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49018,
-    "total_min": 122840,
+    "total": 49021,
+    "total_min": 122850,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797689484,
+        "a": "menace Santana",
+        "t": "Six",
+        "al": "Freestyle Covid Part. 3",
+        "img": "https://i.scdn.co/image/ab67616d00001e020fab1304007832ff72698047",
+        "id": "6FLC4oiKKC7Bk4I6IFo8es"
+      },
+      {
+        "ts": 1797689325,
+        "a": "menace Santana",
+        "t": "Friday No 13",
+        "al": "Friday No 13",
+        "img": "https://i.scdn.co/image/ab67616d00001e0210f6f25bf429fa60b01028cc",
+        "id": "13nZSDu8uoK8aTdY60mrAH"
+      },
+      {
+        "ts": 1797689190,
+        "a": "Kalash Criminel",
+        "t": "AVERTISSEMENT DE BAVARDAGE",
+        "al": "BON COURAGE",
+        "img": "https://i.scdn.co/image/ab67616d00001e028aec9d014ab636732bcd799f",
+        "id": "1RBbulGkrpTYB7EMMaRirv"
+      },
       {
         "ts": 1797689016,
         "a": "PinkPantheress",
@@ -41286,40 +41310,16 @@
         "al": "shelf",
         "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
         "id": "4AjG33yVOTUsrY9lPalPLD"
-      },
-      {
-        "ts": 1797475508,
-        "a": "Luther",
-        "t": "0 - The Fool ?",
-        "al": "shelf",
-        "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
-        "id": "6O9rGnNSbg7CnVU3oBIk99"
-      },
-      {
-        "ts": 1797475319,
-        "a": "Luther",
-        "t": "Haemolacria",
-        "al": "shelf",
-        "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
-        "id": "7au0VKSs2EnOoUiquFy0Oq"
-      },
-      {
-        "ts": 1797475181,
-        "a": "Luther",
-        "t": "I hate my job",
-        "al": "shelf",
-        "img": "https://coverartarchive.org/release/1950a705-30cc-432d-a272-1646ea1e0028/46220274539-250.jpg",
-        "id": "7l2YNDtOBi90baUeUo56sr"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 593,
-      "min": 1697,
+      "n": 596,
+      "min": 1708,
       "night": 360,
-      "day": 233,
+      "day": 236,
       "days": 18,
-      "u": 244,
+      "u": 246,
       "hours": [
         31,
         70,
@@ -41336,7 +41336,7 @@
         6,
         21,
         46,
-        31,
+        34,
         21,
         7,
         10,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6327,
+      "n": 6330,
       "artists": [
         {
           "a": "Luther",
@@ -41605,7 +41605,7 @@
         }
       ],
       "artists_n": 2479,
-      "tracks_n": 6952
+      "tracks_n": 6953
     },
     "streak": {
       "now": 6,
@@ -43883,9 +43883,9 @@
       },
       {
         "m": "2026-12",
-        "n": 593,
-        "min": 1697,
-        "u": 244,
+        "n": 596,
+        "min": 1708,
+        "u": 246,
         "new": 25,
         "days": 18,
         "ta": [
