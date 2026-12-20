@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797790767,
+  "generated_at": 1797791115,
   "profile": {
     "persona_name": "₴ØɄⱠ₩ł₮ⱧØɄ₮฿",
     "avatar_url": "https://avatars.steamstatic.com/8df3fbb9717a9433d4c709138700c25228676cb9_full.jpg"
@@ -34642,8 +34642,8 @@
       "shortcut_id": "-883583754",
       "name": "GTA VI",
       "cover_url": "covers/gta-vi.png",
-      "last_play_time": 1797790755,
-      "playtime_minutes": 6229,
+      "last_play_time": 1797791095,
+      "playtime_minutes": 6235,
       "completion_percent": 0,
       "launcher": null,
       "playtime_approx": true,
@@ -40987,10 +40987,18 @@
   },
   "music": {
     "user": "Jabode",
-    "total": 49024,
-    "total_min": 122861,
+    "total": 49025,
+    "total_min": 122864,
     "since": 1599430158,
     "recent": [
+      {
+        "ts": 1797787869,
+        "a": "OBLXKQ",
+        "t": "Lxve",
+        "al": "Lxve",
+        "img": "https://i.scdn.co/image/ab67616d00001e024375d6f6c4c9873807da90bf",
+        "id": "6VlP7dD900vqTtL31OrwBd"
+      },
       {
         "ts": 1797690273,
         "a": "Zola",
@@ -41302,24 +41310,16 @@
         "al": "GARÇON",
         "img": "https://coverartarchive.org/release/e08fa6ba-bb7f-40db-939c-0480a6a32554/32706879574-250.jpg",
         "id": "2as3ywrcdGXSHtsyttwYGP"
-      },
-      {
-        "ts": 1797476139,
-        "a": "Luther",
-        "t": "ALED",
-        "al": "EXIT",
-        "img": "https://coverartarchive.org/release/adb3f712-0dd1-4245-b6c0-89554ce3c280/38223994956-250.jpg",
-        "id": "41hl3QWKVaFZMZTNZhrARK"
       }
     ],
     "month": {
       "m": "2026-12",
-      "n": 599,
-      "min": 1718,
+      "n": 600,
+      "min": 1722,
       "night": 360,
-      "day": 239,
-      "days": 18,
-      "u": 247,
+      "day": 240,
+      "days": 19,
+      "u": 248,
       "hours": [
         31,
         70,
@@ -41339,7 +41339,7 @@
         37,
         21,
         7,
-        10,
+        11,
         24,
         15,
         5,
@@ -41413,7 +41413,7 @@
     },
     "year": {
       "y": "2026",
-      "n": 6333,
+      "n": 6334,
       "artists": [
         {
           "a": "Luther",
@@ -41608,7 +41608,7 @@
       "tracks_n": 6953
     },
     "streak": {
-      "now": 6,
+      "now": 7,
       "best": 70,
       "to": "2023-02-15",
       "from": "2022-12-08"
@@ -43883,11 +43883,11 @@
       },
       {
         "m": "2026-12",
-        "n": 599,
-        "min": 1718,
-        "u": 247,
+        "n": 600,
+        "min": 1722,
+        "u": 248,
         "new": 25,
-        "days": 18,
+        "days": 19,
         "ta": [
           {
             "a": "Luther",
